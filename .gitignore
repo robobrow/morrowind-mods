@@ -1,0 +1,76 @@
+# .gitignore — keep everything except the core *vanilla* game data files
+# Goal: track third-party mods, tools, and our Python scripts; ignore only official vanilla data files
+
+# --- Vanilla game data files (ignore these) ---
+/Morrowind.esm
+/Tribunal.esm
+/Bloodmoon.esm
+/Morrowind.bsa
+/Tribunal.bsa
+/Bloodmoon.bsa
+
+# Note: we intentionally do NOT ignore other folders/files so that
+# third-party mod folders (e.g., Mopy/, mge3/, mlox/, MWSE/mods/) and
+# standalone plugins (*.esp) and our tools (tools/*.py) are tracked by git.
+
+# Ignore common user-specific or transient files (do NOT ignore mod content)
+/Saves/
+/screenshots/
+*.log
+*.log1
+*.dmp
+*.cache
+/tes3cmd/cache/
+/tes3cmd/cache/**
+
+# Ignore other transient files commonly created by installers or tools
+*.tmp
+*.bak
+*.old
+
+# Keep our Python tools and mod tools tracked
+!/tools/
+!/tools/**
+!.gitignore
+
+# Treat `Data Files` as a container: ignore caches but explicitly allow MWSE mods
+/Data Files/tes3cmd/cache/
+/Data Files/tes3cmd/cache/**
+!/Data Files/MWSE/
+!/Data Files/MWSE/mods/
+!/Data Files/MWSE/mods/**
+!/Data Files/*.esp
+
+# Ignore known core vanilla data files (prevent adding official ESM/BSA files)
+/Data Files/*.esm
+/Data Files/*.bsa
+
+# Ignore common core vanilla executables and debug symbols (these are not mods)
+/Morrowind.exe
+/Morrowind.Original.exe
+/Morrowind Launcher.exe
+/Morrowind.pdb
+/TES Construction Set.exe
+/TES3Merge.exe
+
+# Ignore large vanilla assets and installer data (video, textures, uninstallers)
+/Data Files/Video/
+/Data Files/Video/**
+/Data Files/textures/MGE/water_NRM.dds
+/Data Files/distantland/world_n.dds
+/Data Files/tes3cmd.exe
+/MWUninstall/
+
+# Ignore MWSE runtime binaries (don't track large runtime DLLs)
+/MWSE.dll
+/Data Files/MWSE/*.dll
+/Data Files/MWSE/*.pdb
+
+# Ignore additional large non-mod binaries (not mods/tools we want to track)
+/plox*.exe
+/plox_gui.exe
+/Morrowind Code Patch.exe
+/TES Construction Set.hlp
+
+# If you'd like me to additionally ignore other specific files (e.g.,
+# particular backups or large vendor binaries), tell me and I'll update this file.

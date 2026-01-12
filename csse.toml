@@ -1,0 +1,162 @@
+title = "Construction Set Extender"
+enabled = true
+
+[quickstart]
+enabled = false
+active_file = ""
+load_cell = false
+position = [0.0,0.0,0.0]
+data_files = []
+orientation = [0.0,0.0,0.0]
+cell = ""
+
+[dialogue_window]
+highlight_modified_items = true
+column_cell = {width=100}
+column_info_id = {width=5}
+size = {width=633,height=406}
+column_disp_index = {width=45}
+column_text = {width=125}
+column_id = {width=100}
+column_faction = {width=100}
+column_condition1 = {width=145}
+column_condition2 = {width=145}
+column_condition3 = {width=145}
+column_condition4 = {width=145}
+column_condition5 = {width=145}
+column_condition6 = {width=145}
+
+[landscape_window]
+x_position = 0
+y_position = 71
+show_preview_enabled = false
+size = {width=436,height=483}
+column_id = {width=175}
+column_used = {width=37}
+column_filename = {width=147}
+
+[object_window]
+clear_filter_on_tab_switch = true
+use_button_style_tabs = true
+filter_by_script_id = true
+filter_by_training_skills = true
+filter_by_model_path = true
+filter_by_icon_path = true
+filter_by_id = true
+filter_by_name = true
+filter_by_enchantment_id = true
+filter_by_book_text = true
+filter_by_faction = true
+filter_by_effect = true
+highlight_modified_items = true
+hide_deprecated = true
+case_sensitive = false
+use_regex = false
+column_light_time = {width=45}
+column_script = {width=100}
+column_book_teaches = {width=100}
+column_name = {width=100}
+column_actor_respawns = {width=45}
+column_creature_bipedal = {width=45}
+column_actor_item_list = {width=100}
+column_actor_class = {width=100}
+column_animation = {width=100}
+column_actor_essential = {width=45}
+column_playable = {width=45}
+column_actor_faction = {width=100}
+column_actor_faction_rank = {width=100}
+column_actor_level = {width=45}
+column_all_lte_pc = {width=45}
+column_book_is_scroll = {width=45}
+column_autocalc = {width=45}
+column_creature_use_weapon_and_shield = {width=45}
+column_creature_movement_type = {width=100}
+column_blocked = {width=45}
+column_sound = {width=100}
+column_light_radius = {width=45}
+column_chance_for_none = {width=45}
+column_charge = {width=45}
+column_race = {width=100}
+column_cost = {width=45}
+column_modified = {width=45}
+column_count = {width=45}
+column_quality = {width=45}
+column_effect = {width=100}
+column_creature_soul = {width=45}
+column_id = {width=219}
+column_creature_sound = {width=100}
+column_enchanting = {width=100}
+column_enchantment = {width=45}
+column_female = {width=45}
+column_health = {width=45}
+column_inventory = {width=100}
+column_leveled_creature_list = {width=100}
+column_leveled_item_list = {width=100}
+column_model = {width=100}
+column_persists = {width=45}
+column_organic = {width=45}
+column_part = {width=100}
+column_part_type = {width=100}
+column_spell_pc_start = {width=45}
+column_rating = {width=45}
+column_spell_range = {width=45}
+column_type = {width=100}
+column_uses = {width=45}
+column_value = {width=45}
+column_weapon_chop_max = {width=45}
+column_weapon_chop_min = {width=45}
+column_weapon_ignores_resistance = {width=45}
+column_weapon_reach = {width=45}
+column_weapon_silver = {width=45}
+column_weapon_slash_max = {width=45}
+column_weapon_slash_min = {width=45}
+column_weapon_speed = {width=45}
+column_weapon_thrust_max = {width=45}
+column_weapon_thrust_min = {width=45}
+column_weight = {width=45}
+column_weight_class = {width=45}
+
+[color_theme]
+highlight_deleted_object_color = [255,235,235]
+highlight_modified_from_master_color = [235,255,235]
+highlight_modified_new_object_color = [215,240,255]
+highlight_deprecated_object_color = [225,225,225]
+
+[render_window]
+use_legacy_object_movement = false
+fps_limit = 60
+fov = 53.130104
+use_world_axis_rotations_by_default = true
+multisamples = 0
+use_group_scaling = false
+use_legacy_grid_snap = true
+use_legacy_camera = false
+grid_steps = [8,16,32,64,128,256,512]
+angle_steps = [5,15,30,45,90]
+
+[script_editor]
+font_face = "Consolas"
+font_size = 10
+
+[text_search]
+use_regex = false
+case_sensitive = false
+
+[test_environment]
+orientation = [0.0,0.0,0.0]
+start_new_game = true
+load_save_morrowind = ""
+load_save_openmw = ""
+position = [0.0,0.0,0.0]
+starting_grid = [0,0]
+starting_cell = ""
+game_files = []
+spells = []
+topics = []
+inventory = {}
+journal = {}
+globals = {}
+
+[openmw]
+location = ""
+
