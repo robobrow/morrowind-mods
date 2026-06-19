@@ -1,0 +1,203 @@
+﻿SECTION 1 :: Tamriel_Data
+  - L814 :: Tamriel_Data.esm]]] :: refs=Tamriel_Data.esm
+  - L2221 :: ;; The TR addon has dependencies on Map 1 and Map 2 as well. For this rule we'll just check for Tamriel_Data.esm, which is where the armour information is held :: refs=Tamriel_Data.esm
+  - L2226 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L5756 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L6783 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L8703 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L18527 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L23416 :: [ALL Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L24447 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L24450 :: ;;"load it after Tamriel_Data.esm. TR_Mainland.esm, MW Containers Animated.esp" :: refs=Tamriel_Data.esm; TR_Mainland.esm; Animated.esp
+  - L30104 :: "Make sure to have [...] Tamriel_Data [...] installed [to use "Province: Cyrodiil"]" :: refs=(no explicit plugin tokens parsed)
+  - L30105 :: Download "Tamriel_Data" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/ :: refs=(no explicit plugin tokens parsed)
+  - L30108 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L32678 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L33406 :: ;;Dragon32: Dependent on Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L33410 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L34068 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L34221 :: [ALL Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L35404 :: ;;Danae: changed all TR_DATA.esm to Tamriel_Data.esm :: refs=TR_DATA.esm; Tamriel_Data.esm
+  - L35406 :: ;;"The regions are defined in Tamriel_Data and if a cell has a region id that doesn't yet exist, it will produce [Unable to find Region] error." :: refs=(no explicit plugin tokens parsed)
+  - L35409 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L35509 :: [ALL	Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L35568 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L35573 :: Tamriel_Data.esm] :: refs=Tamriel_Data.esm
+  - L35594 :: [ALL	Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L35599 :: [ALL	Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L35983 :: [ALL Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L37481 :: [ALL Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L38113 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L40519 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+  - L41057 :: Tamriel_Data.esm :: refs=Tamriel_Data.esm
+
+SECTION 1 :: Unofficial Morrowind Official Plugins Patched
+  - L65 :: Unofficial Morrowind Official Plugins Patched.ESP :: refs=(no explicit plugin tokens parsed)
+
+SECTION 1 :: Patch for Purists
+  - L86 :: Patch for Purists - Book Typos.ESP :: refs=(no explicit plugin tokens parsed)
+  - L87 :: Patch for Purists - Semi-Purist Fixes.ESP :: refs=(no explicit plugin tokens parsed)
+  - L213 :: !!! "Morrowind Patch Project" (MPP) and "Unofficial Morrowind Patch Project" (UMPP) are terribly obsolete and rather controversial. Use "Patch for Purists" instead ( https://www.nexusmods.com/morrowind/mods/45096 ), unless you are using "Morrowind Rebirth" in which case use the provided version of the "Morrowind Patch Project". :: refs=(no explicit plugin tokens parsed)
+  - L2242 :: "Patch for Purists" already fixed those issues. Only use "Patch for Purists". :: refs=(no explicit plugin tokens parsed)
+  - L2250 :: Patch for Purists.esm :: refs=Purists.esm
+  - L6611 :: Made obsolete by "Patch for Purists". :: refs=(no explicit plugin tokens parsed)
+  - L6613 :: Patch for Purists.esm :: refs=Purists.esm
+  - L13071 :: Patch for Purists.esm :: refs=Purists.esm
+  - L13999 :: This mod is not recommended anymore, use "Patch for Purists" ( https://www.nexusmods.com/morrowind/mods/45096 ) instead. :: refs=(no explicit plugin tokens parsed)
+  - L21329 :: Made obsolete by "Patch for Purists". :: refs=(no explicit plugin tokens parsed)
+  - L28291 :: Patch for Purists fixes the ownership of the potion chest in Sadrith Mora Mages Guild. :: refs=(no explicit plugin tokens parsed)
+
+SECTION 1 :: Master Index Journalfix
+  - L21262 :: ;; @Master Index Journalfix [DeusXMachina] :: refs=(no explicit plugin tokens parsed)
+  - L21265 :: DeusXMachina's "Master Index Journalfix" only works if you have the official "Master Index" plugin activated as well! :: refs=(no explicit plugin tokens parsed)
+  - L21279 :: There is no need to run "Master Index Journalfix" by DeusXMachina with these mods. :: refs=(no explicit plugin tokens parsed)
+
+SECTION 1 :: Dubdilla Location Fix
+  - L40290 :: Dubdilla Location Fix.ESP :: refs=(no explicit plugin tokens parsed)
+
+SECTION 1 :: Expansion Delay
+  - L9596 :: Expansion Delay.esp :: refs=Delay.esp
+
+SECTION 1 :: Bloodmoon Rebalance
+  - L66 :: Bloodmoon Rebalance.esp :: refs=Rebalance.esp
+
+SECTION 1 :: Tribunal Rebalance
+  - L67 :: tribunal rebalance.ESP :: refs=(no explicit plugin tokens parsed)
+
+SECTION 2 :: Tamriel Rebuilt
+  - L234 :: Grass Beta_Tamriel rebuilt.esp :: refs=rebuilt.esp
+  - L251 :: Grass_Tamriel Rebuilt.esp :: refs=Rebuilt.esp
+  - L807 :: ! If you do not have Tribunal, Bloodmoon, and "Tamriel Rebuilt" installed you will NEED to use the folder "Optional - Ingredient Retexture" to use most of these mods. :: refs=(no explicit plugin tokens parsed)
+  - L2223 :: The 'AIM- TR Compatability Patch.esp' should only be loaded if you have "Tamriel Rebuilt" installed. :: refs=Patch.esp
+  - L2237 :: AIM- Unarmored Booster Tamriel Rebuilt.esp :: refs=Rebuilt.esp
+  - L5750 :: ;;Tamriel Rebuilt add-on :: refs=(no explicit plugin tokens parsed)
+  - L5753 :: If you use "Tamriel Rebuilt" there is patch for this plugin. :: refs=(no explicit plugin tokens parsed)
+  - L6176 :: "The BlackMill" normally conflicts with "Tamriel Rebuilt", but abot has created a version that is compatible. :: refs=(no explicit plugin tokens parsed)
+  - L6189 :: "TheBlackMill11FMN" (abot's moved Black Mill) has a landmass conflict with "Tamriel Rebuilt" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry 'from TheBlackMill11FMN.esp' in Enchanted Editor for that cell to fix the conflict. :: refs=TheBlackMill11FMN.esp
+  - L6775 :: 'abotBoatsTR.esp' - If you have "Tamriel Rebuilt" installed. :: refs='abotBoatsTR.esp
+  - L6791 :: ;;BTB Settings overwrites the cell name for Ayemar from Tamriel Rebuilt :: refs=(no explicit plugin tokens parsed)
+  - L6796 :: ;;Dragon32 - BTB Settings overwrites the cell name for Ayemar from Tamriel Rebuilt :: refs=(no explicit plugin tokens parsed)
+  - L6923 :: Book Rotate - Tamriel Rebuilt Patch.ESP :: refs=(no explicit plugin tokens parsed)
+  - L8699 :: "[Container Sounds - TR.esp] is an addon [to Neoptolemus' "Container Sounds"] for usage with Tamriel Rebuilt" :: refs=TR.esp
+  - L10930 :: ;;Dragon32 - Needs to load after Darknut's GDR, modifies some of its LIGH records. Also Tamriel Rebuilt, but that's an ESM :: refs=(no explicit plugin tokens parsed)
+  - L13692 :: ;;Dragon32: Verified Silgrad Tower LAND conflict in TESPCD. Tamriel Rebuilt maps 1 & 2 _do not_ conflict with any Glory Road records :: refs=(no explicit plugin tokens parsed)
+  - L14614 :: ;;Dragon32: See Tamriel Rebuilt section for Conflict information :: refs=(no explicit plugin tokens parsed)
+  - L14668 :: 'abotGuardsTR.esp' - If you have both expansions and "Tamriel Rebuilt". :: refs='abotGuardsTR.esp
+  - L14674 :: ! abot's "Guards" adds a script to the guards defined in Morrowind (including its expansions and "Tamriel Rebuilt", depending on the version of abot's mod you use). These mods add their own guards and won't have abot's scripts running on them. If you run one of these mods and abot's *and* use TESTool's Merged Objects plugin then some, and only some, of the new, added guards will respond in the way abot's mod sets them to. The guards unique to the mods listed won't. :: refs=(no explicit plugin tokens parsed)
+  - L20960 :: ;;"Oddly, this conflicts with Tamriel Rebuilt. I get a bunch of warnings when I'm near Mehir." :: refs=(no explicit plugin tokens parsed)
+  - L23410 :: ;; Tamriel Rebuilt addon :: refs=(no explicit plugin tokens parsed)
+  - L23413 :: "[MCA - TR Addon.esp] adds MCA NPCs and creatures to Tamriel Rebuilt Sacred East. Also adds some of the new TR items to the MCA leveled lists. Requires Tamriel Rebuilt." :: refs=Addon.esp
+  - L23506 :: ;; Tamriel Rebuilt addon :: refs=(no explicit plugin tokens parsed)
+  - L23509 :: Spirithawke has updated the "Tamriel Rebuilt" addon for Neoptolemus' "Morrowind Comes Alive" so that it works with v1.5 of "Tamriel Rebuilt" :: refs=(no explicit plugin tokens parsed)
+  - L23946 :: "MCA7TRnames.esp" requires version 7 of Neoptolemus' "Morrowind Comes Alive" and its Tamriel Rebuilt Addon :: refs=MCA7TRnames.esp
+  - L23965 :: "MCA8TRnames.esp" requires version 8.1 of Neoptolemus' "Morrowind Comes Alive" and its Tamriel Rebuilt Addon :: refs=MCA8TRnames.esp
+  - L24443 :: "Requirements: MW Containers Animated.esp by qqqbbb, Arcimaestro Antares, Phaedrus, v 1.2; Tamriel Rebuilt - Sacred East 1.5" :: refs=Animated.esp
+  - L29525 :: Envy123 has released a moved version of Pinkertonius' "PMR - Sea of Destiny Complete" which is fully compatible with Tamriel Rebuilt. :: refs=(no explicit plugin tokens parsed)
+  - L30211 :: QuickCharTR.esp - If you have Tamriel Rebuilt :: refs=QuickCharTR.esp
+  - L30218 :: "If you have Tamriel Rebuilt installed, use QuickCharTR.esp." :: refs=QuickCharTR.esp
+  - L32681 :: ;; @Signy Signposts(!): Tamriel Rebuilt 1.1 [Earth Wyrm] :: refs=(no explicit plugin tokens parsed)
+  - L32685 :: ( Ref: "Earth Wyrm, Signy Signposts(!) - Tamriel Rebuilt.txt" ) :: refs=(no explicit plugin tokens parsed)
+  - L32835 :: abotSiltStridersTR1612.esp - If you use Tamriel Rebuilt 1612 or newer. :: refs=abotSiltStridersTR1612.esp
+  - L32836 :: abotSiltStridersTR.esp - If you use an earlier version of Tamriel Rebuilt. :: refs=abotSiltStridersTR.esp
+  - L32837 :: abotSiltStriders.esp  - If you do not use Tamriel Rebuilt. :: refs=abotSiltStriders.esp
+  - L32844 :: "IF YOU HAVE TAMRIEL REBUILT INSTALLED, LOAD [...] abotSiltStridersTR.esp" :: refs=abotSiltStridersTR.esp
+  - L32960 :: ;;"Both islands have been moved north to make the mod compatible with Tamriel Rebuilt." :: refs=(no explicit plugin tokens parsed)
+  - L33404 :: ;;Tamriel Rebuilt ingredient sorter addon :: refs=(no explicit plugin tokens parsed)
+  - L34218 :: Starfire over Telvannis requires Starfire's NPC Additions and Tamriel Rebuilt :: refs=(no explicit plugin tokens parsed)
+  - L35402 :: ;; @TR (Tamriel Rebuilt) 16.12 [Tamriel Rebuilt team] :: refs=(no explicit plugin tokens parsed)
+  - L35417 :: Do not load Tamriel Rebuilt's old maps ("Map 1 - Telvannis" or "Map 2 - Antediluvian Secrets") with 'TR_Mainland.esm', which contains all previously released "Tamriel Rebuilt" maps. :: refs='TR_Mainland.esm
+  - L35470 :: "Mountainous Red Mountain replacer which also causes major placement issues [with "Tamriel Rebuilt"], especially in the Velothi Mountains." :: refs=(no explicit plugin tokens parsed)
+  - L35476 :: "The On The Rocks", which is known to causes severe placement issues in "Tamriel Rebuilt" areas. :: refs=(no explicit plugin tokens parsed)
+  - L35505 :: ;; @Tamriel Rebuilt: Census and Excise Links [The "Bloodthirsty" Crustacean] :: refs=(no explicit plugin tokens parsed)
+  - L35550 :: ! With both "Tamriel Rebuilt: Census and Excise Links" and Bethesda's "Siege at Firemoth" (or a mod which includes it) enabled, there will be two boat captains to talk to and two superimposed gate objects in Seyda Neen. :: refs=(no explicit plugin tokens parsed)
+  - L35563 :: ;; @Tamriel Rebuilt Map 1 CharGen 2.0 [Garif] :: refs=(no explicit plugin tokens parsed)
+  - L35565 :: [Requires] ; ( Ref: "Tamriel Rebuilt Character Generation - Firewatch Readme.txt" ) :: refs=(no explicit plugin tokens parsed)
+  - L35566 :: Tamriel Rebuilt Character Generation - Firewatch.esp :: refs=Firewatch.esp
+  - L35570 :: [Requires] ; ( Ref: "Tamriel Rebuilt Map 1 CharGen Firewatch v2.rar\Readme.txt" ) :: refs=(no explicit plugin tokens parsed)
+  - L35575 :: [Conflict] ; ( Ref: "Tamriel Rebuilt Map 1 CharGen Firewatch v2.rar\Readme.txt" ) :: refs=(no explicit plugin tokens parsed)
+  - L35576 :: "Tamriel Rebuilt Map 1 CharGen" conflicts with "Siege at Firemoth". :: refs=(no explicit plugin tokens parsed)
+  - L35590 :: ;; @Tamriel Rebuilt Transport Links 2.0 [HowlingSnail] :: refs=(no explicit plugin tokens parsed)
+  - L35980 :: Aeven's "Telvannis Comes Alive" requires version 5.2 of Neoptolemus' "Morrowind Comes Alive" and "Tamriel Rebuilt" Maps 1 and 2 :: refs=(no explicit plugin tokens parsed)
+  - L36083 :: ;; @Texture Fix - Tamriel Rebuilt 2.0 [Slartibartfast] :: refs=(no explicit plugin tokens parsed)
+  - L36086 :: !! "[Slartibartfast's "Texture Fix - Tamriel Rebuilt"] is totally deprecated, its fixes have been included into [Tamriel Rebuilt] since Sacred East [in 2013]". :: refs=(no explicit plugin tokens parsed)
+  - L37475 :: ;; Tamriel Rebuilt addon :: refs=(no explicit plugin tokens parsed)
+  - L37478 :: "[The Undead - TR Addon.esp adds] the new undead creatures to the Tamriel Rebuilt leveled lists." :: refs=Addon.esp
+  - L38105 :: ;;Tamriel Rebuilt :: refs=(no explicit plugin tokens parsed)
+  - L40513 :: ;; @Westly FCOT clothes in Tamriel Rebuilt 2.0 [Aoimevelho] :: refs=(no explicit plugin tokens parsed)
+  - L40516 :: "[With "Westly FCOT clothes in Tamriel Rebuilt" by Aoimevelho] some Tamriel Rebuilt NPCs are now wearing wonderful outfits from Westly's "Fine Clothiers of Tamriel"." :: refs=(no explicit plugin tokens parsed)
+  - L41142 :: Danjb and others have created "Wizards' Islands Super Patch" which offers a version where "Both islands have been moved north to make the mod compatible with Tamriel Rebuilt." :: refs=(no explicit plugin tokens parsed)
+  - L41152 :: Danjb and others have created "Wizards' Islands Super Patch" which offers a version where "Both islands have been moved north to make the mod compatible with Tamriel Rebuilt." This appears to work with Silgrad Tower as well. :: refs=(no explicit plugin tokens parsed)
+
+SECTION 3 :: Quest Voice Greetings
+  - L30250 :: ;; Quest Voice Greetings overwrites chargen captain's script, effectively breaking the chargen process :: refs=(no explicit plugin tokens parsed)
+  - L30252 :: Quest Voice Greetings.ESP :: refs=(no explicit plugin tokens parsed)
+
+SECTION 4 :: Cutting Room Floor
+  - L19034 :: Cutting Room Floor.esp :: refs=Floor.esp
+  - L19035 :: Cutting Room Floor - Travel.esp :: refs=Travel.esp
+
+SECTION 4 :: Entertainers Expanded
+  - L11574 :: ;; @Entertainers Expanded [adul] :: refs=(no explicit plugin tokens parsed)
+  - L11599 :: [Entertainers-NoM Fix] makes "it possible to use the official mod Entertainers [, adul's "Entertainers Expanded"] and Necessities of Morrowind (By Thaddeus & Nymeria) together at the same time." :: refs=(no explicit plugin tokens parsed)
+  - L11606 :: Entertainers_Expanded.esp ;;adul's Entertainers Expanded :: refs=Entertainers_Expanded.esp
+  - L11634 :: ;;Dragon32: I think this should work - @Entertainers Expanded [adul] :: refs=(no explicit plugin tokens parsed)
+  - L11767 :: ;;Dragon32: See also: "Entertainers Expanded" [adul] :: refs=(no explicit plugin tokens parsed)
+  - L11783 :: "Entertainers Expanded" by adul - http://mw.modhistory.com/download-15-6248 :: refs=(no explicit plugin tokens parsed)
+  - L17596 :: ;;Dragon32: See also: Entertainers Expanded [adul] :: refs=(no explicit plugin tokens parsed)
+  - L26846 :: NOM 2.13 conflicts with the Bethesda plugin "entertainers.esp" [,and adul's "Entertainers Expanded"]. If you load NOM after entertainers, then Dulnea Ralaal in the Eight Plates no longer has the topic "entertain the guests". If you load entertainers after NOM, then you will lose some NOM functionality in the Eight Plates. :: refs=entertainers.esp
+  - L28752 :: Entertainers Expanded.esp :: refs=Expanded.esp
+  - L28813 :: Entertainers Expanded.esp :: refs=Expanded.esp
+
+SECTION 5 :: Vurt's Groundcover
+  - L272 :: Vurt's Groundcover - BC, AI, WG, GL.esp :: refs=GL.esp
+  - L273 :: Vurt's Groundcover - Reeds.esp :: refs=Reeds.esp
+  - L274 :: Vurt's Groundcover - Solstheim.esp :: refs=Solstheim.esp
+  - L275 :: Vurt's Groundcover - The Ashlands.esp :: refs=Ashlands.esp
+  - L5387 :: Vurt's Groundcover - BC, AI, WG, GL (Stonewood Pass Patched).esp :: refs=Patched).esp
+  - L26621 :: Vurt's Groundcover for NoM - BC, AI, WG, GL.esp :: refs=GL.esp
+  - L26622 :: Vurt's Groundcover for NoM - Solstheim [Lush version].esp :: refs=(no explicit plugin tokens parsed)
+  - L26889 :: ;; @NoM 3 and Vurt's Groundcover 2.3a Compatibility Patch [TheUnbeholden] :: refs=(no explicit plugin tokens parsed)
+  - L26895 :: Vurt's Groundcover for NoM - BC, AI, WG, GL.esp :: refs=GL.esp
+  - L26896 :: Vurt's Groundcover for NoM - Solstheim.esp :: refs=Solstheim.esp
+
+SECTION 5 :: Flora Glow
+  - L12720 :: ;; @Flora Glow 1.0 [Nigedo & Max_aka_NOBODY] :: refs=(no explicit plugin tokens parsed)
+  - L12725 :: Flora Glow 1.0.esp :: refs=1.0.esp
+  - L12729 :: Flora Glow 1.0.esp :: refs=1.0.esp
+
+SECTION 5 :: Silt Striders in the Wild
+  - L32852 :: lochnarus' "Silt Striders Are In Vvardenfell", Lingarn's "Silt Striders" and M6n6M6's "Silt Striders in the Wild" also place Silt Striders around Vvardenfell, either manually or by levelled list. You should consider whether you need to run all these mods. :: refs=(no explicit plugin tokens parsed)
+  - L32859 :: Silt Striders in the Wild.esp] :: refs=Wild.esp
+  - L32891 :: ;; @Silt Striders in the Wild [M6n6M6] :: refs=(no explicit plugin tokens parsed)
+  - L32898 :: Silt Striders in the Wild.esp :: refs=Wild.esp
+
+SECTION 6 :: Calendar
+  - L23179 :: Calendar_Fix.esp :: refs=Calendar_Fix.esp
+
+SECTION 7 :: Pickpocket
+  - L23192 :: ! "Morrowind [...] makes heavier things harder to steal, [TheOne&Only's "Pickpocket Fix"] makes heavier things easier to steal. Things appear easier for the wrong reason." :: refs=(no explicit plugin tokens parsed)
+  - L23193 :: ! Rather than using this mod you should try the "Pickpocket overhaul" in the highly recommended "Morrowind Code Patch" by Hrnchamd. :: refs=(no explicit plugin tokens parsed)
+  - L23195 :: Pickpocket Fix.esp :: refs=Fix.esp
+  - L24755 :: ;;MWInhabitants: Pickpockets! :: refs=(no explicit plugin tokens parsed)
+  - L24757 :: The optional "Flee AI Patch" from "Morrowind Inhabitants: Pickpocket!" by scruggs changes flee AI settings, Wakim's Game Improvements also changes AI flee settings. :: refs=(no explicit plugin tokens parsed)
+  - L24758 :: ( Ref: MWInhabitants - Pickpockets README!.doc) :: refs=(no explicit plugin tokens parsed)
+  - L25662 :: MWInhabitants - Pickpockets!.esp :: refs=(no explicit plugin tokens parsed)
+  - L39551 :: ! MaeseAtorrante has updated Hoghead the Horrible's "Vivec Expansion". MaeseAtorrante "fixed the floating door, deleted the pickpockets and cleaned the mod". You may wish to upgrade. :: refs=(no explicit plugin tokens parsed)
+
+SECTION 7 :: Chess Mod
+  - L38161 :: "Adds a working chess board to the Upper Tower.[...] Fully compatible with other versions of the Chess mod. These are not required." :: refs=(no explicit plugin tokens parsed)
+
+SECTION 7 :: Holidays Across Tamriel - Vvardenfell
+  - L15672 :: ;; @Holidays Across Tamriel - Vvardenfell 1.02 [Lord Berandas] :: refs=(no explicit plugin tokens parsed)
+  - L15675 :: "The only issue I have found so far [with Lord Berandas' "Holidays Across Tamriel - Vvardenfell"] is with Nemon's Vivec Interiorator changing the layout of the upper floor of Vivec, Dralor Manor. Not a huge issue tho, just have to disable a few objects. " :: refs=(no explicit plugin tokens parsed)
+  - L15677 :: Holidays Across Tamriel - Vvardenfell.esp :: refs=Vvardenfell.esp
+  - L31632 :: "[RR Mod Series - Holamayan Monastery Replacer] conflicts with Holidays Across Tamriel - Vvardenfell [which] adds many mini statues and scripted candles and prayer offerings to the original Holamayan interior which now are all completely out of place and floating around." :: refs=(no explicit plugin tokens parsed)
+  - L31636 :: Holidays Across Tamriel - Vvardenfell.esp :: refs=Vvardenfell.esp
+
+SECTION 7 :: RR Mod Series - Holamayan Monastery Replacer
+  - L25150 :: "[Morrowind Community and Resdayn Revival Team's "RR Mod Series - Holamayan Monastery Replacer"] conflicts with Morrowind Rebirth. :: refs=(no explicit plugin tokens parsed)
+  - L31629 :: ;; @RR Mod Series - Holamayan Monastery Replacer 1.1 [Morrowind Community and Resdayn Revival Team] :: refs=(no explicit plugin tokens parsed)
+  - L31632 :: "[RR Mod Series - Holamayan Monastery Replacer] conflicts with Holidays Across Tamriel - Vvardenfell [which] adds many mini statues and scripted candles and prayer offerings to the original Holamayan interior which now are all completely out of place and floating around." :: refs=(no explicit plugin tokens parsed)
+  - L31639 :: "RR Mod Series - Holamayan Monastery Replacer" includes Sonoko/Aoimevelho's "Reclamations In Holamayan". :: refs=(no explicit plugin tokens parsed)
+
+

@@ -1,0 +1,1119 @@
+[
+  {
+    "mod": "Magical Mainland Homes v3.0",
+    "folderExists": true,
+    "plugins": [
+      "Magical Mainland Homes v3.0.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "The Talanian Estate",
+    "folderExists": true,
+    "plugins": [
+      "Talanian Estate.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Lakeside Manor - Ascadian Isles player home",
+    "folderExists": true,
+    "plugins": [
+      "Lakeside Manor.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"I couldn’t find a player home that suited exactly what I wanted, so I decided to make my own. This is my first mod and my first time using the Construction Set, so feedback is welcome!\\n<br />\\n<br />\\n<br />[center][b][size=3]Lakeside Manor "
+      },
+      {
+        "file": "ReadMe_LakesideManor.txt",
+        "line": 5,
+        "text": ":: REQUIREMENTS ::"
+      },
+      {
+        "file": "ReadMe_LakesideManor.txt",
+        "line": 13,
+        "text": "• IMPORTANT: Don't forget to place Lakeside Manor AFTER Tribunal, Bloodmoon, Tamriel_Data and OAAB_Data in your load order."
+      },
+      {
+        "file": "ReadMe_LakesideManor.txt",
+        "line": 16,
+        "text": "• Any mod that changes the exterior cells Ascadian Isles Region \"0, -5\" and \"0, -6\" will likely be incompatible with this mod."
+      }
+    ]
+  },
+  {
+    "mod": "Nerevar's Pocket Sanctuary",
+    "folderExists": true,
+    "plugins": [
+      "Pocket Sanctuary.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Cloud Storage Warehouse - storage resource for packrats",
+    "folderExists": true,
+    "plugins": [
+      "tw_cloud_storage.esm",
+      "tw_cloud_storage.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[color=#ffff00][center][b][size=3][i][/i][/size][/b][b][i][size=3]A modder's resource for fast, safe, storage from anywhere in Morrowind[/size][/i][size=3].[/size][/b][/center][/color]\\n<br />[size=3][b][i][center][/center][/i][/b][/size][cen"
+      },
+      {
+        "file": "modders instruction.txt",
+        "line": 12,
+        "text": "Lets say they installed my “Cloud Storage for Inn's and Tavern’s” mod and stored a lot of items... but then decide they don't want those chests any more... so they uninstall that mod... BUT DO NOT deactivate the CSW mod... they then install your mod that is co"
+      },
+      {
+        "file": "modders instruction.txt",
+        "line": 19,
+        "text": "“tw_cloud_storage.esm” must be made a master for any compatible mod."
+      },
+      {
+        "file": "Readme_CSW.txt",
+        "line": 23,
+        "text": "Requirements:"
+      }
+    ]
+  },
+  {
+    "mod": "Mudcrab Island TLAD-BCOM Patch",
+    "folderExists": true,
+    "plugins": [
+      "Mudcrab Island TLAD.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[b][size=5]MUDCRAB ISLAND TLAD/BCOM/Ashfall PATCH (v2.4)[/size][/b]\\n<br />\\n<br />By Booze (B00ze64) 2021-07\\n<br />\\n<br /> B00ze64@zoho.com (best)\\n<br /> B00ze64@hotmail.com (if you must)\\n<br /> Note that hotmail spam filters suck mail l"
+      },
+      {
+        "file": "Docs/Mudcrab_Island_Readme.txt",
+        "line": 5,
+        "text": "Requires Tribunal and Bloodmoon"
+      },
+      {
+        "file": "Docs/Mudcrab_Island_Readme.txt",
+        "line": 74,
+        "text": "The file name of every mesh, sound file, and my own textures starts with the prefix \"MI_\". Those textures that are the work of others, do not: Barbus' textures (fireplaces and clocks) start with \"bar_\", Blk's textures start with \"Blk_\", and Cait's textures hav"
+      },
+      {
+        "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+        "line": 2,
+        "text": "MUDCRAB ISLAND TLAD/BCOM/Ashfall PATCH (v2.4)"
+      },
+      {
+        "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+        "line": 33,
+        "text": "you must make sure ASEE or other mods affecting that cell load before"
+      },
+      {
+        "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+        "line": 111,
+        "text": "- Some scenery in ports had to be edited for BCOM compatibility."
+      }
+    ]
+  },
+  {
+    "mod": "Mudcrab Island",
+    "folderExists": true,
+    "plugins": [
+      "Mudcrab Island.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"My first actual mod - three years in the making&#33; (started in June 2006, released in June 2009)\\r<br />\\r<br />This mod creates a small but nice house on an island along Azura&#39;s Coast. It is called Mudcrab Island because a certain temu"
+      },
+      {
+        "file": "Readme - Mudcrab Island.txt",
+        "line": 5,
+        "text": "Requires Tribunal and Bloodmoon"
+      },
+      {
+        "file": "Readme - Mudcrab Island.txt",
+        "line": 74,
+        "text": "The file name of every mesh, sound file, and my own textures starts with the prefix \"MI_\". Those textures that are the work of others, do not: Barbus' textures (fireplaces and clocks) start with \"bar_\", Blk's textures start with \"Blk_\", and Cait's textures hav"
+      }
+    ]
+  },
+  {
+    "mod": "Karthwasten House for Sale - Wheatfield Home",
+    "folderExists": true,
+    "plugins": [
+      "Karthwasten_WheatField_Home_1_3.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"A house for Karthwasten city from Skyrim Home of the Nords, a province mod by Project Tamriel﻿. With a quest to buy it.\\n<br />It is intended to be a realistic way to live comfortably for the PC while on SHotN playthrough.\\n<br />There's plen"
+      }
+    ]
+  },
+  {
+    "mod": "The Crimson Watch",
+    "folderExists": true,
+    "plugins": [
+      "CrimsonWatch.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Tamriel Rebuilt Bal Foyen House for Sale",
+    "folderExists": true,
+    "plugins": [
+      "TR_Seaside_House_Bal Foyen v2_1.esp"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Tamriel Rebuilt Ald Iuval Small Home",
+    "folderExists": true,
+    "plugins": [
+      "Ald_Iuval_SmallHome.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Welcome to McDagoth's",
+    "folderExists": true,
+    "plugins": [
+      "McDs.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "The Banshee - Player home - New dock and Boat travel from Gnisis",
+    "folderExists": true,
+    "plugins": [
+      "tw_TheBanshee.esp"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Pillow Mage Manor",
+    "folderExists": true,
+    "plugins": [
+      "Pillow Mage Manor.esp",
+      "ST_Upholstery_and_Furniture_Resource.esp"
+    ],
+    "evidence": [
+      {
+        "file": "docs/Pillow Mage Manor Readme.txt",
+        "line": 37,
+        "text": "NoM and MC resources are limited in their use to retaining compatibility with those mods, which is why they're not included in the resource esp."
+      },
+      {
+        "file": "docs/ST Upholstery and Furniture Resource Credits.txt",
+        "line": 7,
+        "text": "NoM and MC resources are limited in their use to retaining compatibility with those mods, which is why they're not included in the resource esp."
+      }
+    ]
+  },
+  {
+    "mod": "Balmirak 3 Remiros",
+    "folderExists": true,
+    "plugins": [
+      "Rem_BCBRAK.esp",
+      "Rem_WGBRAK.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"March 24. 2021\\n<br />\\n<br />Balmirak 3.0\\n<br />This mod adds a port west of Balmora on the Bitter Coast with a player house. No quests.\\n<br />Added to hill west of Balmora.\\n<br />29 interiors.\\n<br />29 NPCs.\\n<br />\\n<br />Balmirak 2.0\\"
+      }
+    ]
+  },
+  {
+    "mod": "Balmirak",
+    "folderExists": true,
+    "plugins": [
+      "MOBalmirak3.esp",
+      "Vurt Balmirak - BC, AI, WG, GL.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"March 24. 2021\\n<br />\\n<br />Balmirak 3.0\\n<br />This mod adds a port west of Balmora on the Bitter Coast with a player house. No quests.\\n<br />Added to hill west of Balmora.\\n<br />29 interiors.\\n<br />29 NPCs.\\n<br />\\n<br />Balmirak 2.0\\"
+      },
+      {
+        "file": "MO Balmirak 3  Info.txt",
+        "line": 21,
+        "text": "Requirements:"
+      }
+    ]
+  },
+  {
+    "mod": "Bal Foyen Seaside Home",
+    "folderExists": true,
+    "plugins": [
+      "fw_kheevahouse_v1.2.ESP"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"This mod adds a small seaside home to Andothren / Bal Foyen. The home is furnished, decorated, and free to move into. I made this home specifically for my character but figured others might enjoy it. Requires Tamriel_Data and Tamriel Rebuilt."
+      }
+    ]
+  },
+  {
+    "mod": "Iceholme Retreat",
+    "folderExists": true,
+    "plugins": [
+      "Iceholme retreat_TOTSP Solstheim.ESP",
+      "Iceholme Retreat_No Solstheim Edits.ESP",
+      "Iceholme retreat_Vanilla Solstheim.ESP"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[center][b][color=#6fa8dc][size=5]Iceholme Retreat[/size][/color][/b]\\n<br />[size=3]by Katya Karrel and [url=https://next.nexusmods.com/profile/RuffinVangarr/about-me?gameId=100]Ruffin Vangarr[/url]﻿[/size][/center]\\n<br />[size=3]A Nord mer"
+      }
+    ]
+  },
+  {
+    "mod": "HelnimHousepod-CloudStorageAddon",
+    "folderExists": true,
+    "plugins": [
+      "Helnim_House_Pod-CloudStorageAddon.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Helnim Housepod",
+    "folderExists": true,
+    "plugins": [
+      "Helnim_House_Pod.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Daifathom Retreat",
+    "folderExists": true,
+    "plugins": [
+      "Daifathom Retreat - Immersive Mournhold Variation.ESP",
+      "Daifathom Retreat.ESP"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"This mod adds a small apartment as a player home to Godsreach, on the end closest to the Royal Palace.\\n<br />\\n<br />[b]FEATURES[/b]\\n<br />[list]\\n<br />[*]Plenty of storage, with heavy chests and empty bookshelves.\\n<br />[*]Gorgeous new a"
+      }
+    ]
+  },
+  {
+    "mod": "House Portal - Gain a Stronghold at the End",
+    "folderExists": true,
+    "plugins": [
+      "house_portal.esp"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Factor's Estate Extended",
+    "folderExists": true,
+    "plugins": [
+      "Factor's Estate Extended.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[b]Factor's Estate Extended[/b]\\n<br />\\n<br />This mod extends the Factor's estate in Raven Rock. Mod only adds static objects — everything else must be acquired and placed directly during the game.\\n<br />- An improved house mesh by CemKey,"
+      },
+      {
+        "file": "ReadМe Factor's Estate Extended GITD version.txt",
+        "line": 33,
+        "text": "Requirements:"
+      }
+    ]
+  },
+  {
+    "mod": "Carefully Cluttered Cozy Cat Cottage",
+    "folderExists": true,
+    "plugins": [
+      "Carefully Cluttered Cozy Cat Cottage.esp"
+    ],
+    "evidence": [
+      {
+        "file": "docs/Carefully Cluttered Cozy Cat Cottage Readme.txt",
+        "line": 7,
+        "text": "1. Requirements"
+      },
+      {
+        "file": "docs/Carefully Cluttered Cozy Cat Cottage Readme.txt",
+        "line": 13,
+        "text": "Requirements"
+      }
+    ]
+  },
+  {
+    "mod": "Brina Cross House for Sale - A Project Cyrodiil Player Home",
+    "folderExists": true,
+    "plugins": [
+      "Brina Cross House v1.esp"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "RF-Real Furniture",
+    "folderExists": true,
+    "plugins": [
+      "RF - Bethesda Furniture.esp",
+      "RF - Furniture shop.esm",
+      "RF - Lady E's Extravaganza.esp",
+      "RF- Dongle's Delights.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[b]Important, please read in full![/b]\\n<br />\\n<br />First of all, thank you to all the active modders who keep this fantastic game alive in terms of content and visuals. Of course, this also applies to the modders who did this many years ag"
+      },
+      {
+        "file": "Readme - Lady E's Extravaganza.txt",
+        "line": 14,
+        "text": "Requirements:"
+      },
+      {
+        "file": "Readme - Real Furniture - Dongle's Delights.txt",
+        "line": 14,
+        "text": "Requirements:"
+      },
+      {
+        "file": "Readme - Real Furniture.txt",
+        "line": 11,
+        "text": "Requirements:"
+      }
+    ]
+  },
+  {
+    "mod": "Varo Manor",
+    "folderExists": true,
+    "plugins": [
+      "Varo Manor 3.6.esp"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "lgnpc_tel_uvirith_",
+    "folderExists": true,
+    "plugins": [
+      "LGNPC_TelUvirith.esp"
+    ],
+    "evidence": [
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 18,
+        "text": "6. Compatibility"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 87,
+        "text": "is a replacement, not a patch."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 91,
+        "text": "problems or conflicts that result in your un-installing the mod."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 117,
+        "text": "- Compatible with Uvirith's Legacy."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 146,
+        "text": "- Restored original graphics of new object to improve compatibility"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 155,
+        "text": "- Resolved compatibility issues with Rise of House Telvanni and"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 157,
+        "text": "- Cleaned dialog entries that could have contributed to mod conflicts."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 166,
+        "text": "establishing proper load order for LGNPC mods."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 168,
+        "text": "local reference conflicts with other mods."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 185,
+        "text": "6. COMPATIBILITY"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 202,
+        "text": "Changing these values could alter load order and generate errors when"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 205,
+        "text": "CONFLICTS:"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 207,
+        "text": "- Minor conflict with Less Generic Nerevarine that overwrites some of"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 209,
+        "text": "resolved by having LGNPC Tel Uvirith load after Less Generic"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 212,
+        "text": "- Minor conflict with Uvirith's Legacy that overwrites the content of"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 215,
+        "text": "- Minor conflict with Building up Uvirith's Legacy that overwrites"
+      }
+    ]
+  },
+  {
+    "mod": "Uvirith's Legacy - 3.5",
+    "folderExists": true,
+    "plugins": [
+      "Stinkers 2.0 to 3.0 Upgrader.esp",
+      "UL_3.5_RoHT_1.52_Add-on.esp",
+      "UL_3.5_TR_16.12_Add-on.esp",
+      "UL_AshArmor_DivineDomina.esp",
+      "UL_AshArmor_Plangkye.esp",
+      "UL_MWSE_Companions_v2.esp",
+      "UL_TLM_Ambiance.esp",
+      "UL_Upgrader_MWSE.esp",
+      "UL_WeaponRotate_Addon.esp",
+      "UL_3.5_MWSE_Add-on.esp",
+      "UL_BookJackets_Add-on.esp",
+      "UL_Chess_Add-on.esp",
+      "UL_CoM_Add-on.esp",
+      "Uvirith's Legacy_3.53.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"*****************************************************************************\\n<br />Uvirith's Legacy - 3.5\\n<br />\\n<br />A mod by Stuporstar.\\n<br />Uploaded with the Authors Permission.\\n<br />Contact: SarahDiMento@gmail.com.\\n<br />******"
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 6,
+        "text": "Some plug-ins are made specifically to add compatibility with different mods."
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 11,
+        "text": "The Chess Add-on has no other requirements: it does NOT require Soralis' Chess to function."
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 16,
+        "text": "These add-ons are contained in a separate Addons folder to prevent people from loading them without checking the requirements first."
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 63,
+        "text": "Here are the full instructions for save-cleaning and using the patch:"
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 65,
+        "text": "1. Load your last save with UL 3.0. still loaded. If you have stuff to get out of the containers in the tower, do that now. If you intend to use the Bag of Holding patch, make sure the dummy bag is in your inventory. Leave your UL companions at home. Once you'"
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 68,
+        "text": "4. Unload Uvirith's Legacy 3.0 (and the 3.0 TR add-on if you're using it). Replace with the 3.1 versions. If you're using the Bag of Holding patch, keep it loaded."
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 70,
+        "text": "6. Load your cleaned savegame with UL 3.1. If you're using the Bag of Holding patch, open your bag again to continue the script. All the stuff will be reloaded into the bag. If these were scripted items with do-once conditions, the scripts might fire again (li"
+      },
+      {
+        "file": "UL_READMEFIRSTIMEANIT.txt",
+        "line": 78,
+        "text": "Version 3.0 is NOT COMPATIBLE with 2.0 saves."
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 2,
+        "text": "Stinkers 2.0 to 3.0 Upgrade Patch"
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 9,
+        "text": "Requires Stinkers 3.0"
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 12,
+        "text": "This is an upgrade patch for any mod with built-in Stinkers 2.0 compatibility. It will replace all Stinkers 2.0 resources with Stinkers 3.0 resources. Run this mod continuously alongside Stinkers 3.0 to ensure all 2.0 resources are automatically replaced as yo"
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 14,
+        "text": "Though this mod updates the Stinkers 2.0 leveled lists, any containers with 2.0 soaps already loaded (or not using leveled lists) will not be replaced. However, once you drop the soaps in the game world, they will replace themselves with Stinkers 3.0 soaps. Be"
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 18,
+        "text": "This mod must be loaded after any mod you want to replace Stinkers 2.0 resources in. Though this mod does not conflict with Stinkers 3.0, load Stinkers 3.0 last to make sure its scripts overwrite any Stinkers 3.0 resources placed in other mods."
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 24,
+        "text": "This patch can be re-uploaded and hosted anywhere, but make sure to include this readme. Feel free to package it with your own mods."
+      },
+      {
+        "file": "Docs/Stinkers 2.0 to 3.0 Upgrade.txt",
+        "line": 26,
+        "text": "Modders: The global variable S3_Upgrade is so other mods can detect if this patch is loaded. To use it in your own mods, add this variable as a short and make sure it's set to 0. This patch will set it to 1, which your scripts can then check for."
+      },
+      {
+        "file": "Docs/UL_Chess_addon_README.txt",
+        "line": 11,
+        "text": "Requirements and Compatibility:"
+      },
+      {
+        "file": "Docs/UL_Chess_addon_README.txt",
+        "line": 14,
+        "text": "This mod requires Uvirith's Legacy Beta or higher."
+      },
+      {
+        "file": "Docs/UL_Chess_addon_README.txt",
+        "line": 20,
+        "text": "It is fully compatible with other versions of Chess!"
+      },
+      {
+        "file": "Docs/UL_Modder'sGuide.txt",
+        "line": 6,
+        "text": "UL Compatibility for Modders:"
+      },
+      {
+        "file": "Docs/UL_Modder'sGuide.txt",
+        "line": 54,
+        "text": "ULNPCID: I added this short variable to any characters in UL who have potential for mod-added dialogue. I did this so I can make later compatible mods myself. I'm partly listing them here for my own convenience, but anyone is free to use them."
+      },
+      {
+        "file": "Docs/UL_Modder'sGuide.txt",
+        "line": 89,
+        "text": "UL MWSE Patches:"
+      },
+      {
+        "file": "Docs/UL_Modder'sGuide.txt",
+        "line": 111,
+        "text": "Because Ash-Kosh's armor sets are unique IDs, they are not compatible with .esp armor replacers."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 7,
+        "text": "It does not add new content, it only improves scripting on existing content. It now comes in multiple patches."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 9,
+        "text": "The companion patches add MWSE teleportation to companions."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 12,
+        "text": "Requirements:"
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 75,
+        "text": "Incompatibilies:"
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 79,
+        "text": "It will not conflict with other companions if you're using the mel_tpp mod."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 81,
+        "text": "Their MWSE scripting will conflict with the CDC teleportation scripting. They already have full teleportation functionality, so just don't do it."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 85,
+        "text": "Loading this mod with a previous save REQUIRES a careful save cleaning with Enchanted Editor, if you have EVER visited the Upper Tower."
+      },
+      {
+        "file": "Docs/UL_MWSE_addons_README.txt",
+        "line": 97,
+        "text": "8. Load the MWSE patch and reload your game using the new save."
+      },
+      {
+        "file": "Docs/UL_RoHT_addon_README.txt",
+        "line": 4,
+        "text": "This add-on is designed to increase compatibility with RoHT by making the two mods interact. It is not required, but it is recommended."
+      },
+      {
+        "file": "Docs/UL_RoHT_addon_README.txt",
+        "line": 18,
+        "text": "All four towers and Telasero are now included in the teleportation network. You can talk to Llunela Hleran about building them. However, there are some requirements."
+      },
+      {
+        "file": "Docs/UL_RoHT_addon_README.txt",
+        "line": 42,
+        "text": "- Fixed levitation belt and slippers in RoHT patch as well as main mod."
+      },
+      {
+        "file": "Docs/UL_TR_addon_README.txt",
+        "line": 31,
+        "text": "- Tel Aranyon - located in the Lower Tower. Requires levitation to access."
+      },
+      {
+        "file": "Docs/UL_TR_addon_README.txt",
+        "line": 35,
+        "text": "- Tel Mothriva - this platform is hidden, locked, and requires a separate key to use. The paranoid tower lord will only give you access over his dead body."
+      },
+      {
+        "file": "Docs/UL_TR_addon_README.txt",
+        "line": 46,
+        "text": "Requires Tamriel Rebuilt Sacred East 1.5 and Uvirith's Legacy 3.2 or higher"
+      },
+      {
+        "file": "Docs/UL_UPGRADER.txt",
+        "line": 2,
+        "text": "Uvirith's Legacy MWSE Upgrader Patch"
+      },
+      {
+        "file": "Docs/UL_UPGRADER.txt",
+        "line": 4,
+        "text": "Requires MWSE, MGE or MGE XE."
+      },
+      {
+        "file": "Docs/UL_UPGRADER.txt",
+        "line": 38,
+        "text": "Using \"repair all\" is risky. Sometimes it cleans things you don't want it to clean, such as erasing data from altered containers. This is why you need to clean out containers before upgrading a mod, and why the Bag of Holding requires this add-on to save the c"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 9,
+        "text": "Requires Tribunal and Bloodmoon"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 28,
+        "text": "Before loading any add-ons that come with UL, make sure you meet all the requirements first. The requirements are listed in the add-ons section."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 29,
+        "text": "If you do not have the mod the add-on requires, do not load it."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 44,
+        "text": "IX. Compatibility"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 58,
+        "text": "Fully compatible with the Bathing Mod 2.0, you will find a Telvanni Bathing Crystal here for the purpose. Bathing Mod 3.0 is only compatible with an add-on like the Stinker 2.0 to 3.0 Upgrader (included with this mod)."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 61,
+        "text": "Contains NoM compatible items and a cook who will offer NoM compatible meals."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 62,
+        "text": "This area is now fully compatible with NoM 3.0. A backwards compatibility patch is available in the add-ons folder for NoM 2.13 players."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 142,
+        "text": "NEW: The TR patch adds all the TR books to the library book sorter."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 168,
+        "text": "The bathroom here is also compatible with the Bathing Mod."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 223,
+        "text": "Sri's Alchemy compatibility is included in the main mod."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 224,
+        "text": "The MWSE patch sorts all ingredients regardless of mods."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 298,
+        "text": "Your tower cook offers four NoM compatible meals a day."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 331,
+        "text": "The original Tel Uvirith retainers, found outside the tower in their homes, have not been altered much by this mod to avoid incompatibilities with LGNPC Tel Uvirith."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 429,
+        "text": "The town of Zhariphel also offers a training room with practice dummy, and a Bathing Mod compatible bath house."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 433,
+        "text": "Once the council house is built, you have an option to start a quest to find a publican for the house, who will also sell drinks, NoM compatible meals, and soaps for use in the bath for Bathing Mod compatibility."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 486,
+        "text": "This requires a bit of work in NifSkope. Refer to the UL_Modder'sGuide.txt."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 493,
+        "text": "All add-ons included with this mod have been re-dated to make sure they load after the UL main file."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 495,
+        "text": "Make sure the additional requirements are met before loading any of these add-ons."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 499,
+        "text": "Requires: The latest stable build of MWSE, MGE. or MGE XE."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 510,
+        "text": "UL Primus MWSE Patch"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 512,
+        "text": "Requires: The latest stable build of MWSE or MGE"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 516,
+        "text": "This is separate from the main MWSE patch because it is still a beta."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 520,
+        "text": "Requires: TR_data.esm plus TR_mainland.esm"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 522,
+        "text": "Adds TR ingredients to the tower shipments (optional). Does not add them to the ingredient sorter, because those old clunky scripts suck and enough people run MGE/MGE XE that you really have no excuse for not using the MWSE patch anymore, which covers all modd"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 532,
+        "text": "RoHT Compatibility patches:"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 533,
+        "text": "File: UL_3.5_RoHT_1.52_Compatibility.esp"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 534,
+        "text": "Requires: RoHT"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 540,
+        "text": "Not required for RoHT compatibility. UL functions perfectly well with RoHT without it."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 547,
+        "text": "This is compatible with any UL version 3.0 and higher."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 552,
+        "text": "Requirements: None."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 556,
+        "text": "Fully compatible with other versions of the Chess mod. These are not required."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 561,
+        "text": "Requires: Book Jackets Morrowind, Tribunal, and Bloodmoon"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 563,
+        "text": "Adds compatibility with Book Jacket's in the sorted books in the Library."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 564,
+        "text": "Not required for compatibility, but will make the sorter books look much better."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 577,
+        "text": "Requires: Children of Morrowind"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 580,
+        "text": "This is not required for CoM compatibility."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 585,
+        "text": "Requires: Weapon Rotate"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 591,
+        "text": "This is add-on not required for WR compatibility."
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 595,
+        "text": "Requires: Divine Domina part 1 resources"
+      },
+      {
+        "file": "Docs/Uvirith's Legacy_README.txt",
+        "line": 602,
+        "text": "Requirements: None"
+      }
+    ]
+  },
+  {
+    "mod": "Uvirith's Legacy - 3.5 and ROHT 1.52 Compatability Patch",
+    "folderExists": true,
+    "plugins": [
+      "UL_3.5_RoHT_1.52_Add-on~1.esp",
+      "UL_3.5_RoHT_1.52_Add-on.esp"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 8,
+        "text": "installationFile=Uvirith's Legacy - 3.5 and ROHT 1.52 Compatability Patch.zip"
+      },
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"*****************************************************************************\\n<br />Uvirith's Legacy - 3.5\\n<br />\\n<br />A mod by Stuporstar.\\n<br />Uploaded with the Authors Permission.\\n<br />Contact: SarahDiMento@gmail.com.\\n<br />******"
+      }
+    ]
+  },
+  {
+    "mod": "Uvirith's Legacy Secret Lab QoL",
+    "folderExists": true,
+    "plugins": [
+      "Tel Uvirith Better Secret Lab.ESP"
+    ],
+    "evidence": []
+  },
+  {
+    "mod": "Building up Uvirith's Legacy",
+    "folderExists": true,
+    "plugins": [
+      "Building Up Uvirith's Legacy1.1.ESP",
+      "Fast Eddie Fix v .0001.esp"
+    ],
+    "evidence": [
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 12,
+        "text": "2. Requirements"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 16,
+        "text": "6. Conflicts/Known Errors"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 28,
+        "text": "This is a BETA attempt to patch together two of the most popular Tel Uvirth Stronghold mods, Uvirith's Legacy(UL) by StuporStar, and Building up Uvirith's"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 30,
+        "text": "Requirements by REPLACING the .esp of BuUG. As previously Stated, this is a BETA, and thus doesn't allow all features to remain. You WILL loose the options"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 34,
+        "text": "Hlendrisa also includes some LGNPC dialog for LGNPC Tel Uvirith, this does not conflict with the LGNPC project but allows those who do not use it to access"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 39,
+        "text": "Notes/Spoilers. The Bloodmoon and Tribunal Alchemy patches are in a seperate folder, sorry everyone, there was no room for Srikandi's ingrediants."
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 47,
+        "text": "v 1.0: Fixed error with door to interior, no longer conflicts with vinella game or a stronghold expansion"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 56,
+        "text": "This mod Requires morrowind and nothing else, it can run without any telvanni stronghold expansion. (you will get the Vinella Stronghold interior)"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 81,
+        "text": "\"It is best if you start a new game before using this mod since it may conflict with your saved files. If you have an existing saved game that"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 99,
+        "text": "6. CONFLICTS / KNOWN ERRORS"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 102,
+        "text": "It will conflict with BuUG and any other EXTERIOR mod to Uvirith's Grave. It is completely compatable with any INTERIOR Mod for Uvirith's grave, such as UL,"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 109,
+        "text": "all credit to Mike \"Acheron\", and many apologies that I could not meet the contact Requirements he requested. My e-mails were never responded to. Consider"
+      },
+      {
+        "file": "Building Up Uvirith's Legacy Readme.txt",
+        "line": 149,
+        "text": "[to be done]Create patches to allow modded factions a place in your town."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 18,
+        "text": "6. Compatibility"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 40,
+        "text": "A version of this mod has been made compatible for users of the mod"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 98,
+        "text": "replacement not a patch."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 102,
+        "text": "problems or conflicts that result in your un-installing the mod."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 154,
+        "text": "- Resolved compatibility issues with Rise of House Telvanni and"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 156,
+        "text": "- Cleaned dialog entries that could have contributed to mod conflicts."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 165,
+        "text": "establishing proper load order for LGNPC mods."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 167,
+        "text": "local reference conflicts with other mods."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 184,
+        "text": "6. COMPATIBILITY"
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 201,
+        "text": "Changing these values could result in conflicts with other mods."
+      },
+      {
+        "file": "LGNPC_TelUvirith_Readme.txt",
+        "line": 203,
+        "text": "CONFLICTS:"
+      },
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"===============\\n<br />1. DESCRIPTION\\n<br />===============\\n<br />For the Benifit of those who do not read the entire readme: THIS MOD IS INCOMPATABLE WITH BuUG, IT MAY RESULT IN DOUBLING AND OTHER ERRORS.\\n<br />This is a BETA attempt to p"
+      }
+    ]
+  },
+  {
+    "mod": "The Archmagister's Abode",
+    "folderExists": true,
+    "plugins": [
+      "The Archmagister's Abode.ESP"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[size=4][b][u]Overview:[/u][/b][/size]\\n<br />\\n<br />This mod started off as an update to my old mod Uvirith's Manor. However, when attempting to update, I discovered that I didn't really like anything that I had done with the place anymore,"
+      }
+    ]
+  },
+  {
+    "mod": "Tel Uvirith Extended",
+    "folderExists": true,
+    "plugins": [
+      "Tel Uvirith Extended.ESP"
+    ],
+    "evidence": [
+      {
+        "file": "meta.ini",
+        "line": 13,
+        "text": "nexusDescription=\"[b]Tel Uvirith Extended[/b]\\n<br />\\n<br />This mod extends the Tel Uvirith estate. Mod only adds static objects — everything else must be acquired and placed directly during the game.\\n<br />\\n<br />Lower tower\\n<br />- Removed the Centurion"
+      },
+      {
+        "file": "ReadМe Tel Uvirith Extended GITD version.txt",
+        "line": 38,
+        "text": "Requirements:"
+      }
+    ]
+  }
+]

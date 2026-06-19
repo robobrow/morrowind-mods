@@ -1,0 +1,131 @@
+# Roaring Arena — Exact Vivec Conflict Analysis
+**Date**: 2026-03-10  
+**Goal**: Identify exactly what is causing the conflict with Roaring Arena's spectator refs in Vivec.
+
+---
+
+## 1. CONFIRMED CELL OVERLAP (tes3cmd common)
+
+| Mod A | Mod B | Shared CELL(s) |
+|-------|-------|----------------|
+| Roaring Arena (Skywind patch) | **Bustling Vivec** | **vivec, arena (4, -11)** |
+| Roaring Arena (Skywind patch) | Skywind Arena | vivec, arena (4, -11), vivec, arena pit, vivec, arena waistworks |
+| Baar Dau | — | Does NOT edit Arena cell; edits Vivec, Temple (3, -13) + Ministry of Truth |
+
+---
+
+## 2. REF COUNT IN VIVEC, ARENA (4, -11)
+
+| Mod | Refs added | Notes |
+|-----|------------|-------|
+| Roaring Arena (Lore Accurate + Skywind patch) | ~98 | GVEA_Spc_Com (18), GVEA_Spc2_Com_Dun, GVEA_Nevrasa_D_Cpy_LC, spawners, sounds, doors, etc. |
+| **Bustling Vivec** | **~270** | vvc_arena_fighter_*, vvc_arena_patron_*, vvc_arena_armorer_00, vvc_arena_smelter_00, vvc_dunmer_m_03, vvc_telvanni_hireling, 200+ clutter (banners, ropes, lights, containers, furniture) |
+| Skywind (base) | ~5 | ex_velothi_loaddoor_01 (×2), ex_vivec_c_04, rpnr_skywind_arena, common_ring_01_arena |
+
+**Total merged refs in cell**: **~370+** (vanilla + all mods)
+
+---
+
+## 3. SPATIAL OVERLAP — SPECTATOR vs BUSTLING NPCs
+
+### Roaring Arena spectator positions (Z 2048–2177)
+- GVEA_Spc_Com: X 35763–37358, Y -85641 to -88172
+- GVEA_Nevrasa_D_Cpy_LC: (36355, -88069, 2112)
+- GVEA_Spc2_Com_Dun: X 35353–37734, Y -85868 to -87952
+
+### Bustling Vivec NPC/object positions (same Z band)
+- vvc_arena_patron_00: (36698, -88641, **1795**)
+- vvc_arena_patron_01: (36740, -88707, **1797**)
+- vvc_dr_cnt_mon_ban_arena: (39282, -86912, **1905**) and (33806, -86911, **1904**)
+- vvc_dunmer_m_03: (36541, -85014, **1803**)
+- vvc_arena_fighter_02: (39088, -88970, **1813**)
+- vvc_arena_fighter_03: (37351, -84817, **1809**)
+- Many clutter/structures at Z 1792–2324
+
+**Overlap zone**: Y -85000 to -89000, Z 1790–2200. Roaring Arena spectators and Bustling Vivec patrons/fighters occupy the **same vertical band** (stands level). Both add NPCs with AI, scripts, and potential voice/combat triggers.
+
+---
+
+## 4. ROARING ARENA SPECTATOR BASE NPCs
+
+### GVEA_Nevrasa_D_Cpy (crash ref from MWSE.log)
+- **Model**: GVAC\Spectator.nif
+- **Script**: GVEA_Nevrasa
+- **Clothing**: common_skirt_02, common_shirt_02, common_shoes_02
+- **Race**: Dark Elf female
+
+### GVEA_Spc_Com (generic spectator — cloned at runtime as GVEA_Spc_Com_Rga_M, etc.)
+- Base NPCs: GVEA_Spc_Com_Dun_F_01–06, GVEA_Spc_Com_Dun_M_*, GVEA_Spc_Com_Rga_M_* (Redguard male — crash script)
+- **Model**: GVAC\Spectator.nif
+- **Clothing**: GVEA_Pants_Cm+Dun, GVEA_Shirt_Cm+Dun, GVEA_Shoes_Cm+Dun, GVEA_Skirt_Cm+Dun (custom Roaring Arena)
+- **Scripts**: GVEA_Spc_Dun_F, GVEA_Spc_Rga_M, etc.
+
+Roaring Arena uses **custom clothing (GVEA_*)**, not BC_common_pants. BC_common_pants errors in Warnings.txt may still affect **Bustling Vivec's vvc_arena_*** NPCs if they use vanilla/BC clothing.
+
+---
+
+## 5. BAAR DAU & MESH LINKS
+
+Baar Dau does **not** edit Vivec, Arena (4, -11). It edits:
+- Vivec, Temple (3, -13) — places ex_vivec_prisonmoon_01
+- Ministry of Truth interior — uses ex_vivec_w_01, ex_vivec_w_c_01, ex_vivec_w_e_01 (moonwindow meshes)
+
+**Floating moonwindow conflict**: Bustling Vivec + Baar Dau both reference ex_vivec_w_* in different cells. GiTD, MOP, Project Atlas also provide versions. Mesh resolution can produce floating/wrong windows. GiTD parsed Ex_Vivec_prisonmoon_01.NIF immediately before the crash.
+
+---
+
+## 6. ROOT CAUSE HYPOTHESIS
+
+### Primary: Bustling Vivec + Roaring Arena cell overload
+1. **Same cell**: Both add many refs to Vivec, Arena (4, -11).
+2. **Ref density**: ~370+ refs in one exterior cell.
+3. **Spatial overlap**: Spectators and Bustling patrons/fighters share the same stand/clutter area (Z ~1790–2200).
+4. **Script/AI load**: Roaring Arena spectator scripts (GVEA_Spc_Rga_M) run voice/animations. Bustling adds NPCs with AI. Combined load can stress the engine.
+
+### Secondary: Mesh/body conflicts
+5. **BC_common_pants**: Warnings.txt shows bodypart errors. If any arena NPC (Bustling or Roaring) uses affected clothing, scene-graph setup can fail.
+6. **GiTD mesh parsing**: Parsed Ex_Vivec_prisonmoon_01 immediately before crash. Could affect NiNode state if parsing is shared across refs.
+
+### Tertiary: Baar Dau
+7. **Floating moonwindows**: Documented Bustling + Baar Dau conflict. Visual corruption can accompany ref/state corruption in the same region.
+
+---
+
+## 7. EXACT FILES CAUSING CONFLICT
+
+| Conflict | File A | File B | Shared / Overlap |
+|----------|--------|--------|-------------------|
+| **Cell overlap** | Lore Accurate Arena with Skywind Arena Open\RoaringArena.ESP | Bustling Vivec\Bustling Vivec.ESP | CELL "vivec, arena (4, -11)" |
+| **Cell overlap** | (same) | Skywind Concept Art Arena\RPNR_Skywind_Style_Arena.esp | CELL "vivec, arena (4, -11)", "vivec, arena pit", "vivec, arena waistworks" |
+| **Mesh (moonwindows)** | Baar Dau - Ministry of Truth.esp | Bustling Vivec (uses vanilla paths) | ex_vivec_w_01, ex_vivec_w_c_01, ex_vivec_w_e_01 |
+| **Mesh (prison moon)** | Baar Dau, Meteorite Ministry | Glow in the Dahrk (parsing) | ex_vivec_prisonmoon_01.nif |
+| **Body/clothing** | Better Clothes Complete.ESP | — | BC_common_pants_* (if any arena NPC uses them) |
+
+---
+
+## 8. RECOMMENDED ACTIONS
+
+### To confirm Bustling Vivec as primary conflict
+1. **Disable Bustling Vivec** — Test in Vivec Arena. If crashes stop, this is the main contributor.
+2. **Or**: Use GVEA_DisableSpectate = 1 (fewer/no spectators) — Reduces Roaring Arena refs; if crashes stop, spectator density is key.
+
+### To reduce conflict without disabling
+3. **Load order**: Ensure Roaring Arena loads **after** Bustling Vivec (you have this). No change needed.
+4. **Compatibility patch**: Would need to remove or relocate Bustling's arena refs from the pit/stands area so they don't overlap Roaring Arena's spectators. Non-trivial.
+
+### To address mesh/body issues
+5. **MO2 hide list**: Per MO2_HIDE_FILES_FOR_PLACE_MODS.txt, hide ex_vivec_w_* from MOP/Project Atlas so Baar Dau's version wins (if using Baar Dau).
+6. **BC_common_pants**: Fix body/skeleton mismatch per BODYPART_CRASH_INVESTIGATION_20260310.txt.
+
+---
+
+## 9. SUMMARY
+
+| Finding | Detail |
+|---------|--------|
+| **Direct cell conflict** | Bustling Vivec and Roaring Arena both edit **vivec, arena (4, -11)** |
+| **Ref count** | ~370+ refs in one cell (Bustling ~270, Roaring ~98, Skywind ~5, vanilla) |
+| **Spatial overlap** | Spectators and Bustling patrons share Z 1790–2200 band |
+| **Crash ref** | GVEA_Nevrasa_D_Cpy, GVEA_Spc_Com_Rga_M (spectator clones) |
+| **Most likely cause** | Bustling Vivec's dense Arena edits overloading the cell when combined with Roaring Arena's spectator scripts |
+| **Primary test** | Disable Bustling Vivec and retest |

@@ -1,0 +1,208 @@
+Full mlox_base audit generated: c:\Games\Steam\steamapps\common\Morrowind\bs_files\mlox_base_full_modlist_audit_20260307_041936.json
+Total mods audited: 839
+Mods with >=1 match in mlox_base: 88
+Mods with 0 match in mlox_base: 751
+
+Top mods by match count:
+- Unofficial Morrowind Official Plugins Patched | matches=96 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=4
+- Tamriel Rebuilt | matches=94 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=2
+- Rise of House Telvanni v1_52 | matches=70 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=8
+- Uvirith's Legacy - 3.5 | matches=57 | tags=CONFLICT,NOTE,ORDER,REQUIRES | plugins=14
+- Ald'ruhn | matches=42 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=1
+- Provincial Bath Shoppe | matches=38 | tags=CONFLICT,ORDER,REQUIRES | plugins=1
+- Better Bodies ZW | matches=35 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=1
+- Tamriel_Data | matches=31 | tags=NOTE,ORDER,PATCH,REQUIRES | plugins=1
+- Caldera | matches=31 | tags=CONFLICT,NOTE,ORDER | plugins=1
+- Caldera - LuceLW Compatibility Edition | matches=31 | tags=CONFLICT,NOTE,ORDER | plugins=1
+- lgnpc_nolore_ | matches=27 | tags=NOTE,ORDER | plugins=1
+- The Tribe Unmourned | matches=26 | tags=CONFLICT,NOTE,ORDER,REQUIRES | plugins=2
+- Better Robes | matches=25 | tags=CONFLICT,ORDER,PATCH,REQUIRES | plugins=2
+- thirskexpandedv | matches=20 | tags=CONFLICT,ORDER,PATCH,REQUIRES | plugins=2
+- Thirsk Expanded-TOTSP compatible | matches=20 | tags=CONFLICT,ORDER,PATCH,REQUIRES | plugins=1
+- Children of Morrowind for BCoM and TOTSP Patch (RandomPal) | matches=20 | tags=CONFLICT,NOTE,PATCH,REQUIRES | plugins=1
+- White Suran 2 - MD Edition | matches=17 | tags=CONFLICT,NOTE,ORDER,PATCH,REQUIRES | plugins=2
+- Building up Uvirith's Legacy | matches=17 | tags=CONFLICT,ORDER,REQUIRES | plugins=2
+- True Lights and Darkness | matches=16 | tags=CONFLICT,NOTE,ORDER | plugins=2
+- Morrowind Trading Cards | matches=16 | tags=NOTE,ORDER,REQUIRES | plugins=3
+- lgnpc_paxredoran_ | matches=15 | tags=CONFLICT,ORDER,PATCH | plugins=2
+- The Stone Halls of Solstheim - Reforged | matches=14 | tags=CONFLICT,ORDER | plugins=2
+- OAAB Brother Junipers Twin Lamps | matches=14 | tags=CONFLICT,NOTE,ORDER | plugins=2
+- SnowPrinceArmorReduxBMA | matches=14 | tags=CONFLICT,ORDER | plugins=1
+- Better Clothes Complete | matches=14 | tags=CONFLICT,ORDER,REQUIRES | plugins=1
+- Vurt's Leafy West Gash II | matches=14 | tags=CONFLICT,NOTE,ORDER,PATCH | plugins=1
+- Provincial Bath Shoppe - Of Perfumes and Parvenues | matches=13 | tags=CONFLICT,ORDER | plugins=1
+- lgnpc_tel_uvirith_ | matches=12 | tags=CONFLICT,ORDER | plugins=1
+- True Lights and Darkness - Necro Edit | matches=12 | tags=ORDER | plugins=9
+- Patch for Purists | matches=11 | tags=CONFLICT,NOTE | plugins=1
+- Sotha Sil Expanded | matches=11 | tags=CONFLICT,ORDER,PATCH,REQUIRES | plugins=2
+- Entertainers Expanded | matches=10 | tags=CONFLICT,NOTE,ORDER,PATCH | plugins=1
+- Vurt's Groundcover | matches=10 | tags=NOTE,ORDER | plugins=4
+- lgnpc_aldruhn_ | matches=9 | tags=CONFLICT,ORDER,PATCH | plugins=1
+- lgnpc_secret_masters_ | matches=9 | tags=ORDER,PATCH | plugins=2
+- RR Mod Series - Holamayan Monastery Replacer | matches=8 | tags=CONFLICT,ORDER | plugins=1
+- lgnpc_seyda_neen_ | matches=8 | tags=CONFLICT,NOTE,ORDER | plugins=1
+- RF-Real Furniture | matches=8 | tags=CONFLICT,ORDER,PATCH,REQUIRES | plugins=4
+- Solstheim - Tomb of the Snow Prince | matches=7 | tags=CONFLICT,NOTE,PATCH | plugins=6
+- lgnpc_indarys_ | matches=7 | tags=NOTE,ORDER | plugins=1
+
+Mods with 0 matches (first 160):
+- OAAB_Data
+- OAAB_Data HD
+- SOV_Data
+- An Addendum to Tamrielic Lore Data
+- Morrowind Optimization Patch
+- Wares Ultimate
+- All Races and Classes Unlocked - Vanilla and Tamriel_Data
+- Expeditious Exit
+- MGE XE - Distant Land Generation Texture Error Fix
+- Magicka Expanded
+- Leech Effects for ME V3
+- Skills Module
+- Quest Skill Reward Fix
+- Skill Increase GMST Fix
+- Reputation Fixes
+- Adamantium Ore Fix
+- Interesting Outfits - Tamriel Rebuilt Guards
+- Tamriel Rebuilt - Wells - Cities
+- Tamriel Rebuilt - Wells - Settlements
+- Tamriel Rebuilt Border
+- Waters of Morrowind
+- TR ugly deprecated red cubes fix
+- TR and PT Distant Land Warnings Fix
+- TR Data Painting Edits
+- Orange Narsis - Shipal-Shin wall retexture
+- The Waterfall House - Orange
+- Project Cyrodiil
+- Project Cyrodiil Grass
+- Interesting Outfits - Project Cyrodiil Guards
+- Interesting Outfits - Imperials
+- Windhelm - City of the Kings
+- Skyrim Mission Skyrimised
+- Unnamed Isle
+- Aldmeri Towers of Vvardenfell and City Ruins of Bal Fell
+- Interesting Outfits - SHOTN Guards
+- Return of the King - Karstaag Overhaul
+- Interesting Outfits - Solstheim
+- Solstheim Rumor Rewritten
+- Landscape Overhaul for The White Wolf of Lokken Mountain
+- Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch
+- Raven Rock Enhanced
+- Raven Rock HD
+- Raven Rock Smithy
+- Raven Rock Trader
+- Solstheim Mage Tower Lite for TOTSP
+- TOTSP - Patch for Purists Patch for PfP 5.0.6
+- Frostmoth Repaired - TotSP
+- Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)
+- Upscaled TotSP Textures
+- Various Patches for TOTSP
+- Tomb of the Snow Prince - PA and GitD Patch
+- The Crafting Framework
+- Ashfall - A Camping Survival and Needs Mod
+- Realistic Repair
+- Ashfall Bushcrafting for Realistic Repair
+- Carved wooden animals Ashfall integration
+- Gardening and Farming
+- More wells - an addon for Ashfall
+- Replica Crafting MWSE
+- Rev's Ashfall Patches
+- Bread and Water
+- Ultimate Fishing
+- Yurt Crafting
+- Poison Crafting
+- Alchemical Knowledge
+- Alchemical Knowledge 1.3 LuceLW Patch
+- Ingredients Rebalanced
+- (AshFall) Axe Additions
+- Adjustable Enchantment Capacity
+- Bigger Enchant Pools and Constant Effect
+- Enchant Drain - MWSE
+- Enchantment Services Redone - ESR
+- MM - Cast-On-Swing Enchantments
+- MultiEnchant
+- Olive the Enchanter
+- The Enchanting Emporium (aka The Telvanni Abolitionists)
+- The Spell Tomes - Magic Books of Morrowind to Study and Cast to
+- Tome of Spell Making n Hammer of Enchanting
+- Chalk for Wares
+- Hilgya the Seamstress for Wares
+- Korana's Mods for Wares
+- Simple Sleep Cot for Wares
+- More Creature Merchants
+- TravelingMerchants_v23
+- Traveling Merchants 2.3 - Luce Edit
+- More Merchant Gold (Tamriel Rebuilt)
+- Adventurer Supplies
+- Buying Game
+- Give a Gift
+- Great Service
+- Price Balance (TR)
+- AURA - A Sound Overhaul Mod
+- Enhanced Music Overhaul
+- MUSE 2 - Morrowind Music System Extended
+- Soule Sounds - TR Playlists
+- Soule Sounds for Morrowind
+- Expanded Sounds - Vanila Sound Levels
+- Character Sound Overhaul
+- Sea of Sound
+- Ashlander Voices
+- Resdayn Sonorant Apparati - Instruments of Tamriel
+- Kill Command
+- OIIA Cat (Ethel) Follower
+- Companionable Cats - featuring Cait's models
+- Corgi Companion
+- Cory - Dog Companion
+- The Guar Whisperer
+- The Imperial Dwemer Society
+- The Imperial Dwemer Society Refreshed
+- A Cold Cell - A Quest Mod
+- Clockwork City Reborn
+- Clockwork City Reborn HD
+- Legacy of the Blades
+- An Addendum to Tamrielic Lore Main
+- Astrologian's Guild
+- Join the Dissident Priests
+- Investigations at Tel Eurus
+- Scrolls of The Nine Barriers
+- Velkyr's Unpaid Internship
+- Maggots and Graverobbers
+- Pilgrims in Peril
+- Uncharted Artifacts
+- Of Pillows and Peril
+- Selfishness of the Sea
+- Pilgrimage of Storm and War
+- Find Jiub
+- Light a Candle - Project Cyrodiil
+- Magical Missions Recharged
+- Under Masser's Gaze
+- Vivec's Memento
+- The Search for the White Wave
+- The Garden of Dreams
+- Actual Dwemer Puzzle Box
+- Flora and Fauna - MWSE
+- Immersive Morrowind
+- Missing Dialogue Additions
+- Unique NPC Greetings
+- LDM - Context Matters (load before Juniper Twin Lamps)
+- OAAB Brother Junipers Twin Lamps extended cut patch
+- Improved Inns Expanded
+- Sea Dog Tavern
+- Bardic Inspiration
+- Drunk in Morrowind (MWSE)
+- Vintage Morrowind - Alcoholic beverage mod
+- It's Just Rum
+- Lit and Smoking Skooma Pipe
+- Lord of Skooma (and beverages)
+- Easy Bakery Distillery and Winery
+- Secret Recipes from NPCs
+- Expanded Loot - Food and Dishes
+- Tamriel Teas for Ashfall
+- Tea Merchants - an addon for Ashfall
+- Interop for Ashfall and Stuporstar's Tea Mod
+- Blue Kanet Tea
+- Blue Kanet Organic Integration
+- Bountiful Blue Kanet
+- Comberry Bush and Ingredient Replacer
+- Epic Plants
+- Epic Plants - Atlas BC Mushrooms Textures
+- OAAB_Saplings

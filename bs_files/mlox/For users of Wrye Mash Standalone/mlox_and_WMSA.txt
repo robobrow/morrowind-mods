@@ -1,0 +1,90 @@
+Yacoby's Wrye Mash Standalone includes some integrated mlox commands. However, Yacoby coded 
+his version of Wrye Mash to run / compile / syntax check / *something* on-the-fly the mlox.py
+source code.
+
+Since version 0.59 of mlox added automatic updating of the mlox rule-base the on-the-fly
+*something* which Yacoby's Wrye Mash Standalone does fails horribly as it cannot find the new
+Python modules used for automatic updating.
+
+There are some hacky workarounds, explained below.
+
+
+----------------------------------------------------------------------
+Users of the standalone Windows executable version of mlox
+----------------------------------------------------------------------
+Yacoby's Wrye Mash Standalone will not recognise mlox.exe so the mlox-specific commands integrated
+into Yacoby's Wrye Mash Standalone will not work.
+
+To address this:
+Copy mlox.py (it's the 0.57 version of mlox) from this folder:
+	Bethesda Softworks\Morrowind\mlox\For users of Wrye Mash Standalone\mlox.py
+Paste mlox.py into the main mlox folder (where mlox.exe is):
+	Bethesda Softworks\Morrowind\mlox\mlox.py
+
+Now, when you start Yacoby's Wrye Mash Standalone you will be able to use its integrated mlox commands:
+	Mods tab > Right-click on column header > mlox > Launch Mlox
+		This will launch mlox.exe
+
+Although you can start them from Yacoby's Wrye Mash Standalone I'd suggest that you avoid using these 
+integrated commands:
+	Mods tab > Right-click on column header > mlox > Sort Using Mlox
+	Mods tab > Right-click on column header > mlox > Revert changes
+		This *will* launch mlox and process your mod list, however it's unclear whether Yacoby's
+		Wrye Mash Standalone is using mash.py (version 0.57 of mlox) or mlox.exe (the latest 
+                version of mlox). I *believe* it's the EXE version and so the one with the best mod
+                ordering function but I'm not sure.
+
+What I'd suggest you do is:
+	Mods tab > Right-click on column header > Lock times off
+	Mods tab > Right-click on column header > mlox > Launch mlox
+	Sort mods using the mlox GUI
+	Mods tab > Right-click on column header > Lock times on
+
+----------------------------------------------------------------------
+Users of the Python version of mlox 
+----------------------------------------------------------------------
+Yacoby's Wrye Mash Standalone will not start with mlox.py from version 0.59 or above in your mlox folder.
+
+To address this:
+Rename mlox.py in your mlox folder from:
+	Bethesda Softworks\Morrowind\mlox\mlox.py
+To 
+	Bethesda Softworks\Morrowind\mlox\mlox##.py
+Where ## is the current version of mlox (so mlox 0.59 should be renamed mlox59.py)
+
+Copy mlox.py from this folder (it's the 0.57 version of mlox):
+	Bethesda Softworks\Morrowind\mlox\For users of Wrye Mash Standalone\mlox.py
+Paste mlox.py into the main mlox folder (where mlox.exe is):
+	Bethesda Softworks\Morrowind\mlox\mlox.py
+
+Now, when you start Yacoby's Wrye Mash Standalone you will be able to use some of its integrated mlox
+commands, although I suggest you don't and rather start mlox separately:
+	Mods tab > Right-click on column header > mlox > Sort Using Mlox
+	Mods tab > Right-click on column header > mlox > Revert changes
+		This *will* launch mlox and process your mod list, however it's unclear whether Yacoby's
+		Wrye Mash Standalone is using mlox.py (version 0.57 of mlox) or mlox##.py (the latest 
+                version of mlox). I *believe* it's the 0.57 version and so the one with the worst mod
+                ordering function but I'm not sure.
+
+What I'd suggest you do is:
+	Mods tab > Right-click on column header > Lock times off
+	Independently of Yacoby's Wrye Mash Standalone start mlox using mlox59.py (e.g. by a shortcut 
+	you've created)
+	Mods tab > Right-click on column header > Lock times on
+
+Bear in mind that even with a couple of copies of mlox.py (one renamed) you won't be able to do everything:
+	Mods tab > Right-click on column header > mlox > Launch Mlox
+		This will fail with the message "Couldn't find mlox.exe to launch"
+
+*Important*
+When you want to run mlox with all the latest fixes, including automatically updating your rule-set, 
+remember to manually run mlox##.py
+
+
+----------------------------------------------------------------------
+
+Apologies for the situation, it's a complete dog's dinner but best of luck in getting things working!
+
+Dragon32
+
+----------------------------------------------------------------------

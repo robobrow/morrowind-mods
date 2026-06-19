@@ -1,0 +1,85 @@
+# rt_handc_*.nif Mesh Fix — Which Mod Should Provide Them
+
+**Date**: 2026-03-10  
+**Issue**: `Warnings.txt` reports missing `Meshes\rt\rt_handc_he_UM.nif` (High Elf) and `rt_handc_de_UM.nif` (Dark Elf), causing PlayableChildrenRaceCheck.esp body-part load errors and possible Seyda Neen crashes.
+
+---
+
+## 1. Which Mod Should Provide rt_handc_*.nif?
+
+**Answer: Emma's original Children of Morrowind ver 2** (lovkullen.net)
+
+### PlayableChildrenRaceCheck readme / requirements
+
+- **Emma's Playable Children - Patched** (Nexus 53019) has no bundled readme.
+- The original **Playable Children ver 2.0** (lovkullen) states:
+  - *"This is only an esp-file, no textures or meshes are included in this zipfile."*
+  - *"You no longer need to have the MW_Children.esm installed in order to run this mod! But, you still need to have it installed on your computer in order to get the meshes and textures needed for this mod to work."*
+
+So Playable Children **requires** Children of Morrowind (or equivalent) to provide meshes and textures. The `rt_handc_*` files are **Robert's teen hand meshes** from that asset set.
+
+---
+
+## 2. Your Current Setup (Missing rt_handc)
+
+| Mod | Has Meshes\rt\? | Has rt_handc_*.nif? |
+|-----|-----------------|----------------------|
+| **Children of Morrowind for BCoM and TOTSP Patch (RandomPal)** | Yes (585 files) | **No** |
+| Emma's Playable Children - Patched | No meshes | No |
+| Beast Race Upscale For Emmas Children Of Morrowind | Textures only | No |
+| Landscape Overhaul for The White Wolf of Lokken Mountain | Yes | No |
+
+**Children of Morrowind for BCoM (RandomPal)** contains `Meshes\rt\` with body/clothing/hair meshes (`RT_HE*`, `RT_DE*`, `rtbc_*`, etc.) but **no rt_handc_* hand meshes**. The RandomPal fork uses a different mesh structure and has removed/simplified content (per readme: "Removed most high poly hair models", "Reverted most moms to use vanilla heads and hair").
+
+---
+
+## 3. Source of rt_handc Meshes
+
+- **Original COM ver 2**: [Children of Morrowind ver 2](https://lovkullen.net/Emma/kids.htm) (71 MB, lovkullen/Elric/Fliggerty)
+- Includes **Robert's new body meshes** for all non-beast races.
+- The `rt` folder prefix = **Robert's Teen** body parts. `rt_handc_*` = Robert's teen hand meshes (child/teen first-person hands).
+
+---
+
+## 4. Fix Options (in order of preference)
+
+### A. Install original Children of Morrowind ver 2 (meshes only)
+
+1. Download **Children of Morrowind ver 2** from [lovkullen](https://lovkullen.net/Emma/COM/COM_ver2_0.7z) or [Fliggerty](http://www.fliggerty.com/phpBB3/viewtopic.php?f=90&t=4182).
+2. Extract **only** the `Meshes\rt\rt_handc_*.nif` files (and any `Textures\rt\` files they reference).
+3. Copy them into your Data Files (or a mod folder that loads **after** RandomPal's COM).
+4. **Note**: COM 2 uses `MW_Children_1_0.esm` + BSA. RandomPal's fork is self-contained with its own ESM. Installing full COM 2 would conflict. **Use only the rt_handc meshes**, not the ESM/BSA.
+
+### B. Use a child-mesh addon with Meshes\rt\rt_handc
+
+- No standalone `rt_handc` pack was found.
+- **Landscape Overhaul for The White Wolf of Lokken Mountain** was reported to have `rt_handc_no_UF.nif` (Nord) in some setups; in your install the rt folder contents differ. If you have that file, you could use it as a template to identify the expected mesh format.
+
+### C. Disable PlayableChildrenRaceCheck.esp (temporary test)
+
+- Disable `PlayableChildrenRaceCheck.esp` in your mod manager.
+- If Seyda Neen (and other child-related) crashes stop, this confirms the missing mesh as the cause.
+- You lose the race-check feature but can keep MW_Children_mini and other child mods.
+
+### D. Create/copy placeholder meshes (advanced)
+
+- Copy an existing Robert teen body part (e.g. `RT_HE_*` hand-like mesh from `Meshes\rt\`) and rename to `rt_handc_he_UM.nif` / `rt_handc_de_UM.nif`.
+- This may work only if skeleton and node layout match; otherwise you may get crashes or visual glitches. Test carefully.
+
+---
+
+## 5. Recommended Action
+
+1. **Short-term**: Disable `PlayableChildrenRaceCheck.esp` to stop crashes, then test.
+2. **Proper fix**: Download COM ver 2, extract `Meshes\rt\rt_handc_*.nif` (and any `Textures\rt\` they need), and add them via a small mod folder that loads **after** Children of Morrowind for BCoM so they override correctly.
+3. **Left-panel order**: The mod supplying `rt_handc_*` must have higher priority than RandomPal's COM so the meshes are used at runtime.
+
+---
+
+## 6. Files Expected by PlayableChildrenRaceCheck
+
+From `Warnings.txt`:
+- `Meshes\rt\rt_handc_he_UM.nif` — High Elf child hand
+- `Meshes\rt\rt_handc_de_UM.nif` — Dark Elf child hand (earlier warnings)
+
+Other races may need: `rt_handc_no_*` (Nord), `rt_handc_br_*` (Breton), `rt_handc_im_*` (Imperial), `rt_handc_rg_*` (Redguard), `rt_handc_or_*` (Orc), `rt_handc_we_*` (Wood Elf). Check the ESP's body-part records if you want a full list.

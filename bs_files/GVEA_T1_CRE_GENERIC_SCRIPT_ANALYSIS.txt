@@ -1,0 +1,84 @@
+# GVEA_T1_Cre_Generic — Script Expression Error Analysis
+## Source: Roaring Arena - Betting and Bloodletting (Nexus 50954)
+**Date**: 2026-03-10
+
+---
+
+## 1. ERROR
+
+**Warnings.txt**: `Script Error: EXPRESSION in GVEA_T1_Cre_Generic`
+**Detail**: "Right eval" (engine message)
+
+---
+
+## 2. SOURCE
+
+**Plugin**: RoaringArena.esm  
+**Path**: C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena.esm  
+**Mod**: Roaring Arena - Betting and Bloodletting (Nexus 50954)
+
+---
+
+## 3. SCRIPT EXTRACT (partial, from tes3cmd dump)
+
+```
+begin GVEA_T1_Cre_Generic
+
+short noLore
+short doOnce
+short setFlag
+short shouldBeGone
+short getLeaving
+short crimeOnce
+
+if ( GVEA_ForceClean == 1 )
+	disable
+	setDelete, 1
+endif
+
+if ( OnActivate == 1 )
+	if ( crimeOnce == 0 )
+		; ... (script continues — full text truncated in dump)
+```
+
+---
+
+## 4. CREATURE RECORDS USING THIS SCRIPT
+
+All T1 (Team 1) creature combatants use `GVEA_T1_Cre_Generic`:
+- GVEA_T1_Alit_X, GVEA_T1_Alphyn_X, GVEA_T1_BearCol_X, GVEA_T1_Bear_X
+- GVEA_T1_Goblin_X, GVEA_T1_Kagouti_X, GVEA_T1_LandDreu_X
+- GVEA_T1_MuskratCol_X, GVEA_T1_Nix-hound_X, GVEA_T1_RedoranHnd_X
+- GVEA_T1_Riekling_X, GVEA_T1_SabCat_X, GVEA_T1_TigGuar_X
+- GVEA_T1_TrllSw_X, GVEA_T1_TrollArmor_*_X, GVEA_T1_WolfCol_X, etc.
+
+---
+
+## 5. DEPENDENCIES
+
+- **GVEA_ForceClean**: Global (Short) — defined in RoaringArena.esm
+- **OnActivate**: Engine read-only variable
+- Script runs on creatures when they spawn from leveled lists (GVEA_T1_Fighters, GVEA_T1_Creatures, etc.)
+
+---
+
+## 6. LIKELY CAUSE OF "RIGHT EVAL" EXPRESSION ERROR
+
+Common Morrowind script pitfalls that cause expression errors:
+1. **GetDistance** with invalid/missing reference (e.g. ref in different cell, deleted)
+2. **GetDeadCount** / **GetDead** with non-existent actor
+3. **GetItemCount** / **GetItemCountExact** with invalid object
+4. Division by zero or invalid numeric expression
+5. Reference to object/global that was removed by another mod
+
+The script runs on creature activation and during its main loop. The "Right eval" typically means the right-hand side of an expression failed — e.g. a function returned invalid or a variable was not found.
+
+---
+
+## 7. RECOMMENDATIONS
+
+1. **Report to mod authors**: Roaring Arena (GrumblingVomit, Von Djangos) — Nexus 50954. Include Warnings.txt line and this analysis.
+2. **Load order check**: Ensure RoaringArena.esm loads before any plugin that might modify GVEA globals or creature records. Current: RoaringArena.esm at top (ESM), RoaringArena.ESP at ~266.
+3. **Workaround**: The error may be non-fatal (game continues). If arena fights work despite the warning, it could be a rare edge case (e.g. creature in invalid state).
+4. **Conflict check**: Run tes3cmd/tools to see if any plugin overwrites GVEA_ForceClean or GVEA_T1_Cre_Generic.
+5. **OpenMW**: Roaring Arena Known Issues state "Does not work in OpenMW versions earlier than 0.48.0" — if using OpenMW, ensure 0.48+.

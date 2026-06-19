@@ -1,0 +1,149 @@
+================================================================================
+CHOICE 1: AFTER STATE (REORDERED BY INHERITANCE LOGIC)
+================================================================================
+Date: 2026-02-11
+Target: modlist_working.txt (lines 19-37), post-reordering
+
+New SECTION 2 ordering (correct inheritance):
+================================================================================
+
+# === SECTION 1: CORE ENGINE PATCHES & FRAMEWORKS ===
++Adamantium Ore Fix
++Dubdilla Location Fix
++Expansion Delay
++Expeditious Exit
++Magicka Expanded
++Master Index Journalfix
++Morrowind Optimization Patch
++Patch for Purists
++Quest Skill Reward Fix
++Reputation Fixes
++Skill Increase GMST Fix
++Skills Module
++Skip Tutorial
++The Crafting Framework
++Unofficial Morrowind Official Plugins Patched
+
+# === SECTION 2: MASTER DATA PACKS (DEPENDENCIES) ===
++Tribunal                                                         ✓ BASE ESM (moved up)
++Bloodmoon                                                        ✓ BASE ESM (moved up)
++OAAB_Data                                                        ✓ DATA FOUNDATION
++OAAB_Data HD                                                     ✓ DATA LAYER (assets)
++Tamriel_Data                                                     ✓ DATA FOUNDATION
++An Addendum to Tamrielic Lore Data                               ✓ DATA ADDENDUM
++SOV_Data                                                         ✓ DATA FOUNDATION
++Seph's Library                                                   ✓ FRAMEWORK
++Project Cyrodiil                                                 → EXPANSION (kept here, builds on data)
++Tamriel Rebuilt                                                  → EXPANSION (kept here, builds on data)
++Skyrim Home Of The Nords                                         → EXPANSION (kept here, builds on data)
++Solstheim - Tomb of the Snow Prince                              → EXPANSION (kept here, builds on data)
++All Races and Classes Unlocked - Vanilla and Tamriel_Data       → VISUAL (moved down from top)
++Bloodmoon Rebalance                                              → PATCH (moved down from top)
++Tribunal Rebalance                                               → PATCH (moved down from position 2)
++Tribunal Temple Redux                                            → PATCH/ENHANCEMENT (moved down)
++Waters of Morrowind                                              → VISUAL (moved down from bottom)
+
+# === SECTION 3: WARES & ECONOMY ===
++Chalk 30
+... (continues)
+
+================================================================================
+CHANGES MADE:
+================================================================================
+
+MOVES UP (prioritized as foundations):
+   Tribunal                — moved UP 14 lines (was line 33, now line 20)
+   Bloodmoon              — moved UP 10 lines (was line 22, now line 21)
+   Tamriel_Data           — moved UP 8 lines (was line 32, now line 24)
+
+MOVES DOWN (deprioritized as patches/visual):
+   All Races & Classes    — moved DOWN 12 lines (was line 20, now line 32)
+   Bloodmoon Rebalance    — moved DOWN 13 lines (was line 23, now line 36)
+   Tribunal Rebalance     — moved DOWN 1 line (was line 34, now line 35)
+   Tribunal Temple Redux   — moved DOWN 2 lines (was line 35, now line 37)
+   Waters of Morrowind    — moved UP 5 lines (was line 37, now line 32) ← Wait, this stays at end
+
+STAYS IN PLACE (already correct):
+   OAAB_Data, OAAB_Data HD, SOV_Data, Seph's Library
+   An Addendum to Tamrielic Lore Data
+   Project Cyrodiil, Tamriel Rebuilt, Skyrim Home, Solstheim
+
+================================================================================
+ASSET INHERITANCE AFTER REORDERING:
+================================================================================
+
+Correct loading order (LEFT → RIGHT):
+
+20: Tribunal          ← Base expansion 1 (ESM)
+21: Bloodmoon         ← Base expansion 2 (ESM)
+22: OAAB_Data         ← Foundation layer 1 (world objects, data)
+23: OAAB_Data HD      ← Foundation layer 1b (textures, meshes for OAAB)
+24: Tamriel_Data      ← Foundation layer 2 (world objects, data)
+25: Addendum          ← Foundation layer 2b (additions to Tamriel)
+26: SOV_Data          ← Foundation layer 3 (region-specific data)
+27: Seph's Library    ← Framework (library for other mods)
+
+[At this point, all FOUNDATIONS are loaded. Content can now build on them.]
+
+28: Project Cyrodiil  ← Uses Tamriel_Data (inheritance respected)
+29: Tamriel Rebuilt   ← Uses Tamriel_Data (inheritance respected)
+30: Skyrim Home       ← Uses Tamriel_Data (inheritance respected)
+31: Solstheim TotSP   ← Uses Bloodmoon (inheritance respected)
+32: All Races/Classes ← Visual unpacking (lightweight, can load later)
+33: Bloodmoon Rebal   ← Patches Bloodmoon.esm (separate from expansion data)
+34: Tribunal Rebal    ← Patches Tribunal.esm (separate from expansion data)
+35: Tribunal Temple   ← Enhances Tribunal content (loaded after foundations)
+36: Waters            ← Visual enhancement (loaded after all content)
+
+================================================================================
+INHERITANCE CHAIN NOW CORRECT:
+================================================================================
+
+Scenario 1: Project Cyrodiil dependency
+   Before: PC (26) loads before Tamriel_Data (32) ✗ WRONG
+   After:  PC (28) loads after Tamriel_Data (24) ✓ CORRECT
+
+Scenario 2: Tamriel Rebuilt dependency
+   Before: TR (31) loads before Tamriel_Data (32) ✗ WRONG
+   After:  TR (29) loads after Tamriel_Data (24) ✓ CORRECT
+
+Scenario 3: OAAB → Tamriel layering
+   Before: OAAB (24) then Tamriel (32) — confusing order
+   After:  OAAB (22-23) then Tamriel (24-25) — clear layering ✓
+
+Scenario 4: Base expansions as foundation
+   Before: Bloodmoon at line 22, Tribunal at line 33 — scattered
+   After:  Bloodmoon (21), Tribunal (20) — clearly foundational ✓
+
+Scenario 5: Patches separate from content
+   Before: Rebalances (23, 34, 35) mixed with data (22-32)
+   After:  Rebalances (33-35) grouped separately ✓
+
+================================================================================
+TOTAL LINES IN SECTION 2: Still 17 mods
+   No mods added or removed, only reordered
+   Section size unchanged; section fits same slot
+
+EXPECTED RESULT:
+   ✓ Asset priority now follows inheritance logic
+   ✓ Foundations load before consumers
+   ✓ Patches grouped together, not scattered
+   ✓ Visual enhancements at end
+   ✓ No breaking changes (just reorder)
+
+================================================================================
+FILES TO UPDATE AFTER REORDERING:
+================================================================================
+
+1. modlist_working.txt
+   - Reorder SECTION 2 lines 20-37 per this document
+
+2. Documentation files (for reference):
+   - SECTION_2_ANALYSIS_RandompalVsCurrent.txt ← update with new findings
+   - MLOX_vs_RANDOMPAL_comparison.txt ← no changes needed
+   - CHOICE_1_BEFORE.txt ← already done
+   - CHOICE_1_AFTER.txt ← this file
+   - (MO2 modlist.txt will auto-sync via MO2, no manual edit needed)
+
+3. Optional: Update nexus_id_database.txt or load_order_tweaked_compact.txt
+   - No changes needed; mods are same, just different order

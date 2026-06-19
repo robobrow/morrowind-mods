@@ -1,0 +1,75 @@
+# Where to place: Beast Overhaul, BB Textures, Robin's fixes, Better Bodies for Tamriel Data
+
+**Reference:** modlist_working.txt (body stack ~706–731), load_order.txt  
+**Date:** 2026-03
+
+---
+
+## Modlist (left panel — MO2 install order)
+
+**Rule:** Lower in the list = higher priority (wins in conflicts). Put mods that should *override* others *below* them in the list.
+
+### 1. Better Clothes - Robin's fixes (pluginless)
+
+- **What it does:** Replaces BC common shirt meshes (BC_common_shirt_h.nif, _t.nif).
+- **Place:** Inside the **Better Clothes** block, **right after** Vurt's Better Clothes Retexture so the fixed shirt mesh wins.
+- **Insert after:** `+Vurt's Better Clothes Retexture`
+- **So:** Better Clothes Complete → Bodypart Race Fix → Upscaled → Vurt's Retexture → **Better Clothes - Robin's fixes** → Retext Good clothes…
+
+---
+
+### 2. Beast Overhaul (TR compatible) (pluginless)
+
+- **What it does:** Replaces vanilla Argonian/Khajiit body/head meshes and textures; TR beast heads.
+- **Place:** In the **body/head** stack, **after** Better Bodies ZW so beast meshes override any beast content from BB ZW (if any). Before Divine Eater/Dreugh and head mods.
+- **Insert after:** `+Better Bodies ZW`
+- **So:** … Better Bodies ZW → **Beast Overhaul (TR compatible)** → Divine Eater Redux → Divine Dreugh Redux → HD Heads → MacKom Hairs → …
+
+---
+
+### 3. BB Textures and Meshes (pluginless)
+
+- **What it does:** BB-style first-person hands/skins and textures for all races (human, elf, beast).
+- **Place:** In the body stack, **after** Better Bodies ZW (and after Beast Overhaul if you want beast textures from this to win over Beast Overhaul’s, or *before* Beast Overhaul if you want Beast Overhaul’s beast look to win). Safest: **after** Beast Overhaul so Beast Overhaul’s beast assets win, and BB Textures and Meshes still supply human/elf BB textures/meshes where they don’t conflict.
+- **Insert after:** `+Beast Overhaul (TR compatible)` (i.e. right after the line you added for Beast Overhaul).
+- **So:** … Better Bodies ZW → Beast Overhaul → **BB Textures and Meshes** → Divine Eater Redux → …
+
+---
+
+### 4. Better Bodies for Tamriel Data (plugin: BetterTRBodies.ESP)
+
+- **What it does:** Body meshes/textures for **Tamriel_Data** races (Ayleid, Imga, etc.) and TD Khajiit; no conflict with vanilla/BB ZW/Beast Overhaul.
+- **Place (modlist):** In the body stack, **after** the main human/beast body mods (e.g. after Better Bodies meshes for MacKoms heads or after Complete Armor Joints) so its TD assets win for TD content.
+- **Insert after:** `+Complete Armor Joints` or `+Better Bodies meshes for MacKoms heads Fixed Pluginless`
+- **So:** … MacKom fix → Complete Armor Joints → **Better Bodies for Tamriel Data** → CompleteArmorJointsAdditions → …
+
+---
+
+## Load order (right panel — plugin order)
+
+Only **BetterTRBodies.ESP** is a plugin. The others are pluginless (meshes/textures only).
+
+- **BetterTRBodies.ESP**  
+  - **Requires:** Tamriel_Data.esm (and optionally TR_Mainland.esm if you use TR).  
+  - **Place:** **After** Tamriel_Data.esm (5) and TR_Mainland.esm (9). Common options:  
+    - **Early:** e.g. after TR_Mainland or after the first TR/OD batch (around 20–30).  
+    - **With body mods:** e.g. after Better Bodies.esp (163) so all body-related plugins are grouped (163 Better Bodies.esp, then 164 BetterTRBodies.ESP, …).  
+  - **Recommendation:** Put it **after Better Bodies.esp** (e.g. position 164) so the body section stays together and Tamriel_Data is already loaded.
+
+---
+
+## Summary (quick copy-paste for modlist)
+
+Insert these lines in **# Character equipment/body/head replacer stack**:
+
+- After `+Vurt's Better Clothes Retexture`:  
+  `+Better Clothes - Robin's fixes`
+- After `+Better Bodies ZW`:  
+  `+Beast Overhaul (TR compatible)`  
+  `+BB Textures and Meshes`
+- After `+Complete Armor Joints` (or after MacKom fix):  
+  `+Better Bodies for Tamriel Data`
+
+In **load_order.txt** (right panel), add:
+
+- **BetterTRBodies.ESP** after **Better Bodies.esp** (e.g. 164).

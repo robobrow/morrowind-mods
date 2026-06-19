@@ -1,0 +1,65 @@
+# VFWE_merged_objects_fix — does it add both keys? + collectgarbage / memory
+
+**Date:** 2026-03
+
+---
+
+## 1. Does VFWE_merged_objects_fix add both keys?
+
+**No.** From your existing audit files (`_scan_orphan_key_chain.txt`, `_vfwe_orphan_audit.txt`):
+
+| Plugin | Trebonius NPC | _MD_MageKey (Trebonius) | rp_vivec_jeweller | key_vivec_jeweller |
+|--------|----------------|-------------------------|-------------------|---------------------|
+| VFWE_merged_objects_fix.ESP | Yes | Yes | (not listed) | (not listed) |
+| VFWE.esm (base) | — | — | Yes | Yes |
+| VFWE_MD_Magekey_Definition_Fix.ESP | No | Yes | — | — |
+| VFWE_key_vivec_jeweller_Definition_Fix.ESP | — | — | No | Yes |
+
+- **VFWE_merged_objects_fix.ESP** adds **Trebonius** and the **_MD_MageKey** (Trebonius key) only. It does **not** add the jeweller key or the rp_vivec_jeweller NPC.
+- **key_vivec_jeweller** is provided by: **Vanilla friendly wearables expansion.esm** (base) and **VFWE_key_vivec_jeweller_Definition_Fix.ESP**.
+
+So:
+- For **Trebonius + _MD_MageKey**: VFWE_merged_objects_fix alone (loading after Merged Objects) is enough **if** Trebonius is excluded from the merge (so the fix’s NPC record wins).
+- For **rp_vivec_jeweller + key_vivec_jeweller**: you still need **VFWE_key_vivec_jeweller_Definition_Fix.ESP** (or the base VFWE.esm to win for that NPC when it’s not merged). So it’s **and** for the jeweller: merged_objects_fix handles Trebonius; the jeweller Definition Fix (or base) handles the jeweller key.
+
+---
+
+## 2. collectgarbage — which mods, and what rule?
+
+### Existing use
+
+- **Bumpity Bump** already calls `collectgarbage()` once when the loaded cell is the same as the last (after checking actor animations), i.e. on a specific **loaded** path, not every frame. See `Bumpity Bump\MWSE\mods\abot\Bumpity Bump\main.lua` around line 1409.
+
+### Safer rules than every frame
+
+- **Every frame (enterFrame):** Can add stutter; use only if you’re desperate.
+- **On cell change (loaded):** Good balance — memory often grows when entering new cells; GC after load can reclaim Lua refs from the previous cell. Bumpity Bump is close to this.
+- **On menu open/close:** Another option so GC doesn’t run during gameplay.
+- **Timer (e.g. every 30–60 seconds):** `timer.start({ duration = 60, callback = function() collectgarbage("collect") end, iterations = -1 })` — periodic GC without per-frame cost.
+
+### Mods that cache refs / sceneNode (candidates to watch or add GC)
+
+These mods store references (or ref.sceneNode) in tables. Many do clean up when refs are removed; the risk is missing cleanup. If you have memory issues, trying GC on **cell change** or a **timer** is reasonable; no need to change mod code unless a specific mod is identified as leaking.
+
+| Mod | What it caches | Cleans up? |
+|-----|----------------|------------|
+| **Ashfall** | refController.references[ref], StaggeredRefProcessor.refs, controllers | Yes (sets nil on deactivate/destroy) |
+| **Crafting Framework** | ReferenceManager.references, CarryableContainer inventory (ownerRef), Verticaliser.referenceManager.references | Partially; some cleared on unregister |
+| **Character Sound Overhaul** | impactMap[ref], footMap[ref], impactContext, damageContext | Yes (nil on cell change / death) |
+| **Tamriel Data / TR magic** | prismaticReferences, distractedReferences, invisibleReferences, lamiaReferences, dreughReferences | Yes (nil when effect ends) |
+| **OAAB Glowbugs** | activeBugs[e.reference] | **Verified:** Cleared in refDeleted (objectInvalidated): activeBugs[e.object] = nil. |
+| **Bardic Inspiration** | lutes, npcs | **Verified:** Both are **local** vars built fresh per function call (common.lua, tipsController.lua); not module-level cache. |
+| **Harvest Lights** | lights | **Verified:** `lights` is **local** inside the callback, built per run and discarded. |
+| **Midnight Oil** | lightsToProcess, refsToDelete | Temporary lists; refsToDelete suggests cleanup. |
+| **Just Drop It** | processedRefs | **Verified:** Each call to dropNearbyObjects(e.target) passes no second arg, so processedRefs = {} is a **new** table per activation; not persistent. |
+| **Ultimate Fishing** | ignoreNodes | **Verified:** getIgnoreRefs() creates a **new** local table each call, fills it, returns it; caller uses and discards. No persistent ref.sceneNode cache. |
+| **Eternal Shine** | R[e.reference] | Cleared (R[e.reference] = nil) |
+| **Directional Sunrays / Glow in the Dahrk** | reference.sceneNode used in ray logic | Local use; ensure not stored long-term |
+
+**Recommendation:** Don’t add collectgarbage in every mod. Options:
+
+1. **One global GC helper** (e.g. a small MWSE mod that only runs `collectgarbage("collect")` on `tes3.event.loaded` or on a 60s timer). That way people with memory issues can enable it without editing many mods.
+2. **On cell change:** `event.register(tes3.event.loaded, function() collectgarbage("collect") end)` — run GC once per load (cell/transition). Less overhead than every frame.
+3. **Timer:** 60s or 120s periodic GC as above.
+
+If you want, we can add a one-file “Memory helper” mod that does (2) or (3) and you enable it only when needed.

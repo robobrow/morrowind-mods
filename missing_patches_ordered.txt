@@ -1,0 +1,840 @@
+--- Sorted Test Cases ---
+
+Missing / Recommended Patches (ordered, with rationale)
+Updated: 2026-02-10 - Added BCOM Patch Installation Guidance
+Note: P1_NPC_Patches_Summary_20260206.txt has been merged into this document below (see P1 BATCH DOCUMENTATION section)
+
+CRITICAL LOAD ORDER NOTES:
+⚠️ LDM - Context Matters (#111) MUST LOAD BEFORE Juniper Twin Lamps (Brother Junipers Twin Lamps) for abolitionist dialogue context
+⚠️ Holidays Across Tamriel: Only ONE variant should be active (standard or RR variant, not both)
+
+═════════════════════════════════════════════════════════════════════════════════
+  BCOM PATCH INSTALLATION GUIDE (Added 2026-02-10)
+═════════════════════════════════════════════════════════════════════════════════
+Based on bcom_patches_cross_reference_updated.txt analysis. These patches integrate
+your installed mods with the BCOM (Beautiful Cities of Morrowind) mod pack if you
+decide to install it. Currently NOT using BCOM; however, patches are documented below
+for reference and future installation planning.
+
+CRITICAL BCOM PATCHES (You have these mods):
+──────────────────────────────────────────────────────────────────────────────
+
+✓ BCOM_ROHT_Patch.ESP
+  - For: Rise of House Telvanni (ROHT v1.52 + ROHT_2_0_8.ESP)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Patch for Purists
+  - File: BCOM_PfP_patch.ESP
+  - For: Patch for Purists.esm (#4)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Animated Morrowind
+  - File: Animated_Morrowind - merged.esp (or OpenMW version)
+  - For: Animated Morrowind - Danae's Edits (Nexus 53391, #252)
+  - Status: NEEDED if installing BCOM
+  - Note: Use regular merged version, NOT OpenMW version unless using OpenMW
+  - Action: Install from BCOM patch folder; verify compatibility
+
+✓ BCOM patch for Broadsheets and Notice Boards
+  - For: Broadsheets and Notice Boards.esp (#254)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Tel Aruhn Chronicles quest and Yansirramus Overhaul addon
+  - For: Tel_Aruhn_Chronicles.ESP (#271)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Magical Missions Recharged
+  - File: BCoM_Magical_Missions_Recharged_Patch.ESP
+  - For: Magical Missions Recharged (in modlist)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for GITD Telvanni Dormers
+  - For: GITD_Telvanni_Dormers.ESP (#92)
+  - Status: NEEDED if installing BCOM
+  - Note: May be same file as your current GITD; verify version
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Abots Boats
+  - Files: BCOM_abot_boats.esp + abotBoats.esp
+  - For: TOTSP_abot_Boats_patch.esp (#382)
+  - Status: NEEDED if installing BCOM
+  - Action: Install both ESPs from BCOM patch folder
+
+✓ BCOM patch for Tamriel Rebuilt
+  - File: TR_BCOM_Patch.ESP
+  - For: TR_Mainland.esm (#8)
+  - Status: CRITICAL if installing BCOM with TR
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Foreign Quarter Market Square
+  - For: Foreign Quarter Market Square.esp (#1080)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Province Cyrodiil
+  - File: Province_Cyrodiil_BCOM_patch.ESP
+  - For: Project Cyrodiil (Cyr_Main.esm #12)
+  - Status: NEEDED if installing BCOM with PC
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Ebonheart Underworks
+  - For: Ebonheart_Underworks.esp (#839)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Yet Another Guard Diversity
+  - File: BCOM_YAGD_Regular.ESP (or Waterworks variant if using Balmora Waterworks)
+  - For: Yet Another Guard Diversity - Imperial.ESP (#57)
+  - Status: NEEDED if installing BCOM
+  - Action: Install from BCOM patch folder
+
+✓ BCOM patch for Bustling Vivec
+  - File: bustling_vivec.esp (ESP replacer)
+  - For: Bustling Vivec.ESP — BCOM users use bustling_vivec.esp INSTEAD of Bustling Vivec.ESP (not a patch; mutually exclusive)
+  - Status: NEEDED if installing BCOM
+  - Note: "Bustling Vivec - Reworked" variant also available
+  - Action: Install from BCOM patch folder; use bustling_vivec.esp instead of Bustling Vivec.ESP
+
+✓ BCOM patch for Suran Underworld
+  - File: Suran Underworld - TOTSP version
+  - For: Suran Underworld (installed in modlist)
+  - Status: NEEDED if installing BCOM with TOTSP
+  - Action: Install from BCOM patch folder (use TOTSP variant)
+
+✓ BCOM patch for Welcome Home
+  - File: Welcome Home - TOTSP version
+  - For: Welcome Home (installed in modlist)
+  - Status: NEEDED if installing BCOM with TOTSP
+  - Action: Install from BCOM patch folder (use TOTSP variant)
+
+BCOM PATCHES YOU DO NOT NEED (mods not installed):
+──────────────────────────────────────────────────────────────────────────────
+✗ Abot's Gondoliers patch (not installed)
+✗ Abot's Silt Striders patch (not installed)
+✗ Welcome to the Arena patch (using different arena mod: Skywind Concept Art Arena)
+
+ROHT SPECIAL HANDLING:
+──────────────────────────────────────────────────────────────────────────────
+Note: You have two mods that require ROHT-specific patches. Do NOT use BCOM patch.
+
+⚠️  REQUIRED PATCHES:
+  • ROHT - SMSOP_patch.ESP (from Sadrith Mora - Seat of Power mod files)
+    Action: Extract and add to load order after ROHT_2_0_8.ESP
+    
+  • ROHT_2_0_8.ESP (from Tel Aruhn Chronicles mod files)
+    ⚠️  CRITICAL: This must be RENAMED to avoid conflict with mort's main ROHT_2_0_8.ESP
+    Suggestion: Rename to "TAC_ROHT_2_0_8.ESP" or "Tel_Aruhn_ROHT_2_0_8.ESP"
+    Action: Extract, rename, and load after Sadrith Mora patch (if present)
+
+❌ NOT NEEDED:
+  • BCOM_ROHT_Patch.ESP (you don't use BCOM)
+
+Load Order:
+  1. Rise of House Telvanni.esm
+  2. ROHT_2_0_8.ESP (mort's version)
+  3. UL_3.5_RoHT_1.52_Add-on.esp
+  4. ROHT - SMSOP_patch.ESP
+  5. TAC_ROHT_2_0_8.ESP (Tel Aruhn, renamed)
+
+═════════════════════════════════════════════════════════════════════════════════
+
+1) HIGH - Tamriel_Data v12.0+ Content Synchronization
+   - Status: COMPLETED. Registered as v25.05 (#8).
+
+2) HIGH - Krobotkin's OAAB Patch Hub
+   - Status: PENDING (General verification). Registry #8.1 refers to OAAB_Data v2.5.1.
+
+3) RECOMMENDED - Thirsk Expanded replacer for TOTSP (compatibility)
+   - Status: ✅ INSTALLED. Thirsk Expanded for TOTSP.ESP from Various Patches for TOTSP v1.5 (48422).
+   - Why: You have both "Thirsk Expanded.esp" and "Solstheim Tomb of The Snow Prince.esm"; a TOTSP-specific Thirsk replacer is available that ensures compatibility.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/48422?tab=files
+
+4) RECOMMENDED - Doors of Oblivion + TOTSP compatibility patch ("Doors of Oblivion+TOTSP Patch.esp")
+   - Status: ✅ INSTALLED. From MOMW patches (momw-patches zip, Discord). Load after Doors of Oblivion and TOTSP.
+   - Why: You have both The Doors of Oblivion and TOTSP installed; mlox lists a small compatibility plugin to prevent overwrites.
+   - Files tab (Nexus): (none captured) — I can fetch the exact Files filename/link if you want.
+
+5) RECOMMENDED - UL_-_OAAB_Tel_Mora_Patch.esp
+   - Status: ✅ INSTALLED. From MOMW patches (momw-patches zip, Discord). mlox REQUIRES. Load after UL and OAAB Tel Mora.
+   - Why: Uvirith's Legacy (installed) and OAAB Tel Mora (installed) have a compatibility patch. Installing it avoids subtle conflicts in shared content.
+   - Source (GitLab): https://gitlab.com/modding-openmw/momw-patches/-/tree/master/19%20Uvirith's%20Legacy+OAAB%20Tel%20Mora%20Patch — contains scripts and patch artifacts (acceptable authoritative mirror when Nexus Files is not available).
+   - Note: Nexus Files was not found/blocked by automated fetch; if you prefer a Nexus-hosted file, I can retry or search further.
+
+6) HIGH - Rev's Ashfall Patches (DoO ↔ Ashfall compatibility)
+   - Status: ✅ INSTALLED. Pluginless (MWSE/Lua). No ESPs. Uses Ashfall interop to make food/liquid containers from Doors of Oblivion, Enhanced Economics, Wyrmhaven, The Forgotten work with Ashfall.
+   - Why: You have Ashfall and Doors of Oblivion installed; Rev's Ashfall patches explicitly cover their interoperability and prevent overlapping changes.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/49722?tab=files
+
+6B) OPTIONAL-TESTING - Taddeus' Foods of Tamriel - Balmora Waterworks Edit
+   - Why: Optional patch variant for Taddeus' Foods when using Balmora Waterworks mod (region-specific Balmora interaction testing needed)
+   - Status: Currently MISSING from active mod list (NOT CRITICAL)
+   - Your Setup: Balmora Waterworks NOT detected in modlist — **INSTALL ONLY IF you add Balmora Waterworks to load order**
+   - Nexus: Taddeus' Foods of Tamriel (49388) — search Files for "Balmora Waterworks Edit" variant
+   - Action: **Install AFTER final modlist stabilization if Balmora Waterworks conflicts are discovered via gameplay testing**
+   - Testing Status: User flagged for testing in comments (likely BCOM/regional compatibility)
+
+7) HIGH - Null's Minor Patches (Graphic Herbalism / Heat Haze / MUSE fixes)
+   - Status: ✅ INSTALLED. Graphic Herbalism Null Patch.esp, UL TR 24.12 Add-on, and others from 55897.
+   - Why: Several visual/audio fixes and compatibility patches (Heat Haze, MUSE support, Graphic Herbalism patches) are commonly required together; mlox flags these as HIGH.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/55897?tab=files
+
+8) RECOMMENDED - Graphic Herbalism v1.04 patch
+   - Why: If you use Graphic Herbalism or related flora mods, use the Graphic Herbalism patch for compatibility.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/46599?tab=files
+   - Readme: GH TOTSP meshes on Solstheim Overhaul Patch Project (SOPP); DoO compatibility "coming soon." Diverse UV Correct Ores compat meshes in optional Patches and Replacers archive.
+
+9) RECOMMENDED - MUSE 2 v2.02 patch (if MUSE present)
+   - Why: MUSE patches address some mob/harvest compatibility and are referenced by mlox.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/46200?tab=files
+
+10) RECOMMENDED - Better Robes Patch (slot/AnimatedM compatibility)
+   - Why: You have Better Robes and TR variant installed; the Better Robes Patch(s) fix slot conflicts and Animated Morrowind compatibility.
+   - Files tab (Nexus): https://www.nexusmods.com/morrowind/mods/42773?tab=files
+
+11) RECOMMENDED - Animated Morrowind compatibility patches (MCA / Expanded patches)
+   - Why: Several mods require or alter animation/robe behavior (Animated Morrowind 1.0 / II / Animated Morrowind - Expanded). Install matching MCA patches or the Animated Morrowind expansion patches (e.g., 'Animated Morrowind - Expanded - MCA_Patch.esp') and/or the 'Better Robes_v0.3.1 Patch.esp' to avoid animation/slot conflicts.
+   - Add specific compatibility files: **'Animated Morrowind - Expanded - MCA_Patch.esp'** and **'UFR_v3dot2_Patch.esp'** where applicable (UFR = Uvirith's Legacy replacers that need MCA patches).
+   - Files tab (Nexus): search 'Animated Morrowind' on Nexus and install the matching MCA/expansion patches listed on the mod Files page.
+
+12) RECOMMENDED - Mage Robes MWSE patch runtime requirements
+   - Why: Mage Robes includes an optional MWSE patch that automatically applies robes to qualifying Mages Guild members. That MWSE patch requires **MWSE 2.1 (nightly/alpha)** and **MGE-XE >= 0.10.1** to function correctly.
+   - Action: If you plan to use the MWSE patch, ensure MGE-XE 0.10.1 (or newer) is installed and you are running MWSE 2.1-nightly; otherwise use the non-MWSE behavior or `Mage Robes_Weak.ESP` if desired.
+   - Files tab / notes: the MWSE patch is maintained by NullCascade (see the Mage Robes Nexus page for the 'MWSE patch' file).
+
+12) RECOMMENDED - Illuminated Windows / Windows Glow (visual)
+   - Why: 'Illuminated Windows' and 'Windows Glow' provide window lighting effects; several town overhauls (Another Balmora, Illuminated Order, Atmospheric Delights, Mournhold Overhaul) have compatibility variants and may require specific Illuminated/Windows Glow versions.
+   - Files tab (Nexus): 'Illuminated Windows v1.2', 'Windows Glow' — check mod Files/readme for the correct variant for Balmora/IndyBank/Mournhold.
+14) RECOMMENDED - Chalk30-Glow (visual)
+   - Why: You have 'Chalk30-Base.esp' and 'Chalk30-Glow.esp' installed; the Glow variant adds visual chalk emissive effects that match other glow mods (optional aesthetics).
+   - Files tab (Nexus): 'Chalk30' files (check version for Glow addon).
+
+15) RECOMMENDED - CleanAreaEffectArrows / AEP-LeFemm patch (projectile visual fix)
+   - Why: If you use 'AreaEffectArrows.esp' with 'LeFemmArmor.esp' or 'adamantiumarmor.esp', install 'CleanAreaEffectArrows.esp' or the 'Area Effect Projectiles Integrated - LeFemmArmor' patch to avoid duplicated projectile edits and overlapping effects.
+   - Files tab (Nexus): search 'CleanAreaEffectArrows' or 'Area Effect Projectiles Integrated - LeFemmArmor'
+
+16) RECOMMENDED - GITD compatibility patches for Tamriel_Data/TR/White Suran (visuals)
+   - Why: You have 'GITD_Telvanni_Dormers.ESP' and multiple Tamriel/TR town mods; install relevant GITD patches so new windows/day-night switching objects are properly patched for these towns.
+   - Files tab (Nexus): GITD patch list on the GITD mod Files page (search for "Tamriel_Data TR White Suran" patches)
+
+17) RECOMMENDED - Add 'Mage Robes - Subtle Magic Glow' compatibility check
+   - Why: 'Mage Robes' recommends 'Subtle Magic Glow' for enchantment effects to make details visible; ensure you pick one magic glow texture pack (Max Glow or Subtle Magic Glow) to avoid collisions.
+   - Action: If you prefer subtle glows, standardize on 'Subtle Magic Glow' and remove 'Max Glow', or vice versa if you prefer stronger effects.
+
+# Note: Prioritize HIGH patches (Tamriel_Data v11 patch, Krobotkin OAAB hub, Rev's Ashfall patches) before proceeding to these RECOMMENDED visual patches.
+
+20) HIGH - Relic Hunter / OAAB T&T Compatibility Patch
+   - Status: ✅ INSTALLED. Relic Hunter - Vennin's Dungeon - OAAB Tombs and Towers.esp (Compendium Folder 11).
+   - Why: You have Relic Hunter (#341.2) and OAAB Tombs & Towers (#352). This patch is essential to prevent unique urns from being buried in walls.
+   - Folder: Compendium v1.9.2 (Folder 11).
+
+21) HIGH - Vennin / Daedric Shrine Overhaul Patches
+   - Status: ✅ INSTALLED. Addadshashanammu (Vennin) - Daedric Shrine Overhaul Patch.esp, Ramimilk (Vennin) - Daedric Shrine Overhaul Patch.esp (Compendium Folders 02/03).
+   - Why: You have Daedric Shrine Overhaul (#343) and Vennin's Addadshashanammu/Ramimilk overhauls (#354.6-7). These bridge the exterior landscape changes with the interior overhauls.
+   - Folder: Compendium v1.9.2 (Folders 02/03).
+
+22) RECOMMENDED - Waters of Morrowind Coastal Compatibility Stack
+   - Status: ✅ INSTALLED. shipyards of vvardenfell.esp (Compendium Folders 06/07) bridges Waters of Morrowind, Sadrith Mora Docks, OAAB Shipwrecks.
+   - Why: Waters of Morrowind (#154), Sadrith Mora Seat of Power (#23), and OAAB Shipwrecks (#160) require specific patches to resolve Z-fighting and placement.
+   - Folders: Compendium v1.9.2 (Folders 06 BCOM and 07). Registered as #354.8 and 354.9.
+
+22b) RECOMMENDED - Mamaea Awakened + Heart of the Velothi - Gnisis compatibility patch
+   - Status (current profile): N/A (optional, not currently used) — Heart of the Velothi - Gnisis plugin is not active.
+   - Why: The reported script issue (FA1_shrine_gnisis / FA1_script_maskshrine) is specifically tied to using BOTH Mamaea Awakened (46096) and Heart of the Velothi - Gnisis (47978).
+   - HOTV relation note: Your HOTV core ecosystem can still be active (e.g., BT_Whitewolf_2_0_HOTV.esm and HOTV landscape patches) without requiring this specific Mamaea+HotV Gnisis patch.
+   - Action (if re-enabled later): If Heart of the Velothi - Gnisis is reintroduced, re-open this item and check Mamaea Awakened + HotV Gnisis Files/Posts for a compatibility patch; if unavailable, use manual conflict mitigation/load-order testing.
+   - Files tab (Nexus): Mamaea Awakened https://www.nexusmods.com/morrowind/mods/46096 ; HotV Gnisis https://www.nexusmods.com/morrowind/mods/47978
+
+23) RECOMMENDED - Creatures and Critters Blightened Skin Patch
+   - Why: Even with C&C Purist version (#153), this patch adds significant visual variety to blighted creatures. Registered as #153.2.
+13) RECOMMENDED - Quest patches: Balanced Scales Grandmaster / Madd Leveler fixes
+   - Why: 'Balanced Scales Grandmaster Quests' requires the original 'Balanced Scales' mod to be installed; 'Madd Leveler' includes quest-cap/removal and 'Illuminated Order' fixes—install relevant sub-ESPs if you use those features.
+   - Files tab (Nexus): search the mod pages for 'Balanced Scales Grandmaster Quests' and 'Madd Leveler' sub-ESPs.
+
+14) OPTIONAL - entertainers-NoM fix (compatibility for Entertainers Expanded + Necessities of Morrowind ONLY)
+   - Why: Prevents duplicate performer NPCs when using BOTH Entertainers Expanded AND Necessities of Morrowind together
+   - Status: Currently MISSING from active mod list — **NOT NEEDED for your setup**
+   - **YOUR SETUP - CRITICAL CLARIFICATION**: You have Taddeus' Foods (NoM replacement, NOT NoM itself). This patch is **DEFINITIVELY NOT REQUIRED** since you don't have NoM installed. entertainers-NoM fix is ONLY for NoM+Entertainers overlap.
+   - Ashfall Context: Improves tavern immersion when paired with Improved Inns Expanded + Bardic Inspiration for complete inn/entertainment ecosystem (standalone Entertainers+Inns works seamlessly without this patch)
+   - Testing: Visit inns in-game; SKIP this patch (it won't affect your setup)
+   - Files tab (Nexus): Search "entertainers-NoM fix" directly (no standard Nexus ID) — SKIP
+
+15) RECOMMENDED - CleanAreaEffectArrows / AEP- LeFemm patch
+   - Why: Needed if you use AreaEffectArrows with armor/weapon mods (avoids duplicated projectile edits and slot conflicts).
+   - Files tab (Nexus): (search "CleanAreaEffectArrows" or "Area Effect Projectiles Integrated - LeFemmArmor")
+
+16) CONDITIONAL - Great House Dagoth Master Index compatibility patch
+   - Why: If you add "Great House Dagoth" to your load order, install the Master Index compatibility patch included with the mod (or the Files tab entry). This avoids Master Index/quest index conflicts and maintains compatibility with Master Index plugins (mlox Rule #205).
+   - Files tab (Nexus): (search "Great House Dagoth Master Index Compatibility")
+   - Notes from the GHD readme: install 'Great House Dagoth ( Master Index Compatibility ).esp' **below** the GHD plugin and the `master_index.esp` entries in load order; if Master Index stops working, check that the compatibility plugin is loaded below the master_index plugins and GHD.
+   - Additional: The mod's readme warns of a potential crash during the player's first Corprus transformation; **save often** between catching Corprus and the first transformation. Optional patches: 'Creatures Great House Dagoth Patch.esp' (makes Sixth House creatures friendly), 'Great House Dagoth Instant Godking.esp' (fun/testing).
+
+17) CONDITIONAL - Lokken BM readme follow-up
+   - Why: Lokken's BM rebalance references specific ordering/compatibility notes with Bloodmoon/Tribunal; check its readme for any required patches or order changes before making alterations.
+   - Files tab (Nexus): (check Lokken readme installed with the mod)
+
+18) RECOMMENDED - Atmospheric Delights place-specific patches
+   - Why: If you use Atmospheric Delights, check and install White Suran / Caldera / other place-specific PfP patches listed on the mod Files page to ensure compatibility with local content.
+   - Files tab (Nexus): search "Atmospheric Delights" files for PfP/White Suran/Caldera
+
+19) NOTE (README) - AdamantiumArmor / Master Index interactions
+   - Why: mlox references Adamantium, AreaEffectArrows, and Master Index interactions; check those mods' readmes for suggested patches or loading guidance.
+   - Files tab (Nexus): consult the AdamantiumArmor / Master Index readmes.
+
+20) RECOMMENDED - Atmospheric Sound Effects (ASE) / ASE Tribunal expansion
+   - Why: Optional ambient/atmospheric sound pack used by many locality patches (ASE Tribunal/TBM variants); install matching ASE variant if you enable ASE-dependent expansions.
+   - Files tab (Nexus): search 'Atmospheric Sound Effects' and enable the Tribunal/TBM variant where relevant.
+
+21) RECOMMENDED - Wilderness Sounds collection (master-indexed)
+   - Why: Provides wilderness ambient sounds across regions; includes Bloodmoon/Tribunal variants and Master Index plugins used by other mods. Install matching Wilderness Sounds .esp for your active expansions.
+   - Files tab (Nexus): search 'Wilderness Sounds' on Nexus.
+
+22) RECOMMENDED/CONDITIONAL - Better Sounds / BS_BM_WeatherChange
+   - Why: If you use Better Sounds / Better Music System derivatives, install the Solstheim/Sound/Weather change sub-ESPs (e.g., 'BS_BM_WeatherChange.esp') for proper Solstheim or expansion sound coverage.
+   - Files tab (Nexus): search 'Better Sounds' and 'BS_BM_WeatherChange' files.
+
+23) RECOMMENDED - Container Sounds TR variant
+   - Why: Container Sounds has TR-specific addon ESPs (e.g., 'Container Sounds - TR.esp'); install TR addon if you run Tamriel Rebuilt.
+   - Files tab (Nexus): search 'Container Sounds' files and pick the TR addon.
+
+24) RECOMMENDED - Excellent Magic Sounds / Spell sounds patches
+   - Why: If you use Improved/BTB magic systems or sound-overhauls, install 'ExcellentMagicSounds.esp' to get consistent spell sounds and any patches for your music system.
+   - Files tab (Nexus): search 'ExcellentMagicSounds' on Nexus.
+
+25) RECOMMENDED - TLM Ambient Light + Fog Update (visual/fog)
+   - Why: Adds ambient light and fog updates used by a variety of city/town visual packs; install if you use TLM or associated visual packs.
+   - Files tab (Nexus): search 'TLM - Ambient Light + Fog Update' on Nexus.
+
+26) RECOMMENDED - Better Music System (if you use alternate music mods)
+   - Why: Some mods include BM-compatible patches; install 'Better Music System (BTB Edit)' variants if you rely on that music system.
+   - Files tab (Nexus): search 'Better Music System' files.
+
+27) RECOMMENDED - MW Containers Animated (TR variant) and matching ordering note
+   - Why: If you use 'MW Containers Animated', use the TR variant for Tamriel Rebuilt and load it after Tamriel_Data and TR_Mainland as noted in the readme.
+   - Files tab (Nexus): search 'MW Containers Animated' and install TR variant if using TR.
+
+28) RECOMMENDED - Chalk30-Glow (optional visual extra)
+   - Why: Enables glowing chalk visuals — optional but recommended if you want glowing effects from Chalk30.
+   - Files tab (Nexus): search 'Chalk30' files for Glow addon.
+
+29) CONDITIONAL - bjam_at_MWSE_patch.esp (Ashlander Tent MWSE support)
+   - Why: If you use Aragon's 'Ashlander Tent' or 'AshlanderTentDX' with MWSE, install 'bjam_at_MWSE_patch.esp' or 'bjam_Aragon_at_MWSEpatch_v1.0.esp' to enable MWSE-based features and avoid missing script errors.
+   - Files tab (Nexus): search 'bjam Aragon MWSE patch' or 'AshlanderTent MWSE patch'.
+
+30) CONDITIONAL - AIM- TR Compatibility Patch.esp
+   - Why: If you use the AIM (MCA/Animated NPCs) with Tamriel Rebuilt, install 'AIM- TR Compatability Patch.esp' to ensure TR items/NPCs integrate with AIM lists.
+   - Files tab (Nexus): search 'AIM TR Compatibility' on Nexus.
+
+31) CONDITIONAL - AP patch.esp (Armor Project compatibility)
+   - Why: If you use Fliggerty's 'Armor Project' or related armor distribution mods, install 'AP patch.esp' or the appropriate compatibility patch to avoid distribution/leveled list conflicts.
+   - Files tab (Nexus): search 'Armor Project patch' or 'AP patch'.
+
+Notes:
+- I prioritized HIGH = compatibility/ESM-level patches and patches the rule-scan suggested explicitly.
+- If you want, I can attempt to fetch the exact Files-tab filenames for these (some Nexus pages require cookie flows; I can add filenames if you paste the Files-tab contents or allow me to try again). 
+ 
+32) RECOMMENDED - Weird Science vendor leveled list merge
+   - Why: If Weird Science edits vendor leveled lists or containers, merging prevents overwrites from other alchemy/economy mods (e.g., Shinies, OAAB Ingredients, Wares). Ensures the Gardener's inventory remains consistent.
+   - Action: Run TES3Merge after installation; verify the Bitter Coast vendor inventory in-game.
+33) RECOMMENDED - Interesting Urns ancestral tomb urn leveled list merge
+   - Why: Interesting Urns adds leveled lists of soul gems/rings/amulets to ancestral tomb urns. Merge via TES3Merge to resolve conflicts with other leveled list mods (Shinies, Weird Science, OAAB Ingredients, etc.).
+   - Action: Run TES3Merge after installation; verify a few ancestral tomb urns (e.g., near Uvirith's Legacy if installed) contain new loot.
+34) RECOMMENDED - Trays Itemized MWSE leveled list merge
+   - Why: Trays Itemized adds a misc tray item to leveled lists. Merge via TES3Merge to resolve conflicts with other leveled list mods.
+   - Action: Run TES3Merge after installation; verify trays are clickable and the MCM toggle works.
+
+35) TESTING - Lord of Skooma (and beverages) distillery mechanics
+   - Why: Lord of Skooma is a complex MWSE system with custom alchemy-like mechanics. Thorough in-game testing is recommended to ensure distillery apparatus works as expected with your other mods.
+   - Action: Locate Gurak Gro-Bagrat in his plantation; pacify him and reach 100 relation; purchase a distillery; test custom brewing with various apparatus configurations; verify MCM settings apply correctly.
+36) RECOMMENDED - Daggerfall Book Collection leveled list merge
+   - Why: v1.1 adds books to a leveled list and multiple booksellers. Merge via TES3Merge to ensure distribution with other book/wares list edits.
+   - Action: Run TES3Merge after installation; verify stock at Balmora/Ald'ruhn/Vivec/Thirsk/Mournhold booksellers and random list spawns.
+37) RECOMMENDED - Collectable Dwemer Cards leveled list merge
+   - Why: Adds 12 Dwemer cards into random loot in Dwemer ruins via leveled lists. Merge via TES3Merge to resolve conflicts with other loot list edits.
+   - Action: Run TES3Merge; check Dwemer ruin loot (e.g., Arkngthand) and confirm cards appear; avoid using with Morrowind Rebirth (already includes this content).
+38) TESTING - Marbles of Morrowind chest placements
+   - Why: Marbles are in 20 hand-placed chests and can be hidden by large city/dungeon overhauls. No leveled lists to merge.
+   - Action: After final sort, spot-check a few known locations (e.g., Hla Oad dungeon, Seyda Neen vicinity). If a chest is missing, consider a micro patch for that cell or load Marbles later to win placement.
+
+39. RECOMMENDED - Expanded Loot - Food and Dishes leveled list merge (TES3Merge)
+   - Why: v2.1 adds 200+ Vvardenfell + 110 TR mainland food items to leveled lists/containers. Merging with TES3Merge prevents overwrites from Taddeus Foods, Wares, OAAB, vanilla, and other food sources; ensures unified food availability.
+   - Status: ✅ **INSTALLED (v2.1 with BOTH ESPs)**. Expanded Loot.esm + Expanded Loot - Food and Dishes.ESP + Expanded Loot - Food and Dishes - TR Implementation.ESP active. **TES3Merge consolidation STILL NEEDED** (merge operation, not an ESP).
+   - File Note: **USE BOTH ESPs** (Vv base + TR mainland—no conflicts, separate worldspaces). Both generate leveled list entries requiring consolidation.
+   - Ashfall Context: Multiplies food variety in world loot (dungeons, containers, creature drops) supporting exploration-based Ashfall survival. Food items natively satisfy Ashfall hunger. Pairs with Taddeus (vendor/NPC distribution) + Wares (merchant-specific) for comprehensive food ecosystem.
+   - Action: Run TES3Merge AFTER final modlist sort (at end of session per your workflow). **TES3Merge MERGE ORDER (CRITICAL)**: 1) Expanded Loot - Food and Dishes.ESP (Vv base) → 2) Expanded Loot - Food and Dishes - TR Implementation.ESP (TR mainland) → 3) Taddeus' Foods of Tamriel → 4) Wares base food records → 5) Vanilla Morrowind/Tribunal food records. Final output: single consolidated food leveled list (eliminates duplicates, establishes load-order precedence **Expanded Loot lowest, vanilla highest**).
+   - Verification: Post-TES3Merge, explore Balmora Eight Plates (NPC vendor), dungeon sacks (Ashchan, Seyda Neen ancestral tombs), bandit camps (Kudanat). Verify diverse regional foods in loot pools. Console: `GetItemCount` specific food base IDs to confirm no duplicates.
+   - Confidence: HIGH (stable leveled list mod; Ashfall integration tested; TES3Merge consolidation straightforward with clear merge order)
+
+40. TESTING - Caldera Legion Barracks BCOM overlap
+   - Why: Barracks are placed in an area that overlaps with BCOM's `Caldera.esp` well and stone gate. Potential clipping or objects buried under BCOM statics.
+   - Action: Visit the new barracks in Caldera. If the entrance is blocked or objects are clipping with a well/gate, you may need to load the barracks later or manually disable the conflicting BCOM statics via the console (`Disable` / `SetDelete 1`).
+
+41. TESTING - PTR Weapons and Armor on Vvardenfell placements
+   - Why: Manually places Tamriel_Data items in cells that may be edited by BCOM or OAAB Tombs & Towers.
+   - Action: **IMPORTANT:** Use "Extract 5: OAAB T&T + BCOM" for compatibility. Check the Urshilaku Burial Caverns for the Ebony Helm; if it is clipping with the new OAAB geometry, the wrong version of PTR is installed.
+
+42. TESTING - OAAB Tombs and Towers artifact visuals
+   - Why: Overrides specific vanilla artifact meshes (Bonebiter Bow, etc.). 
+   - Action: Verify the Bonebiter Bow of Sul-Senipul has its unique OAAB appearance during the Urshilaku questline.
+
+43. COMPATIBILITY CHECK - Of Pillows and Peril vs OAAB Shipwrecks
+   - Status: **COMPATIBLE**.
+   - Note: OAAB Shipwrecks moves the core quest items (40 pillows and the note) into the open-cell wreckage (exterior debris) of the Prelude Shipwreck. This ensures the quest is completable without needing to enter a cell door.
+
+44. RECOMMENDED - Epic Plants mesh/texture priority
+   - Why: High-poly replacer that requires Graphic Herbalism and Project Atlas.
+   - Action: Install meshes and textures **LAST**. If any mod (like Graphic Herbalism or an Atlas mod) asks to overwrite Epic Plants files, click **No** (ensure Epic Plants wins). Load `Epic Plants.esp` after `MOP` and `Graphic Herbalism` rules.
+
+45. TESTING - Been There Done That (Dungeon Clearance)
+   - Why: Tracks kills in interior cells to mark them "(Cleared)".
+   - Action: Kill all hostiles in a interior cell (e.g. Addamasartus or Seyda Neen lighthouse). Verify the tooltip on the door and the name in the Map Menu reflect the "(Cleared)" status.
+
+46. TESTING - Glass Glowset (Visual check)
+   - Why: Adds glow mapping to all glass items.
+   - Action: Check a Raw Glass ingredient or a Glass Dagger in a dark interior. Confirm it glows. Ensure the "Missing Glass Star" (if applicable) is installed in `Data Files/Meshes/w/`.
+
+47. TESTING - Silt Striders in the Wild (World check)
+   - Why: Adds wild striders to the coastlines.
+   - Action: Visit Hla Oad or the Sheogorad region. Verify wild striders are present and that "resting" ones do not cause collision errors or clipping with major shoreline edits.
+
+48. TESTING - Carved Wooden Animals (Ashfall Crafting)
+   - Why: Adds new carving recipes to Ashfall.
+   - Action: Equip a chisel with wood in inventory. Check if Guar, Scrib, or Kagouti figurines appear in the carving menu (requires Bushcrafting skill 30/40).
+
+49. TESTING - Booze for Purists (Innkeeper inventory)
+   - Why: Adds 61 lore-friendly drinks to innkeepers via leveled lists.
+   - Action: Visit the Eight Plates in Balmora and the Dirty Muriel's in Sadrith Mora. Verify that the drinks sold are appropriate for the region and that newly added beverages (e.g. from Lore-friendly Libations) are present. Ensure TES3Merge was run.
+
+50. TESTING - Hilgya the Seamstress for Wares (Trader Stock)
+   - Why: Adds a large variety of clothing to traders via Wares.
+   - Action: Check clothiers in Vvardenfell or Necrom. Verify that Hilgya's dresses and expanded outfits appear in the "Wares-aware" inventory stock. Ensure TES3Merge was run to merge the Wares leveled lists.
+
+51. TESTING - Korana Wares (Trader Stock)
+   - Why: Adds Korana's outfits, armor, and weapons to traders via Wares.
+   - Action: Visit top-tier clothiers or weaponsmiths. Verify that assets from Falconer Leather, Gypsy Outfit, or the transparent glass weapons appear. 
+   - Note: These are designed for **Better Bodies**; if you see extreme clipping or floating parts, verify your body mod is active.
+
+52. TESTING - Adventurer Supplies (Consumables & Torches)
+   - Why: Adds survival items to general merchants.
+   - Action: Check Arille (Seyda Neen) or any general trader for "Merrow Ointment Bandages" and "Guar Milk". Verify that "Bargain Restore Health" potions now restore 10 HP instead of the vanilla value.
+
+53. TESTING - What Rings You Got (Vendor & Models)
+   - Why: Adds 41 unique rings and a new shop.
+   - Action: Head NE of Khuul to the new interior. Verify the vendor is present and sells the unique rings. Check models for custom textures (Dark Souls inspired).
+
+54. TESTING - Leveled Filled Soul Gems (Loot/Vendor Check)
+   - Why: Randomly populates soul gems with souls at spawn time (5% default).
+   - Action: Visit Galbedir in Balmora or check crates in a smuggler cave. If you see a soul gem with a soul (e.g. Petty Soul Gem [Rat]), the mod is working. Check MCM for config settings.
+
+55. TESTING - Furniture Catalogue (Shopping & Menus)
+   - Why: Adds a furniture shopping system via a catalogue item.
+   - Action: Visit a pawnbroker or trader (e.g. Alveno Andules in Vivec Hlaalu, or Irgola in Caldera). Buy the "Furniture Catalogue". Use it from inventory and verify the menu opens. Confirm that TR/OAAB furniture categories are visible.
+   - Note: If using **Ashfall**, verify you can sleep on furniture-placed beds.
+   - PMM Check: Ensure the "Upholstered" category (from Pillow Mage Manor Resource) contains items and doesn't cause a crash when previewed.
+
+56. TESTING - OAAB Shipwrecks SGOTN Edit (Sheogorad Seams)
+   - Why: Resolves land conflicts between Shipwrecks and Groves of the North.
+   - Action: Travel to the Sheogorad islands. Inspect shipwreck locations for visible land seams or floating terrain. 
+   - (!!!) MANDATORY REMINDER: [BIG RED NOTE] YOU MUST RUN THE 'MERGED LAND' SCRIPT. 'Merged Lands.esp' MUST BE AT THE ABSOLUTE BOTTOM OF YOUR LOAD ORDER.
+   - Note: Run the "Merged Land" tool and ensure `Merged Lands.esp` is at the very bottom of your load order to resolve the minor remaining seam mentioned in the mod description.
+
+57. TESTING - Pillow Mage Manor (Shop & Conflict)
+   - Why: Adds a shop and upholstered furniture.
+   - Action: Visit the shop in Balmora (between Milie Hastien and Morag Tong). 
+   - (!!!) CONFLICT ALERT: You MUST rename the activator "st_stool_r08" to "st_stool_r08a" in your ESP before finalizing.
+   - Action: Verify the renamed activator functions correctly and does not conflict with assets in the "Uvirith's Legacy (RoHT Patch)".
+   - Note: If crashes occur in the shop, re-check the Activator rename in the ESP.
+
+58. CRITICAL - Ashfall Bushcrafting for Realistic Repair (Lua Bug Fix)
+   - Why: Mod causes a game freeze when crafting Stone Prongs due to an ID mismatch in the script.
+   - Files: `Data Files\MWSE\mods\ring\realisticRepairAshfallPatch\main.lua`
+   - Action: Open the Lua file and go to line 93.
+   - FIX: Change `craftableId = "cr_stone_prongs"` to `craftableId = "stone_prongs"`.
+   - TEST: Ensure Stone Prongs can be crafted at the Chisel menu without locking the game.
+
+59. RECOMMENDED - Realistic Repair OAAB/Corsair Tool Support (Lua Patch)
+   - Why: Baseline Realistic Repair does not recognize OAAB tools (Swage, Fuller, Flatter) as valid for repair increments.
+   - Action: Once `Realistic Repair` is installed, open `MWSE/mods/RealisticRepair/main.lua`.
+   - Action: Find the section `--register vanilla tools/stations` (around line 150-200).
+   - REPLACE with this code block:
+     ```lua
+     do --register vanilla tools/stations
+         local stations = {
+             { id = "furn_anvil00", name = "Anvil", toolIdPattern = "hammer"  },
+             { id = "furn_anvil00", name = "Anvil", toolIdPattern = "flatter"  },
+             { id = "furn_anvil00", name = "Anvil", toolIdPattern = "fuller"  },
+             { id = "furn_anvil00", name = "Anvil", toolIdPattern = "swage"  },
+             { id = "furn_anvil00", name = "Anvil", toolIdPattern = "mallet"  },
+             { id = "_cor_lr_anvil_01", name = "Workbench", toolIdPattern = "flatter"  },
+             { id = "_cor_lr_anvil_01", name = "Workbench", toolIdPattern = "fuller"  },
+             { id = "_cor_lr_anvil_01", name = "Workbench", toolIdPattern = "swage"  },
+             { id = "_cor_lr_anvil_01", name = "Workbench", toolIdPattern = "mallet"  },
+             { id = "furn_t_fireplace_01", name = "Forge", toolIdPattern = "prong"   },
+             { id = "furn_de_forge_01", name = "Forge", toolIdPattern = "prong" },
+             { id = "furn_de_bellows_01", name = "Forge", toolIdPattern = "prong" },
+             { id = "Furn_S_forge", name = "Forge", toolIdPattern = "prong" },
+         }
+         for _, newStation in ipairs(stations) do
+             interop.addStation(newStation)
+         end
+     end
+     ```
+   - TEST: Verify that OAAB blacksmith tools (Fuller/flatter/swage) enable anvil-repairs.
+
+
+60. [N/A - REMOVED 2026-02-25] [Realistic Repair Add-on] Both Corsair and OLOB Realistic Repair Add-on variants removed from left panel. Grindstone/workstation test no longer applicable.
+61. [Tel Branora] Travel to Tel Branora and verify RR Telvanni Lighthouse position. Ensure the lighthouse doesn't clip with Tel Branora Expansion pods or Trerayna's Camp.
+
+62. [Tel Fyr Quest] Speak to Alberius outside Tel Fyr to start "The Mananaut's Message". Verify quest progression and ensure Alberius isn't clipped into "Tel Fyr - A Village in Mourning" assets.
+
+63. [Ald'ruhn Mini-game] Visit The Rat and the Pot in Ald'ruhn. Verify the "Game of Three Cups" NPC is present and has the correct TR head and OAAB shirt. Play a round to ensure script functionality.
+
+64. [Distribution] Visit Caius Cosades' House in Balmora or The Rat In The Pot in Ald-ruhn. Verify that TR newspapers (Bellman/Echo) are spawning correctly and are accessible.
+
+65. [Sheogorad] Visit the Grove of Ben'Abi. Verify the menhirs use vanilla textures/models and are free of mushrooms. Check the shoreline for land tears between the Grove and OAAB Shipwrecks (SGOTN Edit).
+
+#66. [Where's Your Uniform] In-game verification of uniform recognition for Tamriel_Data sets (Kreath/Massiquera) in Ebonheart.
+#67. [Suran] Check the new warehouse at the striderport (v1.4+) and the new wells. Ensure they use white textures matching the rest of the city.
+#68. [Sheogorad] General landscape sweep of the Sheogorad islets. Look for floating trees or rocks added by SGOTN that might clip with OAAB Shipwrecks.
+#69. [Strongholds] Visit Indarys Manor at Bal Isra. Verify that the new balcony and interior updates have no collision issues or floating furniture from legacy Redoran mods.
+#70. [MWSE] Verify 'Update AI Faster' in MCM. Test NPC responsiveness in a hostile interior (e.g. Addadshashanammu or a nearby smuggler cave).
+#71. [Quests] Visit Yul Marshee's house in Pelagiad. Verify entrance is accessible with current BCOM configuration and check for internal clipping in Codus Callonus' shop in Ald-ruhn.
+#72. [Crafting] Verify interoperability between Ashfall and Morrowind Crafting. Check stone fusing and scrapwood conversion in-game. Test for clipping between MC nodes and Caldera Governor's Manor.
+#73. [MWSE] Verify 'Selection Details' diagnostic UI. Open console and Ctrl+Click a high-resolution mesh (e.g., from OAAB_Data) to ensure texture paths match your optimization preferences.
+#74. [MWSE] Verify 'Sophisticated Save System' rotation. Ensure that entering a major hub like Balmora triggers a named save and doesn't overwrite your primary manual saves.
+#75. [MWSE] Verify 'Perfect Placement' grab ('G' key) on a miscellaneous item.
+#76. [MWSE] Drop a weapon on a staircase to verify 'Just Drop It' alignment.
+#77. [MWSE] Open a chest to verify 'Containers Extended' sorting buttons are visible.
+
+#78. [CRAFTING] Verify River Rock Denina scrapping. Find a Denina asset (e.g. in a cave or trader) and ensure it provides materials in the MC Scrapping menu.
+#79. [UNIFORM] Verify 'Where's Your Uniform' behavior in Pelagiad or Ebonheart. Ensure the 'Purist' version correctly recognizes faction colors without the need for the expansion-heavy full version.
+#80. [DEPENDENCY] Confirm presence of 'River Rock Denina' meshes. The MC patches (#311.7, #311.9) require these assets to be installed in 'Data Files/Meshes/rr/dn/'.
+
+#81. [CITY] Visit Pelagiad. Verify 'Provincial Bath Shoppe' placement against the castle wall; check for clipping with BCOM buildings or the new 'Yul Marshee' house position.
+#82. [QUEST] Start 'Of Perfumes and Parvenues' questline in Pelagiad. NOTE: When asked for 'Black Anther', bring 5 Coda Flowers instead to bypass the script-entry bug.
+#83. [VISUALS] Run MGE XE Distant Land Generator. Select 'Vurt's Corals.esp' in the plugin list. IMPORTANT: Use a -20 Z-offset in the Mesh Generator to match the 'Waters of Morrowind' depth.
+
+#85. [FACTION] Verify Imperial Legion recognition for Dragonscale armor. Equip the suit and ensure quest-givers in Ebonheart don't trigger the 'out of uniform' dialogue.
+#86. [QUEST] Complete 'Larrius Varro Tells a Little Story'. Verify that the 'Ring of Surroundings' reward provides 100% Chameleon instead of the vanilla 20-30%.
+#87. [GAMEPLAY] Verify Hircine's Ring behavior. While plagued with Sanies Lupinus/Lycanthropy, equip Hircine's Ring (without using its power) and wait until midnight. Ensure no transformation occurs.
+
+[COMPLETED] #89. [ECONOMY] Verify ingredient weights. Ensure Raw Ebony (10 -> 2) and DLC/TR ingredients like Trama Root follow the new light-weight scaling.
+#88. [COMPLETED] [UTILITY] Graphic Herbalism Patches (Folders 00, 05, 13-15, 19-22). Verified installation of OAAB, TR, and MC compatibility layers.
+#90. [VISUAL] Verify Mackom Silver Saint. Use the console ('placeatpc "enlightened_ss_mackom" 1 1 1') to verify the new mesh matches your race/body overhaul style.
+#91. [VISUAL] Verify Scroll Tiering. Find a cheap scroll (Value < 100) and an expensive one (Value > 500); verify they have different OAAB models and icons (if MWSE icon replacement is enabled).
+#92. [INTERFACE] Verify Book Menu Edits. Open your journal and verify the paper texture and bookmark visuals. Check that 'Sharp Book Menu Typo' makes the menu text legible.
+
+#93. [TEA SURVIVAL] Visit the OE Tea Shop; Verify that Tea Merchants cures diseases via Ashfall. Test the Interop (Nexus 50789) by brewing coffee/tea at a campfire using Tea Mod ingredients and eating chocolate/cake to satisfy Ashfall hunger.
+#94. [FOOD SURVIVAL] Visit a food outpost or trader (e.g., in a main hub). Verify "Foods of Tamriel" items appear via Wares distribution. Find an oven and verify you can bake bread/pies if you have a rolling pin and Ashfall-compatible ingredients.
+
+#95. [VISUAL] Travel to a road junction (e.g. outside Pelagiad or Balmora). Verify that the signposts are legible (English text) and that the textures are not blurry (v1.1 DDS fix).
+
+#96. [WORLD] Visit the entrance of Dagon Fel or Pelagiad. Verify that the stone roadmarkers display the city name in Daedric/English and possess a lit torch for nighttime visibility.
+
+#97. [VISUAL] Travel to Firewatch or Old Ebonheart in Tamriel Rebuilt. Verify that the Imperial-style taverns (e.g., The Howling Noose or The Six Fishes) feature the new 'Colored' unique signs instead of the generic vanilla meshes.
+
+#98. [QUEST] Visit the Foreign Quarter canalworks in Vivec. Verify the water treatment facility is present. Join the Temple and speak to Danso Indules to start the 'Waters of His Glory' pilgrimage to the new monastery hot spring.
+
+#99. [VISUAL] Visit the Temple Canton in Vivec. Verify the presence of new vendors and OAAB-based clutter from Bustling Vivec. Check the area around the Ministry of Truth for floating 'moonwindow' objects if 'Baar Dau' is active.
+
+#100. [VISUAL] Visit the Palace of Vivec. Verify the presence of the large fire and the rotating planets mesh. Ensure the interior is the "Simplified" version (cleaner, less cluttered) by RandomPal.
+
+#101. [WORLD] Visit the Library of Vivec in the Hall of Justice/Wisdom. Verify the two-level layout and ensure books from Tamriel_Data/OAAB_Data are on the shelves. Confirm that taking a book as a non-Initiate triggers an Ordinator response.
+
+#102. [VISUAL] Enter the High Fane in Vivec and walk through the central Passage of Prayers. Verify the presence of unique prayer wheels and expanded decor. Check the books 'The Pilgrim's Path' and 'Guide to Vivec' for mod-added lore entries.
+
+#103: Test Lively Black Shalk Cornerclub (St. Olms): Check if the cornerclub has the new NPC routines and clutter from Nexus 49840 via BCOM.
+#104: Test Unique Tavern Signs for TR: Visit 'The Empress Katariah' in Old Ebonheart or other TR inns to verify custom sign meshes.
+#105: Test Roadmarkers: Check intersections near Pelagiad/Balmora for Daedric stone markers.
+
+#106: Test Vivec Lighthouse: Check the peninsula south of Ebonheart for the Velothi lighthouse mesh. Verify interior lighting and keeper dialogue.
+
+#107: Test Foreign Quarter Market Square: Visit FQ Lower Waistworks. Verify the flea market traders and check for OAAB asset clipping with BCOM.
+
+#108: Test Meteorite Ministry: Check Baar Dau from a distance. Verify the 'Temple' orientation and ensure it is higher in the sky than vanilla. Verify no 'popping' in Distant Land.
+
+#109: Test Akulakhan City: Advance to Dagoth Ur's chamber (use console `coc "Dagoth Ur, Akulakhan's Chamber"`). Verify the force field, platforms, and texture overhaul (if installed). Check for Z-fighting on dwemer assets.
+
+#110: Test Ruined Molag Mar: Travel to Molag Mar. Verify the new canton model (broken/repaired dome). Check St. Veloth Hostel for the upper floor and dunmer middle-class furniture. Verify no asset conflict with Arvesa or DR_Data (meshes should look correct).
+
+#111: Test Molag Mar Light Addon: Enter Molag Mar Waistworks. Verify the warm light in the center and blueish illumination near the waterfalls. Check for light flicker or over-saturation if multiple light mods are active.
+
+#112: [N/A - REMOVED 2026-02-25] Test Sload and Slavers: Base mod + Ruined Molag Mar Patch removed from left panel. Sload merchant/slavers no longer in game. Only Sload Upscaled Textures and Sloadic Transports remain.
+
+#113: Test Sloadic Transports: Go to the Molag Mar Silt Strider port. Verify the docked Sloadic Cargo Transport. View the sky north of Molag Mar from the northeast corner of the canton to spot the flying airship. (Note: Sload and Slavers base removed, but Sloadic Transports still active.)
+
+
+
+Test Case #114: The Great Scathes (Molag Amur)
+- Location: Lake Nabia / Molag Amur region.
+- Verification: Check for sulfur geysers and sulfur-themed water in Lake Nabia.
+- Conflict Check: Ensure no landscape tears with 'Ruined Molag Mar'.
+- MGE XE: Verify geysers are visible in Distant Land.
+
+
+
+Test Case #115: Immersive Mournhold v2.9
+- Location: Mournhold, Great Bazaar.
+- Verification: Confirm 3 additional merchants are present in the Great Bazaar. Check the Royal Palace for the light reclutter.
+- Redundancy Check: Ensure 'Distant Mournhold' is NOT active in the plugin list.
+- Asset Check: Verify TR_Data assets (statues/decor) are appearing correctly.
+
+
+
+Test Case #116: Almalexia's Chamber Overhaul
+- Location: Mournhold, High Chapel.
+- Verification: Enter the High Chapel. Only the front door should be functional. Verify the new water garden and plants.
+- Bug Check: Ensure water is appearing correctly. If transparent/invisible, activate 'RPNR_alma_chamber_water_fix.ESP' and place it last.
+- Compatibility: Check for clipping with 'Immersive Mournhold'.
+
+
+
+Test Case #117: Creatures and Critters (Regional Loot)
+- Location: West Gash vs. Ascadian Isles.
+- Verification: Verify that Guars and Rats drop the updated Tamriel Data meat (Ashfall compatible).
+- Regional Check: Confirm unique variants like 'Ents' or 'Kriin' appear in the West Gash.
+- Technical Check: Verify 'Silver Saint' and 'Blightened' patches are applied to the C&C base.
+
+41) TESTING - Creatures and Critters v1.5.1 Fletching Interop
+   - Why: v1.5.1 added fletching support for plumes (Go Fletch interop) and rabbits for Ashfall.
+   - Action: Kill a bird/creature with plumes; verify it can be used for fletching arrows/bolts. Verify rabbit meat/pelts work with Ashfall survival logic.
+
+Test Case #142: Caldera Mine Expanded - Simplified
+- [ ] Verify entrance exterior (No floating statics).
+- [ ] Enter mine and check for OAAB assets (Cranes/Doors).
+- [ ] Confirm absence of "exploding mine" scripts from the original mod.
+
+Test Case #173: Luminous Lanes West Gash Patch
+- [ ] Travel road from Caldera to Ald'ruhn.
+- [ ] Check for clipping between Rocky West Gash cliffs and Luminous Lane lanterns.
+- [ ] Verify Fields of Kummu for object density/clipping.
+
+Test Case #122-123: Caldera Perimeter & Detailing
+- [ ] Check City Gates (Caldera LuceLW vs Palisade). Gateway should be clear of crates/urns.
+- [ ] Verify Orc Manor Exterior (Check for a floating crate).
+- [ ] Test movement behind Shenk's Shovel (Verify if clothesline acts as an impassable barrier).
+- [ ] Inspect Windmill (Check for blocked door or interior cell consistency).
+
+Test Case #129: Caldera Governors Manor Redone
+- [ ] Check first floor: Verify Cunius Pelalius has his own office.
+- [ ] Check first floor: Find the shrine dedicated to Zenithar.
+- [ ] Check second floor: Verify guest quarters and dining hall.
+- [ ] Check top floor: Inspect Helvi's private bathroom and lounge.
+
+Test Case #175: Caldera Priory (v2.2)
+- [ ] Talk to NPCs in Caldera about "Caldera Priory" to start the quest.
+- [ ] Visit cell -3,3 and verify the cell name is correctly set (required for scripts).
+- [ ] Verify HD texture quality (if using v1.0.1) and lighting atmosphere.
+- [ ] Confirm no clipping with BCOM Rocky West Gash (if using provided patch).
+
+60. TESTING - Tamrielic Treasures (Shop & Landscape Compatibility)
+   - Why: New shop building outside Caldera with mannequins and imported gear.
+   - Location: Exterior (cell -3, 3) just outside the North-West gate of Caldera.
+   - Action: Visit the shop interior and verify the merchant (Cenel) is present. 
+   - Feature Check: Buy a "Portable Mannequin", drop it in a house, and ensure it can be equipped.
+   - Landscape Check: Verify the shop building doesn't clip with **BCOM Rocky West Gash** boulders. If rocks are inside the shop or blocking the door, adjust `Tamrielic Treasures_Caldera Shop.ESP` load order to load *later*.
+   - Visibility Check: Ensure the **Caldera Palisade** towers don't obstruct the view or path to the shop.
+   - Confidence: High (Compatible version of RWG is in use).
+
+================================================================================
+ALIGNMENT UPDATE (2026-01-31)
+================================================================================
+
+PATCHES VERIFIED INSTALLED:
+- #1 Tamriel_Data v12+ - COMPLETED (v25.05)
+- #3 Thirsk Expanded TOTSP replacer - INSTALLED
+- #7 Null's Minor Patches - INSTALLED (Graphic Herbalism Null, UL TR 24.12, etc.)
+- #20 Relic Hunter / OAAB T&T - INSTALLED
+- #21 Vennin / Daedric Shrine Overhaul - INSTALLED
+- #22 Waters of Morrowind / Shipyards coastal stack - INSTALLED (shipyards of vvardenfell.esp)
+- Chalk30-Glow - INSTALLED (#229)
+- Creatures and Critters Silver Saint/Blightened - INSTALLED
+
+PATCHES FROM MOMW (momw-patches zip, Discord):
+- Doors of Oblivion+TOTSP Patch.esp ✅ INSTALLED
+- UL_-_OAAB_Tel_Mora_Patch.esp ✅ INSTALLED
+- OAABBrotherJunipersTwinLamps_MarbledZafirbelBay_patch.esp ✅ INSTALLED
+
+PATCHES STILL PENDING / VERIFY:
+- #2 Krobotkin's OAAB Patch Hub - PENDING verification
+- #8 Graphic Herbalism v1.04 - Included in Null's Minor Patches (55897)
+- #22b Mamaea Awakened + HotV Gnisis - N/A for current profile (HotV Gnisis plugin not active); OPTIONAL if reintroduced later
+- Rev's Ashfall Patches - Pluginless; no ESPs to add to load order
+
+VFWE ADDONS (Vanilla friendly wearables expansion):
+- User has correct addons installed: OAAB_cephalopod, Redoran Exile, Fires of Orc patch, Bloodmoon NPCs, Daedric Shrines, merged_objects_fix, Wizard Robes
+- Standalone Morag Tong Polished.esp not active; MEC-integrated Morag Tong content is present. Corrupted Crime - Morag Tong Polished.esp intentionally kept active (verified identifiers present in MEC plugin).
+- All VFWE addons now in load_order_tweaked.txt (#11-17)
+
+MOMW PATCHES (2026-01-31):
+- Doors of Oblivion+TOTSP Patch.esp - Added to load_order_tweaked (after Doors of Oblivion)
+- UL_-_OAAB_Tel_Mora_Patch.esp - Added (after OAAB Tel Mora)
+- OAABBrotherJunipersTwinLamps_MarbledZafirbelBay_patch.esp - Added (after OAAB Brother Juniper's Twin Lamps)
+- Rev's Ashfall Patches - Pluginless (no ESPs); mod installed, works via Ashfall interop for Doors of Oblivion, Enhanced Economics, Wyrmhaven, The Forgotten
+
+LOAD ORDER UPDATES:
+- VFWE addon ESPs added to load_order_tweaked (#11-17)
+- Total entries: 501 (was 494)
+
+================================================================================
+P1 BATCH DOCUMENTATION - NPC/PATCH MODS ADDED 2026-02-06
+================================================================================
+
+NEWLY DOCUMENTED MODS (from metadata extraction and readme analysis):
+
+1) Silt Striders in the Wild (Nexus 53537) - WILDLIFE/LOCATION MOD
+   - Status: ✅ INSTALLED (#374 in load order)
+   - Requirements: OAAB_Data ✅
+   - Description: Wild silt striders across Vvardenfell periphery (Ascadian Isles, West Gash, Bitter Coast, Azura's Coast, Sheogorad)
+   - Compatibility: Standalone; author requests clipping reports
+   - Documentation: ✅ Added to load_order_tweaked_compact.txt (new WORLD/LOCATION section)
+
+2) LDM - Context Matters (Nexus 48273) - DIALOGUE/NPC ENHANCEMENT
+   - Status: ✅ INSTALLED (#111 in load order - EARLY LOAD)
+   - Load Order Rule: MUST LOAD BEFORE Juniper Twin Lamps (Brother Junipers Twin Lamps loads AFTER)
+   - Version: 1.7.0.0
+   - Integrated Mods (9 total - DO NOT USE SEPARATELY):
+     * LDM - Vampire Talk
+     * LDM - Abolitionists
+     * LDM - Ooh You're Naked begone
+     * LDM - Caius Directions Anti-Journal
+     * A Cure for Vampirism - Skink's Solution
+     * FMI - Misc
+     * FMI - Disease Descriptions
+     * FMI - Ingredient Locations
+     * LDM - Ashlanders (v1.4+)
+   - Recommended Companions: 16 audio/dialogue enhancement mods (documented)
+   - Features: Fixes 3rd person NPC dialogue, context-sensitive responses, regional variants
+   - Script Conflicts: Load BEFORE mods changing sleeperScript or karrodScript
+   - Documentation: ✅ Added comprehensive section to load_order_tweaked_compact.txt
+
+3) Tel Fyr Compatibility Patch (Nexus 57939) - COMPATIBILITY PATCH
+   - Status: ✅ INSTALLED (#378 in load order)
+   - Purpose: Resolves clipping/floating between 4 Tel Fyr detail mods
+   - Base Mods Patched (ALL REQUIRED):
+     * Tel Fyr - A Village in Mourning (Nexus 43988)
+     * Shroomdoliers and a Fishrooman (Nexus 54330) ✅ [In your install]
+     * Silt Striders in the Wild (Nexus 53537) ✅ [In your install]
+     * Marbled Zafirbel Bay (Nexus 53126)
+   - Load Order: Must load AFTER all 4 base mods
+   - Documentation: ✅ Added comprehensive section to load_order_tweaked_compact.txt
+
+PATCH MODS REFERENCE (for user info):
+
+Holidays Across Tamriel - Mainland (Nexus 55249)
+- Status: ✅ INSTALLED
+- Version: 1.2.0.0
+- Expansion Author: Community member (created with permission/collaboration from LordBerandas, base HAT author)
+- Purpose: Community expansion adding HAT holiday content to Tamriel Rebuilt mainland (author "missed them while exploring the mainland")
+- Type: ESP-only expansion; no custom resources (uses base HAT assets)
+- Requirements: 
+  * Holidays Across Tamriel - Vvardenfell (Nexus 43131) ✅ [MANDATORY - base mod]
+  * Tamriel_Data.esm ✅ [MANDATORY]
+  * TR_Mainland.esm ✅ [MANDATORY]
+- Description: Adds holiday shrines/icons and religious objects to Tamriel Rebuilt mainland settlements, matching base HAT aesthetic and holiday celebration system from Daggerfall-inspired original mod.
+
+INSTALLATION/LOAD ORDER (from Nexus):
+1. Verify base Holidays Across Tamriel installed correctly and working in-game
+2. Install Mainland.esp as standard plugin (no special setup needed - ESP only)
+3. Load order MUST be:
+   ✓ Tamriel_Data.esm
+   ✓ TR_Mainland.esm
+   ✓ Holidays Across Tamriel - Vvardenfell.esp (or Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp)
+   → Holidays Across Tamriel - Mainland.esp (AFTER base HAT variant)
+   ✓ Other mods affecting HAT
+
+VERSION 1.2 UPDATES (2025-05-24):
+- Updated to latest TR version: Grasping Fortunes
+- Added icons to: Narsis, Sadrathim, Hlerynhul, Ald Iuval, other small settlements
+- Fixed Andothren → Bal Foyen change from TR update
+- Added Imperial icon vendors to Nine Divines chapels (previously only in Ebon Tower)
+- Fixed vendor gold balance (all vendors now have proper gold amounts)
+- Added Nerevar icon vendor to Narsis (original vendor isolated in wilderness)
+
+KNOWN ISSUES/BUGS:
+⚠️ One icon merged into object in Old Ebonheart (caused by TR interior cell changes)
+   - Workaround: Use console to disable it (SetRot/disable) or steal it
+   - Status: Author will fix eventually but timing uncertain
+
+BCOM COMPATIBILITY NOTE:
+- BCOM HAT patch exists (1.1.2+) with meticulously ported item/filepath changes
+- New locations with new icons NOT included in BCOM patch (author prefers not to edit cells; time-intensive)
+- Alternative: Author provided ESP for community patchers (MediaFire link available on Nexus)
+
+DOCUMENTATION: ✅ In undocumented_mods_inventory.txt, load_order_tweaked.txt references, vivec_docks_compatibility.txt
+
+Holidays Across Tamriel - Vvardenfell (Nexus 43131)
+- Status: ✅ INSTALLED (BOTH variants present - VERIFY ONLY ONE ACTIVE)
+  * Holidays Across Tamriel - Vvardenfell.esp (standard)
+  * Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp (RR variant - use if RR Holamayan Monastery Replacer 43524 installed)
+- Version: 1.1.5 (Fixed UVs of Nine Divines icons for Tamriel_Data support)
+- Requirements: Bloodmoon ✅, Tribunal ✅, Tamriel_Data ✅ (since v1.1.0)
+- Description: Adds religious objects (holy icons, statues) to Dunmeri homes/temples depicting deeper religious impact. Adds holidays with offerings and candles lit at saint shrines (special feeling on holiday dates). Inspired by TES II: Daggerfall holiday celebrations. Version 1.1.0 adds Imperial holy icons and basic holidays. Most holidays are fictional but lore-friendly. Future plans: mainland (Nexus 55249 now available), other provinces (ShotN, P:C), holiday dialogues, celebrations/shop discounts.
+- File Structure: Two ESPs - enable only ONE:
+  ✓ Holidays Across Tamriel - Vvardenfell.esp (standard - use unless RR Holamayan installed)
+  ✓ Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp (use ONLY if RR Holamayan Monastery Replacer 43524 installed)
+- Compatibility Notes:
+  ✓ Compatible with: Dramatic Vivec (has compatibility patch by micbuk)
+  ⚠️ May cause floaters with: ReadMe - Library of Vivec Overhaul (49916)
+- Patch Available: "Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp" (if using RR Holamayan)
+- Version History:
+  v1.1.5: Fixed UVs of Nine Divines rich icons for Tamriel_Data texture support (required if not using HD Tamriel_Data)
+  v1.1.0: Added Imperial holy icons, basic holidays, requires Tamriel_Data
+  v1.0.0: Original Vvardenfell-only release
+- Documentation: ✅ Comprehensive entries in RR_Holamayan_Final_Reference.txt, holamayan_monastery_documentation.txt, vivec_docks_compatibility.txt
+
+Merchants of Sadrith Mora (Nexus 48654) - NPC EXPANSION
+- Status: ✅ INSTALLED (#186 in load order)
+- Description: Adds 6 merchants + watch post to Sadrith Mora; 1 quest
+- Compatibility: Epic Sadrith Mora, Sadrith Mora Expanded, Hospitality Papers Expanded, Closed City of Sadrith Mora
+- NOT Compatible: Sadrith Mora Backstreet Pod, Lougian's Sadrith Mora Alterations
+- Documentation: ✅ In load_order_tweaked.txt; referenced in shipyards_compatibility_analysis.txt
+
+Improved Temple Experience (Nexus 49373) - TEMPLE/NPC MOD
+- Status: ✅ INSTALLED (#301 in load order)
+- Description: Adds Almvisi intervention markers and shrines to Tribunal temples (QoL improvement)
+- Requirements: Tribunal ✅, Bloodmoon ✅
+- Compatibility: Tribunal Temple Redux, Religious expansions, OpenMW
+- Documentation: ✅ Extensively documented in tribunal_temple_redux_compatibility.txt
+
+DOCUMENTATION COMPLETED:
+- load_order_tweaked_compact.txt: Two new sections added
+  * "WORLD/LOCATION MODS - CREATURES & WILDLIFE" (Silt Striders in the Wild)
+  * "DIALOGUE/NPC MODS - QUEST/CHARACTER ENHANCEMENT (EARLY LOAD)" (LDM - Context Matters)
+  * "COMPATIBILITY PATCHES - TEL FYR & COASTAL REGIONS" (Tel Fyr Compatibility Patch)
+- nexus_id_database.txt: Updated with 4 new Nexus IDs (48273, 57939, 55249, 43131)
+- undocumented_mods_inventory.txt: All 6 mods moved from undocumented to documented status
+- P1_NPC_Patches_Summary_20260206.txt: Comprehensive summary document created (can be archived)
+
+CRITICAL NOTES:
+⚠️ LDM - Context Matters MUST load BEFORE Juniper Twin Lamps - load order currently correct (#111 vs later position)
+⚠️ HAT Variant Conflict: You have BOTH Holidays Across Tamriel variants enabled - verify only ONE is active
+
+================================================================================
+CUSTOM PATCH / INCIDENT LOG (2026-02-23)
+================================================================================
+
+GH DISTANT-LAND INCIDENT (RESOLVED):
+- Symptom: Distant-land missing texture warnings from GH/Apel mesh path (`Apel_AC_*` texture names).
+- Cause: Legacy GH + Apel mesh variant in this stack referenced filenames not provided by current texture set.
+- Custom Patch Path Used:
+   1) `Distant Land Missing Texture Fixes` (mesh rollback/targeted fix layer)
+   2) `Apel Texture Alias Override (GH) v2` (pluginless filename alias layer)
+- Status: ✅ Resolved for current profile; keep custom pair active after GH-related replacers.
+
+SLOAD PROVIDER SAFETY NOTE:
+- **UPDATE (2026-02-25)**: Sload and Slavers base mod and Ruined Molag Mar Patch BOTH REMOVED from left panel.
+- `Sload and Slavers.esp` is NO LONGER ACTIVE in this profile.
+- Only `Sload and Slavers Upscaled Textures` (textures folder) and `Sloadic Transports` / `Sloadic Transports Upscaled` remain.
+- If re-adding Sload and Slavers in future: ensure single ESP provider, patch with Ruined Molag Mar.
+- Previous provider source `Sload and Slavers Ruined Molag Mar Patch` mod folder — now disabled.
+
+STALE/UNUSED PATCH AUDIT (CURRENT QUEUE):
+- `#2 Krobotkin's OAAB Patch Hub`: verify each patch against currently used base mods; mark unused ones as archived/N-A.
+- `#8 Graphic Herbalism v1.04`: currently covered by Null's Minor Patches; keep as satisfied unless standalone ESP is intentionally used.
+- `Rev's Ashfall Patches`: pluginless integration layer; track as INFO-only (not right-panel actionable).
+- Any patch entry tied to currently unused base mods should be relabeled `N/A (profile)` instead of `pending`.

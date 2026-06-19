@@ -1,0 +1,1123 @@
+# Suggested mlox_user rules (DO NOT apply automatically)
+# - Review and paste the relevant lines into your `mlox_user.txt` if you want to enforce them.
+# - Replace placeholder names in square brackets with exact filenames if needed.
+
+################################################################################
+# STRATEGY: STANDALONE CITY MODS (NOT BCOM BUILD)
+################################################################################
+# User is NOT using the BCOM (Beautiful Cities of Morrowind) mega-build.
+# Instead: Using standalone city/location mods (many by Randompal and others).
+# Context:
+#   - Some standalones were originally incorporated into BCOM (improved versions exist separately)
+#   - Some BCOM patches are compatible with non-BCOM standalones (patches test versions, not only BCOM)
+#   - Some standalones are BCOM-compatible; some are not—compatibility per mod, not per build choice
+# 
+# COMPATIBILITY RULE: Disregard "BCOM" labels when evaluating rules. Focus on:
+#   1. Is the standalone mod I'm using compatible with everything else I'm using?
+#   2. Are dependencies met (Tamriel_Data, OAAB_Data, etc.)?
+#   3. Do the mods edit overlapping cells/locations (conflict potential)?
+#
+# PATCH NOTES: "BCOM patch" entries may still apply—if a patch tests compatibility with both
+#   BCOM and standalone versions, it works regardless of which build you chose.
+#   Example: "Ashfall - OLOB patch" works for OLOB (standalone) even if originally tested with BCOM.
+################################################################################
+
+; --- MERGE RULES (from readme scan 2026-03-10; see MERGE_RULES_FROM_READMES.txt) ---
+NOTE: Do NOT use Merged Dialogues (TESTool) with LGNPC or Julan. TES3Merge object/leveled-list merge is fine.
+NOTE: MUST run TES3Merge before playing: Landmarks, OAAB Creature Loot, Tea Merchants.
+NOTE: Merge leveled lists for Magicka Expanded, Wares, Booze, Creatures and Critters, Roaring Arena, Shinies, Vintage Morrowind, etc.
+NOTE: Landmarks - load after landscape overhauls, near end. Run TES3Merge before playing.
+NOTE: Better Clothes Bodypart Race Fix - load after Better Clothes Complete.esp; changes must override.
+NOTE: Vurt's Better Clothes Retexture - load after Better Clothes Complete stack (base → Bodypart Fix → Upscaled → Vurt's).
+
+; --- ORDER rules (force ordering when necessary) ---
+ORDER: MacKom_Hairs.ESP AFTER Ultimate Face Pack.esp
+ORDER: MacKom_Hairs.ESP AFTER Westly's Master Headpack X.esp
+ORDER: Weapon Sheathing.esp AFTER Better_Bodies.esp Better Robes.ESP MacKom_Hairs.ESP
+ORDER: Better Clothes Complete - Bodypart Race Fix.ESP AFTER Better Clothes Complete.ESP
+ORDER: Vurt_Better_Clothes_Textures.esp AFTER Better Clothes Complete.ESP Better Clothes Complete - Bodypart Race Fix.ESP
+
+; --- REQUIRES (strict dependencies) ---
+REQUIRES: Diverse Khajiit.ESP Tamriel_Data.esm   ; Diverse Khajiit requires Tamriel_Data
+REQUIRES: Vurt_Better_Clothes_Textures.esp Better Clothes Complete.ESP   ; Vurt's textures are for Better Clothes
+
+; --- PATCH suggestions (recommended patches to install) ---
+PATCH: Better_Robes_v0.3.1_Patch.esp   ; Recommended if you use Better Robes + Animated Morrowind
+PATCH: [Tamriel_Data_patch_for_v11_or_v12].esp  ; See missing_patches_ordered.txt for links
+
+; --- CONFLICT (informational) ---
+CONFLICT: Max_Glow Subtle_Magic_Glow    ; Both replace Textures\magicitem — choose one
+CONFLICT: LeFemmArmor.esp adamantiumarmor.esp   ; mlox flags as a potential conflict
+
+; --- TEXTURE / ATLAS NOTES ---
+REQUIRES: Intelligent_Textures (Bloodmoon.esm, Tribunal.esm)   ; Intelligent Textures expects expansions present
+NOTE: Intelligent_Textures modifies `_land_default.dds` (map textures). Requires MCP with the "Map-texture conflict fix" option enabled (default) OR use OpenMW to avoid map tile conflicts when using other replacers.
+PATCH: Intelligent_Textures_for_Project_Atlas.esp   ; Recommended if you use Project Atlas so atlased versions are available
+ORDER: Intelligent_Textures BEFORE Project Atlas.esp  ; Install before PA so PA can apply atlases/patches
+
+; --- GITD - GLOW IN THE DAHRK NORMAL/SPECULAR/PBR MAPS ---
+REQUIRES: Glow_in_the_Dahrk (install original GITD and the "01 Hi Res Window Texture Replacer" folder first)
+NOTE: Adds normal maps + standard specular maps OR normal maps + PBR maps for the GITD high-res window replacer. Choose **one** variant (specular or PBR). If you use the specular-map variant, Rafael's PBR core shader with `SPECULAR_MAP_INTERPRETATION = 1` is recommended to safely estimate PBR results. True PBR maps require a PBR-capable shader (OpenMW's PBR or Rafael's PBR core configured for PBR maps).
+ORDER: Install the Normal/Specular or PBR maps AFTER the GITD window replacer files so the maps overwrite the windows textures.
+TEST: Inspect windows interior & exterior at day/night to verify normals and specular/PBR highlights; test Rafael's PBR core with `SPECULAR_MAP_INTERPRETATION = 1` for specular map variant and verify no visual regressions.
+
+; --- CUTTING ROOM FLOOR - CORRECTED INTERIORS ---
+REQUIRES: Bloodmoon.esm Tribunal.esm   ; expansions required for corrected interiors
+NOTE: Corrects interior names and locations to match in-game texts and voiced lines. Recommended: Morrowind Code Patch (runtime fixes) for general map/quest stability.
+NOTE: This mod edits interior/cell records and journal/quest references. If you use other place/quest-overhauls that edit the same interiors, consider ordering Cutting Room Floor AFTER the conflicting mod or creating a small reconciliation patch to merge names.
+TEST: Visit corrected interiors and verify names in dialogue/journal/quest logs, confirm voice lines match revised names, and verify no broken quest triggers. Run `mlox` to locate record conflicts and inspect flagged edits.
+
+; --- AATL - AN ADDENDUM TO TAMILERIC LORE ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Adds artifacts, items, quests, and resource packs. Install CORE first, then optional HD textures/normals (2K/4K) and then ESPs. Optional downloads: 1K Normals; AATL 2K-4K HD Textures (2K/4K Textures and Normals).
+NOTE: If you use Ashfall or Glass Glowset, enable AATL's provided patches *after* those mods so the patches overwrite as intended.
+ORDER: Install CORE BEFORE HD textures; install any Ashfall/Glass Glowset patches AFTER those mods.
+TESTNOTE: Fierce wolf helmet.esp (TOTSP 201) – Wolf-head helmets; Req: TOTSP core, Tamriel_Data. Hide-like animal pelts.esp (TOTSP 202) – Decorative hide models; Req: TOTSP core. Load immediately after Missing snow armor. Often (no mod folder) if extracted from TOTSP archive.
+ORDER: Solstheim Tomb of The Snow Prince.esm Grandfather Frost - TOTSP.ESP Thirsk Expanded for TOTSP.ESP BM_S_Inn - (Vanilla Inns - Animated Morrowind).ESP Tomb of snow prince_MW_Chilren_Patch.ESP
+NOTE: Grandfather Frost - TOTSP.ESP (Nexus 48422) — ESP replacer for Grandfather Frost. Start via sleep in bed; lore Dec 24 (Set Day/Month). Req: TOTSP, Tamriel_Data. Holiday hat freezes time; Candy Cane vs boss. DO NOT use original Grandfather Frost.esp.
+NOTE: Tomb of snow prince_MW_Chilren_Patch.ESP (48422) — CoM + TOTSP. Re-anchors children/playground to TOTSP terrain; prevents buried/floating kids in Raven Rock/Skaal. Req: TOTSP, Children of Morrowind. Load after both. Spelling "Chilren".
+NOTE: Various Patches for TOTSP v1.5 (48422): Grandfather Frost, Thirsk Expanded for TOTSP, CoM patch (Tomb of snow prince_MW_Chilren_Patch), Wanderers — all from same archive; often no mod folder.
+NOTE: Thirsk Expanded for TOTSP.ESP — Use ESP from 48422. Install base mod Thirsk Expanded (51039) but do NOT use 51039's ESP. ESP replacer; DO NOT use original Thirsk Expanded.esp. Floating houses in Thirsk; tes3cmd or CS terrain correction if needed. Req: TOTSP.
+ne. If you use both, ORDER: "Elegant Hlaalu" BEFORE "Sig's Updates to Elegant Hlaalu" so Sig's overrides. Enable `Project_Atlas_patch_for_Elegant_Hlaalu.esp` if available when using PA.
+
+; --- BETTER MESHES (OPTIMIZATION) ---
+NOTE: Better Meshes plus Optimization v1.11 (Tarius) — mesh-only replacer that replaces various furniture, lanterns, cushions, and flora meshes with optimized lower-poly versions. No ESP required; install by copying the "Meshes" folder into your Data Files. If you prefer optimization over heavier replacers, install this after other mesh replacers to make it take precedence (mesh files are last-written wins). Test: inspect replaced stools, lantern hooks, cauldrons, cushions, and chairs; run brief performance checks in interiors.
+
+; --- PROPERLY SMOOTHED MESHES (PSM) ---
+NOTE: Properly Smoothed Meshes v1.03 — comprehensive smoothed/remade meshes for misc items, furniture, lights, and containers. Optional folders: Optional Textures (upscaled normals/reflections), Flat Tables, Higher-Poly Glowing Candles (has glowmaps), Reflection MappedNOTE: Magicka Expanded (Nexus 47111) - Lua framework, 110 new magic effects. Spell tomes/grimoires; 6 spell packs (Lore Friendly, Summoning, Teleportation, TR, Weather, Cortex). Req: Tribunal, Bloodmoon, MGE XE 0.15.0+, MWSE 2.1+. Run mwse-update; merge leveled lists. Not OpenMW.
+ORDER: "Magicka Expanded.ESP" "LeechFx - Implementations.ESP"
+REQUIRES: "LeechFx - Implementations.ESP" "Magicka Expanded.ESP"
+NOTE: Leech Effects for ME V3 (Nexus 47111) - Add-on; leech-based spell effects. Load after Magicka Expanded.
+ect Meshes / Tarius Better Meshes / RR Better Meshes / Glowing Flames BEFORE PSM; install Project Atlas and higher-def replaceNOTE: mwse Containers (Nexus 44387) v1.2 - Portable containers (ESP + Icons/Meshes). Vendor in Vivec FQ Upper Waistworks. Stash/retrieve, quick-keys, weight from contents. Req: Tribunal, Bloodmoon, MWSE. Drop containers before updating. Containers Extended (54120) adds tooltips, keyrings; install after base.
+ped options.
+
+; --- SHADER / VISUAL EFFECTS BLOCK ---
+; Based on RandomPal's shader deployment guide and Nexus metadata.
+; Load order: Palette → Bloom → LUT → Environment FX → Gamma Correction
+; NOTE: All shader mods are plugin-less (shader/LUT/MWSE-only); affects MGE XE rendering sequence only, not plugin load order.
+
+ORDER: The Bauglette Palette for MGE XE BEFORE Ultra Bloom
+; Reason: Palette (color grading) must render before bloom effects.
+
+NOTE: Ultra Bloom includes bundled XERO-lut.fx LUT shader and MWSE Lua MCM integration. Do not use standalone XERO-lut (Light Interiors Only) mod simultaneously unless disabling Ultra Bloom's XERO-lut in MGE XE.
+
+ORDER: Ultra Bloom BEFORE Underwater Effects Vurt
+; Reason: Bloom must render before water/underwater effects.
+
+; Active profile note (2026-02-23): Apel GammaCorrection Shader Fixed is intentionally disabled in this setup.
+; Reason: legacy shader path and hard-reference behavior in this stack; keep inactive unless isolated test profile.
+
+CONFLICT: Ultra Bloom "STEP Shaders Compilation 1.2"  ; STEP (2018) likely outdated; use individual shaders
+CONFLICT: "STEP Shaders Compilation 1.2" "Apel GammaCorrection Shader Fixed"  ; STEP may include legacy gamma; verify BAIN
+CONFLICT: "MGE XE Shader Pack" "STEP Shaders Compilation 1.2"  ; Both are multi-shader packs; avoid redundancy
+; Reason: Both are multi-shader packs; avoid redundancy. Use either MGE XE Shader Pack (custom, core only) OR STEP (legacy 2018).
+
+NOTE: In MGE XE, shader selection is runtime-configurable; you can keep multiple shader mods installed and enable/disable individual shaders in MGE XE instead of hard-uninstalling packs. However, overlapping packs still conflict at file/stack level, so pick one active variant per effect category (e.g., bloom, water, gamma/LUT) for stable visuals.
+
+NOTE: MGE XE Shader Pack requires pre-install modification: delete MWSE directory from core sub-package to prevent MWSE conflicts. Install core sub-package only; ignore other BAIN options.
+
+; --- ILFAS - IMPROVED LIGHTS FOR ALL SHADERS ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Mesh-only replacer that repositions AttachLight nodes and corrects vertex normals for nearly all light meshes. Compatible with MGE-XE, OpenMW, ReShade, True Lights and Darkness, Enlightened Flames.
+ORDER: Install ILFAS AFTER Morrowind_Optimization_Patch.esp; install **BEFORE** Dunmer_Lantern_Replacer (if used) so specific refinements override general fixes.
+CONFLICT: ILFAS Glowing_Flames  ; Hybrid approach: install **Glowing Flames first**, then **ILFAS second** to preserve GF's glowing embers while getting ILFAS fixes.
+TEST: Inspect candles/lanterns/fires; verify light centering and normals; confirm embers are preserved if using hybrid setup.
+
+; --- GLOWING FLAMES ---
+REQUIRES: Bloodmoon.esm Tribunal.esm  ; ESP requires expansions
+NOTE: Requires the `NoMoreLightlessFlames.esp` to function correctly. Adds glowmapped embers and better illumination for candles, lanterns, and fires. Author recommends installing Glowing Flames BEFORE ILFAS so ILFAS can overwrite meshes where needed—this tends to preserve glowing embers while allowing ILFAS fixes to apply.
+CONFLICT: Glowing_Flames ILFAS  ; If you use both, install Glowing Flames BEFORE ILFAS per author note to preserve embers while letting ILFAS handle mesh fixes
+TEST: Inspect various flame souORDER: "Graphic Herbalism.esp" "Graphic Herbalism Null Patch.esp"
+NOTE: Graphic Herbalism Null Patch (Nexus 55897, Null's Minor Patches) v1.04 - Mesh stability (HerbalismSwitch CTDs); MWSE tooltip fix for custom magic effects. Load after Graphic Herbalism.
+rces (candles, lanterns, campfires) to confirm embers emit glow and light; install ILFAS after Glowing Flames and verify embers are retained and no flame-less glow artifacts are present.
+
+
+
+; --- WONDERS OF WATER ---
+REQUIRES: MGE-XE MWSE   ; MGE-XE required for dynamic ripples; MWSE nightly recommended, run MWSE-Update.exe after installing/updating
+NOTE: Adds weather-based wave heights, depth-based visibility/caustics, and MCM multipliers (MCM values act as multipliers to MGE values). Ensure MGE-XE Dynamic Ripples is enabled for full functionality. No ESP (MWSE script-only).
+TEST: With MGE-XE dynamic ripples enabled, verify wave height varies with weather, check underwater visibility scaling and Night Eye interaction, and verify MCM multipliers change behavior appropriately. Test vampire sun-damage scaling with depth and watch for compatibility issuNOTE: Pillow Mage Manor (Nexus 46864) - Shop (Balmora, next to clothier), dungeon (furniture golems), player manor. "Help Wanted" → clear cursed manor → manor + loot; ring (summon golems, teleport). ~L20. Includes ST_Upholstery_and_Furniture_Resource. **PENDING:** Rename 'st_stool_r08' → 'st_stool_r08a' for RoHT.
+-OriginalColors-ExpSnd.esp` (LIGHT objects only) and `TLAD Daylight - BCOM.esp` (cell edits). Necro's Logical Flicker edit is recommended; Expanded Sounds variant adds swinging light sounds.
+NOTE: AMBI settings are available via Let There Be Darkness (MWSE). If using The Midnight Oil, load TLAD AFTER The Midnight Oil ESP (author tested this order). If you prefer shader-driven darkening consider the Morrowind Graphics Guide Darkening Shader (disable TLAD if you use the shader).
+; NOTE: Tea load order moved to COPILOT SECTION 13 (lines ~832-834) for centralized Ashfall/Tea/Interop rules
+NOTE: Ashfall survival mechanics. Verified sequence to prevent script conflicts. The Guar Whisperer features visual integration with Ashfall camping gear.
+NOTE: Tamriel Teas for Ashfall (Nexus 57783) - Integrates Province: Cyrodiil (PT) and SHOTN ingredients (Aspyr, Nirnroot) into Ashfall tea-brewing and cooking. Req: Ashfall, Tamriel_Data, Province_Cyrodiil, Skyrim_Mainland.
+NOTE: Caius' Rooftop Renovations (Nexus 50272) – Blue Kanet Tea.esp is an optional file; adds Caius' secret tea to vendors. Requires Ashfall.
+NOTE: Blue Kanet Organic Integration (Nexus 54081) - Hand-placed Blue Kanet (TD/OAAB) in Ascadian Isles, Azura's Coast, Sheogorad. 00 Core + 01 Sheogorad. Compatible with Graphic Herbalism.
+NOTE: Bountiful Blue Kanet (Nexus 54106) - Vanilla-style plant from legacy textures; hundreds in Ascadian Isles. Req: Tribunal, Bloodmoon, OAAB_Data. BCOM compatible. Distinct from Organic Integration (54081).
+l_Data.esm
+NOTE: Reduces excessive orange saturation across Vvardenfell, Mournhold, Bloodmoon, Mainland, and OAAB_Data. Designed to be used with shader packs (e.g., Zesterer) and ReShade — verify visuals with your shader/post-processing stack.
+ORDER: TLAD_Daylight - BCOM.esp BEFORE L.O.L.esp  ; ensure L.O.L. loads after TLAD/TLAD-Necro if you want L.O.L. to override TLAD color edits (replace placeholder L.O.L.espORDER: "Uvirith's Legacy_3.53.esp" "The Tea Mod.esp"
+ORDER: "The Tea Mod.esp" "TeaMod_TeaGiving.esp"
+REQUIRES: "The Tea Mod.esp" "TR_Mainland.esm" "Tamriel_Data.esm"
+NOTE: The Tea Mod – Original 54144 (Stuporstar). We use 54507 "The Tea Shop in Old Ebonheart" (RandomPal), ESP replacer; relocates to OE, v1.1, Ordenador, TD swap. Tea Giving add-on; load after UL for Tel Uvirith teapots.
+NOTE: TeaMod_2.1.esp = Stuporstar's Tea Mod 2.1 (54144, "From the Archives" re-upload). Redundant when using 54507 OE replacer.
+stent results and report anomalies.
+
+; --- TLAD - NECRO EDIT ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Necro Edit — toned-down color variants, 'Still' and 'Logical Flicker' modular plugins, and an optional MWSE Lights implementation for full MCM control. If using ILFAS, set the MWSE meshes option to 'vanilla' (do NOT select Glowing Flames meshes when ILFAS is active).
+ORDER: The_Midnight_Oil.esp AFTER/BEFORE TLAD? Use: ORDER "The Midnight Oil.esp" "TLAD_Daylight - BCOM.esp"  ; ensure TLAD Daylight loads AFTER The Midnight Oil if you want TLAD to override
+CONFLICT: TLAD The_Lighting_Mod_Complete  ; TLAD/Necro Edit not compatible with The Lighting Mod Complete
+NOTE: If using the MWSE Lights implementation, disable LTBD's light source overrides to prevent duplication (LTBD can still provide ambient overrides).
+TEST: Load Necro 'Still' vs 'Logical Flicker' plugins and confirm flicker behavior, test MWSE MCM options (radius/color/flicker/name overrides), verify ILFAS mesh handling and that no glowing-flame meshes are selected if ILFAS is active.
+
+; --- MAGICAL LIGHTS FOR TELVANNI ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Adds Telvanni-style magical light sources (Magical Lights 2.1) and an optional OAAB variant. If you use Beautiful Cities of Morrowind, use the provided alternate version. Not compatible with Morrowind Rebirth (NO); not merged into BCOM.
+ORDER: If using Telvanni place-overhaul mods, load Magical Lights AFTER the place mod so Magical Lights can place/override its lights accordingly.
+
+; --- WATCH THE SKIES (WTS) ---
+REQUIRES: Bloodmoon.esm Tribunal.esm MGE-XE MWSE
+NOTE: Watch the Skies (MWSE weather overhaul) randomize cloud textures and adds interior weather visibility.
+NOTE: **Weather Adjuster compatibility:** If using Weather Adjuster, you MUST disable "cloud texture changes" in the Weather Adjuster MCM (set to ON/ENABLED to let WtS handle them).
+NOTE: **MGE XE Sky Variations:** Recommended to DISABLE `XE Sky Variations.esp` when using WtS WA presets, as they can conflict and cause strange sky colors.
+CONFLICT: Skies IV (meshes only)   ; WtS textures are incompatible with Skies IV meshes out of the box. Manual texture placement required for compatibility.
+TEST: Check interiors for weather visibility; monitor rain/snow particle variety; verify MCM options for blight scaling and daylight hours.
+
+; --- WEATHER ADJUSTER (WA) ---
+REQUIRES: MGE-XE (0.15.1+) MWSE
+NOTE: **UNINSTALL WARNING:** If you remove Weather Adjuster, you MUST manually revert the `[Weather]` sections of your `Morrowind.ini` to vanilla defaults, or your sky colors will remain altered.
+NOTE: Works alongside **Watch the Skies**. In the Weather Adjuster MCM, turn "Cloud Texture Changes" to **OFF/ENABLED** to allow Watch the Skies to control cloud textures.
+NOTE: Settings are stored in `Data Files/MWSE/config/Weather Adjuster.json`. Backup this file if you share or reinstall.
+TEST: Use **Shift+F4** (default) to open the weather editor in-game. Verify transitions between regions are seamless.
+
+; --- WINDOW TO AETHERIUS ---
+REQUIRES: Bloodmoon.esm MWSE
+NOTE: Night sky replacer that rotates texture every month based on game season.
+NOTE: **Performance Tweak:** Recommended to use the tweaked script that updates sky roNOTE: Property in Town (Nexus 57159) - Purchase 19 player homes via "property in town" topic; location-specific dialogue. Req: Tamriel_Data. Patching likely for town overhauls/terrain.
+tation every 15 seconds instead of every frame to save FPS.
+TEST: Wait for night and check the eastern horizon for the month's constellation.
+TEST: Visit Sadrith Mora, Tel Aruhn, and other Telvanni settlements at night to verify placement/colors and OAAB variant behavior in OAAB areas.
+
+; --- ENHANCED AETHERIUS SKY (EAS) ---
+REQUIRES: Window_to_Aetherius MWSE
+NOTE: Texture replacer for Window to Aetherius. Adds dense background stars.
+ORDER: Install **AFTER** Window to Aetherius. 
+CONFLICT: Aetherius_Desaturated_and_Lowered   ; Both replace the main sky texture. Choose one, or use the Hybrid installation path.
+NOTE: **Hybrid Installation:** To get EAS stars with ADL's lowered horizon mesh, install: 1. WtA -> 2. ADL -> 3. EAS.
+
+; --- AETHERIUS DESATURATED AND LOWERED (ADL) ---
+REQUIRES: Window_to_Aetherius MWSE
+NOTE: Mesh and texture replacer for Window to Aetherius. Lowers saturation and lowers the horizon (model fix).
+CONFLICT: Enhanced_Aetherius_Sky   ; Both replace the main sky texture. 
+NOTE: **Visual Choices:** 
+ - For a desaturated look and horizon fix: Install ADL **AFTER** Window to Aetherius (and deactivate/overwrite EAS).
+ - For the EAS look with ADL's horizon fix: Install ADL **AFTER** Window to Aetherius, then install EAS **AFTER** ADL. **(Recommended "Perfect Look" via community feedback)**.
+TEST: Check the horizon from high altitude (Tel Fyr/Vivec) at night to verify the "void rim" is gone. Check saturation levels (15% vs 50% variants).
+
+; --- HERE COMES THE SUN... GLARE ---
+NOTE: Texture replacer for `tx_sun_glare.dds`. Reduces the concentric "white dot" glare effect.
+CONFLICT: Any other sun glare replacers.
+NOTE: Does NOT work on OpenMW.
+ORDER: Install/overwrite existing sun glare textures in Data Files.
+TEST: Observe sunrises/sunsets and verify the center of the sun is less concentric and more realistic.
+
+; --- TEMPLE SHRINES GLOW ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Pluginless shrine mesh replacer — adds warm ambient glow to Tribunal shrines and acts as a beacon in the wilderness. Compatible with texture replacers and OpenMW.
+ORDER: Install Temple Shrines Glow AFTER texture replacers (e.g., "One True Faith - Saints and Frescoes Retexture") so shrine textures remain authoritative (shrine meshes will use whatever textures are installed).
+NOTE: Compatible with One True Faith, Seven Graces Shrines Enhanced, Sanctus Shrine, Improved Temple Experience, and Temples with shrines. If a place-overhaul edits the same shrine cells, load Temple Shrines Glow AFTER that place mod to ensure mesh overrides.
+TEST: Visit Tribunal shrines at night and in nearby wilderness; verify warm glow, beacon visibility, and check for missing meshes or texture mismatches.
+
+; --- ONE TRUE FAITH - SAINTS AND FRESCOES ---
+NOTE: Texture replacer for saints, Tribunes, and Temple frescoes.
+NOTE: **Visual Options:** Choose MQ (512x1024), HQ (1024x2048), or UHQ (4K) based on VRAM/performance.
+TEST: Inspect frescoes in Temple interiors for improved fidelity.
+
+; --- LANDSCAPE WATERFALLS ---
+ORDER: "Landscape Waterfalls MW (OTR).ESP" "LWMW Seamless Patch.esp"
+NOTE: Landscape Waterfalls (v3.0) adds waterfalls to Vvardenfell. The "LWMW Seamless Patch.esp" is required to fix texture seams caused by the mod.
+NOTE: **Bug Warning:** Watch for a floating tree high above Suran (near the harbour rocks, looking straight up).
+TEST: Verify waterfalls in Balmora/Seyda Neen; check for seams in the terrain near the water.
+
+; --- BETTER WATERFALLS ---
+NOTE: Better Waterfalls (v2.0.1) — visual overhaul of meshes/textures to fix flickering and particle lighting.
+NOTE: Version 2.0.1 includes a fix for OpenMW particle "explosions."
+ORDER: Install after other general landscape or water replacers to ensure these meshes take precedence.
+TEST: Inspect waterfalls for flickering and verify mist behavior in OpenMW if applicable.
+
+; --- WATERFALLS TWEAKS ---
+NOTE: Waterfalls Tweaks — resizes Vivec/Molag Mar splashes and removes Canalworks blue lights.
+ORDER: "Better Waterfalls" BEFORE "WaterfaNOTE: Chalk / Chalk 30 (Nexus 54043) v3.1 – Chalk30-Base.esp + Chalk30-Glow.esp (optional). Write on ground/walls; presets + custom text; glowing chalk. ManaUser, archived Melchior Dahrk. Req: Tribunal or Bloodmoon. Base overridden by Wares ESPs if using Chalk for Wares.
+y to Better Waterfalls. Choose variant for blue light preference.
+TEST: Check Vivec Canalworks for splash removal and light behavior.
+
+; --- GLOWING ATRONACHS ---
+NOTE: Glowing Atronachs v1.01 — adds light sources to Flame, Frost and Storm atronachs (including conjured variants). Updated tuning in v1.01 adjusts strength, coloring, and storm atronach pulse.
+NOTE: Works well with TLAD/Di.still.ed Lights (complements darker interiors by providing local creature light). Test summoned atronachs and conjured combat scenarios for performance and visual correctness.
+TEST: Summon Flame/Frost/Storm atronachs in interiors and exteriors; observe glow intensity, color, storm pulse, and performance in combat-heavy situations. Check interactions with shader packs and TLAD/TLAD-Necro.ORDER: "Magicka Expanded.ESP" "LeechFx - Implementations.ESP"
+
+
+; --- DUNMER LANTERN REPLACER ---
+NOTE: Dunmer Lantern Replacer — replaces all Dunmer lantern meshes (paper lanterns & streetlights) with optimized, smoother variants. No ESP required.
+ORDER: ILFAS BEFORE Dunmer_Lantern_Replacer  ; Author recommends installing ILFAS first so this per-mesh replacer can override ILFAS's global fixes
+NOTE: Compatible with Sunset ReShade for glowNOTE: Rise of House Telvanni — Original Nexus 27545 (v1.52); mort 2.0 Nexus 48225. Archmagister quests, Mages Guild/Twin Lamps/EEC, 1–4 strongholds. RoHT_2_0_8.ESP + UL add-on if using UL. BCOM: use BCOM ROHT replacer. Dwemer Rebirth: incompatible (Aleft). Req: Tribunal, Bloodmoon.
+cluded for this mod; avoid TR patch or test Narsis areas carefully.
+TEST: Visit Vivec/Ald'ruhn/Narsis at night and inspect lanterns; verify normals/light attachment, check Sunset ReShade glow if used, and report any TR/Narsis texture mismatches.
+
+; --- RR MOD SERIES - BETTER MESHES ---
+NOTE: RR Mod Series — Better Meshes (covers potions, alchemy equipment, repair tools, misc items, frescoes, urns/planters, books & scrolls, and Redoran exterior architecture). Compatible with city mods like White Suran MD & Red Vos; check for place-specific patches if using those city mods.
+ORDER advice: Install per your preference — if you want RR to be overridden by place-specific city mods (e.g., White Suran MD), install RR before those mods; otherwise install RR after other generic replacers to let RR take precedence for the listed categories.
+Test: inspect alchemy benches, potions, frescoed walls, urns/planters, and Redoran exteriors for smoothing and texture compatibility.
+
+; --- RR - BETTER REDORAN ARCHITECTURE (v1.2.2) ---
+NOTE: RR - Better Redoran Architecture v1.2.2 — provides smoothed Redoran exterior meshes and Ald'ruhn-under-Skar support; includes both vanilla and Atlas variants.
+ORDER: RR_Better_Redoran_Architecture.esp AFTER RR_Mod_Series  ; install after the main RR set if you want the Redoran variant to override
+NOTE: If using Project Atlas, prefer the Atlas variant or enable PA patches; check place-specific compatibility patches for White Suran / Red Vos.
+Test: inspect Redoran exteriors and Ald'ruhn-under-Skar for smoothing and atlas compatibility.
+
+; --- RR - BETTER SKULLS & BONES ---
+NOTE: RR - Better Skulls and Bones — replaces skull and bone statics with improved meshes. No ESP; install by copying meshes into Data Files. If another replacer modifies skeletal remains, last-written meshes win.
+Test: inspect tombs, dungeons, and graveyards for improved skull/bone geometry and check for texture compatibility.
+
+; --- RR - BETTER CRATES & BARRELS (v1.1) ---
+NOTE: RR - Better Crates and Barrels v1.1 — replaces crate and barrel statics with improved meshes and optional texture variants where provided. No ESP; install by copying into Data Files. If another crate/barrel replacer exists, last-written files win.
+Test: inspect docks, warehouses, inns, and storerooms to confirm crate/barrel geometry, check for clipping and texture fidelity.
+
+; --- RR - BETTER CRYSTALS (1.0) ---
+NOTE: RR - Better Crystals 1.0 — replaces crystal statics with improved meshes/LOD where applicable. No ESP; install by copying meshes into Data Files. If other crystal replacers exist, last-written files win.
+Test: inspect crystal statics in caves, guilds, and special locations for improved faceting, proper LOD transitions, and shading.
+
+; --- SAINTJ - DUNMER STRONGHOLD (Parallax/PBR) ---
+NOTE: SaintJ's Dunmer Stronghold Replacer — HD parallaxed textures with optional PBR and propylon glowmaps. PBR/parallax features may require OpenMW for best results; vanilla Morrowind may not render PBR/parallax as intended.
+ORDER advice: If you prefer SaintJ's visuals to take precedence, install after other Dunmer stronghold texture replacers. Test: Inspect stronghold interiors/exteriors, parallax displacement, PBR response (if enabled in OpenMW), and propylon glowmap behavior.
+
+; --- MOAR MESH REPLACERS ---
+NOTE: MOAR Mesh Replacers v1.1.2 — compilation of vanilla-style replacers with LOD node support and mesh fixes; works best with vanilla-style texture replacers and may improve exterior FPS. Check for PA compatibility if using Project Atlas.
+
+; --- DWEMER MESH IMPROVEMENT ---
+NOTE: Dwemer Mesh Improvement — mesh-only replacer that replaces and optimizes many Dwemer statics. Models are made from scratch with reduced polycounts and corrected texture mapping. If you have another Dwemer replacer, choose which to prefer (last-written meshes win). Test: inspect Dwemer ruins for visual fidelity, mapping fixes, LOD behavior, and collisions.
+
+; --- DWEMER POTTERY REPLACER ---
+NOTE: Dwemer Pottery Replacer — replaces Goblets, Bowl, Pitcher and Mug with models used in the Dwemer Rebirth Project. Uses a single detail-mapped DDS texture for shiny surfaces and includes DDS inventory icons. No ESP; install by copying meshes/textures to Data Files. If another Dwemer pottery replacer exists, choose which to prefer (last-written files win).
+Test: Visit Dwemer ruins and check pottery models in-world and in-inventory for correct models, shiny detail mapping, and matching icons.
+
+; --- OVERLOOKED MESHES ---
+NOTE: Overlooked Meshes Replacer — replaces many meshes not covered well by other replacers. Includes optional hi-res textures and an "Iron Repair Prongs" variation. Recommended: install AFTER Project Atlas so PA can atlas/override if needed, or install after PA if you want Overlooked meshes to take precedence. Test: inspect replaced statics, containers, and the Iron Repair Prongs variant.
+
+; --- CORRECT UV ROCKS ---
+NOTE: Correct UV Rocks v1.8 — corrects UV mapping and adds lower stone parts for many rock/cobblestone models (removes seams/blur and adds cobblestone shadows). No ESP; copy files into Data Files. v1.8 includes a collision fix for `Terrain_Rock_Ai_11`.
+NOTE: Install after other rock/terrain replacers if you want its fixes to override other replacers; otherwise allow place-specific replacers to override it.
+Test: inspect rock/cobblestone areas and known problem cells for seam removal, improved shading, and collision fixes.
+
+; --- INGREDIENTS MESH REPLACER ---
+NOTE: Ingredients Mesh Replacer — replaces meshes for a subset of ingredient statics (not exhaustive). No ESP; install by copying the "meshes" folder into Data Files. Conflicts with any mod replacing the same ingredient meshes (last-written wins).
+Test: inspect ingredient statics in the wild and in containers to verify updated meshes and ensure no clipping or missing textures.
+
+; --- ROPE FENCES / HITBOX TWEAK ---
+NOTE: "Fix those bastard rope fences" — removes rope fence snagging and optionally reduces player/NPC hitboxes to ease navigation in tight spaces (hitbox tweak credit: EJ-12). No ESP required; the hitbox reduction file is optional and changes gameplay collision. Test: try to squeeze past NPCs in tight areas (Ald Skar) with and without the hitbox tweak enabled, and verify no unintended bypasses.
+
+; --- BUMPITY BUMP ---
+REQUIRES: MGE-XE   ; after installing MGE-XE, run MWSE-Update.exe to update MWSE-Lua per mod instructions
+NOTE: Enables player push/bumps against NPCs and supports NPC→NPC bump interactions as per author. Includes a low-height border collision check to reduce accidental falls (e.g., bridges); completely open edges could still allow rare falls. Use the `RA` console command to reset stuck NPCs if necessary.
+TEST: Walk into NPCs to confirm push behavior; observe NPC-NPC bumping; test near bridges and low borders; intentionally trap an NPC and use `RA` to recover them; watch for any path/quest regressions.
+
+; --- PHERIM'S SMALL & WIP MODS ---
+
+; --- VURT'S MORROWIND VISUAL RESURGENCE (MVR) ---
+NOTE: Vurt's Morrowind Visual Resurgence (~3400 textures). Transformative AI retexture.
+NOTE: **Retexture Strategy:** Recommend using **MET (Morrowind Enhanced Textures)** as a base, then install **MVR** on top to replace covered textures with higher detail.
+NOTE: **Medium-HD Version** is better optimized (102NOTE: Locket of Jiub (Nexus 50581) - Enchanted locket (CE Marksman) in chest at exterior 5, 2. Find Jiub (5169): Modjam 2022 quest; Jiub in 10 random locations; Latest Rumors in Seyda Neen to start; recruit as companion. New game recommended.
+4 max res) and avoids the `_default` land texture bug found in the HD version.
+NOTE: **OAAB RetexNOTE: Khajiiti Nightshade Garb (Nexus 54783) v1.1 - Nightshade-leaf sneaky clothes; enhances enchants, Nightblade-focused. Ra'Virr (Balmora) sells set. Req: Tamriel_Data.
+ture:** Changes banners and rugs. Rugs are changed to an "insectoid" style. Delete `*rug` files in the archive if you prefer vanilla-style rugs.
+ORDER: MET BEFORE VURT_MVR   ; Install MVR after MET so MVR's more detailed textures overwrite the base upscales.
+TEST: Inspect architecture, race faces, and landscape textures in major hubs (Seyda Neen, Balmora). Check OAAB rugs/banners if using the OAAB pack.
+
+; --- NORMAL MAPS FOR PREMIUM ---
+NOTE: Normal map collection for Vurt's covers (MVR and Better Clothes). Fixes normals on animated meshes.
+REQUIRES: VURT_MVR (or Better Clothes Retextured)
+ORDER: VURT_MVR BEFORE Normal_Maps_for_Premium   ; Install normals after the textures to ensure correct folder mapping.
+NOTE: Use **Lower Res Version** of normals for the Medium-HD MVR pack; use **High Res Version** for the HD MVR pack.
+NOTE: **OAAB Normals:** Use the OAAB Retexture Normal Mapped module alongside Vurt's OAAB module.
+TEST: Verify normal map depth and specular reflections on architecture, clothing, and OAAB assets.
+
+; --- SAINTJ'S TAPESTRY REPLACER - PARALLAX ---
+NOTE: Replaces all tapestries with parallax-enabled models. 
+NOTE: Compatible with MGE-XE, butparallax effect is optimized for OpenMW.
+ORDER: Install after other general furniture or interior replacers to ensure SaintJ's tapestries take precedence.
+TEST: Inspect tapestries in various interior cells (Forts, Vivec Palaces) to verify the depth effect.
+
+; --- DWARVEN HEAD STATUE REPLACER ---
+NOTE: Retexture for the Dwarven Head Landmark mod. 
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Install the original **Dwarven Head Landmark** mod first, then overwrite with your preferred texture variant from this replacer.
+TEST: Visit the Dwarven Head Landmark and verify high-res stone textures are present.
+NOTE: Pherim's Small and WIP Mods — more detailed exterior rock meshes based on Correct UV Rocks; covers all exterior rocks. v1.0 fixed material colors and other visual improvements.
+ORDER: Pherims_Small_and_WIP AFTER Correct_UV_Rocks  ; author recommends loading after Correct UV Rocks to override.
+Test: inspect exterior rocks for increased detail and consistent material colors; confirm no seam artifacts.
+
+
+; --- CORRECT MESHES ---
+NOTE: Correct Meshes v4.7 — fix replacer for UV mapping, ledges, cracks, and collision errors in vanilla models. No ESP required; author recommends installing Correct Meshes AFTER other replacers so its corrections are applied last. English version includes a BookArt texture replacement in 'Eng' folder.
+; --- FLORA GLOW ---
+REQUIRES: Morrowind.esm
+NOTE: Replaces luminous flora models (Luminous Russula, Draggle Tail, Violet Coprinus) with glowmapped variants (v1.1 uses loose files; no BSA). Install Flora Glow BEFORE Graphic Herbalism and other model replacers to let Flora Glow's models take effect (model replacers are first-come-first-served).
+CONFLICT: Flora_Glow Graphic_Herbalism  ; Graphic Herbalism may override Flora Glow's models if placed later in load order
+TEST: Inspect luminous flora in-field for correct glowmap luminosity and verify compatibility with your herbalism/flora mods. If using Herbalism Redux, merge object edits with TESTool where necessary.
+; --- GRAPHIC HERBALISM ---
+REQUIRES: Graphic_Herbalism (Bloodmoon.esm, Tribunal.esm)
+NOTE: MWSE features require MWSE 2.1 dev (use MWSE updater) and MGE-XE for MWSE users; OpenMW users need only the meshes (no scripts required).
+ORDER: Graphic_Herbalism meshes AFTER Morrowind Rebirth.esp  ; install GH meshes after Rebirth and after flora/ore replacers
+NOTE: Uninstall old Graphic Herbalism scripted patches and use the GH Patches and Replacers archive for compatibility with common replacers (e.g., Diverse UV Correct Ore, Epic Plants). DO NOT use GH meshes with Immersive Mining (incompatible).
+NOTE: Incident log (2026-02-23): GH + Apel mesh variants produced distant-land missing texture references (Apel_AC_*).
+NOTE: Resolution: use custom patch pair "Distant Land Missing Texture Fixes" + "Apel Texture Alias Override (GH) v2"; avoid legacy Apel-dependent GH mesh option.
+
+PATCH: Graphic_Herbalism_Null_Patch.esp   ; v1.04 - Prevents malformed HerbalismSwitch node crashes & fixes custom-effect tooltips (RECOMMENDED)
+ORDER: Graphic_Herbalism_Null_Patch.esp AFTER Graphic_Herbalism.esp
+
+PATCH: Devils_Doorstep_Snowy_Holly_Bushes_Patch.esp   ; Fixes snowy holly bushes when using MOP + Graphic Herbalism + OAAB_Data (RECOMMENDED)
+REQUIRES: Devils_Doorstep_Snowy_Holly_Bushes_Patch.esp OAAB_Data.esm Bloodmoon.esm Tribunal.esm
+ORDER: Devils_Doorstep_Snowy_Holly_Bushes_Patch.esp AFTER Graphic_Herbalism.esp Morrowind_Optimization_Patch.esp
+
+; --- GLOWBUGS ---
+REQUIRES: MGE-XE MWSE OAAB_Data.esm  ; MWSE required for Auto module and pick-to-harvest scripting; OAAB_Data provides integrated assets/variants
+NOTE: Adds firefly-like insects across the Bitter Coast (optional Ascadian Isles and global spawn via Glowbugs-Auto). Use `Glowbugs-Auto` for automated, MCM-controlled spawns, or install the regional `Glowbugs` plugins for hand-placed variants. If OAAB-placed glowbugs exist in a cell the Auto module will not spawn duplicates. Reinstall the Auto version after OAAB_Data updates when recommended by the author. Compatible with **Fireflies** and **Nocturnal Moths**; check for visual density where they overlap.
+TEST: Visit Bitter Coast/Ascadian Isles on calm nights to verify clusteNOTE: Of Pillows and Peril (49491) & OAAB Shipwrecks — Fully compatible. OAAB moves 40 pillows + quest note to exterior debris; Of Pillows updates dialogue and quest remains completable. No patch needed.
+lusters in the Bitter Coast and Ascadian Isles using TR_Data activators. Low-performance implementation compared to older mods. Compatible with **Glowbugs** and **Nocturnal Moths**.
+TEST: Visit the Bitter Coast and Ascadian Isles at night to confirm subtle firefly presence; check coordination with Glowbugs/Moths.
+
+; --- NOCTURNAL MOTHS ---
+REQUIRES: MWSE  ; MWSE-enabled implementation included in v2.0c
+NOTE: Moths fly around some lanterns on calm nights; v2.0c includes MWSE implementation (recommended for script stability). Compatible with **Glowbugs** and **Fireflies**.
+TEST: Visit lantern-lit areas on calm nights to verify moths appear and circle lights.
+
+; --- NOTES ---
+; - MacKom_Hairs.ESP: load after other head/face packs so its hair assignments have priority.
+; - Texture replacers (Max Glow / Subtle Magic Glow) overwrite the same folder (Textures\magicitem). Keep only one active unless you manually merge textures.
+; - Better Clothes Complete is an active .esp that affects many clothing records; test for first-person clipping after any body/robepack changes.
+; - These are suggestions based on your installed plugins. Apply selectively and re-run mlox to validate.
+
+; --- ELEMENTAL EFFECTS ---
+REQUIRES: MGE-XE MWSE   ; MGE-XE and MWSE required (run MWSE-Update.exe after installing/updating)
+NOTE: Applies visual effects for fire/frost/shock/poison/sun damage to NPCs and player; includes MCM toggles and optional 'Disfigured' effect. Not compatible with OpenMW (Lua required). Install Elemental Effects before any retexture packs (e.g., Elemental Effects Retexture) so retextures override defaults.
+TEST: Trigger elemental damage (burned/calcinated/frozen/poisoned/shock) and verify visual effects, check MCM toggles, test Disfigured behavior, and confirm textures are replaced by Elemental Effects Retexture when installed.
+
+; --- ELEMENTAL EFFECTS RETEXTURE ---
+REQUIRES: Elemental_Effects (MWSE)
+NOTE: Texture-only retexture for burned/calcinated/frozen/poisoned visual effects. Install after the original Elemental Effects to override default textures. Test with shaders and particle retextures.
+TEST: Trigger affected elemental effects (burned/calcinated/frozen/poisoned) in combat or spell scenarios; inspect particle/texture color, clarity, and shader interactions; confirm no missing assets.
+
+; --- DARKENING ---
+REQUIRES: MGE-XE MWSE
+NOTE: On-the-fly interior darkening (no per-cell color storage) that attempts to preserve color balance. Changes are cached per Morrowind.exe session and apply the first time you enter interior cells (or after restart). Mod darkens ambient/sun/fog colors only (does not alter individual LIGHT objects).
+CONFLICT: Darkening TLAD_Daylight  ; Conflicts expected with mods that change stored cell ambient/sun/fNOTE: Of Pillows and Peril (Nexus 49491) — Expands "Thelas' Pillows" quest. Backstory for Drarayne Thelas & Prelude Shipwreck (north of Hla Oad). 12 pillow variants + Extra-Comfy model; fixes Pillow Invoice topic. Fully compatible with OAAB Shipwrecks (items in exterior debris).
+reapplication; test compatibility with TLAD/TLAD-Necro or shader-based darkening.
+
+; --- VURT'S VFX PATCH ---
+REQUIRES: NONE
+NOTE: Texture-only VFX retexture (512px) that replaces many `vfx_*.dds` and `tx_*.dds` particle/spell textures. Install AFTER other particle/effect retextures to let Vurt's pack override them, or install BEFORE to allow a later pack to override Vurt. File-level overwrites determine final visuals; if you want both packs' assets, consider creating a small merge patch to preserve desired files.
+TEST: Trigger spells (fire/frost/shock/poison/restoration), summons, and particle-heavy effects; inspect particle clarity and shader interactions; check console for missing assets.
+NOTE: Potential CONFLICT with Elemental_Effects_Retexture and other VFX retextures — choose ordering or patch accordingly.
+
+; --- SMOKING & LIT SKOOMA PIPE ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Model/texture replacer that adds a lit candle and a subtle smoke effect to skooma pipes. Includes vanilla and smoothed versions — pick the variant that matches your mesh replacer preferences. No ESP required.
+TEST: Inspect skooma pipe statics in multiple interiors and check for lit candle presence and smoke effect; verify the smoothed variant meshes if used and confirm compatibility with ILFAS/lighting replacers.
+
+; --- GLOWING FLAMES ---
+REQUIRES: Bloodmoon.esm Tribunal.esm
+NOTE: Adds glow-mapped and illuminated flames/embers. 
+HYBRID ORDER: Install Glowing Flames **BEFORE** ILFAS to preserve embers while applying ILFAS mesh fixes.
+TEST: Check candles/lanterns for glowing embers and correct light emission.
+
+; --- THE MIDNIGHT OIL ---
+REQUIRES: MGE-XE MWSE
+CONFLICT: Enlightened Flames  ; Mesh conflict
+NOTE: Lighting behavior overhaul (auto-off town lights, underwater lights, toggle via Shift+Activate). Stable versions v2.2.0 or v2.0.5 recommended for performance; user reports indicate stutter in dense cells (Sadrith Mora/Anvil) with some versions.
+PLUGIN ORDER: Place `The Midnight Oil.esp` early/middle, but after expansion ESMs.
+TEST: Toggle a lamp with Shift+Activate; check town lights at daytime.
+
+; --- LET THERE BE DARKNESS (LTBD) ---
+REQUIRES: MGE-XE MWSE
+NOTE: Lua-based lighting overhaul for interior ambient values and light radii. No ESP. Compatible with **Glow in the Dahrk** and **The Midnight Oil**.
+TEST: Press `L` in an interior to open simulation/preview menu.
+
+; --- MORROWIND SHARP LTBD CONFIG ---
+REQUIRES: Let There Be Darkness
+NOTE: Pre-configured JSON values for LTBD to balance interior lighting.
+TEST: Verify `MWSE.log` for Morrowind Sharp profile activation.
+
+; --- ONE TRUE FAITH (FRESCOES) ---
+REQUIRES: NONE
+NOTE: High-resolution replacement (1k/2k) for temple frescoes and shrine graphics. Compatible with all temple mesh replacers. If using **MET** (Morrowind Enhanced Textures), install One True Faith AFTER for superior artist-driven detail.
+TEST: Visit High Fane or temple interiors to inspect fresco clarity and colors.
+
+; --- BETTER WATERFALLS / LANDSCAPE WATERFALLS ---
+REQUIRES: NONE
+NOTE: Complete overhaul of waterfall meshes and particle effects. 
+HYBRID ORDER: Install **Landscape Waterfalls** first for the terrain mesh integration, then **Better Waterfalls** (main mod) to override meshes, then **Better Waterfalls Tweaks** to fix the OpenMW "particle explosion" bug (v2.0.1+).
+TEST: Visit the waterfalls near Suran or Balmora; verify particle density and mesh alignment.
+
+; --- REMIROS' ASCADIAN ISLES TREES 2 ---
+REQUIRES: MGE-XE (Distant Land)
+NOTE: Transformative replacement for Ascadian Isles flora. Uses high-poly meshes and high-res textures.
+BUG: Floating tree near Suran (M: -4, 25). Use `Disable` or `SetPos` to fix if problematic.
+PERFORMANCE: Avoid setting MGE shadow resolution to 4k when using this mod; user reports 100 FPS drop in dense areas. Stick to 2k shadows for stability.
+TEST: Visit Suran/Balmora area; check for performance dips and floating meshes.
+
+; --- VURT'S ANIMATED BC TREES ---
+REQUIRES: NONE
+NOTE: ESP-less animated tree overhaul for the Bitter Coast. Adds wind animation to meshes.
+HYBRID ORDER: Install **SM Bitter Coast Tree Replacer** first, then install **Vurt's Animated BC Trees** after to overwrite with animated versions.
+CONFLICT: Interior trees (e.g. Balmora Mages Guild) will animate; use console `Disable` if immersion-breaking.
+TEST: Watch trees in Bitter Coast for wind movement; check Balmora Mages Guild for animated interior trees.
+
+; --- VURT'S ANIMATED AI TREES ---
+REQUIRES: NONE
+NOTE: ESP-less animated tree overhaul for the Ascadian Isles. Features wind animation, optimized texture atlasing, and perfected collision by LordBerandas.
+CONFLICT: Overwrites/Conflicts with **Remiros' Ascadian Isles Trees 2**.
+HYBRID ORDER: If you want animated trees, install Vurt's Animated AI Trees **AFTER** Remiros' AI Trees.
+TEST: Visit Pelagiad/Suran; observe tree wind movement and check for collision gaps.
+
+; --- GRAHT MORROWIND SWAMP TREES ---
+REQUIRES: NONE
+NOTE: Adds enormous trees and roots to the Bitter Coast canopy. Compatible with BCOM. Patched for OLOB in v4.1.0+.
+CONFLICT: Little Landscapes Seyda Neen Swamp Pools (visual issues).
+TEST: Checks Bitter Coast forest density; verify no weirdness in Seyda Neen pools.
+
+; --- PHERIM'S COMBERRY BUSH ---
+REQUIRES: NONE
+NOTE: High-detail 3D bush/ingredient replacer. 
+REQUIREMENT (MCP): Enable "Bump/reflect Map local lighting" in MCP to avoid overly bright berries.
+HYBRID ORDER: Install Pherim's Comberry first, then overwrite with patches from **Graphic Herbalism - MWSE and OpenMW Edition** (GH Patches and Replacers) for harvesting compatibility.
+TEST: Verify and inspect comberry bushes in the Ascadian Isles; check reflection brightness and GH harvesting.
+
+; --- BLUE KANET ORGANIC INTEGRATION ---
+REQUIRES: Tamriel_Data.esm OAAB_Data.esm
+NOTE: Integrates Blue Kanet into AI, AC, and Sheogorad. 
+CONFLICT: Sheogorad optional plugin may conflict with major Sheogorad overhauls (SGOTN, Spines of Madness).
+TEST: Verify Blue Kanet presence in Ascadian Isles; check harvesting with Graphic Herbalism.
+
+; --- BOUNTIFUL BLUE KANET ---
+REQUIRES: Bloodmoon.esm Tribunal.esm OAAB_Data.esm
+NOTE: Adds hundreds of Blue Kanet to the Ascadian Isles. High-density replacer/integrator. Fully compatible with BCOM.
+CONFLICT: Density overlap with **Blue Kanet Organic Integration**; choose one or test both for desired flora density.
+TEST: Visit Pelagiad fields; check for plant density and potential clipping.
+
+; --- BITTER COAST SCUM REPLACER ---
+REQUIRES: NONE
+NOTE: Animated swamp scum replacer (requires mesh-only install). Fixes collision issues with Lougian's meshes to allow interaction with objects beneath the scum. Recommended for use with **Intelligent Textures** (for Ash Mires). 
+TEST: Inspect Bitter Coast swamp pools for scum animation and check interaction with items below water.
+
+; --- LUSTROUS PEARLS ---
+REQUIRES: OAAB_Data.esm
+NOTE: HD replacer for pearls (Vanilla/OAAB/Tamriel_Data). Adds new pearl varieties to leveled lists.
+CONFLICT: Supersedes **Pearls Enhanced** (unsupported/obsolete).
+INSTALL ORDER: Install **00 Core** first, then **01 Pearl Trinkets**. 
+COMPATIBILITY: Works with **Graphic Herbalism**. Includes Tooltips for **Tooltips Complete**.
+ACTION: **MERGE LEVELED LISTS** (using TES3Merge/Wrye Mash) to ensure new pearl varieties appear in kollops and loot.
+TEST: Visit kollops to verify new pearl varieties appear; check pearl amulets on drowned corpses.
+
+; --- VURT'S GROUNDCOVER & CORALS ---
+REQUIRES: MGE-XE
+NOTE: Groundcover plugins are for **Distant Land generation ONLY**. Disable all Vurt's Groundcover .esp files in the Morrowind Launcher after generating Distant Land. Leaving them enabled in the launcher will cause severe performance degradation and potential object collisions.
+PLUGIN: Vurt's Groundcover - BC.esp
+PLUGIN: Vurt's Groundcover - AI.esp
+PLUGIN: Vurt's Groundcover - WG.esp
+PLUGIN: Vurt's Groundcover - GL.esp
+PLUGIN: Vurt's Groundcover - Ash.esp
+PLUGIN: Vurt's Groundcover - Solstheim.esp
+PLUGIN: Reeds.esp
+TEST: Check MGE XE Distant Land settings; verify grass is visible in-game but plugins are inactive in load order.
+
+; --- VURT'S SILT STRIDER RETEXTURE ---
+REQUIRES: NONE
+NOTE: High-resolution textures for Silt Striders. Choose **Version 2.2 (4K)** for best results.
+PATCH: **Nwah Strider Vurt Patch with Normals** (Recommended). Adds normal maps for MGE XE.
+TEST: Inspect Silt Striders in Seyda Neen/Balmora; verify 4K texture detail and normal map depth.
+
+; --- IMPERIAL STONES RETEXTURED ---
+REQUIRES: NONE (Texture-only)
+NOTE: Replaces green fort textures with grey-purple variants. Based on MET. Includes atlas textures.
+ORDER: Install strictly AFTER broader texture packs like MET if you want these specific colors to win.
+TEST: Visit Fort Moonmoth or Fort Pelagiad and check stone color consistency.
+
+; --- TELVANNI FIREPLACE REPLACER ---
+REQUIRES: NONE (Mesh-only)
+NOTE: Replaces the Telvanni fireplace mesh (`furn_t_fireplace_01.nif`).
+TEST: Inspect fireplaces in Telvanni towers (Tel Naga, Sadrith Mora).
+
+; --- TELVANNI LIGHTHOUSE IN SADRITH MORA ---
+REQUIRES: Bloodmoon.esm Tribunal.esm OAAB_Data.esm Tamriel_Data.esm
+CONFLICT: Beautiful Cities of Morrowind (BCOM) ; Redundant if using BCOM. Choose one.
+TEST: Visit Sadrith Mora docks; verify lighthouse presence and lighting.
+
+; --- TELVANNI LIGHTHOUSE TEL BRANORA ---
+REQUIRES: NONE (Standard assets)
+CONFLICT: Morrowind Rebirth
+NOTE: Compatible with "Lighthouses of Vvardenfell" and "Tel Branora Expansion" (via Trerayna's Camp patch).
+TEST: Visit Tel Branora docks; verify lighthouse presence.
+
+; --- DOORS OF OBLIVION BLOCK (Comprehensive) ---
+; Core mod: The Doors of Oblivion (Nexus 44398)
+CONFLICT: The Doors of Oblivion 1.0.esp The Doors of Oblivion 1.4.esp   ; MUTUALLY EXCLUSIVE — do NOT load both simultaneously. Choose v1.4.
+NOTE: The Doors of Oblivion — Adds Oblivion gate questline. Multiple variants: v1.0 base, v1.4 patch/update, v1.4 Extras and Fixes. Install v1.4 (not v1.0 base folder). Full Upscale asset pack (Nexus 53351) provides high-res textures (plugin-less).
+ORDER: "The Doors of Oblivion 1.4.esp" BEFORE "Doors of Oblivion + TOTSP Patch.esp"
+REQUIRES: "The Doors of Oblivion 1.4.esp" "Doors of Oblivion + TOTSP Patch.esp"   ; Patch required for Solstheim compatibility
+NOTE: "The Doors of Oblivion + TOTSP Patch.esp" ensures portal/quest behavior compatibility if Solstheim Tomb of The Snow Prince installed. Highly recommended.
+; Related quests
+NOTE: The Devil's Doorstep (Nexus 55550) — Separate Oblivion gate quest (Ordinator encounter at Lucky Lockup). Non-combat options. Optional: Snowy Holly Bushes Patch (file variant) for MOP/Graphic Herbalism.
+NOTE: The Dream is the Door (Nexus 47423) — Another gateway-themed questline. Independent quest space.
+CONFLICT: "The Devil's Doorstep.ESP" "The Sanguine Rose.ESP"   ; RESOLVED: Lucky Lockup conflict eliminated (user uninstalled Livelier Lucky Lockup.esp; Lucky Lockup now managed by OLOB Lucevar's version). Load Devil's Doorstep BEFORE Sanguine Rose for shrine customization priority. Both quests compatible.
+ORDER: "The Devil's Doorstep.ESP" BEFORE "The Sanguine Rose.ESP"   ; Ensure shrine customization priority with DSO
+; Ashfall compatibility patches
+NOTE: Rev's Ashfall Patches (Nexus 49722) — "Interlop for Doors of Oblivion and Ashfall". Interop between Doors questline and Ashfall survival system (hunger, fatigue during gate exploration). Requires Ashfall.esp.
+NOTE: The Doors of Oblivion Patches - Ashfall & Summoning — Custom patch (Nexus 0). Additional Ashfall/Summoning compatibility. If both Rev's and this patch present, verify which is canonical for your setup.
+ORDER: "The Doors of Oblivion 1.4.esp" BEFORE "Rev's Ashfall Patches.esp"   ; Ensure base mod loaded first
+ORDER: "Rev's Ashfall Patches.esp" BEFORE "Daedric Shrine Overhaul FULL.esp"   ; Ensure patches loaded before shrine mod
+; Daedric questline and shrines
+NOTE: The Sanguine Rose (Nexus 46214) — Daedric questline for Sanguine (prince of debauchery). Shrine in Lucky Lockup (End of the World Inn, Dagon Fel). New artifact (Sanguine Rose — summons Lesser Daedra). Multi-path pacifist quest. Voice-acted (LondonRook). REQUIRES: MCP GetSpellEffects tweak (for artifact enchantment detection).
+CONFLICT: "The Sanguine Rose.ESP" "Daedric Shrine Overhaul FULL.esp"   ; RESOLVED: Lucky Lockup conflict eliminated (OLOB Lucevar's version manages Lucky Lockup; no double-edits). Suggested order: DSO BEFORE Sanguine Rose (DSO aesthetics + Sanguine quest customization). Compatible; no conflicts expected.
+ORDER: "Daedric Shrine Overhaul FULL.esp" BEFORE "The Sanguine Rose.ESP"   ; DSO aesthetics apply; Sanguine quest customizes shrine for quest purposes
+NOTE: Daedric Shrine Overhaul FULL (Nexus 54679) — Comprehensive shrine overhaul. Includes retextured/redesigned shrines: Azura, Boethiah, Clavicus Vile, Hircine, Malacath, Mehrunes Dagon, Molag Bal, Sanguine, Sheogorath, Vaermina. Available as individual downloads (variants) or combined FULL.esp (installed). Complements Doors of Oblivion for Daedric aesthetic consistency.
+NOTE: Best completed after Berel Sala quests (he goes missing at quest end) — verify load order dependencies.
+; Suggested load order
+SECTION DOORS OF OBLIVION BLOCK
+; 1. Doors base mod (quest anchor)
+"The Doors of Oblivion 1.4.esp"
+; 2. Doors + TOTSP Patch (if TOTSP installed)
+"Doors of Oblivion + TOTSP Patch.esp"
+; 3. Related quests (separate quest spaces)
+"The Devil's Doorstep.ESP"
+"The Dream is the Door.ESP"
+; 4. Ashfall patches (before Daedric mods; ensure survival system compatibility)
+"Rev's Ashfall Patches.esp"
+"The Doors of Oblivion Patches - Ashfall & Summoning.esp"
+; 5. Daedric Shrine Overhaul (shrine aesthetics)
+"Daedric Shrine Overhaul FULL.esp"
+; 6. Sanguine Rose (loads last; quest shrine customization takes priority)
+"The Sanguine Rose.ESP"
+
+; --- CALDERA & WEST GASH BLOCK (Comprehensive) ---
+; Core: DD_Caldera_Expansion, OAAB Better Caldera, Caldera (LuceLW), Palisade
+NOTE: Caldera Mine Expanded - Simplified (Nexus 52840) — Scenic-only version (bugfixes). DD_Caldera_Expansion.esp is the Simplified version ESP.
+NOTE: OAAB Better Caldera Interiors (Nexus 53229) — Modernizes 18 Caldera interiors. Excludes cells with dedicated mods (Mages Guild, Shenk's Shovel, Gov Manor).
+NOTE: Detailing Caldera (Nexus 50314) — Asset mod; requires assets installed. Use LuceLW Compatibility Edition ESP (Nexus 47224) for compat with Palisade/Sara Shenk/Gov Manor.
+NOTE: Caldera Palisade (Nexus 54249) — Adds palisades/fortifications. Requires Detailing Caldera as base. Compatible with Nouvelle Medieval Imperial Retexture.
+ORDER: "DD_Caldera_Expansion.esp" BEFORE "OAAB Better Caldera Interiors.esp"   ; Mine first, then interior overhauls
+ORDER: "OAAB Better Caldera Interiors.esp" BEFORE "Caldera.esp (LuceLW)"   ; Prepare cells before detailing
+ORDER: "Caldera.esp (LuceLW)" BEFORE "Caldera Palisade.esp"   ; Base detailing before aesthetic additions
+; West Gash & dependencies
+NOTE: BCOM Rocky West Gash (Nexus 50565) — Navmesh-only (no land edits). Maximum compatibility.
+NOTE: Luminous Lanes of the West Gash (Nexus 53517) — Road lanterns/landmarks. Requires patch for Rocky WG + Caldera Mine.
+NOTE: Katya's Patch (Nexus 56060) — **REQUIRED** for Luminous Lanes + BCOM Rocky WG + Caldera Mine integration.
+REQUIRES: "Luminous Lanes West Gash - BCOM - Caldera Mine.esp" "Luminous lanes of the West Gash.esp" "BCOM Rocky West Gash.esp" "DD_Caldera_Expansion.esp"   ; Patch requires all three
+ORDER: "BCOM Rocky West Gash.esp" BEFORE "Caldera Priory.esp"   ; **CRITICAL** — Priory script depends on WG terrain
+ORDER: "Luminous lanes of the West Gash.esp" BEFORE "Luminous Lanes West Gash - BCOM - Caldera Mine.esp"   ; Base before patch
+; Buildings & Quests
+NOTE: Caldera Mages Guild Expanded (Nexus 45750) — Adds library/quarters/kitchen/NPCs/quest. Compatible with Mage Robes, Magical Missions.
+NOTE: Caldera Governors Manor Redone (Nexus 53220) — Manor redesign. INCOMPATIBLE: Morrowind Crafting, The Lost Rooms (not in load order).
+NOTE: Caldera Priory (Nexus 52898) — Horror dungeon (17 cells, 10 quests, level 20+). CRITICAL: Requires Rocky West Gash for cell naming script.
+NOTE: Mysterious Affair: Sara Shenk - BCOM (Nexus 52968) — Whodunnit quest. **Use BCOM version only** (not MIP). LuceLW Detailing Caldera includes compat edits.
+NOTE: Olive the Enchanter (Nexus 45641) — Unique enchanter NPC with quest. Stand opposite Governor's Hall. Req: Bloodmoon, Tribunal. Compatible with all Caldera mods.
+; Content & Utilities
+NOTE: Tamrielic Treasures - Caldera Shop (Nexus 53487) — Specialty shop addition. Compatible with BCOM, Rocky WG, Caldera Priory.
+NOTE: Caldera Legion Barracks (Nexus 55518 v1.0) — Guard barracks with interior/exterior + player bed. ⚠️ Verify in-game for clipping with crates (North Gate area).
+NOTE: Caldera Well (Nexus 49088) — Part of More Wells series. Optional for Ashfall campfire compatibility.
+; Suggested load order
+SECTION CALDERA & WEST GASH BLOCK
+; 1. Mine & terrain (structural anchors)
+"DD_Caldera_Expansion.esp"
+; 2. Interior overhauls (prepare cells)
+"OAAB Better Caldera Interiors.esp"
+"Heleran_Replacer_Quest.esp"
+; 3. City detailing & aesthetics
+"Caldera.esp (LuceLW)"
+"Caldera Palisade.esp"
+; 4. Guild & building overhauls
+"Caldera Mages Guild Expanded.esp"
+"CalderaGovernorsManor.esp"
+"Caldera Legion Barracks.esp"
+; 5. West Gash landscape (BEFORE Priory — critical)
+"BCOM Rocky West Gash.esp"
+"Luminous lanes of the West Gash.esp"
+; 6. Patches (after base mods)
+"Luminous Lanes West Gash - BCOM - Caldera Mine.esp"
+; 7. Quests & dungeons (after landscape)
+"Caldera Priory.esp"
+"Mysterious_Affair_Sara_Shenk - BCOM.esp"
+; 8. Content additions (flexible)
+"Tamrielic Treasures_Caldera Shop.esp"
+"Olive the Enchanter.esp"
+"Caldera Well.esp"
+
+; - These are suggestions based on your installed plugins. Apply selectively and re-run mlox to validate.
+NOTE: The Waters of His Glory (Nexus 56621) - Grand Aqueduct NW of Vivec, Tribunal monastery + hot spring, water treatment, Temple pilgrimage. Req: Tribunal, Bloodmoon, OAAB_Data. Optional: Canton aqueducts, Telvanni–Arena aqueduct, Plaza Fountains. Compat: BCOM, Vivec mods, Ascadia - Land of Pilgrimage.
+NOTE: Tea Mod Ashfall Interop (Nexus 50789) - Brew Tea Mod ingredients at campfire; cakes satisfy Ashfall hunger. REQUIRES Ashfall and The Tea Mod. Verified order: Ashfall → UL → The Tea Mod → Tamriel Teas → Blue Kanet Tea → Tea Merchants → TeaMod_TeaGiving → TeaMod_Ashfall_Interop.
+- TeaMod_2.1.esp = Stuporstar's The Tea Mod 2.1 (Nexus 54144, "From the Archives"). Redundant when using 54507 OE replacer (we use The Tea Mod.esp from 54507 instead). Load Foods of Tamriel after Tea Mod to ensure hunger system recognizes custom tea items.
+
+; --- WEST GASH / CALDERA ASSET BLOCK ---
+NOTE: Vanilla-friendly West Gash Tree Replacer (Nexus 44173 v2.8) - Model/texture replacer (asset only, no ESP). Fully compatible with BCOM Rocky West Gash (terrain/navmesh layer). Install order: tree models first (left panel), then BCOM terrain adjustments. FOMOD bug: Leafy texture installer path incorrect — correct path is "01 Leafy texture\Textures".
+
+; --- QUEST MODS BLOCK (20 total ESPs) ===
+NOTE: Quest Mods Block (Nexus 57567, 57580, 55529, 49332, 56773, 50885, 57831, 57935, 53636, 56580, 52832, 44982, 57509, 57086, 55639, 55969, 50999, 51936, 45641) - 20 independent quest/content additions. ZERO hard conflicts. Geographic distribution (Vivec, Dagon Fel, Sotha Sil, Caldera, distributed). All documented in load_order_tweaked_compact with test checklists and confidence ratings.
+NOTE: Quest Mods Dependencies - Tamriel_Data (55529), OAAB_Data (55529, 57935, 56580, 50999), Base game (all others). All required dependencies already installed.
+NOTE: Geographic Proximity - Dagon Fel: Scholar (56773) + Mages Adventures (50885) overlap location but independent quest lines (fully compatible). Pilgrimage: Pilgrims in Peril (55639) + Pilgrimage of Storm/War (55969) thematic overlap but independent frameworks (fully compatible).
+ORDER: Sotha Sil Treasure Hunt 1 & 2 | Scent of Suspicion (Suran) | Therana vs Trerayna (Tel Branora) | Scholar of Dagon Fel | Dagon Fel Mages Adventures | Garden of Dreams | Legacy of the Blades | Magical Missions Recharged | Olive the Enchanter | Velkyr's Internship | Cold Cell | Fires of Orc | Maggots and Graverobbers | Vivec's Memento | Pilgrims in Peril | Pilgrimage of Storm and War | Broadsheets and Notice Boards | Yul Marshee and Visage of Mzund
+
+; --- ADDITIONAL QUEST/CONTENT MODS BLOCK (8 mods - cross-compatible with 20 previous quest mods) ===
+NOTE: Additional Quest Mods Block (Nexus 43971, 53732, 52120, 47602, 57889, 49778, 55445, 56717) - 8 independent additions. Geographic: Gnisis, Ald'ruhn, Vivec, Sixth House, Hermaeus Mora shrine, Daedric faction, Khajiit MG, Seyda Neen. ZERO hard conflicts with 20 previous quest mods OR all documented blocks (Ashlanders, Caldera, Julan, Shader, Doors of Oblivion).
+NOTE: Additional Mods Dependencies - Tribunal/Bloodmoon (47602 Sixth House Smugglers, 49778 Joinable Sixth House, 52120 Vivec Lighthouse Keeper, 53732 Of Bones & Barbarians). OAAB_Data (52120, 53732, 55445). Tamriel_Data (52120, 53732). CRITICAL MISSING: Vivec Lighthouse base mod (52019) required for Vivec Lighthouse Keeper questline (52120) - NOT installed.
+NOTE: Cross-Compatibility Verification - Reclaim Gnisis: independent (Gnisis-only). Of Bones & Barbarians: verified in Ashlander block. Vivec Lighthouse Keeper: independent of Vivec's Memento (different objectives). Sixth House mods: Smugglers (47602) + Joinable Sixth House (49778) use different frameworks (dungeon quest vs faction), fully compatible. Whispers of Hermaeus Mora: Daedric shrine-exclusive. Under Masser's Gaze: Khajiit MG investigation (different from Caldera MG in Magical Missions). The Soggy Muffin: early-game cafe quest (level 4-7, different region).
+NOTE: Vivec Lighthouse Keeper (52120) Prerequisite Status - USER ACTION REQUIRED: Vivec Lighthouse Keeper requires Vivec Lighthouse base mod (Nexus 52019) which is NOT currently installed. Install 52019 BEFORE attempting questline. Vivec_Lighthouse.esp required for TTD_VivecLighthouseKeeper.esp to function. Confidence downgraded to MEDIUM until prerequisite installed.
+NOTE: Sixth House Mods Compatibility Note - User has both Sixth House Smugglers (47602) and Joinable Sixth House (49778). These use different frameworks: Smugglers is dungeon/quest content (independent). Joinable Sixth House is main quest faction alternative. Nexus documentation states Joinable incompatible with "other joinable Sixth House mods" — Smugglers is NOT a joinable mod, so they coexist cleanly. NO CONFLICT.
+ORDER: Reclaim Gnisis (43971) | Of Bones & Barbarians (53732) | Vivec Lighthouse Keeper (52120 - prerequisite installed ✅) | Sixth House Smugglers (47602) | Whispers of Hermaeus Mora (57889) | Joinable Sixth House (49778) | Under Masser's Gaze (55445) | The Soggy Muffin (56717)
+
+; --- SIXTH HOUSE & MORAG TONG / VILLAIN-AREA MODS BLOCK (13 total) ===
+NOTE: Sixth House & Morag Tong Block (Nexus 46036, 52401, 51219, 47602, 49778, 54308, 54474, 51655, 55163, 23357, 54144) - 11 core ESPs + asset-only Animated Ectoplasm. ZERO hard conflicts. Thematic synergy (both "villain" areas) but operate independently. All documented in load_order_tweaked_compact with cross-compatibility verification.
+NOTE: Sixth House Mods (5 total) - Beware the Sixth House (46036 overhaul framework), Solthas Sixth House Amulet (52401 item-only), Sixth House Pirates (51219 independent dungeon), Sixth House Smugglers (47602 quest), Joinable Sixth House (49778 faction alternative). ZERO cross-conflicts; fully compatible frameworks.
+NOTE: Morag Tong & Villain Mods (8 total) - Morag Tong Redux (54308), Web of Mephala HQ (55163), Immersive Ashlands (54474), Camonna Tong Boat Service (51655), The Tribe Unmourned (23357), Immersive Mournhold (54144), Better Morag Tong Armor (visual layer). ZERO conflicts; load Web of Mephala BEFORE Morag Tong Redux.
+NOTE: Sixth House + Morag Tong Cross-Compatibility - All 13 mods verified ZERO conflicts. Different location clusters: Sixth House (Red Mountain/wilderness) vs Morag Tong (Vivec Arena/Mournhold). Different frameworks: Sixth House antagonist vs Morag Tong player-joinable faction. Animated Ectoplasm (asset-only) complements DoO/Daedric visual themes.
+NOTE: Vivec Lighthouse Prerequisite Status - User installed Vivec_Lighthouse.ESP ✅ — Vivec Lighthouse Keeper questline (52120) now fully enabled. Prerequisite satisfied; no action required.
+ORDER: Beware the Sixth House (46036) | Solthas Sixth House Amulet (52401) | Sixth House Pirates (51219) | Sixth House Smugglers (47602) | Joinable Sixth House (49778) | OAAB - Foyada Mamaea (46424 exterior) | Mamaea Awakened (46096 interior/quest) | Morrowind Extended Cut (55615 dialogue) | Web of Mephala (55163) | Morag Tong Redux (54308) | Better Morag Tong Armor | Camonna Tong Boat Service (51655) | Immersive Ashlands (54474) | Immersive Mournhold (54144) | The Tribe Unmourned (23357)
+NOTE: Mamaea ecosystem - Foyada Mamaea (exterior) BEFORE Mamaea Awakened (interior). MEC patches (Web of Mephala + BCOM + DSO) INTEGRATED into main MEC.esp (no separate patches needed).
+
+; --- ASHLANDS AND NEREVARINE BLOCK (17 total mods - comprehensive cultural/landscape overhaul) ===
+NOTE: Ashlands and Nerevarine Block (Nexus 51419, 49221, 54099, 48009, 53863, 54474, 29399, 57356, 51940, 57290, 55252, 50763, 53919, 53732, 50120, 46098) - 18 mods covering Ashlander camps, landscape, quests, locations, Red Mountain ossuaries, Baan Binif dungeon, Nerevarine prophecy integration. ZERO hard conflicts. Thematic foundation for Red Mountain/Ashland region immersion.
+NOTE: Ashlands Core Framework - The Ashlanders (49221 tribes), Interesting Outfits (54099 appearance), Brother Juniper's Traders (48009 commerce), Ashlander Voices (53863 audio), Baan Binif (51419 dungeon quest). All verified compatible; modular layers (framework + appearance + commerce + audio + quest).
+NOTE: Ashlands Landscape Strategy - Immersive Ashlands (54474 removes center) + Vurt's Northern Ashlands (29399 adds north) = intentional zoning (bare south = desolate volcanic, forested north = resource-rich contrast). Both optimized for FPS. Conceptually designed to work together.
+NOTE: Ashlands Settlement Specifics - Maar Gan: Lady of Maar Gan (57290 quest) + Walls (55252 exterior) + Magic Rock (50763 landmark) + Town of Pilgrimage (53919 overhaul). Ald'ruhn: Of Bones & Barbarians (53732 quest) + Overhaul (50120 town) + Kogoruhn Expanded (46098 dungeon). All layers independent.
+NOTE: Memento Mori - Red Mountain Ossuaries (Nexus 51940 v1.2.6.0) - Lore expansion for Ghostfence mythology. Three new ossuaries + catacombs beneath Red Mountain. Main pilgrimage quest + 3 side quests. BCOM patch available (load Memento Mori - BCOM Patch.ESP BEFORE main ESP if using BCOM). WARNING: If using Rocky Red Mountain, use COMPATIBLE version (Nexus 53398) to avoid terrain conflicts.
+NOTE: Ashlands and Nerevarine Cross-Compatibility - Julan patch for The Ashlanders included; Of Bones & Barbarians part of Ashlander block; ZERO conflicts with all other blocks (Caldera, West Gash, Julan, Shader, DoO, all quest mods, all villain-area mods).
+ORDER: Baan Binif (51419) | The Ashlanders (49221) | Interesting Outfits Ashlanders (54099) | Brother Juniper's Traders (48009) | Ashlander Voices (53863) | Immersive Ashlands (54474 landscape) | Vurt's Northern Ashlands (29399 vegetation) | Ghostfence CAGE (57356 visual) | Memento Mori (51940 lore/quests) | Lady of Maar Gan (57290) | Maar Gan Walls (55252) | Magic Rock (50763) | Town of Pilgrimage (53919) | Of Bones & Barbarians (53732) | Ald'ruhn Overhaul (50120) | Kogoruhn Expanded (46098) | Ashlander Retextures (Aestetika)
+
+; --- JULAN ASHLANDER COMPANION BCOM TOTSP BLOCK ---
+NOTE: Julan Ashlander Companion (Nexus 47788) - Classic companion with extensive dialogue, Bloodmoon integration, TOTSP support. Base mod: KS_Julan_Ashlander_Companion_3.0_BCOM_TOTSP.esp (Nexus 56060 by katyakarrel).
+NOTE: Julan BCOM Patches (55367 v1.2.0.0 ACTIVE) - 15 companion patches for mod compatibility. BCOM-specific patches: BCOM, SSE, Tel Morgana, Undercity. Includes DoO patch for Doors of Oblivion (Nexus 44398). BCOM patches ONLY - do NOT mix with v3.0 patches (55367 v1.7.0.0 INACTIVE).
+NOTE: Julan + Doors of Oblivion patch - File: Julan and DoO patch.ESP (71.5 KB from BCOM Patches 55367 v1.2.0.0). Allows Julan to use vanilla dialogue in Doors of Oblivion areas; recognizes daedric shrine items and locations.
+NOTE: Julan TR patch override (55367 separate file, v1.0 Jan 2026) - Loads LAST to overwrite older TR patch from main BCOM Patches collection. Ensures Tamriel Rebuilt compatibility v25.8.12.
+NOTE: Julan BCOM + TOTSP - Requires: Tomb of the Snow Prince v2.3.0+, Tribunal, Bloodmoon. Works with BCOM Rocky West Gash (Caldera block). Bloodmoon Solstheim content integrated in base mod. DO NOT use UMP (use PFP). DO NOT use v3.0 patches. DO NOT use STOSP patch (56043).
+ORDER: KS_Julan_Ashlander_Companion_3.0_BCOM_TOTSP.esp BEFORE Julan and Ashfall patch.esp
+; ORDER: Julan and Undercity patch.esp BEFORE Julan and TR patch.esp  ; DISABLED (Feb 2026) - Undercity plugin removed from active loadorder
+
+; --- P0 REGIONAL OVERHAULS BLOCK (Ashfront/Gray North/Vennin) ===
+REQUIRES: Ashfront - Ruined Redaynia.esp Ashfront - Sheogorad.esm   ; Ruined Redaynia is sub-mod; requires master file
+REQUIRES: Ashfront - Ruined Redaynia.esp Tamriel_Data.esm OAAB_Data.esm   ; Additional dependencies for Ashfront ecosystem
+CONFLICT: Ashfront - Ruined Redaynia.esp Gray North - Ruined Redaynia.esp   ; Mutually exclusive implementations of same location (Ald Redaynia)
+CONFLICT: Ashfront - Ruined Redaynia.esp Redaynia Restored.esp   ; Mutually exclusive: different design philosophy (Ashlanders vs fishing village)
+CONFLICT: Gray North - Ruined Redaynia.esp Redaynia Restored.esp   ; Mutually exclusive: both full-cell implementations
+NOTE: Ashfront ecosystem (Nexus 57944 + 57947) - Ashfront Sheogorad + Ruined Redaynia. Author-maintained replacement for older Gray North. Requires: Tamriel_Data, OAAB_Data, Tribunal, Bloodmoon. Ecosystem support: Daedric Shrine Overhaul compatible; Vennin patches compatible.
+NOTE: Gray North - Ruined Redaynia (Nexus 49862) - DEPRECATED; superseded by Ashfront version (57947). Author explicitly replaced this version. Do NOT use simultaneously with Ashfront - Ruined Redaynia.
+NOTE: Gray North - Tower Only (Nexus 55608) - Designed for compatibility with Redaynia Restored (47646). Tower-only scope; used with alternative Redaynia implementation. NOT compatible with Ashfront - Ruined Redaynia (redundant tower modifications).
+NOTE: Redaynia Restored (Nexus 47646) - Alternative philosophy: fishing village emphasis. NOT compatible with Ashfront - Ruined Redaynia (57947). Compatible with Gray North - Tower Only (55608).
+NOTE: REDAYNIA DECISION MATRIX - Choose ONE implementation path:
+  OPTION A (RECOMMENDED): Ashfront ecosystem (57944 + 57947) [author-maintained, ecosystem support]
+    - KEEP ENABLED: Ashfront - Sheogorad (57944), Ashfront - Ruined Redaynia (57947)
+    - DISABLE: Gray North - Ruined Redaynia (49862), Gray North - Tower Only (55608), Redaynia Restored (47646)
+  OPTION B (ALTERNATIVE): Alternative philosophy (55608 + 47646) [fishing village approach]
+    - KEEP ENABLED: Gray North - Tower Only (55608), Redaynia Restored (47646)
+    - DISABLE: Ashfront - Sheogorad (57944), Ashfront - Ruined Redaynia (57947), Gray North - Ruined Redaynia (49862)
+NOTE: Vennin's Overhauls (7 individual location mods) - Addamasartus (52420), Ulummusa (52699), Shal (52719), Pulk (52616), Mannammu (58028), Abernanit (52457), Punabi (57134). All require OAAB_Data. Independent cave overhauls; original caves preserved for compatibility. Compatible with both Ashfront and Redaynia Restored paths. CAVEAT: Mannammu (58028) has minimal official documentation (no detailed readme); all others have full readmes. All-in-one bundle available (Nexus 55630) for reference if needed.
+REQUIRES: Vennin's Addamasartus Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Ulummusa Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Shal Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Pulk Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Mannammu Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Abernanit Overhaul.esp OAAB_Data.esm
+REQUIRES: Vennin's Punabi Overhaul.esp OAAB_Data.esm
+ORDER: Patch - Vennin's Addamasartus Overhaul.esp AFTER Vennin's Addamasartus Overhaul.esp Daedric Shrine Overhaul FULL.esp   ; Patch should load after both base mods
+
+## P3 DECORATIVE/COLLECTIBLE MODS (5 plugins) - Added 2026-02-10
+REQUIRES: MTC.esp Tribunal.esm Bloodmoon.esm
+REQUIRES: interesting urns.esp Tribunal.esm
+REQUIRES: Shinies.esp Tribunal.esm
+REQUIRES: luxurious luminescence.esp Tribunal.esm
+REQUIRES: Nordic Dagon Fel.ESP Tribunal.esm
+ORDER: interesting urns.esp AFTER Vanilla decorative mods
+ORDER: Shinies.esp AFTER Vanilla decorative mods
+ORDER: Nordic Dagon Fel.ESP AFTER Vanilla location mods, Dagon Fel - Mages Adventures (if present)
+
+## RF-REAL FURNITURE RULES (Furnisher's Hall, St. Delyn, Vivec)
+REQUIRES: RF-Real Furniture.esp Tribunal.esm Bloodmoon.esm
+CONFLICT: RF-Real Furniture.esp House of Mannequins.esp   ; Both edit St. Delyn, Vivec Foreign Quarter (House of Mannequins not in current load; if added, patch or choose one)
+NOTE: RF-Real Furniture.esp - ClassicMod by Andoreth; optional file extensions: RF-Dongles Delights.esp, RF-Ladyesextravaganza.esp. Use Decorator's Ring to set/unset furniture placement. Caution: container contents lost if picked up while full; wall items vanish if not placed correctly. Potential display pedestal interactions with Uvirith's Legacy (resolved after Tel Uvirith completion).
+
+## FORTIFIED BAL ISRA (Nexus 55052) — HOUSE REDORAN STRONGHOLD OVERHAUL
+REQUIRES: Fortified Bal Isra.esp Tamriel_Data.esm OAAB_Data.esm Glow in the Dahrk   ; Window glow textures required
+NOTE: Fortified Bal Isra (Nexus 55052) — Complete House Redoran stronghold redesign. Replaces 4 vanilla Bal Isra buildings with 14 interior cells + large exterior. Purpose: make Redoran stronghold a viable player settlement. Author: gift exchange request for OpenMW modder ZackHasaCat. Credits: DimNussels (Redoran tileset + models), LondonRook (sack models), Glittergear (event org). MO2 folder: "Fortified Bal Isra - patch" (variant/alternative version; contains same Fortified Bal Isra.esp). Test: window glow dependency, all 14 interior cells accessible, stronghold furniture usable, no missing Redoran tileset references.
+
+## RISE OF HOUSE TELVANNI (MORT 2.0) PLUGIN LOAD ORDER
+REQUIRES: ROHT_2_0_8.ESP "Rise of House Telvanni.esm" Bloodmoon.esm Tribunal.esm
+ORDER: "Rise of House Telvanni.esm" BEFORE Uvirith's Legacy_3.53.esp
+ORDER: Uvirith's Legacy_3.53.esp BEFORE ROHT_2_0_8.ESP
+ORDER: ROHT_2_0_8.ESP BEFORE UL_3.5_RoHT_1.52_Add-on.esp   ; Standard order enforces UL base → ROHT expansion → UL-ROHT addon
+ORDER: ROHT_2_0_8.ESP BEFORE Tel Aruhn Chronicles.esp   ; ROHT must load before Tel Aruhn due to cell edits
+NOTE: ROHT_2_0_8.ESP (Nexus 48225, Mort 2.0 v2.0.8) — Facelift for Rise of House Telvanni v1.52. Removes Mary-Sue characters, corrects dialogue/yelling, adds Mages Guild puppet option. Asset priority: ROHT - Flask mesh update (mesh corrections) should load BEFORE ROHT_2_0_8.ESP for texture path consistency. CRITICAL CONSOLE FIXES: (1) Delasa Rethosa Disappeared: `PlaceAtPC, "RoHT_Zubadaiah_2", 1, 120, 0` (2) Masque of Namira Freeze: `Journal "RoHT_CoupDEtat" 280` (3) Started Mid-Game: `journal ROHT_GothrenSuccessor 30` then `set RoHT_Zubadaiah_status to 1`. Hidden locations: Frossel cave (Solstheim), `coc "ramoran ancestral tomb"` (Ghostgate), Vivec Hall of Justice secret library (rug hatch), Ebonheart oubliette.
+
+## REALISTIC REPAIR ADDON CONFLICT RESOLUTION (2026-02-13) — RESOLVED 2026-02-25
+CONFLICT: Realistic_Repair_Add-on.esp (Corsair - Nexus 47461) AND Realistic_Repair_Add-on.esp (OLOB - Nexus 55536)  ; Identical filename conflict — mutual exclusivity required
+RESOLUTION (ORIGINAL): User renamed OLOB addon ESP to `Realistic_Repair_Add-on_OLOB.ESP` via file rename strategy
+RESOLUTION (FINAL 2026-02-25): BOTH Realistic Repair Add-on variants REMOVED from left panel. Neither Corsair standalone nor OLOB version installed. Realistic Repair base mod (46673) still active without the Add-on workstations.
+CHOICE: N/A — Add-on functionality removed entirely. Base Realistic Repair still provides core repair mechanics.
+LOAD_ORDER: Realistic_Repair_Optional.ESP (base) → Realistic_Repair_Add-on_OLOB.ESP (OLOB addon, renamed) → Bushcrafting for Realistic Repair.ESP (Ashfall bridge, Nexus 55893)
+NOTE: Base repair mod uses `Realistic_Repair_Optional.ESP`; addon uses renamed ESP due to filename conflict resolution; Ashfall bridge provides Stone Anvil/Prongs integration for crafting menu.
+
+; --- FOOD & BEVERAGE ECOSYSTEM: SECTION 11 (Ashfall) + SECTION 13 (Gameplay) ---
+; Consolidation completed Feb 13 2026 — Option B (function-based separation)
+; SECTION 11: Taddeus Foods + Expanded Loot-Food + Secret Recipes (with Ashfall core)
+; SECTION 13: Drunk in Morrowind + Booze for Purists + Skooma mods (intoxication/beverage gameplay)
+
+; Food/Sustenance Hub (SECTION 11)
+NOTE: Taddeus' Foods of Tamriel (Nexus 49388, v1.3.1) **MAIN MOD ADDED** to left-panel modlist.txt. Requires Wares Ultimate (esm), Tamriel_Data (esm). Ashfall-compatible (foods = hunger items). Vendor distribution via Wares 2.0. TES3Merge required for leveled list consolidation.
+NOTE: Expanded Loot - Food and Dishes (Nexus 56699, v2.1) requires Ashfall lua integration + Tamriel_Data. Load AFTER Taddeus Foods. **MERGE SEQUENCE**: Expanded Loot Vv → Expanded Loot TR → Taddeus → Wares → vanilla. Both ESPs (Vv base + TR mainland) must load.
+ORDER: "Taddeus_Foods_of_Tamriel.esp" BEFORE "Expanded Loot - Food and Dishes.esp"   ; Ensure Taddeus vendor system loads first
+ORDER: "Ashfall.esp" BEFORE "Expanded Loot - Food and Dishes.esp"   ; Lua integration requires Ashfall
+ORDER: "Wares.esm" BEFORE "Taddeus_Foods_of_Tamriel.esp"   ; Vendor system dependency (esm auto-priority; check order if needed)
+NOTE: Secret Recipes from NPCs — Dialogue mod (NPCs teach recipes). Load order flexible; no dependencies. No conflicts expected.
+REQUIRES: "Taddeus_Foods_of_Tamriel.esp" "Ashfall.esp" "Tamriel_Data.esm"   ; Food ecosystem foundational trio
+
+; Beverage/Intoxication Hub (SECTION 13)
+NOTE: Booze for Purists (Nexus 48914, v1.2.1, updated for Wares 2.0) requires Wares Ultimate (esm). Integrated with Taddeus Foods v1.2+. Regional drink distribution per inn. TES3Merge for leveled list consolidation.
+NOTE: Drunk in Morrowind (MWSE) (Nexus 57823) — MWSE-native intoxication mechanics. **NO plugin dependencies** (framework-based). Load order flexible; early in MWSE block preferred.
+ORDER: "Booze for Purist.esp" AFTER "Wares.esm" BEFORE "Taddeus_Foods_of_Tamriel.esp"   ; Ensure Wares loads, then integrate with Taddeus via load order priority
+ORDER: "Drunk in Morrowind.esp" BEFORE "Skoomaesthesia.esp"   ; Both intoxication mechanics; order for stability
+NOTE: Vintage Morrowind - Alcoholic beverage mod (Nexus 54195, base/GOTY variant) — Collector items, pluginless textures. Requires Tamriel_Data + OAAB_Data (both SECTION 1). **NO conflicts** with Taddeus/Booze. Load order flexible (post-Ashfall preferred for safety).
+NOTE: Skooma-focused mods (It's Just Rum, Lord of Skooma, Lit and Smoking Skooma Pipe, Skoomaesthesia) — Ashfall-compatible, intoxication/beverage roleplaying. No explicit load order conflicts; group post-Ashfall/Booze for cohesion. Skoomaesthesia: MWSE integration (cosmetic + mechanics).
+
+; Cross-Ecosystem Notes
+NOTE: Wares Ultimate (esm) is foundational for BOTH Taddeus + Booze. Bundled in SECTION 1 (data packs). Both mods explicitly updated for Wares 2.0 design.
+NOTE: Ashfall.esp is foundational for ALL food/beverage hunger integration. Bundled in SECTION 11 (Ashfall Ecosystem). Lua triggers: food → hunger satisfaction, drink → intoxication (Drunk mod + cosmetics).
+CONFLICT: None identified between Taddeus + Booze (complementary vendor/food systems) or Booze + Skooma mods (separate intoxication sources).
+
+################################################################################
+; Tavern Ecosystem (SECTION 14 - Worldspace Expansions)
+################################################################################
+; Consolidated Group: Improved Inns Expanded + Entertainers Expanded + Sea Dog Tavern
+; Description: Tavern/inn location and NPC infrastructure mods. Interdependent load order.
+; Logic: Improved Inns provides framework (interiors, NPCs); Entertainers adds entertainment content; Sea Dog adds location poi.
+
+ORDER: "Improved Inns Expanded.esp" AFTER "Ashfall.esp"   ; Ashfall provides dining system (integration point); Inns should load after for compatibility
+ORDER: "Entertainers Expanded.esp" AFTER "Improved Inns Expanded.esp"   ; CRITICAL: Entertainers depends on Inns framework
+NOTE: Sea Dog Tavern (location mod, no hard dependencies) — Minimal mod conflicts per readme. Shared assets with Mudcrab Imports (NOT in modlist, no conflict). Grouped with Inns + Entertainers for thematic cohesion (tavern/inn content hub).
+NOTE: Bardic Inspiration (SECTION 13, gameplay mechanics) — Independent of Inns/Entertainers. MWSE-native skill system (OtherSkills module). Dependencies: Skills Module (SECTION 1), MWSE (SECTION 1), MGE XE (loaded via MO2 external). All dependencies satisfied.
+
+; Verification Checklist
+; [x] Improved Inns Expanded: No hard MWSE deps; registry-based plugin system (compatible with Ashfall dining)
+; [x] Entertainers Expanded: Depends on Inns framework (verified via readme)
+; [x] Sea Dog Tavern: No hard deps, location-based (tavern poi), no asset conflicts (Mudcrab not installed)
+; [x] Bardic Inspiration: All 3 MWSE deps (Skills Module, MWSE, MGE XE) present in modlist
+
+################################################################################
+# TAVERN / BEVERAGE / FOOD / TEA / INGREDIENT ECOSYSTEM COPILOT RULES
+################################################################################
+; 25+ interconnected mods across 5 subsystems (Taverns, Beverages, Food, Tea, Flora)
+; CRITICAL: All anchor to Ashfall.esp; Tea integration ONLY via Interop (50789) bridge
+; TES3Merge consolidation MANDATORY for leveled lists
+
+; --- TAVERN / INN FOUNDATION ---
+ORDER: Improved Inns Expanded.esp BEFORE Entertainers Expanded.esp
+ORDER: Entertainers Expanded.esp BEFORE Bardic Inspiration.esp
+REQUIRES: Improved Inns Expanded.esp MWSE
+REQUIRES: Entertainers Expanded.esp Improved Inns Expanded.esp
+CONFLICT: Improved Inns Expanded The Publicans  ; Improved Inns may conflict with The Publicans inn framework
+NOTE: Sea Dog Tavern is location-independent; can load parallel to all other tavern mods
+NOTE: Resdayn Sonorant Apparati is plugin-less (decorative only); no ordering impact
+
+; --- BEVERAGE SYSTEM (CORE + INTOXICATION) ---
+REQUIRES: Booze for Purists.esp Wares Ultimate
+REQUIRES: Drunk in Morrowind.esp MWSE
+REQUIRES: Lord of Skooma.esp MWSE
+REQUIRES: Skoomaesthesia.esp MWSE MGE XE
+ORDER: Ashfall.esp BEFORE Drunk in Morrowind.esp
+ORDER: Ashfall.esp BEFORE Skoomaesthesia.esp
+ORDER: Ashfall.esp BEFORE Lord of Skooma.esp
+CONFLICT: Drunk in Morrowind.esp Lord of Skooma.esp  ; Both track intoxication; choose ONE system (Drunk for global, Lord for Skooma-specific)
+NOTE: Intoxication tracking redundancy between Drunk + Lord (use one OR test both together)
+NOTE: All beverage mods (Booze, Vintage MW, Vintage TR, Rum) require TES3Merge consolidation
+NOTE: Vintage Morrowind TR variant must load AFTER Vintage Morrowind base
+
+; --- FOOD CRAFTING SYSTEM ---
+REQUIRES: Easy Bakery.esp OAAB_Data Tamriel_Data The Crafting Framework
+REQUIRES: Taddeus' Foods of Tamriel.esp Wares Ultimate
+REQUIRES: Expanded Loot - Food and Dishes.esp Tamriel_Data Ashfall
+ORDER: Easy Bakery.esp BEFORE Taddeus' Foods of Tamriel.esp
+ORDER: Taddeus' Foods of Tamriel.esp BEFORE Expanded Loot - Food and Dishes.esp
+ORDER: Ashfall.esp BEFORE Expanded Loot - Food and Dishes.esp
+NOTE: Secret Recipes from NPCs is independent (NPC teaching system)
+NOTE: Food leveled lists (Taddeus + Expanded Loot) require TES3Merge consolidation
+
+; --- TEA SYSTEM (CRITICAL PATH - BRIDGE MOD REQUIRED) ---
+; **CRITICAL**: Interop for Ashfall + Tea Mod (50789) is MANDATORY for tea/Ashfall integration
+; WITHOUT Interop: TeaMod standalone; Ashfall standalone; NO INTEGRATION
+; WITH Interop: FULL integration (teas satisfy Ashfall thirst/hunger)
+REQUIRES: From the Archives - Stuporstar's The Tea Mod.esp Tribunal.esm Bloodmoon.esm
+REQUIRES: Interop for Ashfall and Stuporstar's Tea Mod.esp From the Archives - Stuporstar's The Tea Mod.esp Ashfall.esp
+ORDER: From the Archives - Stuporstar's The Tea Mod.esp BEFORE Ashfall.esp
+ORDER: Ashfall.esp BEFORE Interop for Ashfall and Stuporstar's Tea Mod.esp
+ORDER: Interop for Ashfall and Stuporstar's Tea Mod.esp BEFORE Tamriel Teas for Ashfall.esp
+NOTE: **LOAD SEQUENCE MANDATORY**: TeaMod → Ashfall → Interop (strict order for integration)
+NOTE: Tea Merchants loads anywhere AFTER core tea mods (independent NPC system)
+NOTE: Blue Kanet Tea is cosmetic/flavor addition; can load parallel to other tea mods
+
+; --- FLORA / INGREDIENT FOUNDATION ---
+NOTE: Blue Kanet Organic Integration + Bountiful Blue Kanet are independent (no hard deps)
+NOTE: Comberry Bush and Ingredient Replacer is plugin-less (mesh/texture; no ordering impact)
+NOTE: Flora mods establish ingredient foundation for food system (harvesting → food crafting)
+
+; --- ASHFALL INTEGRATION (FRAMEWORK ANCHOR) ---
+NOTE: **ALL** beverage/food/tea mods depend on Ashfall.esp being present
+NOTE: Ashfall provides: Hunger, Thirst, Cooking, Disease mechanics
+NOTE: All food satisfies Ashfall hunger; all beverages satisfy Ashfall thirst
+NOTE: Tea integration (teas → thirst satisfaction) ONLY via Interop bridge
+REQUIRES: Ashfall.esp loaded BEFORE all intoxication add-ons (Drunk, Skooma visual, Lord mods)
+
+; --- TES3MERGE CONSOLIDATION (MANDATORY) ---
+NOTE: Multiple mods modify shared beverage/food leveled lists: Booze, It's Just Rum, Vintage MW/TR, Taddeus, Expanded Loot
+NOTE: Consolidation sequence (for TES3Merge): Vanilla → Booze → Rum → Vintage → Taddeus → Expanded Loot → FINAL MERGED
+NOTE: Run TES3Merge AFTER all beverage/food mods are placed in modlist to generate unified leveled list
+NOTE: Final merged ESP loads LAST (after all individual mods) to consolidate without dependency
+
+################################################################################
+# NEWLY DOCUMENTED MWSE MOVEMENT/COMBAT/SKILLS MODS (FEB 18 2026)
+################################################################################
+; 8 previously-undocumented mods now fully integrated into ecosystem.
+; MWSE lockpicking (Lua Lockbashing) + stealth/theft (Pickpocket, Distraction) + combat (Combat Enhanced, Update AI Faster, Skillful Sneaking)
+; + birthsign system (On the Cusp, Written in the Stars, MWSE-Lua NPC Birthsigns) = complete subsystem coverage
+
+; --- MWSE LOCKPICKING MECHANICS (1 MOD) ---
+REQUIRES: Lua Lockbashing (MWSE-Lua beta branch capable)
+NOTE: Lua Lockbashing (Nexus 48544) adds unarmed lockpicking via hand-to-hand. Provides alternative to pick-based system.
+NOTE: Optional integration: Practice Makes Perfect (Nexus 49142) works with Lua Lockbashing for XP tracking
+NOTE: No conflicts with Pickpocket (different mechanics: picks vs. bash)
+
+; --- MWSE STEALTH & THEFT MECHANICS (2 MODS) ---
+REQUIRES: Pickpocket (MGE-XE, MWSE-Lua beta branch)
+REQUIRES: Distraction (MWSE-Lua)
+ORDER: Stealth Improved.esp BEFORE Pickpocket   ; Intentional stacking order for detection system
+NOTE: Pickpocket (Nexus 47581) requires Stealth Improved for intended synergy mechanic
+NOTE: Distraction (Nexus 49680) complements Stealth Improved as alternative stealth path
+NOTE: **CRITICAL SYNERGY**: Pickpocket + Stealth Improved + Weapon Sheathing = weapon disarming combo
+NOTE: Distraction mechanic (throw items/arrows, Sound spells) enables non-detection distractions when stealthed
+
+; --- MWSE COMBAT & AI MECHANICS (3 MODS) ---
+REQUIRES: Combat Enhanced - MWSE Edition (MWSE 2.1+)
+REQUIRES: Update AI Faster (MGE-XE UF, latest MWSE distribution, updater required)
+REQUIRES: Skillful Sneaking (MWSE 2.1+)
+ORDER: Combat Enhanced BEFORE Update AI Faster   ; Combat system established, then AI responsiveness Enhanced
+NOTE: Combat Enhanced (Nexus 51414) provides melee balance; Update AI Faster (Nexus 58045) ensures NPC engagement
+NOTE: Author confirms: Update AI Faster "completely safe" and "compatible with everything"
+NOTE: Skillful Sneaking (Nexus 52410) pairs with Stealth Improved for sneak skill progression
+
+; --- TELVANNI REGION ECOSYSTEM BLOCK (40 MODS - 4 SUB-BLOCKS) ---
+; COMPREHENSIVE ORGANIZATION NOTES
+; Complete House Telvanni region ecosystem: Archmagister questline + seat expansion + coastal towers + inland towers + generic assets
+; LOAD STRUCTURE: ROHT framework (political context) → Sadrith Mora (seat, 15 mods) → Coastal towers (12 mods) → Inland towers (7 mods) → Generic assets (6 mods, loads LAST)
+; RATIONALE: Quest framework establishes political progression; City expansions layer location content; Generic assets override defaults as final polish layer
+;
+; SUB-BLOCK 1: SADRITH MORA (15 MODS) - SEAT OF HOUSE TELVANNI
+;   LOAD STRUCTURE: ROHT framework → Seat of Power infrastructure → Market layer → Companion quests → Merchants addon
+;   RATIONALE: Political framework first; then physical city; then story NPCs; then merchant addon
+;
+; SUB-BLOCK 2: COASTAL TOWERS (12 MODS - Tel Aruhn + Tel Branora + Lighthouse)
+;   LOAD STRUCTURE: Tel Aruhn primary + Grass Patch → Tel Branora ecosystem (8 mods) → Lighthouse detail
+;   RATIONALE: Tel Aruhn standard variant first with landscape patch; Tel Branora layered from base → regional → enhancement → interop → refinement → adjacent dungeon → patch → lighthouse
+;
+; SUB-BLOCK 3: INLAND TOWERS (7 MODS - Remote isolated strongholds)
+;   LOAD STRUCTURE: Tel Mora → Tel Mawia → Tel Morgana → Player stronghold system → Texture variant (LAST)
+;   RATIONALE: Inland towers are isolated, mystical fortresses (non-political); separate from Sadrith Mora seat
+;
+; SUB-BLOCK 4: GENERIC ASSETS (6 MODS - Textures, Clothing, Cosmetics - loads LAST)
+;   LOAD STRUCTURE: Textures → Fireplace detail → Robes → Beacons → Lighting → Mushroom caps (cosmetic finale)
+;   RATIONALE: Textures first for consistency; lighting + cosmetics load LAST per mlox rules (final polish layer)
+
+; --- MOLAG MAR LOCATION BLOCK (3 MODS) ---
+; CRITICAL DEPENDENCY PATTERN (Similar to ROHT_2_0_8.ESP rule)
+; Ruined Molag Mar redesign + lighting addon + waistworks expansion
+; LOAD STRUCTURE: Base location redesign → Lighting enhancement → Shop/NPC addon
+; RATIONALE: Base location must load first; lighting addon enhances ruined aesthetic; shop NPC adds commerce layer
+; **CRITICAL RULE**: Ruined Molag Mar MUST load BEFORE Molag Mar Light Addon
+; REASON: Light Addon provides ambient lighting to "ruined" aesthetic and is a prerequisite for proper visual integration
+; This mirrors the ROHT_2_0_8.ESP → Tel Aruhn Chronicles cell-edit ordering pattern
+ORDER: Ruined Molag Mar.esp BEFORE Molag Mar Light Addon.esp   ; CRITICAL: Light Addon prerequisite on Ruined base
+ORDER: Molag Mar Light Addon.esp BEFORE Molag Mar Waistworks Shop.esp   ; NPC shop layer loads last
+
+; --- SLOAD & SLAVERS REGION BLOCK (PARTIALLY REMOVED 2026-02-25) ---
+; **UPDATE (2026-02-25)**: Sload and Slavers base mod + Ruined Molag Mar Patch REMOVED from left panel.
+; Only Sload and Slavers Upscaled Textures (textures) and Sloadic Transports remain.
+; Sload and Slavers.ESP and Sload and Slavers Ruined Molag Mar Patch.ESP no longer active.
+; The following ORDER rules are INACTIVE but preserved for reference if mods are re-added:
+; LOAD STRUCTURE (HISTORICAL): Quest base → Textures → Compatibility patch → Transport NPC → Textures (last-written-wins)
+; **SOURCE NOTE (2026-02-24)**: Vanilla Friendly Wearables does NOT provide Sload and Slavers.esp in this current install
+; **CURRENT PROVIDER**: NONE — Sload and Slavers.esp removed from active profile
+; ORDER (INACTIVE): Sload and Slavers.esp BEFORE Sload and Slavers Upscaled Textures.esp
+; ORDER (INACTIVE): Sload and Slavers Upscaled Textures.esp BEFORE "Sload and Slavers Ruined Molag Mar Patch.esp"
+; ORDER (INACTIVE): "Sload and Slavers Ruined Molag Mar Patch.esp" BEFORE Sloadic Transports.esp
+ORDER: Sloadic Transports.esp BEFORE Sloadic Transports Upscaled.esp  ; Texture polish loads last (STILL ACTIVE)
+; REQUIRES (INACTIVE): "Sload and Slavers Ruined Molag Mar Patch.esp" [ALL	Sload and Slavers.esp		Ruined Molag Mar.esp]
+
+; --- MOLAG MAR & SLOAD CROSS-SECTION VALIDATION ---
+; Framework: OAAB_Data + Tamriel_Data (SECTION 1) provide all prerequisites
+; Mesh layer: Glowing Flames → PSM → Better Meshes → Project Atlas (NO conflicts)
+; Lighting layer: GITD/ILFAS tiers (NO conflicts with location-specific lighting)
+; Cross-mod: NO conflicts documented between Sload and Ruined Molag Mar at cell level (patch ensures this)
+
+
+; --- VIVEC CITY ECOSYSTEM BLOCK (17 MODS) ---
+; Harbor expansion → Library redesign → Keeper questline → Services infrastructure
+; LOAD STRUCTURE: Docks/bustling → Library redesign → Lighthouse landmark → Keeper questline → Services/Infrastructure
+; RATIONALE: Create harbor atmosphere first; then redesign interior Library (major component); Light landmark before quest; finally add services layer
+; KEY DEPENDENCY: Vivec Lighthouse MUST load BEFORE Vivec Lighthouse Keeper questline (Keeper quest requires Lighthouse landmark)
+; KEY DEPENDENCY: Library of Vivec Overhaul v1.4.2+ MUST load AFTER Secrets of the Crystal City (Library includes Crystal City content updates)
+; FRAMEWORK: OAAB_Data normally not required (most mods base-game only); specific mods may need Tamriel_Data (see individual plugin docs)
+; NOTES: Foreign Quarter Market Square requires OAAB_Data; Passage of Prayers companion quest independent
+ORDER: Vivec Docks.esp BEFORE Bustling Vivec.esp   ; Establish harbor base before market vendors
+; NOTE: BCOM users use bustling_vivec.esp (ESP replacer) instead of Bustling Vivec.ESP — not both
+ORDER: Vivec Lighthouse.esp BEFORE "Vivec Lighthouse Keeper - Questline.esp"  ; Keeper questline requires landmark
+ORDER: "SecretsOfTheCrystalCity.esp" BEFORE "Library of Vivec Overhaul - Full.esp"  ; Library full version must load after Secrets for stable dialogue/quest start
+ORDER: "Library of Vivec Overhaul - Full.esp" BEFORE "Library of Vivec Overhaul - Full - Dialogue Fix.esp"  ; Dialogue fix patch loads after Library base
+REQUIRES: "Vivec Lighthouse.esp" (Nexus 52019)  ; FOR "Vivec Lighthouse Keeper - Questline.esp" (Nexus 52120)
+REQUIRES: "Foreign Quarter Market Square.esp" Tamriel_Data.esm OAAB_Data.esm  ; Market requires framework
+NOTE: **VIVEC LIGHTHOUSE KEEPER PATCH**: If Julan companion active, Vivec Waistworks Expansion + Julan patch (Nexus 56847) recommended for scripted interactions
+NOTE: Library of Vivec Overhaul major redesign; incompatible with BCOM (user on OLOB standard cities); uses Secrets of the Crystal City content
+NOTE: User-verified fix (Feb 2026): loading "Library of Vivec Overhaul - Full.esp" AFTER "SecretsOfTheCrystalCity.esp" restores quest start dialogue path ("Background" topic with Orunre Termaren).
+
+; --- SURAN CITY ECOSYSTEM BLOCK (19 MODS) ---
+; White Suran base → placement fixes → Greymarch quest → spatial additions → manor/gardens → NPCs → patches → Temple Master questline
+; LOAD STRUCTURE: Base textures → Fixes → Quest foundation → Locations/Gardens → Interior redesigns → NPC/Companion → Quest expansion
+; RATIONALE: White Suran textures provide ground truth; fixes resolve placement issues first; Greymarch quest mid-point content; locations layer on; interiors refined; Temple Master questline final
+; FRAMEWORK: OAAB_Data required for Snug Suran (Oran Manor Upgrade); Tamriel_Data for Foreign Quarter (if applicable); most mods base-game compatible
+; CRITICAL ORDERING: Suran Placement Fixes must load FIRST (fixes clipping before other mods layer on top)
+; CRITICAL ORDERING: Temple Master questline loads LAST in sequence (depends on all prior Suran infrastructure)
+ORDER: "White Suran 2 - MD Edition.esp" BEFORE "Suran Placement Fixes - White Suran Edition.esp"  ; Placement fixes apply to WS textures
+ORDER: "Suran Placement Fixes - White Suran Edition.esp" BEFORE "Greymarch Dawn - Whispers of Jyggalag.esp"  ; Fixes before quest
+ORDER: "Greymarch Dawn - Whispers of Jyggalag.esp" BEFORE "Suran - Oran Manor Gardens.esp"  ; Quest establishes context
+ORDER: "Suran - Oran Manor Gardens.esp" BEFORE "Snug Suran - OAAB Oran Manor Upgrade.esp"  ; Garden base before interior
+ORDER: "Snug Suran - OAAB Oran Manor Upgrade.esp" BEFORE "Temple Master.esp"  ; Interiors before quest expansion
+REQUIRES: "Snug Suran - OAAB Oran Manor Upgrade.esp" OAAB_Data.esm  ; Manor redesign requires OAAB framework
+NOTE: **ATMOSPHERIC DELIGHTS VARIANT**: Use "Atmospheric Delights Patch - White Suran (PfP variant)" for White Suran aesthetic consistency
+NOTE: **TEMPLE MASTER QUESTLINE**: Final questline mod; expands Suran Temple, adds faction quests; loads after all other Suran infrastructure
+NOTE: Bell Towers integration (optional) loads with other Suran mods for dawn/dusk/midday chiming
+NOTE: Vaba-Amus companion quest independent; compatible with all Suran mods
+
+; --- BALMORA CITY ECOSYSTEM BLOCK (OLOB FRAMEWORK) ---
+; OLOB (Odai - Lifeblood of Balmora) foundation → Patches → OLOB Patches v1.1 → Guild/Location expansions → Infrastructure
+; LOAD STRUCTURE: OLOB foundation → Luce Edition → Patch Collection → Forgotten Wastes → OLOB Patches v1.1 → Guild expansions → Gravemarket → Bathhouse → Services
+; RATIONALE: OLOB provides city redesign base; patches verify compatibility; OLOB Patches v1.1 provides updated ESPs; guilds layer on; infrastructure finalizes
+; FRAMEWORK: OLOB (Lucevar version) is primary organizational hub; all other Balmora mods interface with OLOB data
+; NOTE: Lucky Lockup interior conflict RESOLVED (OLOB incorporates LuckyLockup edits; standalone mod uninstalled)
+; **UPDATE (2026-02-25)**: South Wall standalone REMOVED — OLOB Patches provides `South Wall - Thieves Guild Hideout.esp` as replacement
+; **UPDATE (2026-02-25)**: Balmora Bell — Original `BalmoraHighTownBell.ESP` DISABLED; OLOB `Balmora High Town Bell.ESP` is active replacement
+; **UPDATE (2026-02-25)**: OLOB Patches v1.1 FOMOD installed as separate left-panel mod; provides 12 replacement ESPs
+ORDER: "Odai - Lifeblood of Balmora.esp" BEFORE "OLOB Patch Project - Luce Edition.esp"  ; Patches applied to OLOB
+ORDER: "OLOB Patch Project - Luce Edition.esp" BEFORE "OLOB Patch Project - Patch Collection.esp"  ; Edge-case patches after main
+ORDER: "OLOB Patch Project - Patch Collection.esp" BEFORE "va_forgottenwastes.ESP"  ; Forgotten Wastes before OLOB Patches
+ORDER: "va_forgottenwastes.ESP" BEFORE "Balmora Guilds Expanded.esp"  ; Forgotten Wastes before guilds
+ORDER: "Balmora Guilds Expanded.esp" BEFORE "South Wall - Thieves Guild Hideout.esp"  ; Guild base before TG expansion (OLOB version)
+ORDER: "South Wall - Thieves Guild Hideout.esp" BEFORE "Balmora Gravemarket.esp"  ; TG before market
+ORDER: "Balmora Gravemarket.esp" BEFORE "Balmora Bathhouse - Revisited.esp"  ; Market before services
+ORDER: "Balmora Bathhouse - Revisited.esp" BEFORE "Balmora Boat Service.esp"  ; Bathhouse before transport
+REQUIRES: "Balmora Guilds Expanded.esp" (Nexus 46859)  ; FOR "South Wall - Thieves Guild Hideout.esp" (expandable prerequisite)
+REQUIRES: "Balmora Gravemarket.esp" (Nexus 51696)  ; FOR Balmora market layer
+REQUIRES: "Balmora Bathhouse - Revisited.esp" (Nexus 56720)  ; FOR integrated bathhouse bathskill system
+NOTE: **OLOB VARIANTS**: OLOB has multiple variant ESPs (can select which features to enable); core OLOB.esp is foundation
+NOTE: **BELL TOWERS**: Balmora High Town Bell.ESP (from OLOB Patches v1.1) replaces original BalmoraHighTownBell.ESP. Original DISABLED.
+NOTE: **SOUTH WALL**: South Wall - Thieves Guild Hideout.esp (from OLOB Patches v1.1) — standalone mod removed, OLOB version only
+NOTE: **CLOTHING MERCHANTS**: Joanna (clothier) and Exquisite clothing merchant both add vendors; compatible, non-conflicting
+NOTE: **BOAT SERVICE**: Balmora Boat Service integrates with OLOB framework for transport NPC/routes
+
+; --- ASHLANDS & RED MOUNTAIN REGION BLOCK (23 MODS) ---
+; Organized by layer: Landscape Foundation → Flora → Location Expansions → Culture/NPCs → Quests → Textures
+; LOAD STRUCTURE: Immersive Ashlands → Vurt's Flora → Another Markgran → Valley of Wind → Valley Atmospheric → Locations → NPCs → Quests → Textures
+; RATIONALE: Landscape foundation first; flora overlays for environment; then all location mods; culture/NPCs; quests require locations; textures polish final
+; FRAMEWORK: Immersive Ashlands.esm provides landscape context; Valley of Wind Overhaul prerequisite for Atmospheric add-on
+; DEPENDENCY: Valley of the Wind Atmospheric Enhancements REQUIRES Valley of the Wind Overhaul (direct prerequisite)
+; CONFLICT NOTES: Redaynia Restored vs Gray North variants (options under testing; documentation pending)
+; LOCATIONS: OAAB - Tombs and Towers, Forgotten Wastes both require OAAB_Data + Tamriel_Data framework
+ORDER: "Immersive Ashlands and Red Mountain.esm" BEFORE Vurt's Northern Ashlands Overhaul.esp  ; Base landscape before flora
+ORDER: Vurt's Northern Ashlands Overhaul.esp BEFORE "Another Markgran Forest.esp"  ; Vurt's flora before variants
+ORDER: "Another Markgran Forest.esp" BEFORE "Valley of the Wind Overhaul.esp"  ; Flora before terrain polish
+ORDER: "Valley of the Wind Overhaul.esp" BEFORE "Valley of the Wind Atmospheric Enhancements.esp"  ; Overhaul is prerequisite
+ORDER: "Valley of the Wind Atmospheric Enhancements.esp" BEFORE "Redaynia Restored.esp"  ; Atmosphere before locations
+ORDER: "Concept Art Ghostfence Enhanced C.A.G.E.esp" BEFORE "We will go to mount Assarnibibi.esp"  ; Ghostfence before sacred sites
+ORDER: "The Ashlanders.esp" BEFORE "Brother Juniper's Ashlander Traders Remastered - Rocky West Gash by Lucevar.esp"  ; Ashlander camps prerequisite
+REQUIRES: "Valley of the Wind Atmospheric Enhancements.esp" "Valley of the Wind Overhaul.esp"  ; Direct prerequisite
+REQUIRES: "OAAB - Tombs and Towers.esp" OAAB_Data.esm Tamriel_Data.esm  ; Framework requirement
+REQUIRES: "Forgotten Wastes.esp" OAAB_Data.esm Tamriel_Data.esm  ; Quest requires framework
+NOTE: **GRAY NORTH VARIANT NOTE**: Gray North - Ruined Redaynia CONFLICT flag (vs Redaynia Restored); user plan = test + likely remove one
+NOTE: **ASHLANDER TRIBES**: The Ashlanders overhaul all 5 tribes (prerequisite); Brother Juniper's merchant location depends on tribe structure
+NOTE: **TEXTURES**: Ashlander carapace + lantern retextures load last for visual polish
+NOTE: Mount Assarnibibi is Ashlander worship site (lore-accurate addition); loaded after Ghostfence for cohesion
+
+; --- REDORAN STRONGHOLDS BLOCK (5 MODS) ---
+; House Redoran fortifications and expansions: Bal Isra → House Redoran quests → Marandus → Lighthouse
+; LOAD STRUCTURE: Bal Isra redesign → Bal Isra patch fix → House Redoran Redux quests → Marandus detail → Lighthouse landmark
+; RATIONALE: Fortification base; patch ensures stability; quest enables faction progression; details complement; lighthouse marks region
+; FRAMEWORK: Base-game compatible; no explicit OAAB/Tamriel_Data required (Bal Isra standard meshes)
+; CRITICAL ORDERING: Fortified Bal Isra must load BEFORE Fortified Bal Isra - patch (patch applies to base)
+ORDER: "Fortified Bal Isra.esp" BEFORE "Fortified Bal Isra - patch.esp"  ; Patch applies to base redesign
+ORDER: "Fortified Bal Isra - patch.esp" BEFORE "House Redoran Redux.esp"  ; Base stable before quest
+ORDER: "House Redoran Redux.esp" BEFORE "Marandus Stronghold Bridge.esp"  ; Quest context before detail
+ORDER: "Marandus Stronghold Bridge.esp" BEFORE "Ald Gash - a Redoran Lighthouse.esp"  ; Construction before landmark
+NOTE: Ald Gash Lighthouse provides visual landmark northwest of Gnisis; independent NPC facility
+NOTE: NO cross-region conflicts with Telvanni, Ashlands, or other region blocks (geographically isolated)
+
+REQUIRES: On the Cusp - A Birthsign Mod (standalone ESP)
+REQUIRES: Written in the Stars - A Birthsign Mod (standalone ESP)
+REQUIRES: MWSE-Lua NPC Birthsigns (MWSE-Lua latest develop branch)
+ORDER: On the Cusp - A Birthsign Mod.esp BEFORE Written in the Stars - A Birthsign Mod.esp   ; Intentional pairing order
+ORDER: Written in the Stars - A Birthsign Mod.esp BEFORE MWSE-Lua NPC Birthsigns   ; Triple-stack sequence for NPC assignment
+NOTE: **AUTHOR-ENDORSED**: On the Cusp author: "I highly recommend Danae's Written in the Stars"
+NOTE: **AUTHOR-CONFIRMED**: Written in the Stars author: "compatible with other birthsigns" (no original edits)
+NOTE: On the Cusp (Nexus 51057) adds 36 birthsigns based on constellation cusps (transitions)
+NOTE: Written in the Stars (Nexus 50378) adds 40 birthsigns with 3-4 variants per original sign
+NOTE: MWSE-Lua NPC Birthsigns (Nexus 50337) assigns birthsigns to NPCs on combat start or follower activation
+NOTE: Total available with triple-stack: 76+ unique birthsigns (13 original + 36 cusp + 40 Written variants) assigned to both player and NPCs
+
+################################################################################
+# LGNPC MODS & PATCHES (Feb 2026 Analysis)
+################################################################################
+
+; --- LGNPC MOD POSITIONING ---
+; 9 LGNPC mods installed and positioned correctly after their dependency location mods
+REQUIRES: LGNPC Ebonheart — loads AFTER location mods (Old Ebonheart area established)
+REQUIRES: LGNPC Ald'ruhn — loads AFTER Ald'ruhn location mods
+REQUIRES: LGNPC Suran — loads AFTER Suran location mods
+REQUIRES: LGNPC Seyda Neen — loads AFTER Seyda Neen location mods
+REQUIRES: LGNPC Indarys Manor — loads AFTER Indarys Manor base mod
+REQUIRES: LGNPC Pax Redoran — loads AFTER House Redoran content
+REQUIRES: LGNPC Secret Masters — loads AFTER Tel Morgana + location mods
+REQUIRES: LGNPC Khuul — loads AFTER Khuul location mods
+REQUIRES: LGNPC Tel Uvirith — loads AFTER Building up Uvirith's Legacy
+
+; --- TEL UVIRITH TRIFECTA ORDER (Validated 2026-03-06) ---
+ORDER: "LGNPC_TelUvirith.esp" "Uvirith's Legacy_3.53.esp"
+ORDER: "Uvirith's Legacy_3.53.esp" "Building Up Uvirith's Legacy1.1.ESP"
+ORDER: "Building Up Uvirith's Legacy1.1.ESP" "TR_Factions.esp"
+ORDER: "TR_Factions.esp" "The Archmagister's Abode.ESP"
+CONFLICT: "Building Up Uvirith's Grave 1.1.esp" "Building Up Uvirith's Legacy1.1.ESP"
+NOTE: BUUL is the compatibility replacement layer for BUUG + UL. Keep BUUG disabled when BUUL is active.
+NOTE: If using Uvirith's Legacy, keep "Fast Eddie Fix v.0001.esp" disabled (BUUL readme states incompatibility).
+
+; --- CRITICAL LGNPC PATCH REQUIREMENTS (Nexus 49779 & 48955) ---
+; From LGNPC - Patch (Nexus 49779):
+REQUIRES: LGNPC_NoLore - Patch for Purists.esp — Patch for Purists mod installed; use this variant (non-merged script fix for PfP)
+REQUIRES: LGNPC_Aldruhn - Dialogue Script Fix.esp — Base mod Aldruhn installed; dialogue script stability (Entertainers variant removed; users can run Improved Inns Expanded + Entertainers Expanded independently)
+REQUIRES: LGNPC_SecretMasters - Dialogue Script Fix.esp — Base mod Secret Masters installed; dialogue script stability
+REQUIRES: LGNPC_PaxRedoran - Dialogue Script Fix.esp — Base mod Pax Redoran installed; fixes 10 dialogue scripts
+
+; From Miscellaneous Patches (Nexus 48955), "02 Script Fix" section:
+REQUIRES: Master Index Naturalized - Script Fix.esp — Base mod Master Index Journalfix installed
+REQUIRES: OAAB Brother Junipers Twin Lamps - Script Fix.esp — Base mod OAAB Brother Junipers Twin Lamps installed
+REQUIRES: Sotha Sil Expanded - Script Fix.esp — Base mod Sotha Sil Expanded installed
+REQUIRES: TeaMod_2.1 - Script Fix.esp — Base mod From the Archives - Stuporstar's The Tea Mod installed
+REQUIRES: The Doors of Oblivion 1.4 - Script Fix.esp — Base mod The Doors of Oblivion 1.4 installed
+REQUIRES: Uvirith's Legacy_3.53 - Script Fix.esp — Base mod Building up Uvirith's Legacy installed
+REQUIRES: Library of Vivec Overhaul - Full - Dialogue Fix.esp — Base mod Library of Vivec Overhaul installed
+REQUIRES: OAAB Brother Junipers Twin Lamps - Camonna Tong Compatibility Patch.esp — Both base mods (OAAB Brother Junipers + Camonna Tong Boat Service) installed
+
+; --- LGNPC PATCH LOAD ORDER ---
+; All LGNPC script fixes and compatibility patches load AFTER all 9 LGNPC base mods
+ORDER: All 9 LGNPC base mods BEFORE LGNPC - Patch folder ESP files
+NOTE: LGNPC patch placement: "LGNPC - Patch" folder loads after all LGNPC mods, before visual/shader mods
+
+; --- MISC PATCHES NOTES (Nexus 48955) ---
+NOTE: Cooking and Eating - Enable Hunger.esp: Enables Ashfall hunger system from game start (avoids console setup)
+NOTE: Do NOT use mods NOT in your modlist (Balmora Guilds Expanded, Siege at Firemoth, Wanderers, etc.) — skip their patches
+NOTE: 03 Creature Leveled Lists section: Optional (Tribunal - Rare Durzogs, Morrowind - Tombs Leveled Lists Flag Fixed) — general quality-of-life improvements if desired
+
+; --- MAMAEA AWAKENED & LIGHTWEIGHT CONCEPT ART GNISIS COMPATIBILITY ---
+NOTE: Mamaea Awakened loads AFTER Lightweight Concept Art Gnisis (correct placement verified)
+NOTE: No conflicts — Lightweight CAG is interior/foundation only; Mamaea is interior dungeon system (different cells)
+NOTE: Current load order: Lightweight Concept Art Gnisis (line 808) → later → Mamaea Awakened (line 937) ✓ CORRECT

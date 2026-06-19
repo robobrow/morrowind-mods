@@ -1,0 +1,57 @@
+# Standalone Mods vs BCOM — Documented in Our Workspace
+
+Mods we use that exist as standalones or have BCOM variants. Use this as a reference when the cursor rules mention "standalones incorporated into BCOM" — these are the ones we've explicitly found in our docs.
+
+## Standalones that BCOM incorporates (or has integrated versions)
+
+| Mod | Status in our docs | Notes |
+|-----|--------------------|-------|
+| **Lively Black Shalk Cornerclub** (49840) | MERGED INTO BCOM | Interior overhaul St. Olms cornerclub. Ensure no standalone ESP active if using BCOM. |
+| **White Suran** | Merged into BCOM | BCOM_White_Suran.esp in mlox |
+| **Lucky Lockup** | OLOB incorporates; standalone uninstalled | We use OLOB Lucevar's version |
+| **South Wall - Thieves Guild Hideout** | OLOB incorporates; standalone removed | OLOB Patches v1.1 provides replacement ESP |
+| **Pelagiad mods** (Ahnassi's House etc.) | BCOM incorporates these changes | INCOMPATIBLE with BCOM — we use Pelagiad standalones |
+| **Telvanni Lighthouse Sadrith Mora** (49461) | BCOM moved lighthouse here; merged into BCOM | Author: lighthouse merged into BCOM |
+| **Animated Morrowind** | BCOM version exists | Repopulated Morrowind patch works with vanilla or BCOM version |
+
+## Standalones we use with BCOM-compatible patches (BCOM versions exist separately)
+
+| Mod | BCOM variant | Our version |
+|-----|--------------|-------------|
+| **Odai - Lifeblood of Balmora (OLOB)** | BCOM has Balmora; OLOB is standalone redesign | OLOB foundation + Patches |
+| **BCOM Rocky West Gash** (50565) | Part of BCOM West Gash | Navmesh-only; we use standalone |
+| **Luminous Lanes West Gash** (53517) | Katya's patch connects BCOM Rocky WG + Luminous + Caldera | Luminous lanes + BCOM-Caldera-Mine interlop patch |
+| **Caldera Priory** (52898) | BCOM compatible | **CRITICAL**: Priory script depends on Rocky WG terrain — right-panel ORDER required |
+| **Mysterious Affair: Sara Shenk** (52968) | BCOM version only | Use BCOM version (not MIP); LuceLW Detailing Caldera compat |
+| **Varo Manor** | BCOM Version v3.8 | Caldera player home — BCOM version |
+| **Sermons and Preachers** | BCOM Version | We use BCOM Version |
+| **Sheogorad Groves of the North** | RandomPal Version | Sheogorad GOTN (RandomPal Version) |
+| **Children of Morrowind** (48683) | BCoM+TOTSP optimized; 1.2.6 works standalone | v2.0 BCoM+TOTSP; CoM for BCoM and TOTSP Patch (RandomPal) |
+| **Julan Ashlander Companion** | BCOM Patches (55367 v1.2) | BCOM + TOTSP; KS_Julan_Ashlander_Companion_3.0_BCOM_TOTSP.esp |
+| **Concept Art Palace** | Simplified Patch (RandomPal) | We use RandomPal patch |
+| **Bustling Vivec** (52547) | BCOM variant: bustling_vivec.esp (ESP replacer) | BCOM users use bustling_vivec.esp INSTEAD of Bustling Vivec.ESP — not a patch. Standalone users use Bustling Vivec.ESP. |
+| **Mudcrab Island** | TLAD-BCOM Patch | Works with standalone Mudcrab Island |
+| **Rise of House Telvanni** | BCOM ROHT replacer | Original 27545; BCOM version available |
+| **Sadrith Mora - Seat of Power** | BCOM version | District redesign |
+| **Tel Branora Expansion** | BCOM version (RandomPal) | Primary location expansion |
+| **Magical lights for Telvanni** (49453) | Optional BCOM version | Not merged into BCOM; use BCOM version if using BCOM |
+
+## BCOM versions we explicitly use (named "BCOM" in mod title)
+
+- BCOM Rocky West Gash
+- Luminous Lanes West Gash - BCOM - Caldera Mine - interlop
+- Mysterious_Affair_Sara_Shenk - BCOM.esp
+- Sermons and Preachers BCOM Version
+- Varo Manor (BCOM Version)
+- Julan Ashlander Companion BCOM Patches
+- Children of Morrowind for BCoM and TOTSP Patch
+- Mudcrab Island TLAD-BCOM Patch
+- bustling_vivec.esp (BCOM ESP replacer — from BCOM Patches - Bustling Vivec; use instead of Bustling Vivec.ESP when with BCOM)
+
+## Not merged into BCOM (explicitly documented)
+
+- **Magical Lights for Telvanni** (49453): "Not merged into BCOM" — use provided alternate if using BCOM
+- **Nordic Dagon Fel / Ashfront**: "Won't get merged into BCoM" — too many interesting DF/Sheogorad mods; modularity preferred
+
+---
+Generated from workspace grep/semantic search. Cross-ref: mlox_user_suggested.txt, nexus_id_database.txt, load_order_tweaked_compact.txt, PELAGIAD_MOD_INVENTORY.txt, caldera_mods_analysis.txt, player_homes_compatibility_analysis.txt, modlist_working.txt.

@@ -1,0 +1,147 @@
+# Magicka Expanded deprecated include, NiBound recurrence, and fixing all missing refs
+
+**Date:** 2026-03
+
+---
+
+## 1. Magicka Expanded: deprecated include(...) — what it means and what to do
+
+### What it means
+
+- **MWSE Lua** can load shared code in two ways:
+  - **`include("OperatorJack.MagickaExpanded.magickaExpanded")`** — older, **deprecated**. Still works but MWSE logs a warning and may remove support later.
+  - **`require("OperatorJack.MagickaExpanded")`** — current, preferred. One call, correct module path.
+
+- The **warning is from a mod that *uses* Magicka Expanded**, not from Magicka Expanded itself. That mod is still using the old `include(...)` call.
+
+### What you can do
+
+1. **Find which mod does it**  
+   In your **Mods** folder (e.g. `C:\Games\Morrowind mods\Mods\`), search inside `.lua` files for:
+   - `include` and `MagickaExpanded` or `OperatorJack`
+   - Example (PowerShell):  
+     `Get-ChildItem -Path "C:\Games\Morrowind mods\Mods" -Recurse -Filter "*.lua" | Select-String -Pattern "include.*MagickaExpanded|include.*OperatorJack" -List`
+
+2. **Update that mod**  
+   - Check the mod’s Nexus/GitHub page for a newer version that uses `require("OperatorJack.MagickaExpanded")`.
+   - If you use **OAAB Integrations**, one of its parts (e.g. Dark Temptations) depends on Magicka Expanded; check OAAB/Integrations readme and updates.
+
+3. **Ask the author**  
+   - **Magicka Expanded** by **OperatorJack**:  
+     - GitHub: https://github.com/OperatorJack/Magicka-Expanded  
+     - MWSE mods repo: https://github.com/OperatorJack/MWSE-mods  
+   - The **change** is in the *dependent* mod: replace  
+     `include("OperatorJack.MagickaExpanded.magickaExpanded")`  
+     with  
+     `require("OperatorJack.MagickaExpanded")`  
+     So you’d contact the **author of the mod that appears in the search** (the one calling `include`), not OperatorJack, unless that mod is unmaintained and you want to patch it yourself.
+
+4. **Optional local fix**  
+   If you find the `.lua` file: change the line to use `require("OperatorJack.MagickaExpanded")` and save. Mod will overwrite on reinstall unless you use a personal patch or the author updates.
+
+**Summary:** The message means “some mod still uses the old way to load Magicka Expanded.” Find that mod with a search, then update it or edit that one line to use `require(...)`.
+
+---
+
+## 2. NiBound crash (Left Ankle + Argonian) — how likely to recur?
+
+### What we know
+
+- **One crash** was in **NiBound::Update**, with **Left Ankle** + **CLONE b_n_agt_m_neck** (Argonian) + **BodyPart** — i.e. beast body + a clothing/body part that uses a **humanoid-only** node (Left Ankle). Your **FTG patch** fixes that specific pants item.
+
+### How likely it is to recur
+
+- **Likelihood:** **Moderate** if you use many clothing/armor mods that were built for human/elf skeletons and are worn by beast NPCs; **low** if you mostly use vanilla/BC with your body stack and the FTG patch.
+
+- **When it can happen again:**  
+  Any **CLOT/ARMO** that assigns **humanoid-only** body part slots (e.g. Left Ankle, humanoid knee/upper leg) to an item that beast NPCs can wear can cause the same NiBound crash when that NPC is in view.
+
+- **What to do:**
+  - **Keep** the FTG patch and Beast Overhaul.
+  - If you get **another** NiBound crash: note the **outfit** (and ref if possible); patch **that** CLOT the same way (vanilla or beast-safe body part IDs), or avoid that outfit on Argonians/Khajiit.
+  - Don’t patch every BC/C_M item preemptively — the warnings are mostly harmless; only patch the **specific** item that actually crashes.
+
+**Summary:** It can recur with other humanoid-only outfits on beasts. Fix those when they crash; no need to preemptively patch everything.
+
+---
+
+## 3. Missing refs (RpAddHoods, UL centurions, Arach, Caldera, wh_KIJournal) — why “only fix if feature breaks” and how to fix all
+
+### Why the doc said “only fix if a specific feature breaks”
+
+- **Risk/effort:** Fixing “missing ref” warnings usually means editing plugins (load order, patches, or adding/moving refs). Some refs are optional (e.g. optional spawns), and wrong edits can break cells or scripts.
+- **Benefit:** Many of these scripts only run in specific situations (e.g. a quest, a cell). If you never use that feature, the warning is harmless.
+- So the note was: **don’t feel obliged** to fix them unless something is actually broken in-game.
+
+You asked: **“I want to fix all errors if it’s possible.”** Below is how to fix each one so you can clear them if you want.
+
+---
+
+### RpAddHoods → ART_Llaala Girendal
+
+- **Meaning:** Script **RpAddHoods** expects a reference **ART_Llaala Girendal** (NPC or ref). That ref isn’t there (moved/removed by another mod or wrong load order).
+- **Fix:**
+  1. Find which ESP adds **RpAddHoods** (script) and which adds **ART_Llaala Girendal** (ref). Use TES3CMD or CS: search for script `RpAddHoods`, then for ref/NPC ID `ART_Llaala Girendal`.
+  2. Ensure the plugin that adds **ART_Llaala Girendal** loads **before** the plugin that adds/uses RpAddHoods, so the ref exists when the script runs.
+  3. If another mod moves or deletes that ref: load the mod that provides ART_Llaala Girendal **after** the one that moves/deletes it, or make a small patch that places the ref in the cell the script expects.
+
+---
+
+### UL centurions (uvi_robot_cent1/2, uvi_robot_steam → uvi_centurion_sphere_1/2, uvi_centurion_steam)
+
+- **Meaning:** **Uvirith’s Legacy** scripts expect centurion refs that aren’t found (wrong cell, or addon not loaded).
+- **Fix:**
+  1. Read **Uvirith’s Legacy** readme: which addons/plugins add those centurion refs and in which cells.
+  2. Install any required UL addon that places **uvi_centurion_sphere_1**, **uvi_centurion_sphere_2**, **uvi_centurion_steam**.
+  3. Load order: UL addons that place those refs must be loaded so they’re present when the scripts run (often UL main then addons; readme order).
+  4. If refs are in an interior: ensure you’re not overwriting that cell with another mod that removes them; load UL (or the addon that adds them) after any mod that edits that cell.
+
+---
+
+### Arach_clanlerstock → com_chest_02_v_clanler
+
+- **Meaning:** Script **Arach_clanlerstock** expects a container ref **com_chest_02_v_clanler** (Wares/Clanler).
+- **Fix:**
+  1. Find which mod adds **com_chest_02_v_clanler** (Wares or Clanler mod) and which adds **Arach_clanlerstock** (likely an Arach mod or integration).
+  2. Install the mod that provides **com_chest_02_v_clanler** and ensure it loads **before** the mod that adds the Arach script.
+  3. If both are installed: adjust load order so the container’s plugin loads first; if one mod removes the container, load the container provider after it or patch the cell.
+
+---
+
+### TL_CalderaUprising → tl_mineguard1
+
+- **Meaning:** Script **TL_CalderaUprising** expects ref **tl_mineguard1** (Caldera mine guard).
+- **Fix:**
+  1. Install the mod that adds **tl_mineguard1** (e.g. **Caldera Mine Expanded** or **DD_Caldera_Expansion** — check which uses that ID).
+  2. Load that mod **before** the plugin that adds **TL_CalderaUprising** so the ref exists.
+  3. If you have multiple Caldera mods: ensure the one that places tl_mineguard1 isn’t overwritten by a later mod that removes it; if so, load order or a small patch to restore the ref.
+
+---
+
+### wh_KIJournalScript_2 → T_IngMine_OreIron_kjald
+
+- **Meaning:** Script **wh_KIJournalScript_2** expects object **T_IngMine_OreIron_kjald** (ingredient/ore). That base object isn’t in the load order.
+- **Fix:**
+  1. Find which mod adds **T_IngMine_OreIron_kjald** (likely a mining or ingredient mod). Find which mod adds **wh_KIJournalScript_2** (quest/journal mod).
+  2. Install the mod that provides **T_IngMine_OreIron_kjald** and load it **before** the mod that uses wh_KIJournalScript_2.
+  3. If the object was renamed or removed by another mod: load the provider before the renamer, or add a small patch that introduces an ingredient with that ID for the script to find.
+
+---
+
+### Practical order to fix all
+
+1. **Identify plugins:** For each pair (script + missing ref/object), use TES3CMD or CS to see which ESPs define the script and which define the ref/object.
+2. **Install missing mods** if you don’t have the provider (e.g. Caldera expansion for tl_mineguard1, Wares/Clanler for com_chest_02_v_clanler, etc.).
+3. **Set load order** so the **provider** (ref/object) loads **before** the **consumer** (script).
+4. **Cell/ref conflicts:** If a mod removes or moves the ref, either load the provider after it or make a patch that re-places the ref in the expected cell.
+
+After that, the “missing ref” warnings for these five can go away. If you want, we can next identify the exact ESP names for each script and ref in your load order and write a short checklist.
+
+---
+
+## 4. Doc references
+
+- ERRORS_DEEP_DIVE_2026_03.txt §D (missing refs), §E (body part)
+- BODYPART_SKELETON_NOTE.txt (beast + humanoid node mismatch)
+- FTG_PANTS_BODYPART_ANALYSIS_2026_03.txt, tools/ftg_pants_patch.py (how to patch a CLOT)
+- WARNINGS_AND_LOGS_PASS_2026_03.txt (Magicka Expanded, NiBound, missing refs)

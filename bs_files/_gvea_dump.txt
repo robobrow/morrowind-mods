@@ -1,0 +1,985 @@
+﻿
+  if ( doOnce == 0 )
+  
+> 	AddToLevCreature, "GVEA_T1_Creatures", "GVEA_T1_Creatures_Cyr", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank02", "GVEA_T0_R2_HighWolf_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank02", "GVEA_T0_R2_ColWolf_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank02", "GVEA_T0_R2_WarMsk_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank03", "GVEA_T0_R3_Alph_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank04", "GVEA_T0_R4_CBear_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R2_HighWolf_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R2_ColWolf_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R2_WarMsk_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R3_Alph_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R4_CBear_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R10_ImpL_ImpE_X", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank08", "GVEA_T0_R8_Ayl_Salia_M1", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R8_Ayl_Salia_M1", 1
+  
+  	AddToLevCreature, "GVEA_T2_Cyr", "GVEA_T2_ImpL_ImpEb_M_X", 1
+  
+  	AddToLevCreature, "GVEA_T1_Cyr", "GVEA_T1_ImpL_ImpEb_M_X", 1
+  if ( doOnce == 0 )
+  
+> 	AddToLevCreature, "GVEA_T1_Creatures", "GVEA_T1_Creatures_Skyrim", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank02", "GVEA_T0_R2_Wormmth_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank05", "GVEA_T0_R5_Rea_Wrmm_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank07", "GVEA_T0_R7_SabC_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R2_Wormmth_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R5_Rea_Wrmm_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R7_SabC_01", 1
+  
+  	AddToLevCreature, "GVEA_T2_Nor", "GVEA_T2_Reachman", 1
+  
+  	AddToLevCreature, "GVEA_T1_Nor", "GVEA_T1_Reachman", 1
+  
+  	set doOnce to 1
+  
+  endif
+  
+  
+  
+  if ( doOnce == 1 )
+  
+  	StopScript GVEA_Skyrim_Fighters_Added
+  
+  endif
+  
+  
+  if ( doOnce == 0 )
+  
+> 	AddToLevCreature, "GVEA_T1_Creatures", "GVEA_T1_Creatures_Solsthiem", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank04", "GVEA_T0_R4_Bear_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank04", "GVEA_T0_R4_Riek_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank02", "GVEA_T0_R2_Bor_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R4_Bear_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R4_Riek_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R2_Bor_01", 1
+  
+  	AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R10_Skal_NorM_X", 1
+  
+  	AddToLevCreature, "GVEA_T2_Nor", "GVEA_T2_Skal_NorMa_M_X", 1
+  
+  	AddToLevCreature, "GVEA_T1_Nor", "GVEA_T1_Skal_NorMa_M_X", 1
+  
+  	set doOnce to 1
+  
+  endif
+  
+  
+  
+  if ( doOnce == 1 )
+  
+  	StopScript GVEA_Solstheim_Fighters_Added
+  
+  endif
+  
+  
+> Record: SCPT "gvea_t1_cre_generic" Flags:0x0000 ()
+>   SCHD: ID:GVEA_T1_Cre_Generic  Num_Shorts:6  Num_Longs:0  Num_Floats:0  Data_Size:600  Local_Var_Size:56
+    SCVR: Script_Variables: noLore,doOnce,setFlag,shouldBeGone,getLeaving,crimeOnce
+    SCDT: Bytecode: (compiled script code)
+    SCTX: Script_Text:
+> begin GVEA_T1_Cre_Generic
+  
+  
+  
+  short noLore
+  
+  short doOnce
+  
+  short setFlag
+  
+  short shouldBeGone
+  
+  short getLeaving
+  
+  short crimeOnce
+  
+  
+  
+  if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+  	setDelete, 1
+  
+  endif
+  
+  
+  
+  if ( OnActivate == 1 )
+  
+  	if ( crimeOnce == 0 )
+    MODL: Model:r\DuskyAlit.NIF
+    FNAM: Name:Alit
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               3
+  	Str:              50  Int:              50  Wil:              40  Agi:              50
+  	Spd:              42  End:              50  Per:              50  Lck:              50
+  	Health:           30  Spell_Points:     75  Fatigue:         400  Soul:             20
+  	Combat:           30  Magic:            80  Stealth:          20
+  	Attack_Min_1:      1  Attack_Max_1:      9
+  	Attack_Min_2:      1  Attack_Max_2:      9
+  	Attack_Min_3:      1  Attack_Max_3:      9
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_alit_hide
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0xa00000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           30  Idle_3:           50  Idle_4:           30  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_alphyn_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Alphyn_X
+    MODL: Model:pc\cr\pc_Alphyn.nif
+    FNAM: Name:Alphyn
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               7
+  	Str:             105  Int:              50  Wil:              50  Agi:              85
+  	Spd:              45  End:              55  Per:              55  Lck:              50
+  	Health:           70  Spell_Points:     50  Fatigue:         420  Soul:             55
+  	Combat:           83  Magic:            50  Stealth:          55
+  	Attack_Min_1:      1  Attack_Max_1:     15
+  	Attack_Min_2:      1  Attack_Max_2:     16
+  	Attack_Min_3:      1  Attack_Max_3:     18
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_Cyr_Random_FaunAlphynClaw
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           25  Idle_3:           25  Idle_4:           25  Idle_5:           25
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_bearcol_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_BearCol_X
+    MODL: Model:pc\cr\pc_bear.nif
+    CNAM: Sound_Gen_Creature:BM_bear_black
+    FNAM: Name:Colovian Bear
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              10
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              15  End:              50  Per:              50  Lck:              50
+  	Health:          150  Spell_Points:     50  Fatigue:         500  Soul:            100
+  	Combat:           90  Magic:            50  Stealth:          50
+  	Attack_Min_1:      9  Attack_Max_1:     18
+  	Attack_Min_2:      9  Attack_Max_2:     18
+  	Attack_Min_3:      9  Attack_Max_3:     18
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.50
+   *NPCO: Count:1  Object:random_bear_pelt
+   *NPCS: Spell:regenerate [ability]
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_bear_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Bear_X
+    MODL: Model:r\bear_black_larger.NIF
+    FNAM: Name:Bear
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              16
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              15  End:              50  Per:              50  Lck:              50
+  	Health:          150  Spell_Points:     50  Fatigue:         500  Soul:            100
+  	Combat:           90  Magic:            50  Stealth:          50
+  	Attack_Min_1:      9  Attack_Max_1:     18
+  	Attack_Min_2:      9  Attack_Max_2:     18
+  	Attack_Min_3:      9  Attack_Max_3:     18
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:2.00
+   *NPCO: Count:1  Object:random_bear_pelt
+   *NPCS: Spell:regenerate [ability]
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_dremora_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Dremora_X
+    MODL: Model:r\Dremora.NIF
+    FNAM: Name:Dremora
+    SCRI: Script:GVEA_T1_Drem_Generic
+    NPDT: Type:       (Daedra)  Lev:               9
+  	Str:              55  Int:              50  Wil:              70  Agi:              50
+  	Spd:              50  End:              50  Per:              50  Lck:              50
+  	Health:          160  Spell_Points:    100  Fatigue:         400  Soul:            100
+  	Combat:           80  Magic:            90  Stealth:          20
+  	Attack_Min_1:      9  Attack_Max_1:     27
+    MODL: Model:r\Goblin01.NIF
+    FNAM: Name:Goblin
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               7
+  	Str:             100  Int:              20  Wil:              70  Agi:              70
+  	Spd:              18  End:             255  Per:              60  Lck:              20
+  	Health:          120  Spell_Points:     10  Fatigue:         500  Soul:            100
+  	Combat:           90  Magic:            50  Stealth:          10
+  	Attack_Min_1:      6  Attack_Max_1:     18
+  	Attack_Min_2:      6  Attack_Max_2:     18
+  	Attack_Min_3:      6  Attack_Max_3:     18
+  	Gold:              0
+    FLAG: 0x005c (Swims, Walks, Red_Blood, Weapon_And_Shield)
+    XSCL: Scale:1.20
+   *NPCO: Count:1  Object:goblin_shield
+   *NPCO: Count:1  Object:GVEA_Gob_Weps
+   *NPCS: Spell:rapid regenerate
+   *NPCS: Spell:resist fire_100
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0xa00000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           20  Idle_4:           30  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_kagouti_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Kagouti_X
+    MODL: Model:r\LeastKagouti.NIF
+    FNAM: Name:Kagouti
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               6
+  	Str:              90  Int:              30  Wil:              50  Agi:              75
+  	Spd:              45  End:              67  Per:             100  Lck:              30
+  	Health:           45  Spell_Points:     10  Fatigue:         400  Soul:             20
+  	Combat:           50  Magic:            90  Stealth:          20
+  	Attack_Min_1:      4  Attack_Max_1:     12
+  	Attack_Min_2:      4  Attack_Max_2:     12
+  	Attack_Min_3:      4  Attack_Max_3:     12
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_kagouti_hide
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0xa00000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           30  Idle_3:           50  Idle_4:           30  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_landdreu_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_LandDreu_X
+    MODL: Model:tr\cr\tr_LandDreugh.nif
+    CNAM: Sound_Gen_Creature:dreugh
+    FNAM: Name:Land Dreugh
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               6
+  	Str:              60  Int:              50  Wil:              78  Agi:              45
+  	Spd:              15  End:              57  Per:              50  Lck:              50
+  	Health:           70  Spell_Points:     65  Fatigue:         450  Soul:             90
+  	Combat:           55  Magic:            80  Stealth:          15
+  	Attack_Min_1:      7  Attack_Max_1:     18
+  	Attack_Min_2:      7  Attack_Max_2:     18
+  	Attack_Min_3:      7  Attack_Max_3:     20
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_dreugh_wax
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           20  Idle_3:           20  Idle_4:           20  Idle_5:           20
+  	Idle_6:           20  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_muskratcol_tame" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_MuskratCol_Tame
+    MODL: Model:pc\cr\pc_muskrat_collar.nif
+    CNAM: Sound_Gen_Creature:Rat
+    FNAM: Name:War Muskrat
+    SCRI: Script:GVEA_BeastM_Cyr_MRat
+    NPDT: Type:     (Creature)  Lev:               5
+  	Str:              22  Int:              27  Wil:               0  Agi:              22
+  	Spd:               8  End:              72  Per:             100  Lck:              30
+  	Health:           30  Spell_Points:     10  Fatigue:         300  Soul:             12
+  	Combat:           35  Magic:            90  Stealth:          20
+  	Attack_Min_1:      1  Attack_Max_1:      5
+  	Attack_Min_2:      1  Attack_Max_2:      5
+    CNAM: Sound_Gen_Creature:Rat
+    FNAM: Name:War Muskrat
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               5
+  	Str:              22  Int:              27  Wil:               0  Agi:              22
+  	Spd:               8  End:              72  Per:             100  Lck:              30
+  	Health:           30  Spell_Points:     10  Fatigue:         300  Soul:             12
+  	Combat:           35  Magic:            90  Stealth:          20
+  	Attack_Min_1:      1  Attack_Max_1:      5
+  	Attack_Min_2:      1  Attack_Max_2:      5
+  	Attack_Min_3:      1  Attack_Max_3:      5
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_Cyr_Random_FaunMuskratFur
+   *NPCO: Count:1  Object:random_rat_meat
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           50  Idle_4:           50  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_nix-hound_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Nix-hound_X
+    MODL: Model:r\NixHound.NIF
+    FNAM: Name:Nix-Hound
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               7
+  	Str:              50  Int:              50  Wil:              30  Agi:              50
+  	Spd:              28  End:              50  Per:              50  Lck:              50
+  	Health:           23  Spell_Points:     10  Fatigue:         400  Soul:             10
+  	Combat:           30  Magic:            90  Stealth:          20
+  	Attack_Min_1:      1  Attack_Max_1:      6
+  	Attack_Min_2:      1  Attack_Max_2:      6
+  	Attack_Min_3:      1  Attack_Max_3:      6
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:ingred_hound_meat_01
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           50  Idle_4:            0  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_redoranhnd_tame" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_RedoranHnd_Tame
+    MODL: Model:tr\cr\tr_cr_redoranhound_01.nif
+    CNAM: Sound_Gen_Creature:kagouti
+    FNAM: Name:Hunting Hound
+    SCRI: Script:GVEA_BeastM_Mnlnd_HHound
+    NPDT: Type:     (Creature)  Lev:               7
+  	Str:             110  Int:              20  Wil:              70  Agi:              80
+  	Spd:              24  End:             255  Per:              60  Lck:              20
+  	Health:          113  Spell_Points:    100  Fatigue:         500  Soul:            100
+  	Combat:           60  Magic:            90  Stealth:         100
+  	Attack_Min_1:      6  Attack_Max_1:     18
+  	Attack_Min_2:      6  Attack_Max_2:     18
+    CNAM: Sound_Gen_Creature:kagouti
+    FNAM: Name:Hunting Hound
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               7
+  	Str:             110  Int:              20  Wil:              70  Agi:              80
+  	Spd:              24  End:             255  Per:              60  Lck:              20
+  	Health:          113  Spell_Points:    100  Fatigue:         500  Soul:            100
+  	Combat:           60  Magic:            90  Stealth:         100
+  	Attack_Min_1:      6  Attack_Max_1:     18
+  	Attack_Min_2:      6  Attack_Max_2:     18
+  	Attack_Min_3:      6  Attack_Max_3:     18
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_IngCrea_RedoranHoundChitin_01
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0xa00000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           20  Idle_4:           30  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_riekling_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Riekling_X
+    MODL: Model:r\IceMinion.NIF
+    FNAM: Name:Riekling
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              10
+  	Str:              90  Int:              50  Wil:              50  Agi:              50
+  	Spd:              50  End:              50  Per:              50  Lck:              50
+  	Health:          100  Spell_Points:     50  Fatigue:         800  Soul:            100
+  	Combat:           80  Magic:            50  Stealth:          50
+  	Attack_Min_1:      1  Attack_Max_1:     15
+  	Attack_Min_2:      2  Attack_Max_2:     15
+  	Attack_Min_3:      3  Attack_Max_3:     15
+  	Gold:              0
+    FLAG: 0x004c (Walks, Red_Blood, Weapon_And_Shield)
+   *NPCO: Count:1  Object:BM_Ice minion_Shield1
+   *NPCO: Count:1  Object:GVEA_Gob_Weps
+   *NPCO: Count:1  Object:random_riekling_loot
+   *NPCS: Spell:immune to frost
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_sabcat_tame" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_SabCat_Tame
+    MODL: Model:Sky\r\Sky_Sabre_Cat_01.nif
+    FNAM: Name:Sabre Cat
+    SCRI: Script:GVEA_BeastM_Sky_SabCat
+    NPDT: Type:     (Creature)  Lev:              20
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              13  End:              60  Per:              50  Lck:              50
+  	Health:          180  Spell_Points:     50  Fatigue:         600  Soul:            250
+  	Combat:           50  Magic:            70  Stealth:          90
+    MODL: Model:Sky\r\Sky_Sabre_Cat_01.nif
+    FNAM: Name:Sabre Cat
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              20
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              13  End:              60  Per:              50  Lck:              50
+  	Health:          180  Spell_Points:     50  Fatigue:         600  Soul:            250
+  	Combat:           50  Magic:            70  Stealth:          90
+  	Attack_Min_1:     15  Attack_Max_1:     50
+  	Attack_Min_2:     15  Attack_Max_2:     50
+  	Attack_Min_3:     15  Attack_Max_3:     50
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:2  Object:T_Sky_Random_FaunSabrecatTooth
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_sload_1" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Sload_1
+    MODL: Model:pc\cr\PC_Sload_01.nif
+    CNAM: Sound_Gen_Creature:ogrim
+    FNAM: Name:Sload
+    SCRI: Script:GVEA_T1_Sload_Generic
+    NPDT: Type:     (Creature)  Lev:              30
+  	Str:             100  Int:             100  Wil:             100  Agi:              50
+  	Spd:              20  End:             100  Per:             100  Lck:              50
+  	Health:          300  Spell_Points:    500  Fatigue:         400  Soul:            400
+  	Combat:           60  Magic:            90  Stealth:          60
+  	Attack_Min_1:     25  Attack_Max_1:     55
+  	Attack_Min_2:     25  Attack_Max_2:     55
+    CNAM: Sound_Gen_Creature:guar
+    FNAM: Name:Tiger Guar
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               5
+  	Str:             255  Int:              50  Wil:              40  Agi:              50
+  	Spd:              45  End:              60  Per:              50  Lck:              50
+  	Health:           60  Spell_Points:      5  Fatigue:         410  Soul:             40
+  	Combat:           40  Magic:            90  Stealth:          20
+  	Attack_Min_1:      3  Attack_Max_1:     20
+  	Attack_Min_2:      3  Attack_Max_2:     20
+  	Attack_Min_3:      3  Attack_Max_3:     20
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.15
+   *NPCO: Count:3  Object:T_Mw_Random_FaunTigerGuarHide
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x1c80000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           20  Idle_4:           20  Idle_5:           20
+  	Idle_6:           10  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_trllsw_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_TrllSw_X
+    MODL: Model:TR\cr\tr_swamp_troll.nif
+    FNAM: Name:Swamp Troll
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               9
+  	Str:             100  Int:              30  Wil:              30  Agi:              30
+  	Spd:               8  End:             100  Per:              30  Lck:              40
+  	Health:          200  Spell_Points:    150  Fatigue:         500  Soul:            100
+  	Combat:           90  Magic:            60  Stealth:          20
+  	Attack_Min_1:      5  Attack_Max_1:     30
+  	Attack_Min_2:      5  Attack_Max_2:     30
+  	Attack_Min_3:      5  Attack_Max_3:     30
+  	Gold:              0
+    FLAG: 0x0058 (Swims, Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_Mw_Random_FaunTrollfat
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           30  Idle_3:           30  Idle_4:           30  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_trollarmor_01_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_TrollArmor_01_X
+    MODL: Model:tr\cr\TR_troll_cave01.nif
+    FNAM: Name:Cave Troll
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              20
+  	Str:              80  Int:              20  Wil:              60  Agi:              60
+  	Spd:              50  End:              95  Per:              50  Lck:              50
+  	Health:          300  Spell_Points:     50  Fatigue:         550  Soul:            200
+  	Combat:           80  Magic:            30  Stealth:          60
+  	Attack_Min_1:     10  Attack_Max_1:     35
+  	Attack_Min_2:     10  Attack_Max_2:     35
+  	Attack_Min_3:     10  Attack_Max_3:     35
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_Glb_Random_FaunCaveTrollEar
+   *NPCO: Count:1  Object:T_Mw_Random_FaunTrollfat
+   *NPCS: Spell:regenerate [ability]
+   *NPCS: Spell:weakness fire_50
+    AIDT: Hello:0  Unknown_1:0  Fight:90  Flee:20  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:        512  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_trollarmor_02_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_TrollArmor_02_X
+    MODL: Model:tr\cr\tr_troll_armor_04.nif
+    CNAM: Sound_Gen_Creature:T_Glb_Cre_TrollCave_01
+    FNAM: Name:Armored Troll Champion
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              30
+  	Str:              95  Int:              20  Wil:              60  Agi:              65
+  	Spd:              35  End:             100  Per:              50  Lck:              50
+  	Health:          430  Spell_Points:     50  Fatigue:         650  Soul:            200
+  	Combat:           95  Magic:            30  Stealth:          60
+  	Attack_Min_1:     35  Attack_Max_1:     45
+  	Attack_Min_2:     35  Attack_Max_2:     45
+  	Attack_Min_3:     35  Attack_Max_3:     45
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.10
+   *NPCO: Count:1  Object:T_Com_Iron_GSword_01
+   *NPCO: Count:1  Object:T_Com_IronSkull_PauldronR_01
+   *NPCO: Count:1  Object:T_Com_IronSpike_PauldronL_01
+   *NPCO: Count:1  Object:T_Mw_Random_FaunTrollfat
+   *NPCS: Spell:regenerate [ability]
+   *NPCS: Spell:weakness fire_50
+    AIDT: Hello:0  Unknown_1:0  Fight:90  Flee:20  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:        512  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_trollarmor_03_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_TrollArmor_03_X
+    MODL: Model:tr\cr\tr_troll_armor_03.nif
+    CNAM: Sound_Gen_Creature:T_Glb_Cre_TrollCave_01
+    FNAM: Name:Armored Troll Stalker
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              26
+  	Str:              90  Int:              20  Wil:              60  Agi:              65
+  	Spd:              45  End:             100  Per:              50  Lck:              50
+  	Health:          360  Spell_Points:     50  Fatigue:         650  Soul:            200
+  	Combat:           90  Magic:            30  Stealth:          60
+  	Attack_Min_1:     25  Attack_Max_1:     40
+  	Attack_Min_2:     25  Attack_Max_2:     40
+  	Attack_Min_3:     25  Attack_Max_3:     40
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.04
+   *NPCO: Count:1  Object:T_Com_Iron_Warpick_01
+   *NPCO: Count:1  Object:T_De_NetchStalker_Helm_01
+   *NPCO: Count:1  Object:T_Mw_Random_FaunTrollfat
+   *NPCS: Spell:regenerate [ability]
+   *NPCS: Spell:weakness fire_50
+    AIDT: Hello:0  Unknown_1:0  Fight:90  Flee:20  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:        512  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_trollarmor_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_TrollArmor_X
+    MODL: Model:tr\cr\tr_troll_armor_01.nif
+    CNAM: Sound_Gen_Creature:T_Glb_Cre_TrollCave_01
+    FNAM: Name:Armored Troll Brute
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              26
+  	Str:              90  Int:              20  Wil:              60  Agi:              65
+  	Spd:              35  End:             100  Per:              50  Lck:              50
+  	Health:          400  Spell_Points:     50  Fatigue:         650  Soul:            200
+  	Combat:           90  Magic:            30  Stealth:          60
+  	Attack_Min_1:     25  Attack_Max_1:     40
+  	Attack_Min_2:     25  Attack_Max_2:     40
+  	Attack_Min_3:     25  Attack_Max_3:     40
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.07
+   *NPCO: Count:1  Object:T_Com_Iron_GSword_01
+   *NPCO: Count:1  Object:T_Com_IronSpike_PauldronR_01
+   *NPCO: Count:1  Object:T_Com_IronSpike_PauldronL_01
+   *NPCO: Count:1  Object:T_Mw_Random_FaunTrollfat
+   *NPCS: Spell:regenerate [ability]
+   *NPCS: Spell:weakness fire_50
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_wolfcol2_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_WolfCol2_X
+    MODL: Model:pc\cr\pc_whitewolf.nif
+    CNAM: Sound_Gen_Creature:BM_wolf_grey
+    FNAM: Name:Highlands Wolf
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               5
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              40  End:              50  Per:              50  Lck:              50
+  	Health:           60  Spell_Points:     50  Fatigue:         400  Soul:             50
+  	Combat:           80  Magic:            50  Stealth:          50
+  	Attack_Min_1:      1  Attack_Max_1:     15
+  	Attack_Min_2:      1  Attack_Max_2:     15
+  	Attack_Min_3:      1  Attack_Max_3:     15
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+    XSCL: Scale:1.20
+   *NPCO: Count:1  Object:random_wolf_pelt
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           10  Idle_3:           20  Idle_4:           20  Idle_5:           30
+  	Idle_6:           20  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_wolfcol_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_WolfCol_X
+    MODL: Model:pc\cr\pc_wolf.nif
+    CNAM: Sound_Gen_Creature:BM_wolf_grey
+    FNAM: Name:Colovian Wolf
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               5
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              40  End:              50  Per:              50  Lck:              50
+  	Health:          120  Spell_Points:     50  Fatigue:         400  Soul:             50
+  	Combat:           80  Magic:            50  Stealth:          50
+  	Attack_Min_1:      7  Attack_Max_1:     12
+  	Attack_Min_2:      7  Attack_Max_2:     12
+  	Attack_Min_3:      7  Attack_Max_3:     12
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_wolf_pelt
+   *NPCS: Spell:yellow tick
+   *NPCS: Spell:resist magicka_50
+   *NPCS: Spell:resist paralysis
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           10  Idle_3:           20  Idle_4:           20  Idle_5:           30
+  	Idle_6:           20  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_wolf_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Wolf_X
+    MODL: Model:r\Wolf_Black.NIF
+    FNAM: Name:Wolf
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              10
+  	Str:             100  Int:              50  Wil:              50  Agi:              80
+  	Spd:              40  End:              50  Per:              50  Lck:              50
+  	Health:           60  Spell_Points:     50  Fatigue:         400  Soul:             50
+  	Combat:           80  Magic:            50  Stealth:          50
+  	Attack_Min_1:      1  Attack_Max_1:     15
+  	Attack_Min_2:      1  Attack_Max_2:     15
+  	Attack_Min_3:      1  Attack_Max_3:     15
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_wolf_pelt
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           10  Idle_3:           20  Idle_4:           20  Idle_5:           30
+  	Idle_6:           20  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_wormmth_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Wormmth_X
+    MODL: Model:Sky\r\Sky_Wormmouth_01.nif
+    CNAM: Sound_Gen_Creature:kagouti
+    FNAM: Name:Wormmouth
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:               4
+  	Str:              90  Int:              30  Wil:              50  Agi:              75
+  	Spd:              45  End:              67  Per:             100  Lck:              30
+  	Health:           45  Spell_Points:     20  Fatigue:         400  Soul:             20
+  	Combat:           50  Magic:            90  Stealth:          20
+  	Attack_Min_1:      4  Attack_Max_1:     12
+  	Attack_Min_2:      4  Attack_Max_2:     12
+  	Attack_Min_3:      4  Attack_Max_3:     12
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:T_Ham_Random_FaunWormmouth
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+  
+  Record: CREA "gvea_t1_durzog_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_durzog_X
+    MODL: Model:r\Durzog.NIF
+    FNAM: Name:Durzog
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              10
+  	Str:              70  Int:              50  Wil:              30  Agi:              50
+  	Spd:              73  End:              50  Per:              50  Lck:              50
+  	Health:          175  Spell_Points:     10  Fatigue:         400  Soul:             50
+  	Combat:           80  Magic:            50  Stealth:          20
+  	Attack_Min_1:     10  Attack_Max_1:     35
+  	Attack_Min_2:     10  Attack_Max_2:     35
+  	Attack_Min_3:     10  Attack_Max_3:     35
+  	Gold:              0
+    FLAG: 0x0058 (Swims, Walks, Red_Blood)
+    XSCL: Scale:0.80
+   *NPCO: Count:1  Object:ingred_durzog_meat_01
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           50  Idle_3:           50  Idle_4:            0  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: CREA "gvea_t1_frost_boar_x" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_frost_boar_X
+    MODL: Model:r\Mount.NIF
+    FNAM: Name:Tusked Bristleback
+>   SCRI: Script:GVEA_T1_Cre_Generic
+    NPDT: Type:     (Creature)  Lev:              15
+  	Str:             100  Int:              50  Wil:              50  Agi:              70
+  	Spd:              25  End:              50  Per:              50  Lck:              50
+  	Health:          200  Spell_Points:     50  Fatigue:         800  Soul:            150
+  	Combat:           90  Magic:            50  Stealth:          50
+  	Attack_Min_1:      9  Attack_Max_1:     33
+  	Attack_Min_2:      9  Attack_Max_2:     33
+  	Attack_Min_3:      9  Attack_Max_3:     33
+  	Gold:              0
+    FLAG: 0x0048 (Walks, Red_Blood)
+   *NPCO: Count:1  Object:random_boar_leather
+   *NPCS: Spell:immune to paralysis
+   *NPCS: Spell:immune to poison
+   *NPCS: Spell:immune to frost
+    AIDT: Hello:0  Unknown_1:0  Fight:0  Flee:0  Alarm:0  Unknown_2:000000  Services:[0x0000 ()]
+   *AI_W: Distance:          0  Duration:          5  Time_Of_Day:       0  Unknown_1:         0
+  	Idle_2:           60  Idle_3:           20  Idle_4:           10  Idle_5:            0
+  	Idle_6:            0  Idle_7:            0  Idle_8:            0  Idle_9:            0
+  	Unknown_2:         1
+  
+  Record: BODY "gvea_trmpthd" Flags:0x0000 ()
+    NAME: ID:GVEA_TrmptHd
+    MODL: Model:GVEA\TrmptHd.nif
+    FNAM: Skin_Race:Argonian
+    BYDT: Part:(Hair)  Skin_Type:(Normal)  Flags:[0x0000 (Playable)]  Part_Type:(Armor)
+  
+  Record: BODY "gvea_sandar_b_fan_hair_01" Flags:0x0000 ()
+    NAME: ID:GVEA_sandar_b_fan_hair_01
+    MODL: Model:sa\b\fan_hair_01.nif
+    FNAM: Skin_Race:Wood Elf
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:1
+>  *CNAM: Creature_ID:GVEA_T1_Creatures_Mrrwnd_Vdnfl
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_bmrkt" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_BMrkt
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:5
+   *CNAM: Creature_ID:GVEA_T1_TrollArmor_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Goblin_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_TrollArmor_03_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_TrollArmor_02_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_TrollArmor_01_X
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_cyr" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_Cyr
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:5
+   *CNAM: Creature_ID:GVEA_T1_BearCol_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Alphyn_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_MuskratCol_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_WolfCol2_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_WolfCol_X
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_mrrwnd_mnlnd" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_Mrrwnd_Mnlnd
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:4
+   *CNAM: Creature_ID:GVEA_T1_durzog_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_RedoranHnd_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_TrllSw_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_TigGuar_X
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_mrrwnd_vdnfl" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_Mrrwnd_Vdnfl
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:3
+   *CNAM: Creature_ID:GVEA_T1_Kagouti_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Alit_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Nix-hound_X
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_skyrim" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_Skyrim
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:2
+   *CNAM: Creature_ID:GVEA_T1_Wormmth_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_SabCat_X
+    INTV: Level:1
+  
+> Record: LEVC "gvea_t1_creatures_solsthiem" Flags:0x0000 ()
+>   NAME: ID:GVEA_T1_Creatures_Solsthiem
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:4
+   *CNAM: Creature_ID:GVEA_T1_frost_boar_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Bear_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Riekling_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Wolf_X
+    INTV: Level:1
+  
+  Record: LEVC "gvea_t1_cyr" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Cyr
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:6
+   *CNAM: Creature_ID:GVEA_T1_Cyr_Nib_M_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Cyr_CoLam_M_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Cyr_Drg_M_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Cyr_Lth_M_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Cyr_Ebw_M_X
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_RDT_RDT_M_X
+    INTV: Level:1
+  
+   *CNAM: Creature_ID:GVEA_T1_Fighters_ManMer
+    INTV: Level:1
+>  *CNAM: Creature_ID:GVEA_T1_Creatures
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Fighters_ManMer
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Fighters_ManMer
+    INTV: Level:1
+  
+  Record: LEVC "gvea_t1_fightersguild" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_FightersGuild
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:4
+   *CNAM: Creature_ID:GVEA_T1_FtG_NL_M_Cyr_1
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_FtG_NL_M_Nor_1
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_FtG_NL_M_Orc_1
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_FtG_NL_M_Rga_1
+    INTV: Level:1
+  
+  Record: LEVC "gvea_t1_fighters_manmer" Flags:0x0000 ()
+    NAME: ID:GVEA_T1_Fighters_ManMer
+    DATA: List_Flags:[0x0000 ()]
+    NNAM: Chance_None:0
+    INDX: Item_Count:13
+   *CNAM: Creature_ID:GVEA_T1_Dun
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Alt
+    INTV: Level:1
+   *CNAM: Creature_ID:GVEA_T1_Arg
+  		Player -> AddItem, "Gold_001", 1000
+  
+> 		AddToLevCreature, "GVEA_T1_Creatures", "GVEA_T1_Creatures_BMrkt", 1
+  
+  		set GVEA_PlayerBonus to ( GVEA_PlayerBonus + 100 )
+  
+  Record: INFO "193231244193913707" (Topic:fighters for the vivec arena) Flags:0x0000 ()
+    INAM: ID:193231244193913707
+    PNAM: Prev_ID:12101230137793835
+    NNAM: Next_ID:809130413275129408
+    DATA: Disposition:0  Rank:None  Sex:None  PC_Rank:None
+    ONAM: Actor:GVEA_QuestGiver
+    NAME: Response:
+  Those animals from Cyrodiil will really bring in the crowd. Great job! Here's 1000 drakes. In addition, every time 
+you win a match, you will earn an extra 100 drakes on top of any other bonuses you may have earned. Why not stop by 
+the pit and watch one of those Colovian bears maul someone, eh?
+   *SCVR: Index:0  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_Beast_Cyr
+    INTV: Compare_Value:20
+    BNAM: Result:	Journal, GVEA_Beast_Cyr, 30
+  
+  		Player -> AddItem, "Gold_001", 1000
+  
+  		StartScript, GVEA_Cyrodiil_Fighters_Added
+  
+  		set GVEA_PlayerBonus to ( GVEA_PlayerBonus + 100 )
+  
+  Record: INFO "809130413275129408" (Topic:fighters for the vivec arena) Flags:0x0000 ()
+    INAM: ID:809130413275129408
+    PNAM: Prev_ID:193231244193913707
+    NNAM: Next_ID:789622234420727896
+    DATA: Disposition:0  Rank:None  Sex:None  PC_Rank:None
+    ONAM: Actor:GVEA_QuestGiver
+    NAME: Response:
+  Yes, we just received them, actually. I've never even heard of Solstheim, but these creatures should pull quite the 
+crowd. Here's 1000 drakes. In addition, every time you win a match, you will earn an extra 100 drakes on top of any 
+other bonuses you may have earned. Why not stop by the pit and watch a bear maul someone, eh?
+   *SCVR: Index:0  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_Beast_Sols
+  		Player -> AddItem, "Gold_001", 1000
+  
+> 		AddToLevCreature, "GVEA_T1_Creatures", "GVEA_T1_Creatures_Mrrwnd_Mnlnd", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank03", "GVEA_T0_R3_TigG_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank03", "GVEA_T0_R3_TrSw_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank03", "GVEA_T0_R3_RdHnd_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank04", "GVEA_T0_R4_Durz_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R3_TigG_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R3_TrSw_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R3_RdHnd_01", 1
+  
+  		AddToLevCreature, "GVEA_T0_Rank10", "GVEA_T0_R4_Durz_01", 1
+  
+  		set GVEA_PlayerBonus to ( GVEA_PlayerBonus + 100 )
+  
+  Record: INFO "1680929737304884851" (Topic:fighters for the vivec arena) Flags:0x0000 ()
+    INAM: ID:1680929737304884851
+    PNAM: Prev_ID:188719407301371917
+    NNAM: Next_ID:1580217617764020854
+    DATA: Disposition:0  Rank:None  Sex:None  PC_Rank:None
+    ONAM: Actor:GVEA_QuestGiver
+    NAME: Response:
+  Go down to the docks and give Galder his package. He should stick out to you, will probably have some guard animal 
+with him.
+   *SCVR: Index:0  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_Beast_Mnlnd
+    INTV: Compare_Value:10
+  
+
+

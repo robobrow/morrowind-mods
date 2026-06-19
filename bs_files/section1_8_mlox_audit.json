@@ -1,0 +1,3523 @@
+﻿[
+    {
+        "Section":  1,
+        "Mod":  "Tamriel_Data",
+        "Found":  true,
+        "HitCount":  31,
+        "Hits":  [
+                     {
+                         "LineNumber":  814,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]]]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  2221,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; The TR addon has dependencies on Map 1 and Map 2 as well. For this rule we\u0027ll just check for Tamriel_Data.esm, which is where the armour information is held",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  2226,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  5756,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6783,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  8703,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  18527,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23416,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  24447,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  24450,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;\"load it after Tamriel_Data.esm. TR_Mainland.esm, MW Containers Animated.esp\"",
+                         "OtherMods":  [
+                                           "TR_Mainland.esm",
+                                           "Animated.esp"
+                                       ]
+                     },
+                     {
+                         "LineNumber":  30104,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Make sure to have [...] Tamriel_Data [...] installed [to use \"Province: Cyrodiil\"]\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  30105,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Download \"Tamriel_Data\" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  30108,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  32678,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  33406,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: Dependent on Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  33410,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  34068,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  34221,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35404,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Danae: changed all TR_DATA.esm to Tamriel_Data.esm",
+                         "OtherMods":  "TR_DATA.esm"
+                     },
+                     {
+                         "LineNumber":  35406,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;\"The regions are defined in Tamriel_Data and if a cell has a region id that doesn\u0027t yet exist, it will produce [Unable to find Region] error.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35409,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35509,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL\tTamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35568,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35573,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35594,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL\tTamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35599,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL\tTamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35983,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  37481,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[ALL Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  38113,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  40519,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  41057,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel_Data.esm",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "OAAB_Data",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "OAAB_Data HD",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "SOV_Data",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "An Addendum to Tamrielic Lore Data",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Morrowind Optimization Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Unofficial Morrowind Official Plugins Patched",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  65,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Unofficial Morrowind Official Plugins Patched.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Patch for Purists",
+        "Found":  true,
+        "HitCount":  11,
+        "Hits":  [
+                     {
+                         "LineNumber":  86,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists - Book Typos.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  87,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists - Semi-Purist Fixes.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  213,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "!!! \"Morrowind Patch Project\" (MPP) and \"Unofficial Morrowind Patch Project\" (UMPP) are terribly obsolete and rather controversial. Use \"Patch for Purists\" instead ( https://www.nexusmods.com/morrowind/mods/45096 ), unless you are using \"Morrowind Rebirth\" in which case use the provided version of the \"Morrowind Patch Project\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  2242,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Patch for Purists\" already fixed those issues. Only use \"Patch for Purists\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  2250,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists.esm",
+                         "OtherMods":  "Purists.esm"
+                     },
+                     {
+                         "LineNumber":  6611,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Made obsolete by \"Patch for Purists\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6613,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists.esm",
+                         "OtherMods":  "Purists.esm"
+                     },
+                     {
+                         "LineNumber":  13071,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists.esm",
+                         "OtherMods":  "Purists.esm"
+                     },
+                     {
+                         "LineNumber":  13999,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "This mod is not recommended anymore, use \"Patch for Purists\" ( https://www.nexusmods.com/morrowind/mods/45096 ) instead.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  21329,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Made obsolete by \"Patch for Purists\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  28291,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Patch for Purists fixes the ownership of the potion chest in Sadrith Mora Mages Guild.",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Wares Ultimate",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "All Races and Classes Unlocked - Vanilla and Tamriel_Data",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Skip Tutorial",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Expeditious Exit",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Master Index Journalfix",
+        "Found":  true,
+        "HitCount":  3,
+        "Hits":  [
+                     {
+                         "LineNumber":  21262,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Master Index Journalfix [DeusXMachina]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  21265,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "DeusXMachina\u0027s \"Master Index Journalfix\" only works if you have the official \"Master Index\" plugin activated as well!",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  21279,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "There is no need to run \"Master Index Journalfix\" by DeusXMachina with these mods.",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Magicka Expanded",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Skills Module",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Quest Skill Reward Fix",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Skill Increase GMST Fix",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Reputation Fixes",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Dubdilla Location Fix",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  40290,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Dubdilla Location Fix.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Adamantium Ore Fix",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Expansion Delay",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  9596,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Expansion Delay.esp",
+                         "OtherMods":  "Delay.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Bloodmoon Rebalance",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  66,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Bloodmoon Rebalance.esp",
+                         "OtherMods":  "Rebalance.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  1,
+        "Mod":  "Tribunal Rebalance",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  67,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "tribunal rebalance.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Tamriel Rebuilt",
+        "Found":  true,
+        "HitCount":  62,
+        "Hits":  [
+                     {
+                         "LineNumber":  234,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Grass Beta_Tamriel rebuilt.esp",
+                         "OtherMods":  "rebuilt.esp"
+                     },
+                     {
+                         "LineNumber":  251,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Grass_Tamriel Rebuilt.esp",
+                         "OtherMods":  "Rebuilt.esp"
+                     },
+                     {
+                         "LineNumber":  807,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! If you do not have Tribunal, Bloodmoon, and \"Tamriel Rebuilt\" installed you will NEED to use the folder \"Optional - Ingredient Retexture\" to use most of these mods.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  2223,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "The \u0027AIM- TR Compatability Patch.esp\u0027 should only be loaded if you have \"Tamriel Rebuilt\" installed.",
+                         "OtherMods":  "Patch.esp"
+                     },
+                     {
+                         "LineNumber":  2237,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "AIM- Unarmored Booster Tamriel Rebuilt.esp",
+                         "OtherMods":  "Rebuilt.esp"
+                     },
+                     {
+                         "LineNumber":  5750,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Tamriel Rebuilt add-on",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  5753,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "If you use \"Tamriel Rebuilt\" there is patch for this plugin.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6176,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"The BlackMill\" normally conflicts with \"Tamriel Rebuilt\", but abot has created a version that is compatible.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6189,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"TheBlackMill11FMN\" (abot\u0027s moved Black Mill) has a landmass conflict with \"Tamriel Rebuilt\" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry \u0027from TheBlackMill11FMN.esp\u0027 in Enchanted Editor for that cell to fix the conflict.",
+                         "OtherMods":  "TheBlackMill11FMN.esp"
+                     },
+                     {
+                         "LineNumber":  6775,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\u0027abotBoatsTR.esp\u0027 - If you have \"Tamriel Rebuilt\" installed.",
+                         "OtherMods":  "\u0027abotBoatsTR.esp"
+                     },
+                     {
+                         "LineNumber":  6791,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;BTB Settings overwrites the cell name for Ayemar from Tamriel Rebuilt",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6796,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32 - BTB Settings overwrites the cell name for Ayemar from Tamriel Rebuilt",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  6923,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Book Rotate - Tamriel Rebuilt Patch.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  8699,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[Container Sounds - TR.esp] is an addon [to Neoptolemus\u0027 \"Container Sounds\"] for usage with Tamriel Rebuilt\"",
+                         "OtherMods":  "TR.esp"
+                     },
+                     {
+                         "LineNumber":  10930,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32 - Needs to load after Darknut\u0027s GDR, modifies some of its LIGH records. Also Tamriel Rebuilt, but that\u0027s an ESM",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  13692,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: Verified Silgrad Tower LAND conflict in TESPCD. Tamriel Rebuilt maps 1 \u0026 2 _do not_ conflict with any Glory Road records",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  14614,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: See Tamriel Rebuilt section for Conflict information",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  14668,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\u0027abotGuardsTR.esp\u0027 - If you have both expansions and \"Tamriel Rebuilt\".",
+                         "OtherMods":  "\u0027abotGuardsTR.esp"
+                     },
+                     {
+                         "LineNumber":  14674,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! abot\u0027s \"Guards\" adds a script to the guards defined in Morrowind (including its expansions and \"Tamriel Rebuilt\", depending on the version of abot\u0027s mod you use). These mods add their own guards and won\u0027t have abot\u0027s scripts running on them. If you run one of these mods and abot\u0027s *and* use TESTool\u0027s Merged Objects plugin then some, and only some, of the new, added guards will respond in the way abot\u0027s mod sets them to. The guards unique to the mods listed won\u0027t.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  20960,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;\"Oddly, this conflicts with Tamriel Rebuilt. I get a bunch of warnings when I\u0027m near Mehir.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23410,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; Tamriel Rebuilt addon",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23413,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[MCA - TR Addon.esp] adds MCA NPCs and creatures to Tamriel Rebuilt Sacred East. Also adds some of the new TR items to the MCA leveled lists. Requires Tamriel Rebuilt.\"",
+                         "OtherMods":  "Addon.esp"
+                     },
+                     {
+                         "LineNumber":  23506,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; Tamriel Rebuilt addon",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23509,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Spirithawke has updated the \"Tamriel Rebuilt\" addon for Neoptolemus\u0027 \"Morrowind Comes Alive\" so that it works with v1.5 of \"Tamriel Rebuilt\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23946,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"MCA7TRnames.esp\" requires version 7 of Neoptolemus\u0027 \"Morrowind Comes Alive\" and its Tamriel Rebuilt Addon",
+                         "OtherMods":  "MCA7TRnames.esp"
+                     },
+                     {
+                         "LineNumber":  23965,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"MCA8TRnames.esp\" requires version 8.1 of Neoptolemus\u0027 \"Morrowind Comes Alive\" and its Tamriel Rebuilt Addon",
+                         "OtherMods":  "MCA8TRnames.esp"
+                     },
+                     {
+                         "LineNumber":  24443,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Requirements: MW Containers Animated.esp by qqqbbb, Arcimaestro Antares, Phaedrus, v 1.2; Tamriel Rebuilt - Sacred East 1.5\"",
+                         "OtherMods":  "Animated.esp"
+                     },
+                     {
+                         "LineNumber":  29525,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Envy123 has released a moved version of Pinkertonius\u0027 \"PMR - Sea of Destiny Complete\" which is fully compatible with Tamriel Rebuilt.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  30211,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "QuickCharTR.esp - If you have Tamriel Rebuilt",
+                         "OtherMods":  "QuickCharTR.esp"
+                     },
+                     {
+                         "LineNumber":  30218,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"If you have Tamriel Rebuilt installed, use QuickCharTR.esp.\"",
+                         "OtherMods":  "QuickCharTR.esp"
+                     },
+                     {
+                         "LineNumber":  32681,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Signy Signposts(!): Tamriel Rebuilt 1.1 [Earth Wyrm]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  32685,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "( Ref: \"Earth Wyrm, Signy Signposts(!) - Tamriel Rebuilt.txt\" )",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  32835,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "abotSiltStridersTR1612.esp - If you use Tamriel Rebuilt 1612 or newer.",
+                         "OtherMods":  "abotSiltStridersTR1612.esp"
+                     },
+                     {
+                         "LineNumber":  32836,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "abotSiltStridersTR.esp - If you use an earlier version of Tamriel Rebuilt.",
+                         "OtherMods":  "abotSiltStridersTR.esp"
+                     },
+                     {
+                         "LineNumber":  32837,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "abotSiltStriders.esp  - If you do not use Tamriel Rebuilt.",
+                         "OtherMods":  "abotSiltStriders.esp"
+                     },
+                     {
+                         "LineNumber":  32844,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"IF YOU HAVE TAMRIEL REBUILT INSTALLED, LOAD [...] abotSiltStridersTR.esp\"",
+                         "OtherMods":  "abotSiltStridersTR.esp"
+                     },
+                     {
+                         "LineNumber":  32960,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;\"Both islands have been moved north to make the mod compatible with Tamriel Rebuilt.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  33404,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Tamriel Rebuilt ingredient sorter addon",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  34218,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Starfire over Telvannis requires Starfire\u0027s NPC Additions and Tamriel Rebuilt",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35402,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @TR (Tamriel Rebuilt) 16.12 [Tamriel Rebuilt team]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35417,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Do not load Tamriel Rebuilt\u0027s old maps (\"Map 1 - Telvannis\" or \"Map 2 - Antediluvian Secrets\") with \u0027TR_Mainland.esm\u0027, which contains all previously released \"Tamriel Rebuilt\" maps.",
+                         "OtherMods":  "\u0027TR_Mainland.esm"
+                     },
+                     {
+                         "LineNumber":  35470,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Mountainous Red Mountain replacer which also causes major placement issues [with \"Tamriel Rebuilt\"], especially in the Velothi Mountains.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35476,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"The On The Rocks\", which is known to causes severe placement issues in \"Tamriel Rebuilt\" areas.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35505,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Tamriel Rebuilt: Census and Excise Links [The \"Bloodthirsty\" Crustacean]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35550,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! With both \"Tamriel Rebuilt: Census and Excise Links\" and Bethesda\u0027s \"Siege at Firemoth\" (or a mod which includes it) enabled, there will be two boat captains to talk to and two superimposed gate objects in Seyda Neen.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35563,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Tamriel Rebuilt Map 1 CharGen 2.0 [Garif]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35565,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[Requires] ; ( Ref: \"Tamriel Rebuilt Character Generation - Firewatch Readme.txt\" )",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35566,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Tamriel Rebuilt Character Generation - Firewatch.esp",
+                         "OtherMods":  "Firewatch.esp"
+                     },
+                     {
+                         "LineNumber":  35570,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[Requires] ; ( Ref: \"Tamriel Rebuilt Map 1 CharGen Firewatch v2.rar\\Readme.txt\" )",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35575,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[Conflict] ; ( Ref: \"Tamriel Rebuilt Map 1 CharGen Firewatch v2.rar\\Readme.txt\" )",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35576,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Tamriel Rebuilt Map 1 CharGen\" conflicts with \"Siege at Firemoth\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35590,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Tamriel Rebuilt Transport Links 2.0 [HowlingSnail]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  35980,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Aeven\u0027s \"Telvannis Comes Alive\" requires version 5.2 of Neoptolemus\u0027 \"Morrowind Comes Alive\" and \"Tamriel Rebuilt\" Maps 1 and 2",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  36083,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Texture Fix - Tamriel Rebuilt 2.0 [Slartibartfast]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  36086,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "!! \"[Slartibartfast\u0027s \"Texture Fix - Tamriel Rebuilt\"] is totally deprecated, its fixes have been included into [Tamriel Rebuilt] since Sacred East [in 2013]\".",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  37475,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; Tamriel Rebuilt addon",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  37478,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[The Undead - TR Addon.esp adds] the new undead creatures to the Tamriel Rebuilt leveled lists.\"",
+                         "OtherMods":  "Addon.esp"
+                     },
+                     {
+                         "LineNumber":  38105,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Tamriel Rebuilt",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  40513,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Westly FCOT clothes in Tamriel Rebuilt 2.0 [Aoimevelho]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  40516,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[With \"Westly FCOT clothes in Tamriel Rebuilt\" by Aoimevelho] some Tamriel Rebuilt NPCs are now wearing wonderful outfits from Westly\u0027s \"Fine Clothiers of Tamriel\".\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  41142,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Danjb and others have created \"Wizards\u0027 Islands Super Patch\" which offers a version where \"Both islands have been moved north to make the mod compatible with Tamriel Rebuilt.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  41152,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Danjb and others have created \"Wizards\u0027 Islands Super Patch\" which offers a version where \"Both islands have been moved north to make the mod compatible with Tamriel Rebuilt.\" This appears to work with Silgrad Tower as well.",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Interesting Outfits - Tamriel Rebuilt Guards",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Tamriel Rebuilt - Wells - Cities",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Tamriel Rebuilt - Wells - Settlements",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Tamriel Rebuilt Border",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Project Cyrodiil",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Project Cyrodiil Grass",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Interesting Outfits - Project Cyrodiil Guards",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Solstheim - Tomb of the Snow Prince",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "The Stone Halls of Solstheim - Reforged",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Return of the King - Karstaag Overhaul",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Interesting Outfits - Solstheim",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Solstheim Graphical Replacer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Solstheim Rumor Rewritten",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Landscape Overhaul for The White Wolf of Lokken Mountain",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Raven Rock Enhanced",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Raven Rock HD",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Raven Rock Smithy",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Raven Rock Trader",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Solstheim Mage Tower Lite for TOTSP",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "TOTSP - Patch for Purists Patch for PfP 5.0.6",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Thirsk Expanded-TOTSP compatible",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Upscaled TotSP Textures",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Various Patches for TOTSP",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  2,
+        "Mod":  "Tomb of the Snow Prince - PA and GitD Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "The Crafting Framework",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Ashfall - A Camping Survival and Needs Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Realistic Repair",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Ashfall Bushcrafting for Realistic Repair",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Carved wooden animals Ashfall integration",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Gardening and Farming",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "More wells - an addon for Ashfall",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Replica Crafting MWSE",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Rev\u0027s Ashfall Patches",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Ultimate Fishing",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Yurt Crafting",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Poison Crafting",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "(AshFall) Axe Additions",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Adjustable Enchantment Capacity",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Bigger Enchant Pools and Constant Effect",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Enchant Drain - MWSE",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Enchantment Services Redone - ESR",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "MM - Cast-On-Swing Enchantments",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "MultiEnchant",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Olive the Enchanter",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "The Enchanting Emporium (aka The Telvanni Abolitionists)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "The Spell Tomes - Magic Books of Morrowind to Study and Cast to",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Tome of Spell Making n Hammer of Enchanting",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "UI Expansion",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "UI Expansion fEnchantmentMult Tooltip Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Chalk 30",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Chalk for Wares",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Hilgya the Seamstress for Wares",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Korana\u0027s Mods for Wares",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Simple Sleep Cot for Wares",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "More Creature Merchants",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "TravelingMerchants_v23",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "More Merchant Gold (Tamriel Rebuilt)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Adventurer Supplies",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Buying Game",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Give a Gift",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Great Service",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Price Balance (TR)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Enhanced Music Overhaul",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "MUSE 2 - Morrowind Music System Extended",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Soule Sounds - TR Playlists",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Soule Sounds for Morrowind",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Expanded Sounds - Vanila Sound Levels",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Character Sound Overhaul",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Sea of Sound",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Quest Voice Greetings",
+        "Found":  true,
+        "HitCount":  2,
+        "Hits":  [
+                     {
+                         "LineNumber":  30250,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; Quest Voice Greetings overwrites chargen captain\u0027s script, effectively breaking the chargen process",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  30252,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Quest Voice Greetings.ESP",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Minor patches and fixes - Tamriel Quest Voices",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Ashlander Voices",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  3,
+        "Mod":  "Resdayn Sonorant Apparati - Instruments of Tamriel",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Kill Command",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "OIIA Cat (Ethel) Follower",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Companionable Cats - featuring Cait\u0027s models",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Corgi Companion",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Cory - Dog Companion",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "The Guar Whisperer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "The Imperial Dwemer Society Refreshed",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Nibby\u0027s Fixes - Wishmaster Compatibility Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Scrolls of The Nine Barriers",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "A Cold Cell - A Quest Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Clockwork City Reborn",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Clockwork City Reborn HD",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Investigations at Tel Eurus",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Cutting Room Floor",
+        "Found":  true,
+        "HitCount":  2,
+        "Hits":  [
+                     {
+                         "LineNumber":  19034,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Cutting Room Floor.esp",
+                         "OtherMods":  "Floor.esp"
+                     },
+                     {
+                         "LineNumber":  19035,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Cutting Room Floor - Travel.esp",
+                         "OtherMods":  "Travel.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Legacy of the Blades",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "An Addendum to Tamrielic Lore Main",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Astrologian\u0027s Guild",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Join the Dissident Priests",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Velkyr\u0027s Unpaid Internship",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Maggots and Graverobbers",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Pilgrims in Peril",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Of Pillows and Peril",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Selfishness of the Sea",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Pilgrimage of Storm and War",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Find Jiub",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Improved Inns Expanded",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Entertainers Expanded",
+        "Found":  true,
+        "HitCount":  10,
+        "Hits":  [
+                     {
+                         "LineNumber":  11574,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Entertainers Expanded [adul]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  11599,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "[Entertainers-NoM Fix] makes \"it possible to use the official mod Entertainers [, adul\u0027s \"Entertainers Expanded\"] and Necessities of Morrowind (By Thaddeus \u0026 Nymeria) together at the same time.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  11606,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Entertainers_Expanded.esp ;;adul\u0027s Entertainers Expanded",
+                         "OtherMods":  "Entertainers_Expanded.esp"
+                     },
+                     {
+                         "LineNumber":  11634,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: I think this should work - @Entertainers Expanded [adul]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  11767,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: See also: \"Entertainers Expanded\" [adul]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  11783,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Entertainers Expanded\" by adul - http://mw.modhistory.com/download-15-6248",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  17596,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;Dragon32: See also: Entertainers Expanded [adul]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  26846,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "NOM 2.13 conflicts with the Bethesda plugin \"entertainers.esp\" [,and adul\u0027s \"Entertainers Expanded\"]. If you load NOM after entertainers, then Dulnea Ralaal in the Eight Plates no longer has the topic \"entertain the guests\". If you load entertainers after NOM, then you will lose some NOM functionality in the Eight Plates.",
+                         "OtherMods":  "entertainers.esp"
+                     },
+                     {
+                         "LineNumber":  28752,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Entertainers Expanded.esp",
+                         "OtherMods":  "Expanded.esp"
+                     },
+                     {
+                         "LineNumber":  28813,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Entertainers Expanded.esp",
+                         "OtherMods":  "Expanded.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Bardic Inspiration",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Drunk in Morrowind (MWSE)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Vintage Morrowind - Alcoholic beverage mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "It\u0027s Just Rum",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Lit and Smoking Skooma Pipe",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Lord of Skooma (and beverages)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Easy Bakery Distillery and Winery",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Secret Recipes from NPCs",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Expanded Loot - Food and Dishes",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "From the Archives - Stuporstar\u0027s The Tea Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Tamriel Teas for Ashfall",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Tea Merchants - an addon for Ashfall",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Interop for Ashfall and Stuporstar\u0027s Tea Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  4,
+        "Mod":  "Blue Kanet Tea",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Blue Kanet Organic Integration",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Bountiful Blue Kanet",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Comberry Bush and Ingredient Replacer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Epic Plants",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Epic Plants - Atlas BC Mushrooms Textures",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "OAAB_Saplings",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Remiros\u0027 Groundcover",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Remiros Groundcover Textures Improvement",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Vurt\u0027s Groundcover",
+        "Found":  true,
+        "HitCount":  10,
+        "Hits":  [
+                     {
+                         "LineNumber":  272,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover - BC, AI, WG, GL.esp",
+                         "OtherMods":  "GL.esp"
+                     },
+                     {
+                         "LineNumber":  273,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover - Reeds.esp",
+                         "OtherMods":  "Reeds.esp"
+                     },
+                     {
+                         "LineNumber":  274,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover - Solstheim.esp",
+                         "OtherMods":  "Solstheim.esp"
+                     },
+                     {
+                         "LineNumber":  275,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover - The Ashlands.esp",
+                         "OtherMods":  "Ashlands.esp"
+                     },
+                     {
+                         "LineNumber":  5387,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover - BC, AI, WG, GL (Stonewood Pass Patched).esp",
+                         "OtherMods":  "Patched).esp"
+                     },
+                     {
+                         "LineNumber":  26621,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover for NoM - BC, AI, WG, GL.esp",
+                         "OtherMods":  "GL.esp"
+                     },
+                     {
+                         "LineNumber":  26622,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover for NoM - Solstheim [Lush version].esp",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  26889,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @NoM 3 and Vurt\u0027s Groundcover 2.3a Compatibility Patch [TheUnbeholden]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  26895,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover for NoM - BC, AI, WG, GL.esp",
+                         "OtherMods":  "GL.esp"
+                     },
+                     {
+                         "LineNumber":  26896,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Vurt\u0027s Groundcover for NoM - Solstheim.esp",
+                         "OtherMods":  "Solstheim.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Flora Glow",
+        "Found":  true,
+        "HitCount":  3,
+        "Hits":  [
+                     {
+                         "LineNumber":  12720,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Flora Glow 1.0 [Nigedo \u0026 Max_aka_NOBODY]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  12725,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Flora Glow 1.0.esp",
+                         "OtherMods":  "1.0.esp"
+                     },
+                     {
+                         "LineNumber":  12729,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Flora Glow 1.0.esp",
+                         "OtherMods":  "1.0.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Cave Rat Remastered (Mihail Creatures)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Creatures and Critters",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Silt Striders in the Wild",
+        "Found":  true,
+        "HitCount":  4,
+        "Hits":  [
+                     {
+                         "LineNumber":  32852,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "lochnarus\u0027 \"Silt Striders Are In Vvardenfell\", Lingarn\u0027s \"Silt Striders\" and M6n6M6\u0027s \"Silt Striders in the Wild\" also place Silt Striders around Vvardenfell, either manually or by levelled list. You should consider whether you need to run all these mods.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  32859,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Silt Striders in the Wild.esp]",
+                         "OtherMods":  "Wild.esp"
+                     },
+                     {
+                         "LineNumber":  32891,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Silt Striders in the Wild [M6n6M6]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  32898,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Silt Striders in the Wild.esp",
+                         "OtherMods":  "Wild.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Crabs Diversity",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Fireflies",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Nocturnal Moths",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Peaceful fish and Cephalopod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Petting the Scribs n\u0027 Shalks",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Skylamps",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  5,
+        "Mod":  "Somewhat Passive Healthy Wildlife (TD)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Calendar",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  23179,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Calendar_Fix.esp",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Better Dialogue Font",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Vanilla Style HD Icons for Attributes and Skills",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "MWSE Scroll Icons",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Vanilla friendly wearables expansion",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Left Gloves User Interface",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Ownership indicator - Red Hand from Oblivion",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Antiscamp\u0027s Cursor",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Simple Progress Bars",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Slim Stats",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Safebox\u0027s Compass",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "MWSE Clock Block",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Seph\u0027s Library",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Seph\u0027s HUD Customizer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Tooltips Complete",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Visible Alchemy Success Chance",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Better Questlist",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "inom - Inventory mouse wheel",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Smart Take",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Quick Equip",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Quicker Keys",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Hotkeys Extended",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Perfect Placement",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Seph\u0027s Inventory Decorator",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  6,
+        "Mod":  "Seph\u0027s Inventory Decorator 1.2.0 CE Enchant Patch",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Sit Rest and Heal (Real Time Resting)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Dubaua Enhanced Critical",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Casino Gambling - MWSE",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "17 Percent Faster Walking",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Andromedas Fast Travel",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Map and Compass",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Map and Compass - Morrowind Road Map",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Real Signposts",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Roadmarkers by ddfields",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Moving Minecarts",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Been There Done That",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "LDM - Context Matters (load before Juniper Twin Lamps)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Unique NPC Greetings",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "SHUT THE FUCK UP CALVUS",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Combat Enhanced - MWSE Edition",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Nimble Armor",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Stealth Improved",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Pickpocket",
+        "Found":  true,
+        "HitCount":  8,
+        "Hits":  [
+                     {
+                         "LineNumber":  23192,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! \"Morrowind [...] makes heavier things harder to steal, [TheOne\u0026Only\u0027s \"Pickpocket Fix\"] makes heavier things easier to steal. Things appear easier for the wrong reason.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23193,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! Rather than using this mod you should try the \"Pickpocket overhaul\" in the highly recommended \"Morrowind Code Patch\" by Hrnchamd.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  23195,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Pickpocket Fix.esp",
+                         "OtherMods":  "Fix.esp"
+                     },
+                     {
+                         "LineNumber":  24755,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";;MWInhabitants: Pickpockets!",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  24757,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "The optional \"Flee AI Patch\" from \"Morrowind Inhabitants: Pickpocket!\" by scruggs changes flee AI settings, Wakim\u0027s Game Improvements also changes AI flee settings.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  24758,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "( Ref: MWInhabitants - Pickpockets README!.doc)",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  25662,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "MWInhabitants - Pickpockets!.esp",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  39551,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "! MaeseAtorrante has updated Hoghead the Horrible\u0027s \"Vivec Expansion\". MaeseAtorrante \"fixed the floating door, deleted the pickpockets and cleaned the mod\". You may wish to upgrade.",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Lua Lockbashing",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "On the Cusp - A Birthsign Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "MWSE-Lua NPC Birthsigns",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Hircine\u0027s Ring Prevents Nightly Werewolf Transformations",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Skeleton Key Unlocks Slave Bracers",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Alchemical Knowledge",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Ingredients Rebalanced",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Morrowind Crafting 3.1a Full (TR Edition)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "OAAB Classes",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "OAAB Creature Loot",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "OAAB Pomegranates",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "OAAB Scroll Qualities",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "OAAB Shipwrecks",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Less Lame Leveled Spawns",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Leveled Filled Soul Gems",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Magnificent Soul Gems",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Perry\u0027s Odd Barrel (Essential Items)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Secret Master apparatus restored",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "The Key Mod",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Lustrous Pearls",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Luxurious Luminescence",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "LPFR_Marbles_Resource",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Chess Mod",
+        "Found":  true,
+        "HitCount":  1,
+        "Hits":  [
+                     {
+                         "LineNumber":  38161,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"Adds a working chess board to the Upper Tower.[...] Fully compatible with other versions of the Chess mod. These are not required.\"",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Collectable Dwemer Cards",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Game of Three Cups",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Nine-holes",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "2008 Suzuki Swift 1.3L GL",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "AFFresh",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Clayby\u0027s Cream Cheese and Cherry Cake",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Borrowed Time",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Expansions Integrated",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Sermons and Preachers BCOM Version",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Holidays Across Tamriel - Vvardenfell",
+        "Found":  true,
+        "HitCount":  5,
+        "Hits":  [
+                     {
+                         "LineNumber":  15672,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @Holidays Across Tamriel - Vvardenfell 1.02 [Lord Berandas]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  15675,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"The only issue I have found so far [with Lord Berandas\u0027 \"Holidays Across Tamriel - Vvardenfell\"] is with Nemon\u0027s Vivec Interiorator changing the layout of the upper floor of Vivec, Dralor Manor. Not a huge issue tho, just have to disable a few objects. \"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  15677,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Holidays Across Tamriel - Vvardenfell.esp",
+                         "OtherMods":  "Vvardenfell.esp"
+                     },
+                     {
+                         "LineNumber":  31632,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[RR Mod Series - Holamayan Monastery Replacer] conflicts with Holidays Across Tamriel - Vvardenfell [which] adds many mini statues and scripted candles and prayer offerings to the original Holamayan interior which now are all completely out of place and floating around.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  31636,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "Holidays Across Tamriel - Vvardenfell.esp",
+                         "OtherMods":  "Vvardenfell.esp"
+                     }
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Holidays Across Tamriel - Morrowind Mainland",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Immersive Morrowind",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Improved Temple Experience",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Plaguebearer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Missing Dialogue Additions",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "PTR Tapestries and EEC assets on Vvardenfell",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "RR Mod Series - Holamayan Monastery Replacer",
+        "Found":  true,
+        "HitCount":  4,
+        "Hits":  [
+                     {
+                         "LineNumber":  25150,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[Morrowind Community and Resdayn Revival Team\u0027s \"RR Mod Series - Holamayan Monastery Replacer\"] conflicts with Morrowind Rebirth.",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  31629,
+                         "RuleType":  "OTHER",
+                         "RuleText":  ";; @RR Mod Series - Holamayan Monastery Replacer 1.1 [Morrowind Community and Resdayn Revival Team]",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  31632,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"[RR Mod Series - Holamayan Monastery Replacer] conflicts with Holidays Across Tamriel - Vvardenfell [which] adds many mini statues and scripted candles and prayer offerings to the original Holamayan interior which now are all completely out of place and floating around.\"",
+                         "OtherMods":  {
+
+                                       }
+                     },
+                     {
+                         "LineNumber":  31639,
+                         "RuleType":  "OTHER",
+                         "RuleText":  "\"RR Mod Series - Holamayan Monastery Replacer\" includes Sonoko/Aoimevelho\u0027s \"Reclamations In Holamayan\".",
+                         "OtherMods":  {
+
+                                       }
+                     }
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Luminous lanes of the West Gash",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Abot Gameplay tweaks w Close Inspection",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Abot Mod List Panel",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Abot Now Playing",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Abot Slo Mo",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Skip to Main Menu",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "MGE XE UF",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "MOMW Patches",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "MWSE Config",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Modernized 1st Person Experience (MWSE)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "Mod patches and fixes Compendium",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  7,
+        "Mod":  "TES Construction Set fixed _ Morrowind Steam GOTY - GOG - Bethesda.net _ English - French (TESCS)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "Animation Compilation",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "CompleteArmorJointsAdditions",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "Simply Walking (Remastered)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "Sneak Beneath - a Stand Alone add-on for Modernized 1st Person Experience (MWSE)",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "ReAnimations v1 first person - Vanilla Morrowind",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    },
+    {
+        "Section":  8,
+        "Mod":  "I Lava Good Mesh Replacer",
+        "Found":  false,
+        "HitCount":  0,
+        "Hits":  [
+
+                 ]
+    }
+]

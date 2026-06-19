@@ -1,0 +1,103 @@
+# Which mods add guards/Ordinators at Vivec palace/temple (two sets)
+
+**Date:** 2026-03  
+**Method:** tes3cmd dump --type cell --match "vivec, palace of vivec" (and related cells) on Morrowind.esm, Concept Art Palace, Bustling Vivec, YAGD Ordinator.
+
+---
+
+## 1. Yes – YAGD is supposed to replace
+
+From **Yet Another Guard Diversity** readme: *"This mod replaces the generic, copy-pasted guards of Morrowind with different variations."* It does that via **leveled lists** and by **editing/adding REFR** in cells so those refs point at its variant NPCs (e.g. `SP_ordinator wan_ran` instead of `ordinator wander`). So it’s “replace” in the sense of different looks/loadouts, not “add a second set of refs” – but see below.
+
+---
+
+## 2. What we checked
+
+### Cell: **"vivec, palace of vivec"** (interior – Vivec’s room)
+
+| Plugin | Edits this cell? | What it adds (refs) |
+|--------|-------------------|---------------------|
+| **Morrowind.esm** | Yes (vanilla) | Vivec, door, palace mesh, books, lights. **No guards, no ordinators.** |
+| **Concept art palace.esp** | Yes (87 objects) | Flora, planters, lights, mushrooms. **No NPCs, no guards.** |
+| **Bustling Vivec.ESP** | No | Does not edit this cell. |
+| **Yet Another Guard Diversity - Ordinator.ESP** | **No** | Does not edit this cell at all. |
+
+So **no mod we checked adds guards/ordinators inside "vivec, palace of vivec"**. The interior with Vivec’s room has no guard refs in vanilla, Concept Art Palace, or YAGD Ordinator.
+
+### Cell: **"vivec, hall of justice"** (approach to palace / Temple canton)
+
+| Plugin | What it does |
+|--------|----------------|
+| **Vanilla (Morrowind.esm)** | Has ordinators (e.g. “ordinator wander”) in Temple-related cells. |
+| **YAGD Ordinator.ESP** | Edits this cell and adds **one** ref: **SP_ordinator wan_ran** (and one in the secret library: SP_ordinator stat_ran). So it **adds or overwrites** refs with its variant. If the merge/load order leaves both the original refs and YAGD’s ref, you get two sets in that cell. |
+
+So the “two sets” are more likely in an **approach** cell (e.g. **Vivec, Hall of Justice**, or the Temple exterior) than in the palace interior itself.
+
+---
+
+## 3. Why you can still get two sets
+
+- **YAGD replaces by adding/overwriting REFR** that point at its NPCs. It does **not** remove the vanilla refs in the same cell unless it explicitly deletes them. So in any cell where:
+  - vanilla (or another mod) has guard/ordinator refs, and  
+  - YAGD adds its own ref(s) without removing the originals,  
+  you get **both** – i.e. two sets.
+
+- **Load order:** The plugin that loads **last** wins for that cell. If YAGD loads last, it might overwrite the cell and only its refs show. If another mod (e.g. Concept Art Palace, Bustling Vivec, or a patch) loads **after** YAGD and touches the same cell, it can re‑introduce or keep the first set, so you again get two sets.
+
+- **Merged Objects:** If some of these mods are merged, the merged plugin might contain refs from more than one source (vanilla + YAGD, or two mods that both add guards), which can also produce two sets in one cell.
+
+---
+
+## 4. Mods that touch Vivec / palace / temple (from scan)
+
+These are the ones that **do** edit Vivec-related cells (and could affect guards in the approach or interior if they add/keep refs):
+
+- **Concept Art Palace** – interior **"vivec, palace of vivec"** only (flora/lights, no NPCs).
+- **Yet Another Guard Diversity - Ordinator.ESP** – many Vivec cells (ordinator barracks, hall of justice, hall of wisdom, library, etc.), but **not** "vivec, palace of vivec".
+- **Bustling Vivec** – does not edit "vivec, palace of vivec" in our dump.
+- **Meteorite Ministry Palace** – only edits "vivec, st. delyn (3, -12)" in the list we got; not the palace interior.
+
+So the duplicate guards are most likely in one of the **approach** cells (e.g. **Vivec, Hall of Justice**, **Vivec, Temple** exterior, or **Vivec, Ordinator Barracks**) where both vanilla (or another mod) and YAGD have refs.
+
+---
+
+## 5. What you can do
+
+1. **Narrow down the cell** – Note exactly where you see two sets: immediately in front of the door to Vivec’s room (which interior name appears when you hover the door?), or in the Hall of Justice, or on the Temple canton exterior. That tells us which cell to fix.
+2. **Load order** – Try loading **Yet Another Guard Diversity - Ordinator.ESP** **after** any other mod that touches that cell (Concept Art Palace, Bustling Vivec, patches), so YAGD’s cell wins and you only get one set. If the duplicate is in Hall of Justice, ensure no other mod loads after YAGD and re‑adds ordinators there.
+3. **Merged Objects** – If YAGD (or the other mod) is in Merged Objects, the merge might combine refs from both. Excluding YAGD Ordinator from the merge (or the other mod) can avoid duplicate refs in that cell.
+4. **Patch** – In the Construction Set, open the cell where you see two sets and delete the duplicate refs (or the set you don’t want), then save as a small patch that loads last.
+
+---
+
+## 6. Summary
+
+- **YAGD is “replace”** – it changes who the guard/ordinator refs point to (variants), but it can still **add** refs in a cell. If the base cell already had refs and YAGD doesn’t remove them, you get two sets.
+- **Palace interior ("vivec, palace of vivec")** – Vanilla has no guards there; Concept Art Palace and YAGD Ordinator do not add any guards there.
+- **Approach cells (e.g. Hall of Justice)** – YAGD Ordinator **does** add/edit refs there (e.g. SP_ordinator wan_ran). If another mod or vanilla also has refs in that cell and they’re not overwritten, you get two sets.
+- To fix: identify the exact cell, then adjust load order or make a small patch that removes the duplicate refs in that cell.
+
+---
+
+## 7. Vivec, Hall of Justice – concrete fix (two guards)
+
+**Cell:** Interior **"Vivec, Hall of Justice"**.
+
+**Cause:** Vanilla (Morrowind.esm) has **one** ordinator ref in that cell: **ordinator wander** (reference index 356206) at position X:8.138, Y:1814.807, Z:-89.935. YAGD Ordinator adds **SP_ordinator wan_ran** in the same cell and does not remove the vanilla ref, so both show → two guards.
+
+**Options:**
+
+- **A. Construction Set patch (recommended)**  
+  - Load Morrowind.esm, Tribunal.esm, Bloodmoon.esm, then **Yet Another Guard Diversity - Ordinator.ESP**.  
+  - Create new plugin (e.g. `Vivec_HoJ_Single_Guard.esp`), set masters to the above.  
+  - Open **Interior** → **Vivec, Hall of Justice**.  
+  - Find the **ordinator wander** ref (the one at ~8, 1814, -89; the other ordinator will be **SP_ordinator wan_ran**).  
+  - Delete only the **ordinator wander** ref (so YAGD's guard remains).  
+  - Save. Place the patch **after** YAGD Ordinator in load order.  
+  Result: one guard (YAGD's) in the Hall of Justice.
+
+- **B. Load order**  
+  Load order alone cannot remove the vanilla ref; it only controls which plugin's additions win. So you will still see both unless you use a patch (A) or disable YAGD for that cell.
+
+- **C. Disable YAGD Ordinator**  
+  If you prefer a single vanilla guard, disable **Yet Another Guard Diversity - Ordinator.ESP**. You'll lose YAGD diversity everywhere, not just there.

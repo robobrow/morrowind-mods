@@ -1,0 +1,67 @@
+# Missing refs: which ESP adds script vs ref (RpAddHoods, UL centurions, Arach)
+
+**Date:** 2026-03-10
+
+---
+
+## 1. RpAddHoods → ART_Llaala Girendal – find the ESPs
+
+**Goal:** Find which plugin adds the **script** RpAddHoods and which adds the **ref** ART_Llaala Girendal (NPC or REFR).
+
+**Commands to run** (from game dir; if using MO2, run from MO2’s virtual Data Files or point tes3cmd at your plugin paths):
+
+```text
+# Who adds the script?
+tes3cmd dump --type SCPT --exact-id RpAddHoods "Data Files\Morrowind.esm" "Data Files\Tribunal.esm" "Data Files\Bloodmoon.esm" "Data Files\*.esp"
+# (Or use your full plugin list; the one that prints a SCPT record is the script provider.)
+
+# Who adds the ref (NPC or placed reference)?
+tes3cmd dump --type NPC_ --exact-id "ART_Llaala Girendal" "Data Files\Morrowind.esm" "Data Files\*.esp"
+tes3cmd dump --match "ART_Llaala Girendal" "Data Files\*.esm" "Data Files\*.esp"
+# REFR/placed refs reference a base object; search by base ID or by cell dump and grep for ART_Llaala.
+# In CS: Search by ID "ART_Llaala Girendal" in NPC and in References (cell view).
+```
+
+**Fix once you know:** Load the plugin that **places ART_Llaala Girendal** **before** the plugin that adds/uses **RpAddHoods**, so the ref exists when the script runs.
+
+---
+
+## 2. UL centurions – scripts vs refs (readme check)
+
+**Scripts:** **Uvirith's Legacy** main plugin (`Uvirith's Legacy_3.53.esp`) adds the scripts **uvi_robot_cent1**, **uvi_robot_cent2**, **uvi_robot_steam** (tower centurion AI).
+
+**Refs:** The UL readme does **not** name a separate addon that places **uvi_centurion_sphere_1**, **uvi_centurion_sphere_2**, **uvi_centurion_steam**. Those are the “Tower Centurions” described in the main readme (positionable in the main tower, repairable, etc.). So the refs are almost certainly placed by the **main UL plugin** in the Tel Uvirith tower interior.
+
+**Why the warning can appear:** Another mod that **edits the same tower cells** (e.g. **Building Up Uvirith's Legacy**, **Tel Uvirith Extended**, **GITD Telvanni Dormers**) can overwrite the cell and omit those refs. Then UL’s scripts still look for uvi_centurion_sphere_1/2 and uvi_centurion_steam and report “Unable to find referenced object”.
+
+**What to do:**
+- Load **Uvirith's Legacy_3.53.esp** **after** any mod that edits Tel Uvirith interior (so UL’s cell wins and includes the centurion refs), **or**
+- Use a patch that restores the centurion refs in the tower cell, **or**
+- Ignore the warning if you don’t use the tower centurion feature.
+
+**Addons mentioned in UL readme:** TR, RoHT, MWSE, Chess, Book Jackets, TLM, CoM, Weapon Rotate, Ash Armor, Stinkers, etc. None of them are described as “the addon that places uvi_centurion_sphere_1/2 and uvi_centurion_steam”; that content is main UL.
+
+---
+
+## 3. Arach_clanlerstock → com_chest_02_v_clanler – load order
+
+**Meaning:** Script **Arach_clanlerstock** expects container ref **com_chest_02_v_clanler**. Container is from **Wares**/Clanler; script is from an **Arach** (Wares/Clanler) integration mod.
+
+**Which mods/plugins should load first?**
+
+- **Load first (earlier in load order):** the **mod/plugin that adds the container** – i.e. the one that places **com_chest_02_v_clanler** (e.g. **Wares**-base or a Wares container plugin such as **Wares_containers.ESP**, or a Clanler mod that adds that chest).
+- **Load after (later in load order):** the **mod/plugin that adds the script** **Arach_clanlerstock** (the Arach integration that expects that container).
+
+So: **container provider first, script provider second.** That way the container ref exists when the script runs.
+
+**In practice:** Ensure your **Wares** master and container-related plugins (e.g. **Wares-base.esm**, **Wares_containers.ESP**, and any Clanler plugin that adds **com_chest_02_v_clanler**) are **before** the plugin that contains **Arach_clanlerstock** in load order. If the script is in an “Arach” or “Wares integration” ESP, that ESP should come **after** the Wares/Clanler container plugins.
+
+---
+
+## 4. Quick reference
+
+| Warning              | Script from        | Ref from              | Load order rule                          |
+|----------------------|--------------------|------------------------|------------------------------------------|
+| RpAddHoods           | ? (run dump)       | ? ART_Llaala Girendal | Ref plugin before script plugin          |
+| uvi_robot_cent*      | UL main            | UL main (tower cell)   | UL after tower-editing mods or patch     |
+| Arach_clanlerstock   | Arach integration  | Wares/Clanler         | Container (Wares/Clanler) before script |

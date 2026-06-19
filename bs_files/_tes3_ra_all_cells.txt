@@ -1,0 +1,89 @@
+﻿
+Record: CELL "vivec, arena (4, -11)" Flags:0x0000 ()
+  NAME: Name:Vivec, Arena
+  NAME: Name:GVEA_Arena_Bookie
+  DNAM: Destination:Vivec, Arena Waistworks
+  NAME: Name:GVEA_ArenaSpawner
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaCleaner
+  DNAM: Destination:Vivec, Arena Waistworks
+  NAME: Name:GVEA_FakeArenaExit
+  NAME: Name:GVEA_FakeArenaExit
+  NAME: Name:GVEA_ArenaExit
+  NAME: Name:GVEA_ArenaExit
+Record: CELL "vivec, arena fighters training" Flags:0x0000 ()
+  NAME: Name:Vivec, Arena Fighters Training
+Record: CELL "vivec, arena pit" Flags:0x0000 ()
+  NAME: Name:Vivec, Arena Pit
+  NAME: Name:GVEA_Arena_Bookie
+  DNAM: Destination:Vivec, Arena Waistworks
+  DNAM: Destination:Vivec, Arena Waistworks
+  NAME: Name:GVEA_ArenaSpawner
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaSounds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaAnncrSnds
+  NAME: Name:GVEA_ArenaCleaner
+  NAME: Name:GVEA_FakeArenaExit
+  NAME: Name:GVEA_FakeArenaExit
+  NAME: Name:GVEA_ArenaExit
+  NAME: Name:GVEA_ArenaExit
+Record: CELL "vivec, arena waistworks" Flags:0x0000 ()
+  NAME: Name:Vivec, Arena Waistworks
+  NAME: Name:GVEA_Arena_WW_Door
+  KNAM: Key:GVEA_ArenaWW_Key
+  NAME: Name:GVEA_Arena_WW_Door2
+  KNAM: Key:GVEA_ArenaWW_Key
+  NAME: Name:GVEA_ArenaSounds_WW
+  NAME: Name:GVEA_ArenaSounds_WW
+
+

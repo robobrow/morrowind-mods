@@ -1,0 +1,87 @@
+# Roaring Arena + Skywind + Lore Accurate Arena — Best Setup Guide
+
+**Date**: 2026-03-11
+
+---
+
+## 1. MODS YOU NEED
+
+| Mod (MO2 left panel) | What it provides | Notes |
+|----------------------|------------------|-------|
+| **Skywind Concept Art Arena** | RPNR_Skywind_Style_Arena.esp | Use **regular version only** (not FPS). Pit = exterior cell. |
+| **Lore Accurate Arena** | RP_Arena_Backstage.ESP | Arena interior/backstage overhaul (waistworks, dressing rooms, pens). |
+| **Roaring Arena - Betting and Bloodletting** | RoaringArena.esm + base RoaringArena.ESP | Core arena gameplay (crowds, betting, NPC duels). |
+| **Roaring Arena - Lore Accurate Arena with Skywind Arena Open** | RoaringArena.ESP (override) | Compatibility patch for BOTH Lore Accurate + Skywind. Replaces base RoaringArena.ESP. |
+
+---
+
+## 2. YES — LORE ACCURATE IS IN THE PATCH NAME
+
+The file **"Roaring Arena - Lore Accurate Arena with Skywind Arena Open"** is the combined patch that makes Roaring Arena work with **both** Lore Accurate Arena **and** Skywind Concept Art Arena together.
+
+- **"Lore Accurate"** = Lore Accurate Arena (RP_Arena_Backstage)
+- **"Skywind Arena Open"** = Skywind regular version (RPNR_Skywind_Style_Arena.esp), **not** the FPS version
+
+So you need all four mods, and the combined patch is the correct one for your setup.
+
+---
+
+## 3. MO2 LEFT PANEL ORDER (Mod Priority)
+
+Load order — higher in list = higher priority (overrides below):
+
+```
+1. Skywind Concept Art Arena
+2. Lore Accurate Arena
+3. Roaring Arena - Betting and Bloodletting
+4. Roaring Arena - Lore Accurate Arena with Skywind Arena Open  ← MUST be below Roaring Arena base
+```
+
+**Where to put Lore Accurate Arena?** Directly below Skywind, above Roaring Arena. The combined patch must load **after** Roaring Arena base so its RoaringArena.ESP override wins.
+
+---
+
+## 4. PLUGIN ORDER (Right Panel)
+
+From mlox / Mopy snapshot — plugins load in this sequence:
+
+```
+RPNR_Skywind_Style_Arena.esp    ← Skywind visuals
+RP_Arena_Backstage.ESP         ← Lore Accurate interior
+RoaringArena.ESP               ← From combined patch (overrides base)
+RoaringArena_MWSE.ESP
+RoaringArena_OAAB.ESP
+RoaringArena_MageRobes.ESP
+... (other Roaring Arena addons)
+```
+
+---
+
+## 5. SKYWIND VERSION — REGULAR ONLY
+
+- **Regular (Open)**: `RPNR_Skywind_Style_Arena.esp` — pit in exterior cell. ✅ Use this.
+- **FPS**: `RPNR_Skywind_Style_Arena_FPS_Version.ESP` — pit in interior cell. Roaring Arena combined patch does **not** support it; would need a separate FPS patch (see SKYWIND_ARENA_FPS_COMPAT_ANALYSIS.txt).
+
+Install Skywind with the **Open/regular** option, not FPS.
+
+---
+
+## 6. INSTALLATION CHECKLIST
+
+- [ ] Skywind Concept Art Arena — regular (Open) version
+- [ ] Lore Accurate Arena
+- [ ] Roaring Arena - Betting and Bloodletting (from main mod)
+- [ ] Roaring Arena - Lore Accurate Arena with Skywind Arena Open (optional file from Roaring Arena; FOMOD folder 04 + 05 combined, or separate addon mod)
+- [ ] MO2: Skywind → Lore Accurate → Roaring Arena → Combined patch (left panel)
+- [ ] Disable BCOM - Open Vivec Arena.esp if you use BCOM (conflicts with Skywind Arena)
+
+---
+
+## 7. QUICK REFERENCE
+
+| Question | Answer |
+|----------|--------|
+| Where does Lore Accurate go? | Between Skywind and Roaring Arena (left panel). |
+| Is Lore Accurate in the patch? | Yes — "Lore Accurate Arena with Skywind Arena Open" means the patch supports both. |
+| Regular or FPS Skywind? | Regular only. The combined patch targets the Open/regular version. |
+| Which Roaring Arena ESP wins? | The one from "Lore Accurate Arena with Skywind Arena Open" — it overrides the base RoaringArena.ESP. |

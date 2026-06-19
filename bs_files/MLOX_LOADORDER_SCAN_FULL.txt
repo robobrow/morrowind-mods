@@ -1,0 +1,4381 @@
+
+================================================================================
+HIT: Bloodmoon.esm
+mlox_user.txt line 3554:
+  | [Order] ; Hemaris was very clear about this one (Pharis)
+  | distant_seafloor*.esm
+  > Bloodmoon.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Divayth Fyr Puzzle Fixed [Remiros]
+
+================================================================================
+HIT: Patch for Purists.esm
+mlox_user.txt line 5554:
+  | 	Use the edited version of the "Morrowind Patch Project" provided with "Morrowind Rebirth" instead of "Patch for Purists".
+  | [ALL	Morrowind Rebirth [Main].esp
+  > Patch for Purists.esm]
+  | [NOT	Morrowind Patch Project v1.6.6 [For Rebirth].esm]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Patch for Purists.esm
+mlox_user.txt line 5560:
+  | 	Use only one of these plugins:
+  | 		'Morrowind Patch Project v1.6.6 [For Rebirth].esm' - If you are using "Morrowind Rebirth".
+  > 'Patch for Purists.esm' - If you are not using "Morrowind Rebirth".
+  | Morrowind Patch Project v1.6.6 [For Rebirth].esm
+  | Patch for Purists.esm
+  | 
+
+================================================================================
+HIT: Patch for Purists.esm
+mlox_user.txt line 5562:
+  | 		'Patch for Purists.esm' - If you are not using "Morrowind Rebirth".
+  | Morrowind Patch Project v1.6.6 [For Rebirth].esm
+  > Patch for Purists.esm
+  | 
+  | ;; Siege At Firemoth Replacer
+  | [Conflict]
+
+================================================================================
+HIT: Patch for Purists.esm
+mlox_user.txt line 9497:
+  | [Requires] ; Requirement not in plugin header (Pharis)
+  | YANDL - Base.esp
+  > Patch for Purists.esm
+  | 
+  | [Conflict]
+  | 	Use either only the merged plugin or any combination of the modular plugins.
+
+================================================================================
+HIT: Patch for Purists.esm
+mlox_user.txt line 9991:
+  | 
+  | [Order]
+  > Patch for Purists.esm
+  | Ownership Overhaul.esm
+  | Texture Fix 2.0.esm
+  | Balmora_Seat of power.esm
+
+================================================================================
+HIT: GDR_MasterFile.esm
+mlox_user.txt line 9577:
+  | ab01Head&Hair*.esm
+  | Book Rotate.esm
+  > GDR_MasterFile.esm
+  | Tamriel_Data.esm
+  | 
+  | [Order]
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 5853:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Tamriel_Data.esm
+  | NOD - Core.esm
+  | 
+  | [Order] ; Dependency (Pharis)
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 6503:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Tamriel_Data.esm
+  | Cyr_Main.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 7349:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > Tamriel_Data.esm
+  | SecretOfVilmuhn.esm
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 7372:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > Tamriel_Data.esm
+  | SOV_Data.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 7421:
+  | [Order]
+  | Silgrad*.esm
+  > Tamriel_Data.esm
+  | 
+  | [Order]
+  | Seekers Faction*.esp
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 7447:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Tamriel_Data.esm
+  | Sky_Main.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 7480:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Tamriel_Data.esm
+  | Solstheim Tomb of The Snow Prince.esm
+  | 
+  | [Order]
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 8705:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Tamriel_Data.esm
+  | Vanilla friendly wearables expansion.esm
+  | 
+  | [Order] ; Dependency (Pharis)
+
+================================================================================
+HIT: Tamriel_Data.esm
+mlox_user.txt line 9578:
+  | Book Rotate.esm
+  | GDR_MasterFile.esm
+  > Tamriel_Data.esm
+  | 
+  | [Order]
+  | Morrowind Crafting*.esp
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 2444:
+  | 
+  | [Order]
+  > OAAB_Data.esm
+  | BTBGIsation - OAAB_Data.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 2845:
+  | 
+  | [Order]
+  > OAAB_Data.esm
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 5857:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > OAAB_Data.esm
+  | NOD - Core.esm
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 6175:
+  | 
+  | [Order] ; (ref: MassiveJuice)
+  > OAAB_Data.esm
+  | OAAB_Saplings.esm
+  | 
+  | [Order] ; (ref: MassiveJuice) SWP patch should load after BCOM patch
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 7345:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > OAAB_Data.esm
+  | SecretOfVilmuhn.esm
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 7368:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > OAAB_Data.esm
+  | SOV_Data.esm
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 8709:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > OAAB_Data.esm
+  | Vanilla friendly wearables expansion.esm
+  | 
+  | [Order]
+
+================================================================================
+HIT: OAAB_Data.esm
+mlox_user.txt line 9276:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > OAAB_Data.esm
+  | BT_Whitewolf_2_0_HOTV.esm
+  | 
+  | [Order]
+
+================================================================================
+HIT: SOV_Data.esm
+mlox_user.txt line 7357:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > SOV_Data.esm
+  | SecretOfVilmuhn.esm
+  | 
+  | [Conflict] ; (Reference: MasssiveJuice)
+
+================================================================================
+HIT: SOV_Data.esm
+mlox_user.txt line 7369:
+  | [Order] ; (Reference: MasssiveJuice)
+  | OAAB_Data.esm
+  > SOV_Data.esm
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  | Tamriel_Data.esm
+
+================================================================================
+HIT: SOV_Data.esm
+mlox_user.txt line 7373:
+  | [Order] ; (Reference: MasssiveJuice)
+  | Tamriel_Data.esm
+  > SOV_Data.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Secrets of the Crystal City [JettN77, Melchior Dahrk, Peter/Halovarium, seelof]
+
+================================================================================
+HIT: Wares-base.esm
+mlox_user.txt line 8918:
+  | 
+  | [Order]
+  > Wares-base.esm
+  | Solstheim Tomb of The Snow Prince.esm
+  | 
+  | [Order] ; Dependency (Pharis)
+
+================================================================================
+HIT: Wares-base.esm
+mlox_user.txt line 8922:
+  | 
+  | [Order] ; Dependency (Pharis)
+  > Wares-base.esm
+  | F&F_base.esm
+  | Friends_and_Foes_base.esm
+  | Friends & Frens - base.esm
+
+================================================================================
+HIT: Wares-base.esm
+mlox_user.txt line 8929:
+  | 
+  | ;[Note]
+  > ;	!! You are using an old and unsupported version of 'Wares-base.esm' (that may have been bundled with another mod), this will cause issues with the new "Wares" plugins.
+  | ;[DESC !/Adds vanilla items to Wares lists/ Wares-base.esm]
+  | 
+  | [Order]
+
+================================================================================
+HIT: Wares-base.esm
+mlox_user.txt line 8930:
+  | ;[Note]
+  | ;	!! You are using an old and unsupported version of 'Wares-base.esm' (that may have been bundled with another mod), this will cause issues with the new "Wares" plugins.
+  > ;[DESC !/Adds vanilla items to Wares lists/ Wares-base.esm]
+  | 
+  | [Order]
+  | Wares*.esp
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8158:
+  | AFFresh+SamarysAncestralTombExpanded.esp
+  | [ALL	Samarys Ancestral Tomb Expanded.esp
+  > AFFresh.esm]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Samarys Ancestral Tomb Expanded.esp
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8162:
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Samarys Ancestral Tomb Expanded.esp
+  > AFFresh.esm
+  | 
+  | [Order]
+  | Samarys Ancestral Tomb Expanded.esp
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8169:
+  | 
+  | [Order]
+  > AFFresh.esm
+  | AFFresh+SamarysAncestralTombExpanded.esp
+  | 
+  | ;; AFFresh and Caldera Mine Expanded Patch
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8176:
+  | AFFresh+CalderaMineExpanded.esp
+  | [ALL	DD_Caldera_Expansion.esp
+  > AFFresh.esm]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | DD_Caldera_Expansion.esp
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8180:
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | DD_Caldera_Expansion.esp
+  > AFFresh.esm
+  | 
+  | [Order]
+  | DD_Caldera_Expansion.esp
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8187:
+  | 
+  | [Order]
+  > AFFresh.esm
+  | AFFresh+CalderaMineExpanded.esp
+  | 
+  | ;; Ebonheart Underworks MOMW Patch
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8204:
+  | AFFresh+BCOM.esp
+  | [ALL	Beautiful cities of Morrowind.esp
+  > AFFresh.esm]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | AFFresh.esm
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8207:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > AFFresh.esm
+  | Beautiful cities of Morrowind.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8211:
+  | 
+  | [Order]
+  > AFFresh.esm
+  | AFFresh+BCOM.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8281:
+  | [Requires]
+  | AFFresh+AdanumuranReclaimedPatch.esp
+  > [All	AFFresh.esm
+  | 		Adanumuran Reclaimed.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8285:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > AFFresh.esm
+  | Adanumuran Reclaimed.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8289:
+  | 
+  | [Order]
+  > AFFresh.esm
+  | AFFresh+AdanumuranReclaimedPatch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8329:
+  | [Requires]
+  | AFFreshLibraryOfVivecEnhanced.esp
+  > [ALL	AFFresh.esm
+  | 		RPNR_Library.esp]
+  | 
+  | [Order] ; (ref: readme) (yohannes)
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8333:
+  | 
+  | [Order] ; (ref: readme) (yohannes)
+  > AFFresh.esm
+  | AFFreshLibraryOfVivecEnhanced.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: AFFresh.esm
+mlox_user.txt line 8337:
+  | 
+  | [Order]
+  > AFFresh.esm
+  | RPNR_Library.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 3955:
+  | 	"Fort Frostmoth Renovated" was made for the original Solstheim location and is therefore incompatible with any mod that moves it to its Anthology map location.
+  | Fort Frostmoth Renovated.esp
+  > [ANY	Solstheim Tomb of The Snow Prince.esm
+  | 		Anthology Tomb of the Snow Prince.esm
+  | 		Anthology Tomb of the Snow Prince.esp
+  | 		Anthology Solstheim.esm
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 4077:
+  | 	[Replacer Download]( https://www.nexusmods.com/morrowind/mods/48422 )
+  | Grandfather Frost.esp
+  > [ALL	Solstheim Tomb of the Snow Prince.esm
+  | 		[NOT	Grandfather Frost - TOTSP.esp]]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 6298:
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/48051 and I tested while helping someone troubleshoot ) necessary even with patch to avoid unwanted scuba diving (Pharis)
+  | Ownership Overhaul.esm
+  > Solstheim Tomb of the Snow Prince.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Passage of Prayers - High Fane Corridor Overhaul [Leyawynn, Sataniel, Remiros]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 7481:
+  | [Order] ; Dependency (Pharis)
+  | Tamriel_Data.esm
+  > Solstheim Tomb of The Snow Prince.esm
+  | 
+  | [Order]
+  | Solstheim Tomb of the Snow Prince.esm
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 7484:
+  | 
+  | [Order]
+  > Solstheim Tomb of the Snow Prince.esm
+  | MW_Children_1_0.esm
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 7496:
+  | [Conflict]
+  | 	Already merged into or otherwise replicated by "Solstheim - Tomb of the Snow Prince".
+  > Solstheim Tomb of The Snow Prince.esm
+  | Lake Fjalding Anti-Suck.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 7978:
+  | 	[Replacer Download]( https://www.nexusmods.com/morrowind/mods/48422 )
+  | [ALL	Thirsk Expanded.esp
+  > Solstheim Tomb of the Snow Prince.esm
+  | 		[NOT	Thirsk Expanded for TOTSP.esp]]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 8221:
+  | [Requires]
+  | Doors of Oblivion+TOTSP Patch.esp
+  > [All	Solstheim Tomb of The Snow Prince.esm
+  | 		The Doors of Oblivion 1.4.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 8225:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > Solstheim Tomb of The Snow Prince.esm
+  | The Doors of Oblivion 1.4.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 8229:
+  | 
+  | [Order]
+  > Solstheim Tomb of The Snow Prince.esm
+  | Doors of Oblivion+TOTSP Patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 8919:
+  | [Order]
+  | Wares-base.esm
+  > Solstheim Tomb of The Snow Prince.esm
+  | 
+  | [Order] ; Dependency (Pharis)
+  | Wares-base.esm
+
+================================================================================
+HIT: Solstheim Tomb of The Snow Prince.esm
+mlox_user.txt line 9285:
+  | 
+  | [Order]
+  > Solstheim Tomb of The Snow Prince.esm
+  | BT_Whitewolf*.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: TR_Mainland.esm
+mlox_user.txt line 3484:
+  | Devilish_Vampire_Overhaul_TR_Dialogue_Patch.ESP
+  | [ALL	Devilish_Vampire_Overhaul.ESP
+  > TR_Mainland.esm]
+  | 
+  | [Conflict] ; ( ref: https://www.nexusmods.com/morrowind/mods/52969 ) (yohannes)
+  | 	'Vampire Player Hit Sounds' is already merged into 'Devilish Vampire Overhaul'.
+
+================================================================================
+HIT: TR_Mainland.esm
+mlox_user.txt line 4529:
+  | [Requires] ; Requirement not listed in plugin header (Pharis)
+  | Indoril_armor - TR.esp
+  > TR_Mainland.esm
+  | 
+  | [Conflict] ; ( Ref: https://www.nexusmods.com/morrowind/mods/49687 ) (Pharis)
+  | 	Use only one of these plugins:
+
+================================================================================
+HIT: TR_Mainland.esm
+mlox_user.txt line 7353:
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+  > TR_Mainland.esm
+  | SecretOfVilmuhn.esm
+  | 
+  | [Order] ; (Reference: MasssiveJuice)
+
+================================================================================
+HIT: TR_Mainland.esm
+mlox_user.txt line 7688:
+  | [Note]
+  | 	! TR_Travels is now part of the main "Tamriel Rebuilt" plugin, the TR_Travels plugins included in the 22.11 release are dummy plugins and add nothing to the game.
+  > [ALL	[DESC /Main File v. 22.11/ TR_Mainland.esm]
+  | 		[ANY	TR_Travels.esp
+  | 				TR_Travels_Preview_and_Mainland.esp
+  | 				TR_OldTravels.esp]]
+
+================================================================================
+HIT: TR_Mainland.esm
+mlox_user.txt line 7695:
+  | [Note]
+  | 	! TR_Preview is now deprecated, the TR_Preview plugin included in the 22.11 release is a dummy plugin and adds nothing to the game.
+  > [ALL	[DESC /Main File v. 22.11/ TR_Mainland.esm]
+  | 		TR_Preview.esp]
+  | 
+  | [Order]
+
+================================================================================
+HIT: Sky_Main.esm
+mlox_user.txt line 5608:
+  | 	Use the edited version of "Skyrim Home Of The Nords" provided with "Morrowind Rebirth".
+  | [ALL	Morrowind Rebirth [Main].esp
+  > Sky_Main.esm]
+  | [NOT	Skyrim Home of the Nords [For Rebirth].esm]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Sky_Main.esm
+mlox_user.txt line 5614:
+  | 	Use only one of these plugins:
+  | 		'Skyrim Home of the Nords [For Rebirth].esm' - If you are using "Morrowind Rebirth".
+  > 'Sky_Main.esm' - If you are not using "Morrowind Rebirth".
+  | Skyrim Home of the Nords [For Rebirth].esm
+  | Sky_Main.esm
+  | 
+
+================================================================================
+HIT: Sky_Main.esm
+mlox_user.txt line 5616:
+  | 		'Sky_Main.esm' - If you are not using "Morrowind Rebirth".
+  | Skyrim Home of the Nords [For Rebirth].esm
+  > Sky_Main.esm
+  | 
+  | ;; Uvirith's Legacy Replacer
+  | [Conflict]
+
+================================================================================
+HIT: Sky_Main.esm
+mlox_user.txt line 7448:
+  | [Order] ; Dependency (Pharis)
+  | Tamriel_Data.esm
+  > Sky_Main.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Sloadic Transports [Ashstaar and Melchior Dahrk]
+
+================================================================================
+HIT: Cyr_Main.esm
+mlox_user.txt line 6504:
+  | [Order] ; Dependency (Pharis)
+  | Tamriel_Data.esm
+  > Cyr_Main.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Publicans, @Publicans [half11]
+
+================================================================================
+HIT: Graht Morrowind Swamp Trees.esm
+mlox_user.txt line 4100:
+  | [Conflict]
+  | 	Choose only one plugin:
+  > 'Graht Morrowind Swamp Trees.esm' - Melchior Dahrk's original mod.
+  | 		'Morrowind Swamp Trees.esp' - Replacer by Vegetto.
+  | Graht Morrowind Swamp Trees.esm
+  | Morrowind Swamp Trees.esp
+
+================================================================================
+HIT: Graht Morrowind Swamp Trees.esm
+mlox_user.txt line 4102:
+  | 		'Graht Morrowind Swamp Trees.esm' - Melchior Dahrk's original mod.
+  | 		'Morrowind Swamp Trees.esp' - Replacer by Vegetto.
+  > Graht Morrowind Swamp Trees.esm
+  | Morrowind Swamp Trees.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Graht Morrowind Swamp Trees.esm
+mlox_user.txt line 4110:
+  | [Requires]
+  | GrahtwoodRoost.esp
+  > Graht Morrowind Swamp Trees.esm
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Great Wizard Fantasco [DasOmega]
+
+================================================================================
+HIT: MW_Children_1_0.esm
+mlox_user.txt line 7485:
+  | [Order]
+  | Solstheim Tomb of the Snow Prince.esm
+  > MW_Children_1_0.esm
+  | 
+  | [Conflict]
+  | 	Use only one of these plugins:
+
+================================================================================
+HIT: Vanilla friendly wearables expansion.esm
+mlox_user.txt line 5888:
+  | 	Incompatible with "NOD - NPC Outfit Diversity".
+  | NOD - Core.esm
+  > Vanilla friendly wearables expansion.esm
+  | 
+  | [Requires]
+  | 	"NOD - NPC Outfit Diversity" requires "Better Bodies", the pluginless version also works but mlox cannot detect if you have it installed. If you already have the pluginless version ignore this message.
+
+================================================================================
+HIT: Vanilla friendly wearables expansion.esm
+mlox_user.txt line 8706:
+  | [Order] ; Dependency (Pharis)
+  | Tamriel_Data.esm
+  > Vanilla friendly wearables expansion.esm
+  | 
+  | [Order] ; Dependency (Pharis)
+  | OAAB_Data.esm
+
+================================================================================
+HIT: Vanilla friendly wearables expansion.esm
+mlox_user.txt line 8710:
+  | [Order] ; Dependency (Pharis)
+  | OAAB_Data.esm
+  > Vanilla friendly wearables expansion.esm
+  | 
+  | [Order]
+  | Merged Objects.esp
+
+================================================================================
+HIT: Vanilla friendly wearables expansion.esm
+mlox_user.txt line 8726:
+  | [Conflict]
+  | 	Already merged into or otherwise replicated by "Vanilla Friendly Wearables Expansion".
+  > Vanilla friendly wearables expansion.esm
+  | [ANY	Indoril Spear.esp
+  | 		Properly Clothed NPCs.esp
+  | 		sm_mt_armor_eng.esp
+
+================================================================================
+HIT: BT_Whitewolf_2_0_HOTV.esm
+mlox_user.txt line 9277:
+  | [Order] ; Dependency (Pharis)
+  | OAAB_Data.esm
+  > BT_Whitewolf_2_0_HOTV.esm
+  | 
+  | [Order]
+  | BT_Whitewolf*.esm
+
+================================================================================
+HIT: Sadrith Mora - seat of power.esm
+mlox_user.txt line 1204:
+  | 		Balmora_Seat of power.esm
+  | 		AldRuhn_seat_of_power.esp
+  > Sadrith Mora - seat of power.esm
+  | 		Suran_the_pearl_vanilla_style.esp
+  | 		Seyda_Neen_Gateway.esp
+  | 		Izi cities -  Ebonheart*.esp
+
+================================================================================
+HIT: Sadrith Mora - seat of power.esm
+mlox_user.txt line 6273:
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/53238 ) (yohannes)
+  > Sadrith Mora - seat of power.esm
+  | Of_Murk_and_Mussels_Sadrith_Mora_Seat_of_Power_patch.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: OAAB_Saplings.esm
+mlox_user.txt line 6176:
+  | [Order] ; (ref: MassiveJuice)
+  | OAAB_Data.esm
+  > OAAB_Saplings.esm
+  | 
+  | [Order] ; (ref: MassiveJuice) SWP patch should load after BCOM patch
+  | OAAB_Saplings BCOM patch.esp
+
+================================================================================
+HIT: AreaEffectArrows.esp
+mlox_user.txt line 778:
+  | [Order]
+  | Beautiful cities of Morrowind.esp
+  > AreaEffectArrows.esp
+  | 
+  | [Order]
+  | abotSiltStriders*.esp
+
+================================================================================
+HIT: AreaEffectArrows.esp
+mlox_user.txt line 8560:
+  | 		ImprovedAdamantiumArmor.esp
+  | 		[Official]Adamantium Armor.esp
+  > AreaEffectArrows.esp
+  | 		Area Effect Arrows Integrated.esp
+  | 		Area Effect Arrows Naturalized.esp
+  | 		Vivec - Area of Effect (Remiros) [Replacer].esp ; From Vivec - God the City
+
+================================================================================
+HIT: master_index.esp
+mlox_user.txt line 8582:
+  | 		LeFemmArmor.esp
+  | 		[Official]LeFemm Armor.esp
+  > master_index.esp
+  | 		Master Index Naturalized.esp
+  | 		MasterIndexRedux.esp
+  | 		CleanMasterIndex.esp
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 390:
+  | [Order]
+  | Area Effect Projectiles Integrated.esp
+  > Area Effect Projectiles Integrated - LeFemmArmor.esp
+  | 
+  | [Order]
+  | LeFemmArmor.esp
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 393:
+  | 
+  | [Order]
+  > LeFemmArmor.esp
+  | Area Effect Projectiles Integrated - LeFemmArmor.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 394:
+  | [Order]
+  | LeFemmArmor.esp
+  > Area Effect Projectiles Integrated - LeFemmArmor.esp
+  | 
+  | [Order]
+  | Area Effect Projectiles Integrated.esp
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 2288:
+  | 
+  | [Order]
+  > LeFemmArmor.esp
+  | BTBGIsation - LeFemmArmor.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 2289:
+  | [Order]
+  | LeFemmArmor.esp
+  > BTBGIsation - LeFemmArmor.esp
+  | 
+  | [Order]
+  | Legacy of Odiil.esp
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 2733:
+  | 
+  | [Order]
+  > LeFemmArmor.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 3055:
+  | 		BTBGIsation - Imperial Employment Office (MD edits).esp
+  | 		BTBGIsation - lack_stridersnest.esp
+  > BTBGIsation - LeFemmArmor.esp
+  | 		BTBGIsation - Legacy of Odiil.esp
+  | 		BTBGIsation - Legend of ChemuaM.esp
+  | 		BTBGIsation - LegendOmnidex.esp
+
+================================================================================
+HIT: LeFemmArmor.esp
+mlox_user.txt line 8580:
+  | 		HelmOfTohan.esp
+  | 		[Official]Helm of Tohan.esp
+  > LeFemmArmor.esp
+  | 		[Official]LeFemm Armor.esp
+  | 		master_index.esp
+  | 		Master Index Naturalized.esp
+
+================================================================================
+HIT: chuzei_helm_no_neck.esp
+mlox_user.txt line 1739:
+  | 
+  | [Order]
+  > chuzei_helm_no_neck.esp
+  | chuzei_helm_no_neck - BTBGI.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_NoLore.esp
+mlox_user.txt line 4134:
+  | 
+  | [Order]
+  > LGNPC_NoLore.esp
+  | GfNL-LGNPC Patch.esp
+  | 
+  | [Patch]
+
+================================================================================
+HIT: LGNPC_NoLore.esp
+mlox_user.txt line 4142:
+  | GfNL-LGNPC Patch.esp
+  | [ALL	Greetings for No Lore.esp
+  > LGNPC_NoLore.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Grove of Ben'Abi, @Grove of Ben'Abi [Remiros]
+
+================================================================================
+HIT: LGNPC_NoLore.esp
+mlox_user.txt line 7395:
+  | [Order]
+  | Seekers Faction*.esp
+  > LGNPC_NoLore.esp
+  | 
+  | [Order]
+  | Seekers Faction*.esp
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 2324:
+  | 
+  | [Order]
+  > LGNPC_TelUvirith.esp
+  | BTBGIsation - LGNPC - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 2356:
+  | 
+  | [Order]
+  > LGNPC_TelUvirith.esp
+  | BTBGIsation - LGNPC_TelUvirith.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 2357:
+  | [Order]
+  | LGNPC_TelUvirith.esp
+  > BTBGIsation - LGNPC_TelUvirith.esp
+  | 
+  | [Order]
+  | LGNPC_VivecFQ.esp
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 2375:
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  > BTBGIsation - LGNPC_TelUvirith.esp
+  | 		BTBGIsation - LGNPC_VivecFQ.esp
+  | 		BTBGIsation - LGNPC_VivecRedoran.esp]
+  | 
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 2769:
+  | 
+  | [Order]
+  > LGNPC_TelUvirith.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_TelUvirith.esp
+mlox_user.txt line 3065:
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  > BTBGIsation - LGNPC_TelUvirith.esp
+  | 		BTBGIsation - LGNPC_VivecFQ.esp
+  | 		BTBGIsation - LGNPC_VivecRedoran.esp
+  | 		BTBGIsation - Library of Vivec Overhaul - Full.esp
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 924:
+  | Beautiful cities of Morrowind.esp
+  | 
+  > [Order] ; Deleted ref from BCOM gets overwritten if Uvirith's Legacy_3.53.esp loads below (Pharis)
+  | Uvirith's Legacy_3.53.esp
+  | Beautiful cities of Morrowind.esp
+  | 
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 925:
+  | 
+  | [Order] ; Deleted ref from BCOM gets overwritten if Uvirith's Legacy_3.53.esp loads below (Pharis)
+  > Uvirith's Legacy_3.53.esp
+  | Beautiful cities of Morrowind.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 1800:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | avp BTBGI-NE - Uvirith's Legacy.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 1836:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | avp BTBGI-NE - Various - Merged.esp
+  | 
+  | [Requires] ; Open Helmets is not included in the merge ( Ref: BTBGI - Necro Edit - Modular Patch Readme.txt ) (Pharis)
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 1851:
+  | 		Remiros' Uniques.esp
+  | 		tribunal rebalance.esp
+  > Uvirith's Legacy_3.53.esp]
+  | 
+  | [Conflict]
+  | 	Use either only the merged plugin or any combination of the modular plugins.
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 2592:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | BTBGIsation - Uvirith's Legacy_3.53.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 2593:
+  | [Order]
+  | Uvirith's Legacy_3.53.esp
+  > BTBGIsation - Uvirith's Legacy_3.53.esp
+  | 
+  | [Order]
+  | Vampire Hunters, but They Want to Reintroduce You to Death.esp
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 2993:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 3126:
+  | 		BTBGIsation - TR_Mainland.esp
+  | 		BTBGIsation - Umbra, Blademaster.esp
+  > BTBGIsation - Uvirith's Legacy_3.53.esp
+  | 		BTBGIsation - Vampire Hunters, but They Want to Reintroduce You to Death.esp
+  | 		BTBGIsation - Vivec Waistworks Expansion - GoVH comp.esp
+  | 		BTBGIsation - Wanderers of Solstheim-TOTSP.esp
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 3547:
+  | DistantFixesUvirithsLegacy.esp
+  | [ALL	HM_DDD_Strongholds_T_v1.0.esp
+  > Uvirith's Legacy_3.53.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Distant Seafloor for OpenMW [Hemaris]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 5492:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | mdmd - uvirith legacy cooperation.esp
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 5622:
+  | 	Use the edited version of "Uvirith's Legacy" provided with "Morrowind Rebirth".
+  | [ALL	Morrowind Rebirth [Main].esp
+  > Uvirith's Legacy_3.53.esp]
+  | [NOT	Uvirith's Legacy 3.53 [For Rebirth].esp]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 5628:
+  | 	Use only one of these plugins:
+  | 		'Uvirith's Legacy 3.53 [For Rebirth].esp' - If you are using "Morrowind Rebirth".
+  > 'Uvirith's Legacy_3.53.esp' - If you are not using "Morrowind Rebirth".
+  | Uvirith's Legacy 3.53 [For Rebirth].esp
+  | Uvirith's Legacy_3.53.esp
+  | 
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 5630:
+  | 		'Uvirith's Legacy_3.53.esp' - If you are not using "Morrowind Rebirth".
+  | Uvirith's Legacy 3.53 [For Rebirth].esp
+  > Uvirith's Legacy_3.53.esp
+  | 
+  | ;; Main Quest Overhaul Replacer
+  | [Conflict]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8128:
+  | [Requires]
+  | UvirithsLegacy+TR Patch.esp
+  > [ALL	Uvirith's Legacy_3.53.esp
+  | 		UL_3.5_TR_23.10_Add-on.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8132:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > Uvirith's Legacy_3.53.esp
+  | UL_3.5_TR_23.10_Add-on.esp
+  | 
+  | ;; Dynamic Distant Buildings+BCOM Replacer Patch
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8240:
+  | UL_-_BCoM_Arena_Patch.esp
+  | [All	Beautiful cities of Morrowind.esp
+  > Uvirith's Legacy_3.53.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Beautiful cities of Morrowind.esp
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8247:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.ESP
+  | UL_-_BCoM_Arena_Patch.esp
+  | 
+  | ;; Uvirith's Legacy and Daedric Shrine Overhaul Molag Bal Patch
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8263:
+  | [Requires]
+  | UL_-_OAAB_Tel_Mora_Patch.esp
+  > [All	Uvirith's Legacy_3.53.ESP
+  | 		OAAB_Tel Mora.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8267:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > Uvirith's Legacy_3.53.ESP
+  | OAAB_Tel Mora.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8271:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.ESP
+  | UL_-_OAAB_Tel_Mora_Patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8323:
+  | ;; OpenMW Fixes For Uvirith's Legacy
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | UL_3.5_OpenMW_1.3_Add-on.esp
+  | 
+  | ;; AFFresh and Library of Vivec Enhanced Patch
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8608:
+  | 
+  | [Order] ; Recognize the 20.02 updated Uvirith's Legacy/Tamriel Rebuilt patch
+  > Uvirith's Legacy_3.53.esp
+  | UL_3.5_TR_20.02_Add-on.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8612:
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  > Uvirith's Legacy_3.53.esp
+  | Uvirith's Legacy_3.53 - Script Fix.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8616:
+  | 
+  | [Order]
+  > Uvirith's Legacy_3.53.esp
+  | UL_3.5_OpenMW_1.3_Add-on.esp
+  | 
+  | [Order] ; To keep Uvirith's Legacy's changes to Sorkvild ( Ref: Checked while helping Knots ) (Pharis)
+
+================================================================================
+HIT: Uvirith's Legacy_3.53.esp
+mlox_user.txt line 8621:
+  | [Order] ; To keep Uvirith's Legacy's changes to Sorkvild ( Ref: Checked while helping Knots ) (Pharis)
+  | The Raven 1.5.4.esp
+  > Uvirith's Legacy_3.53.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Vality's Bitter Coast [Vality]
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 2316:
+  | 
+  | [Order]
+  > LGNPC_SecretMasters.esp
+  | BTBGIsation - LGNPC - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 2348:
+  | 
+  | [Order]
+  > LGNPC_SecretMasters.esp
+  | BTBGIsation - LGNPC_SecretMasters.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 2349:
+  | [Order]
+  | LGNPC_SecretMasters.esp
+  > BTBGIsation - LGNPC_SecretMasters.esp
+  | 
+  | [Order]
+  | LGNPC_TelMora.esp
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 2373:
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  | 		BTBGIsation - LGNPC_PaxRedoran.esp
+  > BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  | 		BTBGIsation - LGNPC_TelUvirith.esp
+  | 		BTBGIsation - LGNPC_VivecFQ.esp
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 2761:
+  | 
+  | [Order]
+  > LGNPC_SecretMasters.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_SecretMasters.esp
+mlox_user.txt line 3063:
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  | 		BTBGIsation - LGNPC_PaxRedoran.esp
+  > BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  | 		BTBGIsation - LGNPC_TelUvirith.esp
+  | 		BTBGIsation - LGNPC_VivecFQ.esp
+
+================================================================================
+HIT: TeaMod_2.1.esp
+mlox_user.txt line 7770:
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  > TeaMod_2.1.esp
+  | TeaMod_2.1 - Script Fix.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: TeaMod_2.1 - Script Fix.esp
+mlox_user.txt line 7771:
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | TeaMod_2.1.esp
+  > TeaMod_2.1 - Script Fix.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Telvanni Cephalopod Armor [Danke and Cheydin]
+
+================================================================================
+HIT: Ashfall.esp
+mlox_user.txt line 434:
+  | [Order]
+  | Adventurer's backback.esp
+  > Ashfall.esp
+  | 
+  | [Order]
+  | Ashfall.esp
+
+================================================================================
+HIT: Ashfall.esp
+mlox_user.txt line 437:
+  | 
+  | [Order]
+  > Ashfall.esp
+  | RP_Bandits camps*.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Ashfall.esp
+mlox_user.txt line 1218:
+  | 		wl_dockclutter.esp
+  | 		bw_striderports.esp
+  > Well addon for Ashfall.esp
+  | 		RR_Holamayan_Eng.esp
+  | 		Mixed Cantons of Vivec.esp
+  | 		Mixed Cantons of Vivec.esm
+
+================================================================================
+HIT: Ashfall.esp
+mlox_user.txt line 7764:
+  | [Requires]
+  | Tea Merchants.esp
+  > Ashfall.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @TeaMod [StuporStar]
+
+================================================================================
+HIT: Improved Inns Expanded.esp
+mlox_user.txt line 4468:
+  | 
+  | [Order]
+  > Improved Inns Expanded.esp
+  | Improved Inns Expanded - Entertainers.esp
+  | Improved Inns Expanded - LGNPC Seyda Neen*.esp
+  | Improved Inns Expanded_Gnisis Patch.esp
+
+================================================================================
+HIT: Improved Inns Expanded.esp
+mlox_user.txt line 4497:
+  | Improved Inns Expanded - LGNPC Seyda Neen - Entertainers.esp
+  | Improved Inns Expanded - LGNPC Seyda Neen.esp
+  > Improved Inns Expanded.esp
+  | 
+  | [Conflict]
+  | 	Use only one of these plugins.
+
+================================================================================
+HIT: Improved Inns Expanded.esp
+mlox_user.txt line 10197:
+  | 
+  | [Order] ; On nexus Slave Markets mod page, RP says
+  > Improved Inns Expanded.esp
+  | Slave Markets_IEE_EE Patch.esp
+  | 
+  | [Order] ; Balmora Underworld pathgrid fix
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 2252:
+  | 
+  | [Order]
+  > Entertainers Expanded.esp
+  | BTBGIsation - Entertainers Expanded.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 2253:
+  | [Order]
+  | Entertainers Expanded.esp
+  > BTBGIsation - Entertainers Expanded.esp
+  | 
+  | [Order]
+  | Face of the Hortator.esp
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 2701:
+  | 
+  | [Order]
+  > Entertainers Expanded.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 3046:
+  | 		BTBGIsation - DD_Caldera_Expansion.esp
+  | 		BTBGIsation - DRPV1.9.esp
+  > BTBGIsation - Entertainers Expanded.esp
+  | 		BTBGIsation - Face of the Hortator.esp
+  | 		BTBGIsation - Fishing.esp
+  | 		BTBGIsation - GDR_MasterFile.esp
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 3678:
+  | 
+  | [Order] ; Already covered elsewhere but I'd probably forget and dupe it eventually regardless ( Ref: https://www.nexusmods.com/morrowind/mods/46889 ) (Pharis)
+  > Entertainers Expanded.esp
+  | Entertainers Expanded Again.esp
+  | 
+  | [Requires]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 3683:
+  | [Requires]
+  | Entertainers Expanded Again.esp
+  > Entertainers Expanded.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Even Seedier Eight Plates [Lucevar, Von Djangos]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 4458:
+  | 
+  | [Order]
+  > Entertainers Expanded.esp
+  | Entertainers Expanded Again.esp ; Modpage specifies it needs to go after 'Entertainers Expanded.esp', may as well cover that here instead of doubling these rules (Pharis)
+  | Improved Inns Expanded - Entertainers.esp
+  | 
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 4459:
+  | [Order]
+  | Entertainers Expanded.esp
+  > Entertainers Expanded Again.esp ; Modpage specifies it needs to go after 'Entertainers Expanded.esp', may as well cover that here instead of doubling these rules (Pharis)
+  | Improved Inns Expanded - Entertainers.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 4463:
+  | 
+  | [Order]
+  > Entertainers Expanded.esp
+  | Entertainers Expanded Again.esp ; Modpage specifies it needs to go after 'Entertainers Expanded.esp', may as well cover that here instead of doubling these rules (Pharis)
+  | Improved Inns Expanded - LGNPC Seyda Neen - Entertainers.esp
+  | 
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 4464:
+  | [Order]
+  | Entertainers Expanded.esp
+  > Entertainers Expanded Again.esp ; Modpage specifies it needs to go after 'Entertainers Expanded.esp', may as well cover that here instead of doubling these rules (Pharis)
+  | Improved Inns Expanded - LGNPC Seyda Neen - Entertainers.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Entertainers Expanded.esp
+mlox_user.txt line 8572:
+  | 		[Official]Area Effect Arrows.esp
+  | 		entertainers.esp
+  > Entertainers Expanded.esp
+  | 		CleanEntertainers.esp
+  | 		[Official]Entertainers.esp
+  | 		EBQ_Artifact.esp
+
+================================================================================
+HIT: Expansions Integrated - Fewer BM Creatures.esp
+mlox_user.txt line 1410:
+  | 
+  | [Order]
+  > Expansions Integrated - Fewer BM Creatures.esp
+  | BTB's Game Improvements (Necro Edit) Tweaked.esp
+  | 
+  | ;; Bloodmoon Rebalance
+
+================================================================================
+HIT: Expansions Integrated - Fewer BM Creatures.esp
+mlox_user.txt line 1735:
+  | 
+  | [Order]
+  > Expansions Integrated - Fewer BM Creatures.esp
+  | BTB's Game Improvements (Necro Edit).esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Expansions Integrated - Fewer BM Creatures.esp
+mlox_user.txt line 3707:
+  | [Conflict]
+  | 	Use only one of these plugins.
+  > Expansions Integrated - Fewer BM Creatures.esp
+  | Tribunal Integrated.esp
+  | Expansions Integrated.esp
+  | 
+
+================================================================================
+HIT: Expansions Integrated - Fewer BM Creatures.esp
+mlox_user.txt line 5340:
+  | 
+  | [Order]
+  > Expansions Integrated - Fewer BM Creatures.esp
+  | MDMD - More Deadly Morrowind Denizens.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 2244:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | BTBGIsation - DD_Caldera_Expansion.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 2245:
+  | [Order]
+  | DD_Caldera_Expansion.esp
+  > BTBGIsation - DD_Caldera_Expansion.esp
+  | 
+  | [Order]
+  | DRPV1.9.esp
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 2693:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 3044:
+  | 		BTBGIsation - DA_Sobitur_Quest_Part_2 Clean.esp
+  | 		BTBGIsation - DA_Sobitur_Repurposed_1.esp
+  > BTBGIsation - DD_Caldera_Expansion.esp
+  | 		BTBGIsation - DRPV1.9.esp
+  | 		BTBGIsation - Entertainers Expanded.esp
+  | 		BTBGIsation - Face of the Hortator.esp
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 3172:
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  > DD_Caldera_Expansion.esp
+  | DD_Caldera_Expansion - Script Fix.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 6109:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | OAAB Brother Junipers Twin Lamps.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 6113:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | Yet Another Guard*.esp
+  | OAAB Brother Junipers Twin Lamps.esp
+  | 
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 7553:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | Better Landscapes Stonewood Pass*.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 7562:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | SWP - Caldera Mine Patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 8175:
+  | [Requires]
+  | AFFresh+CalderaMineExpanded.esp
+  > [ALL	DD_Caldera_Expansion.esp
+  | 	AFFresh.esm]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 8179:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > DD_Caldera_Expansion.esp
+  | AFFresh.esm
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 8183:
+  | 
+  | [Order]
+  > DD_Caldera_Expansion.esp
+  | AFFresh+CalderaMineExpanded.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 9147:
+  | 
+  | [Order] ; Caldera Mine Expanded
+  > DD_Caldera_Expansion.esp
+  | Wares-base - Expansion - DD_Caldera_Expansion.esp
+  | 
+  | [Order] ; Hlormaren Reclaimed
+
+================================================================================
+HIT: DD_Caldera_Expansion.esp
+mlox_user.txt line 9148:
+  | [Order] ; Caldera Mine Expanded
+  | DD_Caldera_Expansion.esp
+  > Wares-base - Expansion - DD_Caldera_Expansion.esp
+  | 
+  | [Order] ; Hlormaren Reclaimed
+  | Hlormaren Reclaimed.ESP
+
+================================================================================
+HIT: BCOM Rocky West Gash.esp
+mlox_user.txt line 986:
+  | 
+  | [Order]
+  > BCOM Rocky West Gash.esp
+  | Beautiful cities of Morrowind.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: BCOM Rocky West Gash.esp
+mlox_user.txt line 1164:
+  | 
+  | [Conflict]
+  > 'BCOM Rocky West Gash.esp' is an ESP replacer, do not use it alongside the original plugin.
+  | Rocky_WG_Base_1.1.esp
+  | BCOM Rocky West Gash.esp
+  | 
+
+================================================================================
+HIT: BCOM Rocky West Gash.esp
+mlox_user.txt line 1166:
+  | 	'BCOM Rocky West Gash.esp' is an ESP replacer, do not use it alongside the original plugin.
+  | Rocky_WG_Base_1.1.esp
+  > BCOM Rocky West Gash.esp
+  | 
+  | [Conflict]
+  | 	If using "BCOM", then disable 'Far From Home v1.4.ESP'.
+
+================================================================================
+HIT: Holidays Across Tamriel - Vvardenfell.esp
+mlox_user.txt line 4245:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/50160 ) (Pharis)
+  > Holidays Across Tamriel - Vvardenfell.esp
+  | HAT_LowerPrices.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Holidays Across Tamriel - Vvardenfell.esp
+mlox_user.txt line 4254:
+  | [Conflict]
+  | 	Use only one of these plugins.
+  > Holidays Across Tamriel - Vvardenfell.esp
+  | Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+mlox_user.txt line 4242:
+  | [Order]
+  | Passage of Prayers - Full.esp
+  > Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/50160 ) (Pharis)
+  | Holidays Across Tamriel - Vvardenfell.esp
+
+================================================================================
+HIT: Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+mlox_user.txt line 4249:
+  | 
+  | [Order]
+  > Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+  | HAT_LowerPrices.esp
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+mlox_user.txt line 4255:
+  | 	Use only one of these plugins.
+  | Holidays Across Tamriel - Vvardenfell.esp
+  > Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Illuminated Order [Charles J DeVito]
+
+================================================================================
+HIT: Strider Burial.esp
+mlox_user.txt line 2536:
+  | 
+  | [Order]
+  > Strider Burial.esp
+  | BTBGIsation - Strider Burial.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Strider Burial.esp
+mlox_user.txt line 2537:
+  | [Order]
+  | Strider Burial.esp
+  > BTBGIsation - Strider Burial.esp
+  | 
+  | [Order]
+  | SV - Terrors Of The Night Normal.esp
+
+================================================================================
+HIT: Strider Burial.esp
+mlox_user.txt line 2937:
+  | 
+  | [Order]
+  > Strider Burial.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Strider Burial.esp
+mlox_user.txt line 3107:
+  | 		BTBGIsation - Sorcerer of Alteration.esp
+  | 		BTBGIsation - Sotha Sil Expanded.esp
+  > BTBGIsation - Strider Burial.esp
+  | 		BTBGIsation - Talos Cult Conspiracy.esp
+  | 		BTBGIsation - Tamriel_Data - Merged.esp
+  | 		BTBGIsation - Tamriel_Data.esp
+
+================================================================================
+HIT: Ebonheart_Underworks.esp
+mlox_user.txt line 3664:
+  | 
+  | [Order]
+  > Ebonheart_Underworks.esp
+  | Ebonheart_Underworks - Disable Rebirth Question.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Ebonheart_Underworks.esp
+mlox_user.txt line 8192:
+  | ;; Ebonheart Underworks MOMW Patch
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > Ebonheart_Underworks.esp
+  | EbonheartUnderworksMOMWPatch.esp
+  | 
+  | ;; Mamaea Awakened OpenMW Patch
+
+================================================================================
+HIT: Ebonheart_Underworks - Disable Rebirth Question.esp
+mlox_user.txt line 3665:
+  | [Order]
+  | Ebonheart_Underworks.esp
+  > Ebonheart_Underworks - Disable Rebirth Question.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Economy Adjuster Adjustments [Necrolesian]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 1976:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | avp BTBGI-NE - Factions - TR_Factions.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 1977:
+  | [Order]
+  | TR_Factions.esp
+  > avp BTBGI-NE - Factions - TR_Factions.esp
+  | 
+  | [Order]
+  | Vvardenfell Brotherhood.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 1985:
+  | [Order]
+  | avp BTBGI-NE - Factions.esp
+  > avp BTBGI-NE - Factions - TR_Factions.esp
+  | 
+  | [Order]
+  | avp BTBGI-NE - Factions.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2009:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | avp BTBGI-NE - Factions - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2018:
+  | [Requires]
+  | avp BTBGI-NE - Factions - Merged.esp
+  > [ALL	TR_Factions.esp
+  | 		Vvardenfell Brotherhood.esp]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2025:
+  | avp BTBGI-NE - Factions - Merged.esp
+  | [ANY	avp BTBGI-NE - Factions.esp
+  > avp BTBGI-NE - Factions - TR_Factions.esp
+  | 		avp BTBGI-NE - Factions - Vvardenfell Brotherhood.esp]
+  | 
+  | ;; Alvazir BTBGI-NE Factions NCGD ( Ref: https://www.nexusmods.com/morrowind/mods/48955 ) (Pharis)
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2046:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | avp BTBGI-NE - NCGD - MBSP - TR_Factions.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2047:
+  | [Order]
+  | TR_Factions.esp
+  > avp BTBGI-NE - NCGD - MBSP - TR_Factions.esp
+  | 
+  | [Order]
+  | Vvardenfell Brotherhood.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2055:
+  | [Order]
+  | avp BTBGI-NE - NCGD - MBSP.esp
+  > avp BTBGI-NE - NCGD - MBSP - TR_Factions.esp
+  | 
+  | [Order]
+  | avp BTBGI-NE - NCGD - MBSP.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2062:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | avp BTBGI-NE - NCGD - MBSP - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2071:
+  | [Requires]
+  | avp BTBGI-NE - NCGD - MBSP - Merged.esp
+  > [ALL	TR_Factions.esp
+  | 		Vvardenfell Brotherhood.esp]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 2078:
+  | avp BTBGI-NE - NCGD - MBSP - Merged.esp
+  | [ANY	avp BTBGI-NE - NCGD - MBSP.esp
+  > avp BTBGI-NE - NCGD - MBSP - TR_Factions.esp
+  | 		avp BTBGI-NE - NCGD - MBSP - Vvardenfell Brotherhood.esp]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 4364:
+  | [Order] ; Imperial factions before TR_Factions for proper factions relations. Lose increased guild requierements this way, needs proper patch.
+  | Imperial Factions.esp
+  > TR_Factions.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Imperial Knights Faction [AliceL93]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 4681:
+  | 
+  | [Order]
+  > ;TR_Factions.esp
+  | Imperial Factions.esp
+  | It Takes One to Know One - Harder Requirements.esp
+  | 
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5238:
+  | [Order] ; Script conflict with Telvanni Hortator script (Pharis)
+  | Morag Tong Polished.esp
+  > Morag Tong Polished - TR_Factions.esp
+  | 
+  | [Order]
+  | TR_Factions.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5241:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | Morag Tong Polished - TR_Factions.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5242:
+  | [Order]
+  | TR_Factions.esp
+  > Morag Tong Polished - TR_Factions.esp
+  | 
+  | [Order]
+  | Morag Tong Polished.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5257:
+  | 
+  | [Order]
+  > TR_Factions.esp
+  | Morag Tong Polished - TR_Factions - EcoAdjCrime_NE.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5276:
+  | 	!! [Patch Download]( https://www.nexusmods.com/morrowind/mods/48955 )
+  | [ALL	Morag Tong Polished.esp
+  > TR_Factions.esp
+  |  		[NOT 	[ANY	Morag Tong Polished - TR_Factions.esp
+  | 	 					EcoAdjCrime (Necro Edit).esp]]]
+  | 
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5277:
+  | [ALL	Morag Tong Polished.esp
+  | 		TR_Factions.esp
+  > [NOT 	[ANY	Morag Tong Polished - TR_Factions.esp
+  | 	 					EcoAdjCrime (Necro Edit).esp]]]
+  | 
+  | [Note]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5286:
+  | 		EcoAdjCrime (Necro Edit).esp
+  | 		[NOT 	[ANY	Morag Tong Polished - EcoAdjCrime_NE.esp
+  > TR_Factions.esp]]]
+  | 
+  | [Note]
+  | 	!! A patch for "Morag Tong Polished", "TR Factions", and "Economy Adjuster Adjustments Crime" is available.
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5291:
+  | 	!! A patch for "Morag Tong Polished", "TR Factions", and "Economy Adjuster Adjustments Crime" is available.
+  | 	!! [Patch Download]( https://www.nexusmods.com/morrowind/mods/48955 )
+  > [ALL	TR_Factions.esp
+  | 		Morag Tong Polished.esp
+  | 		EcoAdjCrime (Necro Edit).esp
+  | 		[NOT	Morag Tong Polished - TR_Factions - EcoAdjCrime_NE.esp]]
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5297:
+  | 
+  | [Requires]
+  > Morag Tong Polished - TR_Factions.esp
+  | [All	Morag Tong Polished.esp
+  | 		TR_Factions.esp]
+  | 
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5299:
+  | Morag Tong Polished - TR_Factions.esp
+  | [All	Morag Tong Polished.esp
+  > TR_Factions.esp]
+  | 
+  | [Requires]
+  | Morag Tong Polished - EcoAdjCrime_NE.esp
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 5310:
+  | [All	Morag Tong Polished.esp
+  | 		EcoAdjCrime (Necro Edit).esp
+  > TR_Factions.esp]
+  | 
+  | [Conflict]
+  | 	Hein's Morag Tong armor sets are already included in, and integrated by, "Morag Tong Polished".
+
+================================================================================
+HIT: TR_Factions.esp
+mlox_user.txt line 7753:
+  | [Order] ; TR_Factions generally has higher requirements than this plugin, but doesn't cover all of them
+  | higher faction requirements - Full.esp
+  > TR_Factions.esp
+  | 
+  | [Order]
+  | Seekers Faction*.esp
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 4308:
+  | 
+  | [Order] ; ( Ref: https://forums.nexusmods.com/index.php?/topic/8643908-royal-chargen/?p=109464548 ) (Pharis)
+  > Immersive Mournhold.esp
+  | Clean Royal Chargen.esp
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 4314:
+  | 	"Immersive Mournhold" already deals with adding distant statics so "Distant Mornhold" is not needed.
+  | Mournhold LOD.esp
+  > Immersive Mournhold.esp
+  | 
+  | [Order] ; (Ref: https://www.nexusmods.com/morrowind/mods/52601 )
+  | Karethys consort wizard.ESP
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 4318:
+  | [Order] ; (Ref: https://www.nexusmods.com/morrowind/mods/52601 )
+  | Karethys consort wizard.ESP
+  > Immersive Mournhold.esp
+  | 
+  | [Note] ; (Ref: https://www.nexusmods.com/morrowind/mods/52601 ) (MasssiveJuice)
+  | 	A patch for "Karethys in Morrowind" and "Immersive Mournhold" is available.
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 4324:
+  | 	[Patch Download]( https://www.nexusmods.com/morrowind/mods/52601 )
+  | [ALL	Karethys consort wizard.ESP
+  > Immersive Mournhold.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Imperial Dwemer Society, @Imperial Dwemer Society [LadyPhoenixFireRose, kiramarshiku, Pseunomix, Danae]
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 6873:
+  | RepopulatedMorrowind_ImmersiveMournhold.ESP
+  | [ALL	RepopulatedMorrowind.ESM
+  > Immersive Mournhold.esp]
+  | 
+  | [Order]
+  | Immersive Mournhold.esp
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 6876:
+  | 
+  | [Order]
+  > Immersive Mournhold.esp
+  | RepopulatedMorrowind_ImmersiveMournhold.ESP
+  | 
+  | [Order]
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 7659:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/49388 )
+  > Immersive Mournhold.esp
+  | Taddeus_Foods_of_Tamriel.esp
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/49388 )
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 9155:
+  | 
+  | [Order] ; Immersive Mournhold
+  > Immersive Mournhold.esp
+  | Wares-base - Expansion - Immersive Mournhold.esp
+  | 
+  | [Order] ; Improved Inns Expanded - Entertainers
+
+================================================================================
+HIT: Immersive Mournhold.esp
+mlox_user.txt line 9156:
+  | [Order] ; Immersive Mournhold
+  | Immersive Mournhold.esp
+  > Wares-base - Expansion - Immersive Mournhold.esp
+  | 
+  | [Order] ; Improved Inns Expanded - Entertainers
+  | Improved Inns Expanded - Entertainers.esp
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 2304:
+  | 
+  | [Order]
+  > LGNPC_Aldruhn.esp
+  | BTBGIsation - LGNPC - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 2336:
+  | 
+  | [Order]
+  > LGNPC_Aldruhn.esp
+  | BTBGIsation - LGNPC_Aldruhn.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 2337:
+  | [Order]
+  | LGNPC_Aldruhn.esp
+  > BTBGIsation - LGNPC_Aldruhn.esp
+  | 
+  | [Order]
+  | LGNPC_Aldruhn_suppl.esp
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 2370:
+  | 	Use either only the merged plugin or any combination of the modular plugins.
+  | BTBGIsation - LGNPC - Merged.esp
+  > [ANY	BTBGIsation - LGNPC_Aldruhn.esp
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  | 		BTBGIsation - LGNPC_PaxRedoran.esp
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 2749:
+  | 
+  | [Order]
+  > LGNPC_Aldruhn.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 3060:
+  | 		BTBGIsation - LegendOmnidex.esp
+  | 		BTBGIsation - LGNPC - Merged.esp
+  > BTBGIsation - LGNPC_Aldruhn.esp
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  | 		BTBGIsation - LGNPC_PaxRedoran.esp
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+
+================================================================================
+HIT: LGNPC_Aldruhn.esp
+mlox_user.txt line 6526:
+  | 
+  | [Order]
+  > LGNPC_Aldruhn.esp
+  | The Publicans - LGNPC Patch.ESP
+  | 
+  | [Order]
+
+================================================================================
+HIT: Sheogorad - Groves of the North.esp
+mlox_user.txt line 427:
+  | 	Regardless of load order the door to Arvs-Spelun will be buried and unreachable without TCL if these plugins are used together.
+  | Arvs-Spelun.esp
+  > Sheogorad - Groves of the North.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Ashfall [Merlord]
+
+================================================================================
+HIT: Sheogorad - Groves of the North.esp
+mlox_user.txt line 460:
+  | 
+  | [Order] ; Cell name conflict, TES3Merge fixes but I'd rather it just not be reported again (Pharis)
+  > Sheogorad - Groves of the North.esp
+  | Astrologians Guild.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Valley of the Wind Overhaul.esp
+mlox_user.txt line 4734:
+  | Know Thy Ancestors - Valley of The Wind Overhaul Patch.esp
+  | [ALL	Know Thy Ancestors.esp
+  > Valley of the Wind Overhaul.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Kogoruhn Expanded [Greatness7, Remiros, PhDinSorcery, Meriyal]
+
+================================================================================
+HIT: Valley of the Wind Overhaul.esp
+mlox_user.txt line 6134:
+  | [Order] ; Prevents a land tear (Pharis)
+  | OAAB_Grazelands.esp
+  > Valley of the Wind Overhaul.esp
+  | 
+  | [Conflict] ; ( https://www.nexusmods.com/morrowind/mods/49075 ) (yohannes)
+  | 	"OAAB Golden Reeds" is already incorporated into "OAAB Grazelands".
+
+================================================================================
+HIT: Redaynia Restored.esp
+mlox_user.txt line 6960:
+  | [Requires] ; Adds an animated fisherman so not really worthy of a patch rule
+  | RepopulatedMorrowind_RedayniaRestored.esp
+  > Redaynia Restored.esp
+  | 
+  | [Order]
+  | Redaynia Restored.ESP
+
+================================================================================
+HIT: Redaynia Restored.esp
+mlox_user.txt line 6963:
+  | 
+  | [Order]
+  > Redaynia Restored.ESP
+  | RepopulatedMorrowind_RedayniaRestored.ESP
+  | 
+  | ;; Sacred Necromancer Armor
+
+================================================================================
+HIT: Redaynia Restored.esp
+mlox_user.txt line 8122:
+  | ;; Redaynia Restored+Mushroom Tree Replacer Patch
+  | [Order] ; ( ref: readme file ) (MasssiveJuice)
+  > Redaynia Restored.ESP
+  | Redaynia Restored Mushroom Tree Replacer Patch.esp
+  | 
+  | ;; UvirithsLegacy and TR Patch
+
+================================================================================
+HIT: Better Robes TR.esp
+mlox_user.txt line 3165:
+  | ;; Better Robes - TR
+  | [Order]
+  > Better Robes TR.esp
+  | BTBGIsation - Better Robes TR.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Better Robes TR.esp
+mlox_user.txt line 3166:
+  | [Order]
+  | Better Robes TR.esp
+  > BTBGIsation - Better Robes TR.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Caldera Mine Expanded [Greatness7, Melchior Dahrk, TheDrunkenMudcrab]
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 2504:
+  | 
+  | [Order]
+  > Shipyards of Vvardenfell.esp
+  | BTBGIsation - Shipyards of Vvardenfell.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 2505:
+  | [Order]
+  | Shipyards of Vvardenfell.esp
+  > BTBGIsation - Shipyards of Vvardenfell.esp
+  | 
+  | [Order]
+  | SHS - Bloodskal Barrow.esp
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 2905:
+  | 
+  | [Order]
+  > Shipyards of Vvardenfell.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 3099:
+  | 		BTBGIsation - Sacred_Necromancer.esp
+  | 		BTBGIsation - SecretsOfTheCrystalCity.esp
+  > BTBGIsation - Shipyards of Vvardenfell.esp
+  | 		BTBGIsation - Siege at Firemoth Naturalized.esp
+  | 		BTBGIsation - Silent Island.esp
+  | 		BTBGIsation - Sky_Main.esp
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 4911:
+  | Little Landscapes - Seyda Neen Wetlands.esp
+  | [ANY	Beautiful cities of Morrowind.esp
+  > Shipyards of Vvardenfell.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Mage Robes [Melchior Dahrk]
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 7409:
+  | 
+  | [Order] ; Order of all three specified ( Ref: https://www.nexusmods.com/morrowind/mods/51928 ) (Pharis)
+  > Shipyards of Vvardenfell.esp
+  | Beautiful Cities of Morrowind.esp
+  | 
+  | [Order] ; See mod description ( Ref: https://www.nexusmods.com/morrowind/mods/51928 ) (Dary)
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 7414:
+  | [Order] ; See mod description ( Ref: https://www.nexusmods.com/morrowind/mods/51928 ) (Dary)
+  | Marbled Zafirbel Bay.esp
+  > Shipyards of Vvardenfell.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Silgrad Tower [Various]
+
+================================================================================
+HIT: Shipyards of Vvardenfell.esp
+mlox_user.txt line 9320:
+  | 
+  | [Order] ; prevents landscape tears in vanilla Sadrith Mora (yohannes)
+  > Shipyards of Vvardenfell.esp
+  | RPNR_WHO.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Baar Dau - Ministry of Truth.esp
+mlox_user.txt line 477:
+  | ;; @Baar Dau Mods, @Meteorite Ministry, @Ministry of Truth [Various]
+  | 
+  > [Conflict] ; all conflict except 'Baar Dau - Ministry of Truth.esp' and 'Meteorite Ministry Palace.esp' (MassiveJuice)
+  | 	These plugins all overhaul, move, or otherwise alter Baar Dau, use only one of them.
+  | Baar Dau.esp
+  | Baar Dau - Ministry of Truth.esp
+
+================================================================================
+HIT: Baar Dau - Ministry of Truth.esp
+mlox_user.txt line 480:
+  | 	These plugins all overhaul, move, or otherwise alter Baar Dau, use only one of them.
+  | Baar Dau.esp
+  > Baar Dau - Ministry of Truth.esp
+  | Higher Ministry of Truth.esp
+  | Meteorite Ministry Temple*.esp
+  | Meteorite Ministry Palace - Higher.esp
+
+================================================================================
+HIT: Baar Dau - Ministry of Truth.esp
+mlox_user.txt line 486:
+  | 
+  | ;; Meteorite Ministry
+  > [Conflict] ; 'Meteorite Ministry Palace.esp' conflicts with other Baar Dau mods except 'Baar Dau - Ministry of Truth.esp' if using patch from Vegetto ( Ref: https://www.nexusmods.com/morrowind/mods/51813 ) (MassiveJuice)
+  | 	These plugins all overhaul, move, or otherwise alter Baar Dau, use only one of them.
+  | Meteorite Ministry Palace.esp
+  | [ANY	Baar Dau.esp
+
+================================================================================
+HIT: Baar Dau - Ministry of Truth.esp
+mlox_user.txt line 498:
+  | 	[Patch Download]( https://www.nexusmods.com/morrowind/mods/51813 )
+  | [ALL	Meteorite Ministry Palace.esp
+  > Baar Dau - Ministry of Truth.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Balmora Gravemarket [Markond]
+
+================================================================================
+HIT: Concept art palace.esp
+mlox_user.txt line 9351:
+  | The Wrath of God - CAP patch.esp
+  | [ALL	The Wrath of God.esp
+  > Concept art palace.esp
+  | 		CAP Dome.esp]
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/53079) (yohannes)
+
+================================================================================
+HIT: Concept art palace.esp
+mlox_user.txt line 9359:
+  | 
+  | [Order]
+  > Concept art palace.esp
+  | The Wrath of God - CAP patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Vivec Lighthouse Questline.esp
+mlox_user.txt line 6665:
+  | [Order] ; ( Ref: reported by MwGek, the author of Vivec Lighthouse, on Discord ) (Pharis)
+  | Vivec_Lighthouse.esp
+  > Vivec Lighthouse Questline.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Quests in Balmora Waterworks [FlinSunset]
+
+================================================================================
+HIT: Imperial Employment Office (MD edits).esp
+mlox_user.txt line 2276:
+  | 
+  | [Order]
+  > Imperial Employment Office (MD edits).esp
+  | BTBGIsation - Imperial Employment Office (MD edits).esp
+  | 
+  | [Order] ; Deprecated but still available (Pharis)
+
+================================================================================
+HIT: Imperial Employment Office (MD edits).esp
+mlox_user.txt line 2277:
+  | [Order]
+  | Imperial Employment Office (MD edits).esp
+  > BTBGIsation - Imperial Employment Office (MD edits).esp
+  | 
+  | [Order] ; Deprecated but still available (Pharis)
+  | King of Worms.esp
+
+================================================================================
+HIT: Imperial Employment Office (MD edits).esp
+mlox_user.txt line 2725:
+  | 
+  | [Order]
+  > Imperial Employment Office (MD edits).esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Imperial Employment Office (MD edits).esp
+mlox_user.txt line 3053:
+  | 		BTBGIsation - Helm of Tohan Naturalized.esp
+  | 		BTBGIsation - Hunter's Mark - A Marksman Mod.esp
+  > BTBGIsation - Imperial Employment Office (MD edits).esp
+  | 		BTBGIsation - lack_stridersnest.esp
+  | 		BTBGIsation - LeFemmArmor.esp
+  | 		BTBGIsation - Legacy of Odiil.esp
+
+================================================================================
+HIT: Imperial Employment Office (MD edits).esp
+mlox_user.txt line 4357:
+  | 	Each of these plugins is a different version of "Imperial Employment Office", use only one of them.
+  | Imperial Employment Office.esp
+  > Imperial Employment Office (MD edits).esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Imperial Factions [Danae]
+
+================================================================================
+HIT: Foreign Quarter Market Square.esp
+mlox_user.txt line 698:
+  | [Order] ; ( Ref: The man himself ) (Pharis)
+  | Beautiful Cities of Morrowind.esp
+  > Foreign Quarter Market Square.esp
+  | 
+  | [Order] ; Otherwise changes from Skar_face.esp don't show up (Pharis)
+  | Beautiful Cities of Morrowind.esp
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 2440:
+  | 
+  | [Order]
+  > OAAB Brother Junipers Twin Lamps.esp
+  | BTBGIsation - OAAB Brother Junipers Twin Lamps.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 2441:
+  | [Order]
+  | OAAB Brother Junipers Twin Lamps.esp
+  > BTBGIsation - OAAB Brother Junipers Twin Lamps.esp
+  | 
+  | [Order]
+  | OAAB_Data.esm
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 2841:
+  | 
+  | [Order]
+  > OAAB Brother Junipers Twin Lamps.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 3083:
+  | 		BTBGIsation - New Ilunibi.esp
+  | 		BTBGIsation - OAAB - Shipwrecks.esp
+  > BTBGIsation - OAAB Brother Junipers Twin Lamps.esp
+  | 		BTBGIsation - OAAB_Data.esp
+  | 		BTBGIsation - OAAB_Tel Mora.esp
+  | 		BTBGIsation - OJAI - Framerate Version.esp
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 4210:
+  | 	Incompatible with "Hla Odai".
+  | Mad_HlaOdai_V1.2.esp
+  > [ANY	OAAB Brother Junipers Twin Lamps.esp
+  | 		SwampFever.ESP
+  | 		The Sable Dragon <VER>.esp]
+  | 
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 6110:
+  | [Order]
+  | DD_Caldera_Expansion.esp
+  > OAAB Brother Junipers Twin Lamps.esp
+  | 
+  | [Order]
+  | DD_Caldera_Expansion.esp
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 6115:
+  | DD_Caldera_Expansion.esp
+  | Yet Another Guard*.esp
+  > OAAB Brother Junipers Twin Lamps.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  | OAAB Brother Junipers Twin Lamps.esp
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 6118:
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  > OAAB Brother Junipers Twin Lamps.esp
+  | OAAB Brother Junipers Twin Lamps - Script Fix.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps.esp
+mlox_user.txt line 6122:
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  > OAAB Brother Junipers Twin Lamps.esp
+  | OAAB Brother Junipers Twin Lamps - Tamriel_Data Patch.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: KS_Julan_Ashlander Companion_3.0_beta.esp
+mlox_user.txt line 4693:
+  | 
+  | [Order]
+  > KS_Julan_Ashlander Companion_3.0_beta.esp
+  | Julan+TOTSP Patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: KS_Julan_Ashlander Companion_3.0_beta.esp
+mlox_user.txt line 4697:
+  | 
+  | [Order]
+  > KS_Julan_Ashlander Companion_3.0_beta.esp
+  | JulanOMWpatch.esp
+  | KS_Julan_MRM_Patch_1.0.esp
+  | 
+
+================================================================================
+HIT: KS_Julan_Ashlander Companion_3.0_beta.esp
+mlox_user.txt line 5651:
+  | [ALL		Morrowind Rebirth [Main].esp
+  | 		[ANY	KS_Julan_Ashlander Companion_<VER>.esp
+  > KS_Julan_Ashlander Companion_3.0_beta.esp]
+  | [NOT	Julan Ashlander Companion <VER>*[For Rebirth].esp]]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: KS_Julan_Ashlander Companion_3.0_beta.esp
+mlox_user.txt line 5657:
+  | 	Use only one of these plugins.
+  | [ANY	KS_Julan_Ashlander Companion_<VER>.esp
+  > KS_Julan_Ashlander Companion_3.0_beta.esp]
+  | Julan Ashlander Companion <VER>*[For Rebirth].esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: BM_CatCompanions1_0.esp
+mlox_user.txt line 7610:
+  | 
+  | [Order] ; Requirement and order specified on mod page (Pharis)
+  > BM_CatCompanions1_0.esp
+  | Stripes.esp
+  | 
+  | [Requires]
+
+================================================================================
+HIT: BM_CatCompanions1_0.esp
+mlox_user.txt line 7615:
+  | [Requires]
+  | Stripes.esp
+  > BM_CatCompanions1_0.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Suran Underworld [Matthew, wollibeebee]
+
+================================================================================
+HIT: Cutting Room Floor - Quests.esp
+mlox_user.txt line 3837:
+  | 
+  | [Order]
+  > Cutting Room Floor - Quests.esp
+  | Fighters Guild Improved.esp
+  | 
+  | ;; Quests for Faction Leaders
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 457:
+  | [Order]
+  | Spines of Madness <VER>.esp
+  > Astrologians Guild.esp
+  | 
+  | [Order] ; Cell name conflict, TES3Merge fixes but I'd rather it just not be reported again (Pharis)
+  | Sheogorad - Groves of the North.esp
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 461:
+  | [Order] ; Cell name conflict, TES3Merge fixes but I'd rather it just not be reported again (Pharis)
+  | Sheogorad - Groves of the North.esp
+  > Astrologians Guild.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Azura's Shrine Overhaul [DuoDinamico aka RandomPal and Vegetto]
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 2164:
+  | 
+  | [Order]
+  > Astrologians Guild.esp
+  | BTBGIsation - Astrologians Guild.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 2165:
+  | [Order]
+  | Astrologians Guild.esp
+  > BTBGIsation - Astrologians Guild.esp
+  | 
+  | [Order]
+  | Baan_Binif.esp
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 2637:
+  | 
+  | [Order]
+  > Astrologians Guild.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Astrologians Guild.esp
+mlox_user.txt line 3028:
+  | 		BTBGIsation - Ancient Foes.esp
+  | 		BTBGIsation - Area Effect Projectiles Integrated.esp
+  > BTBGIsation - Astrologians Guild.esp
+  | 		BTBGIsation - BT_Whitewolf_2_0_HOTV.esp
+  | 		BTBGIsation - Baan_Binif.esp
+  | 		BTBGIsation - Balmora Guilds Expanded.esp
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 1960:
+  | ;; Alvazir BTBGI-NE Factions ( Ref: https://www.nexusmods.com/morrowind/mods/48955 ) (Pharis)
+  | [Order] ; Patch BTBGifies faction
+  > Imperial Factions.esp
+  | avp BTBGI-NE - Factions.esp
+  | 
+  | [Order] ; Patch BTBGifies faction
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 1993:
+  | ;; Alvazir BTBGI-NE Factions Merged ( Ref: https://www.nexusmods.com/morrowind/mods/48955 ) (Pharis)
+  | [Order]
+  > Imperial Factions.esp
+  | avp BTBGI-NE - Factions - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 2030:
+  | ;; Alvazir BTBGI-NE Factions NCGD ( Ref: https://www.nexusmods.com/morrowind/mods/48955 ) (Pharis)
+  | [Order] ; Patch BTBGifies faction
+  > Imperial Factions.esp
+  | avp BTBGI-NE - NCGD - MBSP.esp
+  | 
+  | [Order] ; Patch BTBGifies faction
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 4363:
+  | 
+  | [Order] ; Imperial factions before TR_Factions for proper factions relations. Lose increased guild requierements this way, needs proper patch.
+  > Imperial Factions.esp
+  | TR_Factions.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 4682:
+  | [Order]
+  | ;TR_Factions.esp
+  > Imperial Factions.esp
+  | It Takes One to Know One - Harder Requirements.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 6579:
+  | 
+  | [Order]
+  > Imperial Factions.esp
+  | quarraclan_refreshed - Faction Stats Override.esp
+  | 
+  | [Order] ; Patch edits NPC records from main plugin for consistency with Morrowind Anti-Cheese (Pharis)
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 10219:
+  | [Order]
+  | Morrowind Anti-Cheese.esp
+  > Imperial Factions.esp
+  | quarraclan_refreshed_legends - Faction and Anti-Cheese.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Imperial Factions.esp
+mlox_user.txt line 10232:
+  | More Exclusive Factions.esp
+  | Religions Elaborated.esp
+  > Imperial Factions.esp
+  | 
+  | [Order]
+  | Hlaalu Rank-Adjust v<VER>.esp
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3437:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51882 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Malacath.esp
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51607 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3441:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51607 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Mehrunes Dagon.esp
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51632 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3445:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51632 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Molag Bal.esp
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51890 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3449:
+  | 
+  | [Order] ; ( Ref: https://www.nexusmods.com/morrowind/mods/51890 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Sheogorath.esp
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/53242 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3453:
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/53242 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Vaermina.esp
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/53242 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3457:
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/53242 ) (yohannes)
+  > The Doors of Oblivion 1.4.esp
+  | Daedric Shrine Overhaul Vaermina v2.esp
+  | 
+  | [Conflict] ; ( ref: https://www.nexusmods.com/morrowind/mods/53242 ) (yohannes)
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3612:
+  | 	Use only one of these plugins.
+  | The Doors of Oblivion 1.0.esp
+  > The Doors of Oblivion 1.4.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | The Doors of Oblivion 1.4.esp
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 3615:
+  | 
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  > The Doors of Oblivion 1.4.esp
+  | The Doors of Oblivion 1.4 - Script Fix.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 8222:
+  | Doors of Oblivion+TOTSP Patch.esp
+  | [All	Solstheim Tomb of The Snow Prince.esm
+  > The Doors of Oblivion 1.4.esp]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Solstheim Tomb of The Snow Prince.esm
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 8226:
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Solstheim Tomb of The Snow Prince.esm
+  > The Doors of Oblivion 1.4.esp
+  | 
+  | [Order]
+  | Solstheim Tomb of The Snow Prince.esm
+
+================================================================================
+HIT: The Doors of Oblivion 1.4.esp
+mlox_user.txt line 8233:
+  | 
+  | [Order]
+  > The Doors of Oblivion 1.4.esp
+  | Doors of Oblivion+TOTSP Patch.esp
+  | 
+  | ;; Uvirith's Legacy and BCOM Arena Patch
+
+================================================================================
+HIT: Tel_Eurus.esp
+mlox_user.txt line 2552:
+  | 
+  | [Order]
+  > Tel_Eurus.esp
+  | BTBGIsation - Tel_Eurus.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Tel_Eurus.esp
+mlox_user.txt line 2553:
+  | [Order]
+  | Tel_Eurus.esp
+  > BTBGIsation - Tel_Eurus.esp
+  | 
+  | [Order]
+  | The Hammer of Orsinium.esp
+
+================================================================================
+HIT: Tel_Eurus.esp
+mlox_user.txt line 2953:
+  | 
+  | [Order]
+  > Tel_Eurus.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Tel_Eurus.esp
+mlox_user.txt line 3113:
+  | 		BTBGIsation - TD_Hotfix.esp
+  | 		BTBGIsation - Tel_Aruhn_Chronicles.esp
+  > BTBGIsation - Tel_Eurus.esp
+  | 		BTBGIsation - The Hammer of Orsinium.esp
+  | 		BTBGIsation - The Lamp.esp
+  | 		BTBGIsation - The Merchant Fendus.esp
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 2500:
+  | 
+  | [Order]
+  > SecretsOfTheCrystalCity.esp
+  | BTBGIsation - SecretsOfTheCrystalCity.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 2501:
+  | [Order]
+  | SecretsOfTheCrystalCity.esp
+  > BTBGIsation - SecretsOfTheCrystalCity.esp
+  | 
+  | [Order]
+  | Shipyards of Vvardenfell.esp
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 2901:
+  | 
+  | [Order]
+  > SecretsOfTheCrystalCity.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 3098:
+  | 		BTBGIsation - SV - Terrors Of The Night Normal.esp
+  | 		BTBGIsation - Sacred_Necromancer.esp
+  > BTBGIsation - SecretsOfTheCrystalCity.esp
+  | 		BTBGIsation - Shipyards of Vvardenfell.esp
+  | 		BTBGIsation - Siege at Firemoth Naturalized.esp
+  | 		BTBGIsation - Silent Island.esp
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 6759:
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts ) (yohannes)
+  | Library of Vivec Overhaul - Full.esp
+  > SecretsOfTheCrystalCity.esp
+  | 
+  | [Order] ; ( fixes a dialogue bug ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts )
+  | Library of Vivec Overhaul - QuestOnly.esp
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 6763:
+  | [Order] ; ( fixes a dialogue bug ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts )
+  | Library of Vivec Overhaul - QuestOnly.esp
+  > SecretsOfTheCrystalCity.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Red Bags [GrumblingVomit]
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 7380:
+  | [Order] ; If Mines & Caverns loads after Massama Cave is filled with water ( Ref: readme https://www.nexusmods.com/morrowind/mods/51932 ) (Pharis)
+  | Mines & Caverns.esp
+  > SecretsOfTheCrystalCity.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @The Seekers Faction [Dale French]
+
+================================================================================
+HIT: SecretsOfTheCrystalCity.esp
+mlox_user.txt line 10259:
+  | [Order]
+  | Illuminated Order Improved.ESP
+  > SecretsOfTheCrystalCity.esp
+  | IlluminatedOrder_SecretsoftheCrystalCity_patch.ESP
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 2380:
+  | 
+  | [Order]
+  > Library of Vivec Overhaul - Full.esp
+  | BTBGIsation - Library of Vivec Overhaul - Full.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 2381:
+  | [Order]
+  | Library of Vivec Overhaul - Full.esp
+  > BTBGIsation - Library of Vivec Overhaul - Full.esp
+  | 
+  | [Order]
+  | Lost Redoran Relics.esp
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 2781:
+  | 
+  | [Order]
+  > Library of Vivec Overhaul - Full.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 3068:
+  | 		BTBGIsation - LGNPC_VivecFQ.esp
+  | 		BTBGIsation - LGNPC_VivecRedoran.esp
+  > BTBGIsation - Library of Vivec Overhaul - Full.esp
+  | 		BTBGIsation - Lost Redoran Relics.esp
+  | 		BTBGIsation - Magical Missions.esp
+  | 		BTBGIsation - Main_Quest_Overhaul.esp
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 4880:
+  | 		Mixed Cantons of Vivec.esp]
+  | Rethinking Vivec.esp
+  > [ANY	Library of Vivec Overhaul - Full.esp
+  | 		Library of Vivec Overhaul - Lite.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 6741:
+  | 
+  | [Order]
+  > Library of Vivec Overhaul - Full.esp
+  | Library of Vivec Overhaul - Full - Dialogue Fix.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 6745:
+  | 
+  | [Order]
+  > Library of Vivec Overhaul - Full.esp
+  | Library of Vivec Overhaul - Full - OpenMW Patch.esp
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 6750:
+  | [Conflict]
+  | 	Use only one of these plugins.
+  > Library of Vivec Overhaul - Full.esp
+  | Library of Vivec Overhaul - Lite.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 6754:
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  > Library of Vivec Overhaul - Full.esp
+  | Library of Vivec Overhaul - Full - Dialogue Fix.esp
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts ) (yohannes)
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full.esp
+mlox_user.txt line 6758:
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts ) (yohannes)
+  > Library of Vivec Overhaul - Full.esp
+  | SecretsOfTheCrystalCity.esp
+  | 
+  | [Order] ; ( fixes a dialogue bug ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts )
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full - Dialogue Fix.esp
+mlox_user.txt line 6742:
+  | [Order]
+  | Library of Vivec Overhaul - Full.esp
+  > Library of Vivec Overhaul - Full - Dialogue Fix.esp
+  | 
+  | [Order]
+  | Library of Vivec Overhaul - Full.esp
+
+================================================================================
+HIT: Library of Vivec Overhaul - Full - Dialogue Fix.esp
+mlox_user.txt line 6755:
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  | Library of Vivec Overhaul - Full.esp
+  > Library of Vivec Overhaul - Full - Dialogue Fix.esp
+  | 
+  | [Order] ; ( ref: https://www.nexusmods.com/morrowind/mods/49916?tab=posts ) (yohannes)
+  | Library of Vivec Overhaul - Full.esp
+
+================================================================================
+HIT: Doors of Oblivion+TOTSP Patch.esp
+mlox_user.txt line 3621:
+  | The Doors of Oblivion <VER>.esp
+  | The Doors of Oblivion - Integrated Levelled Lists.esp
+  > Doors of Oblivion+TOTSP Patch.esp
+  | 
+  | [Order]
+  | The Doors of Oblivion*.esp
+
+================================================================================
+HIT: Doors of Oblivion+TOTSP Patch.esp
+mlox_user.txt line 8220:
+  | ;; Doors of Oblivion and TOTSP Patch
+  | [Requires]
+  > Doors of Oblivion+TOTSP Patch.esp
+  | [All	Solstheim Tomb of The Snow Prince.esm
+  | 		The Doors of Oblivion 1.4.esp]
+  | 
+
+================================================================================
+HIT: Doors of Oblivion+TOTSP Patch.esp
+mlox_user.txt line 8230:
+  | [Order]
+  | Solstheim Tomb of The Snow Prince.esm
+  > Doors of Oblivion+TOTSP Patch.esp
+  | 
+  | [Order]
+  | The Doors of Oblivion 1.4.esp
+
+================================================================================
+HIT: Doors of Oblivion+TOTSP Patch.esp
+mlox_user.txt line 8234:
+  | [Order]
+  | The Doors of Oblivion 1.4.esp
+  > Doors of Oblivion+TOTSP Patch.esp
+  | 
+  | ;; Uvirith's Legacy and BCOM Arena Patch
+  | [Requires]
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 2312:
+  | 
+  | [Order]
+  > LGNPC_PaxRedoran.esp
+  | BTBGIsation - LGNPC - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 2344:
+  | 
+  | [Order]
+  > LGNPC_PaxRedoran.esp
+  | BTBGIsation - LGNPC_PaxRedoran.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 2345:
+  | [Order]
+  | LGNPC_PaxRedoran.esp
+  > BTBGIsation - LGNPC_PaxRedoran.esp
+  | 
+  | [Order]
+  | LGNPC_SecretMasters.esp
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 2372:
+  | [ANY	BTBGIsation - LGNPC_Aldruhn.esp
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  > BTBGIsation - LGNPC_PaxRedoran.esp
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  | 		BTBGIsation - LGNPC_TelUvirith.esp
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 2757:
+  | 
+  | [Order]
+  > LGNPC_PaxRedoran.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: LGNPC_PaxRedoran.esp
+mlox_user.txt line 3062:
+  | 		BTBGIsation - LGNPC_Aldruhn.esp
+  | 		BTBGIsation - LGNPC_Aldruhn_suppl.esp
+  > BTBGIsation - LGNPC_PaxRedoran.esp
+  | 		BTBGIsation - LGNPC_SecretMasters.esp
+  | 		BTBGIsation - LGNPC_TelMora.esp
+  | 		BTBGIsation - LGNPC_TelUvirith.esp
+
+================================================================================
+HIT: Uncharted Artifacts.esp
+mlox_user.txt line 3986:
+  | [Order]
+  | GetWrecked.esp
+  > Uncharted Artifacts.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Ghostgate Travel [Yetu]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5765:
+  | ;; Modular Version
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5769:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Caldera, Ghorak Manor.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5773:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Dagon Fel, The End of the World.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5777:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Ebonheart, Six Fishes.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5781:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Moonmoth Legion Fort.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5785:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Pelagiad, Halfway Tavern.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5789:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5793:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5797:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Suran, Goldyn Belaram (BCOM).esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5801:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Suran, Goldyn Belaram.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Nine-holes - Core.esp
+mlox_user.txt line 5805:
+  | 
+  | [Order]
+  > Nine-holes - Core.esp
+  | Nine-holes - Vivec, Elven Nations Cornerclub.esp
+  | 
+  | ;; Conflicts
+
+================================================================================
+HIT: Nine-holes - Dagon Fel, The End of the World.esp
+mlox_user.txt line 5774:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Dagon Fel, The End of the World.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Dagon Fel, The End of the World.esp
+mlox_user.txt line 5814:
+  | [ANY	Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+  | 		Nine-holes - Caldera, Ghorak Manor.esp
+  > Nine-holes - Dagon Fel, The End of the World.esp
+  | 		Nine-holes - Ebonheart, Six Fishes.esp
+  | 		Nine-holes - Moonmoth Legion Fort.esp
+  | 		Nine-holes - Pelagiad, Halfway Tavern.esp
+
+================================================================================
+HIT: Nine-holes - Caldera, Ghorak Manor.esp
+mlox_user.txt line 5770:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Caldera, Ghorak Manor.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Caldera, Ghorak Manor.esp
+mlox_user.txt line 5813:
+  | Nine-holes.esp
+  | [ANY	Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+  > Nine-holes - Caldera, Ghorak Manor.esp
+  | 		Nine-holes - Dagon Fel, The End of the World.esp
+  | 		Nine-holes - Ebonheart, Six Fishes.esp
+  | 		Nine-holes - Moonmoth Legion Fort.esp
+
+================================================================================
+HIT: Nine-holes - Ebonheart, Six Fishes.esp
+mlox_user.txt line 5778:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Ebonheart, Six Fishes.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Ebonheart, Six Fishes.esp
+mlox_user.txt line 5815:
+  | 		Nine-holes - Caldera, Ghorak Manor.esp
+  | 		Nine-holes - Dagon Fel, The End of the World.esp
+  > Nine-holes - Ebonheart, Six Fishes.esp
+  | 		Nine-holes - Moonmoth Legion Fort.esp
+  | 		Nine-holes - Pelagiad, Halfway Tavern.esp
+  | 		Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+
+================================================================================
+HIT: Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+mlox_user.txt line 5766:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+mlox_user.txt line 5812:
+  | 	Use either only the merged plugin or any combination of the modular plugins.
+  | Nine-holes.esp
+  > [ANY	Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+  | 		Nine-holes - Caldera, Ghorak Manor.esp
+  | 		Nine-holes - Dagon Fel, The End of the World.esp
+  | 		Nine-holes - Ebonheart, Six Fishes.esp
+
+================================================================================
+HIT: Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+mlox_user.txt line 5790:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+mlox_user.txt line 5818:
+  | 		Nine-holes - Moonmoth Legion Fort.esp
+  | 		Nine-holes - Pelagiad, Halfway Tavern.esp
+  > Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+  | 		Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+  | 		Nine-holes - Suran, Goldyn Belaram (BCOM).esp
+  | 		Nine-holes - Suran, Goldyn Belaram.esp
+
+================================================================================
+HIT: Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+mlox_user.txt line 5794:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+mlox_user.txt line 5819:
+  | 		Nine-holes - Pelagiad, Halfway Tavern.esp
+  | 		Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+  > Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+  | 		Nine-holes - Suran, Goldyn Belaram (BCOM).esp
+  | 		Nine-holes - Suran, Goldyn Belaram.esp
+  | 		Nine-holes - Vivec, Elven Nations Cornerclub.esp]
+
+================================================================================
+HIT: Nine-holes - Suran, Goldyn Belaram.esp
+mlox_user.txt line 5802:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Suran, Goldyn Belaram.esp
+  | 
+  | [Order]
+  | Nine-holes - Core.esp
+
+================================================================================
+HIT: Nine-holes - Suran, Goldyn Belaram.esp
+mlox_user.txt line 5821:
+  | 		Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+  | 		Nine-holes - Suran, Goldyn Belaram (BCOM).esp
+  > Nine-holes - Suran, Goldyn Belaram.esp
+  | 		Nine-holes - Vivec, Elven Nations Cornerclub.esp]
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Nine-holes - Suran, Goldyn Belaram.esp
+mlox_user.txt line 5831:
+  | [Conflict]
+  | 	Use only the "BCOM" version of this plugin with "Beautiful Cities of Morrowind".
+  > Nine-holes - Suran, Goldyn Belaram.esp
+  | Beautiful Cities of Morrowind.esp
+  | 
+  | [Requires]
+
+================================================================================
+HIT: Nine-holes - Vivec, Elven Nations Cornerclub.esp
+mlox_user.txt line 5806:
+  | [Order]
+  | Nine-holes - Core.esp
+  > Nine-holes - Vivec, Elven Nations Cornerclub.esp
+  | 
+  | ;; Conflicts
+  | [Conflict]
+
+================================================================================
+HIT: Nine-holes - Vivec, Elven Nations Cornerclub.esp
+mlox_user.txt line 5822:
+  | 		Nine-holes - Suran, Goldyn Belaram (BCOM).esp
+  | 		Nine-holes - Suran, Goldyn Belaram.esp
+  > Nine-holes - Vivec, Elven Nations Cornerclub.esp]
+  | 
+  | [Conflict]
+  | 	The modular version of "Nine Holes" is required for compatibility with this plugin.
+
+================================================================================
+HIT: MTC.esp
+mlox_user.txt line 10185:
+  | [Order]
+  | A Bard's Life.esp
+  > MTC.esp
+  | 
+  | [Order]
+  | Balance - spells.esp
+
+================================================================================
+HIT: TOTSP TD Content Integration.esp
+mlox_user.txt line 7490:
+  | 	Use only one of these plugins:
+  | 		'TOTSP TD Content Integration - Spiders.esp' - Spiders.
+  > 'TOTSP TD Content Integration.esp' - No spiders.
+  | TOTSP TD Content Integration - Spiders.esp
+  | TOTSP TD Content Integration.esp
+  | 
+
+================================================================================
+HIT: TOTSP TD Content Integration.esp
+mlox_user.txt line 7492:
+  | 		'TOTSP TD Content Integration.esp' - No spiders.
+  | TOTSP TD Content Integration - Spiders.esp
+  > TOTSP TD Content Integration.esp
+  | 
+  | [Conflict]
+  | 	Already merged into or otherwise replicated by "Solstheim - Tomb of the Snow Prince".
+
+================================================================================
+HIT: Missing snow armor.esp
+mlox_user.txt line 2412:
+  | 
+  | [Order]
+  > Missing snow armor.esp
+  | BTBGIsation - Missing snow armor.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Missing snow armor.esp
+mlox_user.txt line 2413:
+  | [Order]
+  | Missing snow armor.esp
+  > BTBGIsation - Missing snow armor.esp
+  | 
+  | [Order]
+  | MoonlightOnTheOdaiRiver.esp
+
+================================================================================
+HIT: Missing snow armor.esp
+mlox_user.txt line 2813:
+  | 
+  | [Order]
+  > Missing snow armor.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Missing snow armor.esp
+mlox_user.txt line 3076:
+  | 		BTBGIsation - ManyClothHelms.esp
+  | 		BTBGIsation - Memento Mori.esp
+  > BTBGIsation - Missing snow armor.esp
+  | 		BTBGIsation - MoonlightOnTheOdaiRiver.esp
+  | 		BTBGIsation - Morag Tong Polished.esp
+  | 		BTBGIsation - Mudcrab Imports Pirate Adventures.esp
+
+================================================================================
+HIT: UL_-_OAAB_Tel_Mora_Patch.esp
+mlox_user.txt line 8262:
+  | ;; Uvirith's Legacy and OAAB Tel Mora Patch
+  | [Requires]
+  > UL_-_OAAB_Tel_Mora_Patch.esp
+  | [All	Uvirith's Legacy_3.53.ESP
+  | 		OAAB_Tel Mora.esp]
+  | 
+
+================================================================================
+HIT: UL_-_OAAB_Tel_Mora_Patch.esp
+mlox_user.txt line 8272:
+  | [Order]
+  | Uvirith's Legacy_3.53.ESP
+  > UL_-_OAAB_Tel_Mora_Patch.esp
+  | 
+  | [Order]
+  | OAAB_Tel Mora.esp
+
+================================================================================
+HIT: UL_-_OAAB_Tel_Mora_Patch.esp
+mlox_user.txt line 8276:
+  | [Order]
+  | OAAB_Tel Mora.esp
+  > UL_-_OAAB_Tel_Mora_Patch.esp
+  | 
+  | ;; AFFresh and Adanumuran Reclaimed Patch
+  | [Requires]
+
+================================================================================
+HIT: Clean_Argonian Full Helms Lore Integrated.esp
+mlox_user.txt line 8299:
+  | [NOTE]
+  | 	Make sure you use the esp replacer provided on the MOMW-Patches download page.
+  > Clean_Argonian Full Helms Lore Integrated.ESP
+  | [ALL	Concept_Arts_plantations.esp
+  | 		RPNR_WHO.ESP]
+  | 
+
+================================================================================
+HIT: Clean_Argonian Full Helms Lore Integrated.esp
+mlox_user.txt line 8304:
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  > Clean_Argonian Full Helms Lore Integrated.ESP
+  | Concept_Arts_plantations.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Clean_Argonian Full Helms Lore Integrated.esp
+mlox_user.txt line 8308:
+  | 
+  | [Order]
+  > Clean_Argonian Full Helms Lore Integrated.ESP
+  | RPNR_WHO.ESP
+  | 
+  | ;; Morrowind Anti-Cheese and Quest Voice Greetings Patch
+
+================================================================================
+HIT: Concept_Arts_plantations.esp
+mlox_user.txt line 792:
+  | Dura Gra-Bol's House Reclaimed.esp
+  | 
+  > [Order] ; Prevents landscape edits in Concept_Arts_plantations.esp from being overwritten (Pharis)
+  | Beautiful cities of Morrowind.esp
+  | Concept_Arts_plantations.esp
+  | 
+
+================================================================================
+HIT: Concept_Arts_plantations.esp
+mlox_user.txt line 794:
+  | [Order] ; Prevents landscape edits in Concept_Arts_plantations.esp from being overwritten (Pharis)
+  | Beautiful cities of Morrowind.esp
+  > Concept_Arts_plantations.esp
+  | 
+  | [Order]
+  | Beautiful cities of Morrowind.esp
+
+================================================================================
+HIT: Concept_Arts_plantations.esp
+mlox_user.txt line 6194:
+  | [Requires] ; (ref: MassiveJuice)
+  | OAAB_Saplings Concept Arts plantations patch.ESP
+  > Concept_Arts_plantations.esp
+  | 
+  | [Requires] ; (ref: MassiveJuice)
+  | OAAB_Saplings Great Seawall of Vivec patch.esp
+
+================================================================================
+HIT: Concept_Arts_plantations.esp
+mlox_user.txt line 8300:
+  | 	Make sure you use the esp replacer provided on the MOMW-Patches download page.
+  | Clean_Argonian Full Helms Lore Integrated.ESP
+  > [ALL	Concept_Arts_plantations.esp
+  | 		RPNR_WHO.ESP]
+  | 
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+
+================================================================================
+HIT: Concept_Arts_plantations.esp
+mlox_user.txt line 8305:
+  | [Order] ; ( ref: readme provided on https://modding-openmw.gitlab.io/momw-patches/ ) (yohannes)
+  | Clean_Argonian Full Helms Lore Integrated.ESP
+  > Concept_Arts_plantations.esp
+  | 
+  | [Order]
+  | Clean_Argonian Full Helms Lore Integrated.ESP
+
+================================================================================
+HIT: Ashlander Traders Remastered.esp
+mlox_user.txt line 766:
+  | [Order]
+  | Beautiful cities of Morrowind.esp
+  > Ashlander Traders Remastered.esp
+  | 
+  | [Order]
+  | Beautiful cities of Morrowind.esp
+
+================================================================================
+HIT: Ashlander Traders Remastered.esp
+mlox_user.txt line 9111:
+  | 
+  | [Order] ; Ashlander Traders Remastered
+  > Ashlander Traders Remastered.esp
+  | Wares-base - Expansion - Ashlander Traders Remastered.esp
+  | 
+  | [Order] ; Balmora Waterworks
+
+================================================================================
+HIT: Ashlander Traders Remastered.esp
+mlox_user.txt line 9112:
+  | [Order] ; Ashlander Traders Remastered
+  | Ashlander Traders Remastered.esp
+  > Wares-base - Expansion - Ashlander Traders Remastered.esp
+  | 
+  | [Order] ; Balmora Waterworks
+  | Balmora Waterworks.esp
+
+================================================================================
+HIT: GildergreenOfBalmora.esp
+mlox_user.txt line 999:
+  | [Order]
+  | BCOM_pathgrid_reset.esp
+  > GildergreenOfBalmora.esp
+  | 
+  | [Order]
+  | BCOM_pathgrid_reset.esp
+
+================================================================================
+HIT: UL_3.5_RoHT_1.52_Add-on.esp
+mlox_user.txt line 3508:
+  | 
+  | [Order]
+  > UL_3.5_RoHT_1.52_Add-on.esp
+  | DistantFixesRiseOfHouseTelvanniUL.esp
+  | 
+  | [Requires] ; (MasssiveJuice)
+
+================================================================================
+HIT: UL_3.5_RoHT_1.52_Add-on.esp
+mlox_user.txt line 3517:
+  | [Requires] ; (MasssiveJuice)
+  | DistantFixesRiseOfHouseTelvanniUL.esp
+  > [ALL	UL_3.5_RoHT_1.52_Add-on.esp
+  | 		ROHT_2_0_8.esp
+  | 		DistantFixesRiseOfHouseTelvanni.esp]
+  | 
+
+================================================================================
+HIT: UL_3.5_RoHT_1.52_Add-on.esp
+mlox_user.txt line 10091:
+  | Dagon fell additions- ROHT.esp
+  | ROHT - SMSOP_patch.esp
+  > UL_3.5_RoHT_1.52_Add-on.esp
+  | 
+  | [Order]
+  | Mixed Cantons of Vivec.esp
+
+================================================================================
+HIT: Melodies and Moonlight.esp
+mlox_user.txt line 1144:
+  | [Order]
+  | Beautiful cities of Morrowind.esp
+  > Melodies and Moonlight.esp
+  | 
+  | ;; BCOM Conflicts
+  | 
+
+================================================================================
+HIT: mwse_PoisonCrafting.esp
+mlox_user.txt line 1392:
+  | 
+  | [Order]
+  > mwse_PoisonCrafting.esp
+  | K_Potion_Upgrade_1.2.esp
+  | 
+  | [Order] ; Container entry conflicts ( Ref: https://www.nexusmods.com/morrowind/mods/50308 ) (Pharis)
+
+================================================================================
+HIT: mwse_PoisonCrafting.esp
+mlox_user.txt line 1397:
+  | [Order] ; Container entry conflicts ( Ref: https://www.nexusmods.com/morrowind/mods/50308 ) (Pharis)
+  | BTB's Game Improvements (Necro Edit) Tweaked.esp
+  > [DESC /Patches Poison Crafting/ mwse_PoisonCrafting.esp]
+  | 
+  | [Conflict]
+  | 	An ESP replacer for "Poison Crafting" that is compatible with "BTB's Game Improvements (Necro Edit) Tweaked" is provided in the "BTB's Game Improvements (Necro Edit) Tweaked" archive.
+
+================================================================================
+HIT: mwse_PoisonCrafting.esp
+mlox_user.txt line 1402:
+  | 	An ESP replacer for "Poison Crafting" that is compatible with "BTB's Game Improvements (Necro Edit) Tweaked" is provided in the "BTB's Game Improvements (Necro Edit) Tweaked" archive.
+  | BTB's Game Improvements (Necro Edit) Tweaked.esp
+  > [DESC !/Patches Poison Crafting/ mwse_PoisonCrafting.esp]
+  | 
+  | ;; Expansions Integrated
+  | [Order] ; No conflicts with Tribunal Integrated.esp in TESPCD (Pharis)
+
+================================================================================
+HIT: mwse_PoisonCrafting.esp
+mlox_user.txt line 7257:
+  | 
+  | [Order]
+  > mwse_PoisonCrafting.esp
+  | Restocking Alchemy Essentials PoisonCrafting Patch.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 2568:
+  | 
+  | [Order]
+  > The Rise of the Tribe Unmourned.esp
+  | BTBGIsation - The Rise of the Tribe Unmourned.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 2569:
+  | [Order]
+  | The Rise of the Tribe Unmourned.esp
+  > BTBGIsation - The Rise of the Tribe Unmourned.esp
+  | 
+  | [Order]
+  | The Vestige of Bethaleft.esp
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 2969:
+  | 
+  | [Order]
+  > The Rise of the Tribe Unmourned.esp
+  | BTBGIsation - Merged.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 3117:
+  | 		BTBGIsation - The Lamp.esp
+  | 		BTBGIsation - The Merchant Fendus.esp
+  > BTBGIsation - The Rise of the Tribe Unmourned.esp
+  | 		BTBGIsation - The Vestige of Bethaleft.esp
+  | 		BTBGIsation - TheRedoranAmulet.esp
+  | 		BTBGIsation - Thieves_Guild_Overhaul - Purist Ahnassi Romance version.esp
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 9199:
+  | 
+  | [Order] ; Rise of the Tribe Unmourned (Crown Edition)
+  > The Rise of the Tribe Unmourned.esp
+  | Wares-base - Expansion - The Rise of the Tribe Unmourned.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 9200:
+  | [Order] ; Rise of the Tribe Unmourned (Crown Edition)
+  | The Rise of the Tribe Unmourned.esp
+  > Wares-base - Expansion - The Rise of the Tribe Unmourned.esp
+  | 
+  | [Order]
+  | The_Vanilla_Quest_Tweaks_RP_Choices_Consequences_Super_Mega_Package_-_Ultimate_Edition.esp
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 9789:
+  | [Order]
+  | DD_2_ExpeditionToMzelthuand.esp
+  > The Tribe Unmourned.esp
+  | 
+  | [Order]
+  | The Tribe Unmourned.esp
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 9792:
+  | 
+  | [Order]
+  > The Tribe Unmourned.esp
+  | DN-GDRv<VER>*.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: The Tribe Unmourned.esp
+mlox_user.txt line 9798:
+  | Creatures.esp
+  | Creatures (*).esp
+  > The Tribe Unmourned.esp
+  | 
+  | [Order]
+  | Creatures.esp
+
+================================================================================
+HIT: KogoruhnExpanded.esp
+mlox_user.txt line 737:
+  | 
+  | [Order]
+  > KogoruhnExpanded.esp
+  | RMR_KogoruhnExp_patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: KogoruhnExpanded.esp
+mlox_user.txt line 4741:
+  | [Order]
+  | Creatures_RP*.esp
+  > KogoruhnExpanded.esp
+  | 
+  | [Order]
+  | KogoruhnExpanded.esp
+
+================================================================================
+HIT: KogoruhnExpanded.esp
+mlox_user.txt line 4744:
+  | 
+  | [Order]
+  > KogoruhnExpanded.esp
+  | Dangerous Roads of Morrowind*.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: The Doors of Oblivion 1.4 - Script Fix.esp
+mlox_user.txt line 3616:
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | The Doors of Oblivion 1.4.esp
+  > The Doors of Oblivion 1.4 - Script Fix.esp
+  | 
+  | [Order]
+  | The Doors of Oblivion <VER>.esp
+
+================================================================================
+HIT: Balmora Guilds Expanded - Script Fix.esp
+mlox_user.txt line 521:
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | Balmora Guilds Expanded.esp
+  > Balmora Guilds Expanded - Script Fix.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Balmora Syndrayn Manor [Aystrasz]
+
+================================================================================
+HIT: OAAB Brother Junipers Twin Lamps - Script Fix.esp
+mlox_user.txt line 6119:
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  | OAAB Brother Junipers Twin Lamps.esp
+  > OAAB Brother Junipers Twin Lamps - Script Fix.esp
+  | 
+  | [Order] ; From Alvazir's Various Patches (MasssiveJuice)
+  | OAAB Brother Junipers Twin Lamps.esp
+
+================================================================================
+HIT: URH_Khuul.esp
+mlox_user.txt line 1251:
+  | 		The Merchants of Sadrith Mora.esp
+  | 		Barabus' fireplaces*.esp
+  > URH_Khuul.esp
+  | 		URH_Ald_Velothi.esp]
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: URH_Khuul.esp
+mlox_user.txt line 8601:
+  | [Conflict] ; ( Ref: the Readme ) (Pharis)
+  | 	Incompatible according to the "URH - Khuul" Readme.
+  > URH_Khuul.esp
+  | Cozy Khuul&Ald Velothi Ver.<VER>.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Sotha Sil Expanded - Script Fix.esp
+mlox_user.txt line 7504:
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | Sotha Sil Expanded.esp
+  > Sotha Sil Expanded - Script Fix.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Staff Agency 2.1 [Danae]
+
+================================================================================
+HIT: Uvirith's Legacy_3.53 - Script Fix.esp
+mlox_user.txt line 8613:
+  | [Order] ; From Alvazir's Various Patches (Pharis)
+  | Uvirith's Legacy_3.53.esp
+  > Uvirith's Legacy_3.53 - Script Fix.esp
+  | 
+  | [Order]
+  | Uvirith's Legacy_3.53.esp
+
+================================================================================
+HIT: correctUV Ore Replacer_respawning.esp
+mlox_user.txt line 4091:
+  | 	Use only one of these plugins:
+  | 		'correctUV Ore Replacer_fixed.esp' - Ore will not respawn.
+  > 'correctUV Ore Replacer_respawning.esp' - Ore will respawn.
+  | correctUV Ore Replacer_fixed.esp
+  | correctUV Ore Replacer_respawning.esp
+  | 
+
+================================================================================
+HIT: correctUV Ore Replacer_respawning.esp
+mlox_user.txt line 4093:
+  | 		'correctUV Ore Replacer_respawning.esp' - Ore will respawn.
+  | correctUV Ore Replacer_fixed.esp
+  > correctUV Ore Replacer_respawning.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Graht Morrowind Swamp Trees, @Morrowind Swamp Trees [Melchior Dahrk]
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 1364:
+  | 
+  | [Order]
+  > WhiteSuran2_MD_Edition.esp
+  | Botanical Haven - Suran Apothecary Redux.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 7790:
+  | 
+  | [Order] ; ( ref: included readme ) (yohannes)
+  > WhiteSuran2_MD_Edition.esp
+  | Temple Master.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 7823:
+  | [ALL	Temple Master.esp
+  | 		SuranBellWhite.esp
+  > [ANY		WhiteSuran2_MD_Edition.esp
+  | 				BCOM_White_Suran.esp]]
+  | 
+  | [Order]
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 7827:
+  | 
+  | [Order]
+  > WhiteSuran2_MD_Edition.esp
+  | Temple Master_Bell Towers_WS2 Patch.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 7851:
+  | [Conflict] ; ( ref: included readme ) (yohannes)
+  | 	Use only one of these plugins:
+  > 'WhiteSuran2_MD_Edition.esp' - standalone White Suran
+  | 	'BCOM_White_Suran.esp' - White suran merged into BCoM
+  | WhiteSuran2_MD_Edition.esp
+  | BCOM_White_Suran.esp
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 7853:
+  | 	'WhiteSuran2_MD_Edition.esp' - standalone White Suran
+  | 	'BCOM_White_Suran.esp' - White suran merged into BCoM
+  > WhiteSuran2_MD_Edition.esp
+  | BCOM_White_Suran.esp
+  | 
+  | 
+
+================================================================================
+HIT: WhiteSuran2_MD_Edition.esp
+mlox_user.txt line 9997:
+  | 
+  | [Order]
+  > WhiteSuran2_MD_Edition.esp
+  | WhiteSuran_WhiteTempleAddon.esp
+  | Concept art Hlaalu*.esp
+  | Suran_the_pearl_white_style.esp
+
+================================================================================
+HIT: Botanical Haven - Suran Apothecary Redux.esp
+mlox_user.txt line 1365:
+  | [Order]
+  | WhiteSuran2_MD_Edition.esp
+  > Botanical Haven - Suran Apothecary Redux.esp
+  | 
+  | [Order]
+  | BCOM_White_Suran.esp
+
+================================================================================
+HIT: Botanical Haven - Suran Apothecary Redux.esp
+mlox_user.txt line 1369:
+  | [Order]
+  | BCOM_White_Suran.esp
+  > Botanical Haven - Suran Apothecary Redux.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @BTBGI, @BTB's Game Improvements (Necro Edit) Tweaked [BTB, Necrolesian, Sigourn]
+
+================================================================================
+HIT: LGNPC_SeydaNeen.esp
+mlox_user.txt line 4450:
+  | 
+  | [Order]
+  > LGNPC_SeydaNeen.esp
+  | Improved Inns Expanded - LGNPC Seyda Neen*.esp ; Asterisk covers Entertainers version (Pharis)
+  | 
+  | [Order]
+
+================================================================================
+HIT: Valitys_Bitter_Coast_Addon.esp
+mlox_user.txt line 8629:
+  | 	Each of these plugins is a different version of "Vality's Bitter Coast", use only one of them.
+  | Vality's Bitter Coast Addon.esp
+  > Valitys_Bitter_Coast_Addon.esp
+  | GMST Vality's Bitter Coast Addon.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Complete Armor Joints.esp
+mlox_user.txt line 1283:
+  | [Order]
+  | Better Morrowind Armor.esp
+  > Complete Armor Joints.esp
+  | 
+  | [Order]; Complete Armor Joints.esp and Better Morrowind Armor DeFemm(?).esp do not conflict (Pharis)
+  | Better Morrowind Armor.esp
+
+================================================================================
+HIT: Complete Armor Joints.esp
+mlox_user.txt line 1285:
+  | Complete Armor Joints.esp
+  | 
+  > [Order]; Complete Armor Joints.esp and Better Morrowind Armor DeFemm(?).esp do not conflict (Pharis)
+  | Better Morrowind Armor.esp
+  | Better Morrowind Armor DeFemm(?).esp
+  | 
+
+================================================================================
+HIT: OAAB_Saplings Concept Arts plantations patch.esp
+mlox_user.txt line 6193:
+  | 
+  | [Requires] ; (ref: MassiveJuice)
+  > OAAB_Saplings Concept Arts plantations patch.ESP
+  | Concept_Arts_plantations.esp
+  | 
+  | [Requires] ; (ref: MassiveJuice)
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 1386:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | Merged Objects PfP BTBGI Fix.esp
+  | 
+  | ;; Poison Crafting
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 1522:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | Merged Objects RV Armors BTBGI Fix.esp
+  | 
+  | [Patch]
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 1555:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | Merged Objects OAAB Weapons BTBGI Fix.esp
+  | 
+  | [Patch]
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 1622:
+  | ;; BTBGI Loot Patch
+  | [Order] ; ( Ref: 'BTBGI Loot Patch Readme.txt' ) (Pharis)
+  > Merged Objects.esp
+  | BTBGI Loot Patch*.esp
+  | 
+  | [Conflict]
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 5034:
+  | 
+  | [Order] ; ( Ref: Vengyr told me ) (Pharis)
+  > Merged Objects.esp
+  | Effect Data - Load after Merged Objects.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 5035:
+  | [Order] ; ( Ref: Vengyr told me ) (Pharis)
+  | Merged Objects.esp
+  > Effect Data - Load after Merged Objects.esp
+  | 
+  | ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+  | ;; @Main Quest Overhaul, @MQO [AliceL93]
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 5977:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | OAAB Weapons and Oriental Ebony Weapons Integrated Patch TCBOO.esp
+  | 
+  | ;; Redoran War and Sathil Mercenary Armor Integrated
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 8713:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | VFWE_merged_objects_fix.esp
+  | 
+  | [Order]
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 8961:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | F&F_No_Hostiles.ESP
+  | F&F_No_Towns.ESP
+  | F&F_scarce.esp
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 8973:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | F&F_Friends_only.esp
+  | F&F_no_hostiles.ESP
+  | 
+
+================================================================================
+HIT: Merged Objects.esp
+mlox_user.txt line 8978:
+  | 
+  | [Order]
+  > Merged Objects.esp
+  | F&F_no_city_exterior.ESP
+  | F&F_no_city_interiors.ESP
+  | F&F_No_Sitters.esp
+
+================================================================================
+Total unique hits: 438

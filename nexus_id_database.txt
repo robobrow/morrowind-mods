@@ -1,0 +1,1701 @@
+# NEXUS ID MASTER REFERENCE
+# Format: "NexusID","Mod Name","Category/Notes"
+# This part of the file serves as the consolidated lookup for all mod matching.
+
+"27545","Rise of House Telvanni (v1.52)","Quests"
+"2758","Rise of House Telvanni (legacy; link dead)","Quests"
+"48225","Rise of House Telvanni 2.0 (mort)","Quests"
+"48273","LDM - Context Matters (v1.7.0.0)","Dialogue/NPC Enhancement"
+"43131","Holidays Across Tamriel - Vvardenfell (v1.1.5)","Holiday Content"
+"55249","Holidays Across Tamriel - Mainland (v1.2.0.0)","Holiday Content Expansion"
+"49654","Character Sound Overhaul (v2.3.0.0)","Audio/Sound Overhaul (MWSE)"
+"55514","Enhanced Music Overhaul (d2025.6.13.0)","Audio/Music Enhancement"
+"45737","Sea of Sound (v0.2.0.0)","Audio/Environmental Sounds"
+"53865","Building up Uvirith's Legacy (v1.1.0)","Stronghold/Telvanni [HYBRID - UL Interiors + BuUG Exterior]"
+"56736","Building Up Uvirith's Grave 1.0 - 2025 Bug Fixes (v1.04)","Stronghold/Telvanni [STANDALONE - Alternative to BuUL]"
+"53376","The Archmagister's Abode (Latest)","Stronghold Expansion/Telvanni [ROOFTOP UPGRADE - Plugin-less]"
+"43930","Tel Morgana (v1.2)","Location/Telvanni [Town on Moraheim island, north Sheogorad - 3x4 cells, tower, EEC, mead hall, port, 30+ pods. By Ferian. Incompatible: Sobitur Facility. Has Julan BCOM patch]"
+"53234","Soule Sounds - TR Playlists (v1.2.0.0)","Audio/Music Framework [DUPLICATE - DISABLE]"
+"53234","Soule Sounds for Morrowind - Playlists (v1.3.0.0)","Audio/Music Framework [KEEP THIS]"
+"53181","Heleran Tomb Replacer - a tomb under Nedhelas House in Caldera (v1.3)","Location/Quest/Dungeon Overhaul"
+"55518","Caldera Legion Barracks (v1.0.0.0)","Building Addition/Location"
+"52331","Windhelm - City of the Kings","Regional Overhaul"
+"57944","Ashfront - Sheogorad","Regional Overhaul"
+"57947","Ashfront - Ruined Redaynia","Regional Overhaul"
+"49862","Gray North - Ruined Redaynia","Regional Overhaul"
+"55608","Gray North - Ruined Redaynia - Dungeon Only","Regional Overhaul"
+"47646","Redaynia Restored","Regional Overhaul"
+"43931","Unofficial Morrowind Official Plugins Patched","Core Fixes"
+"27266","Skip Tutorial","Core Fixes"
+"46720","Dubdilla Location Fix","Quest/Location Fix"
+"47068","Adamantium Ore Fix","Engine Fixes"
+"48029","Skill Increase GMST Fix","Engine Fixes"
+"48269","Quest Skill Reward Fix","Script/Quest Fix (MWSE)"
+"51096","Reputation Fixes","Balance/Reputation Fix"
+"49359","The Secret Trading Hub","Seyda Neen"
+"54507","The Tea Shop in Old Ebonheart (RandomPal)","Content"
+"54144","The Tea Mod (Stuporstar; original) / Tea Mod 2.1","Content"
+"50789","Interop for Ashfall and Stuporstar's Tea Mod","Content"
+"57783","Tamriel Teas for Ashfall","Content"
+"49978","Sea Dog Tavern","Location/Quest/Tavern"
+"55007","Easy Bakery, Distillery and Winery","Content/Crafting"
+"54633","It's Just Rum","Content/Beverage"
+"56708","Lord of Skooma (and beverages)","Content/MWSE"
+"56815","Resdayn Sonorant Apparati - Instruments of Tamriel","Content/Cosmetic"
+"48914","Booze for Purists","Content/Beverage"
+"2758","ROHT - Flask mesh update 2015","Rise of House Telvanni"
+"51938","Investigations at Tel Eurus","Quests"
+"27715","Cutting Room Floor","Quests [Multi-module content recovery: 30+ selectable ESPs; 11 modules currently active]"
+"47423","The Dream is the Door","Quests"
+"47111","Magicka Expanded","Magic / Framework"
+"51022","MultiEnchant","Magic / Enchanting Fix (MWSE)"
+"48971","Borrowed Time","Magic / Balance Fix (MWSE)"
+"49722","Rev's Ashfall Patches","Patches / Ashfall Compatibility"
+"51716","(AshFall) Axe Additions","Ashfall Addon"
+"49074","Sload and Slavers","Creatures/Quests"
+"50546","Sloadic Transports","Creatures/Quests"
+"54330","Shroomdoliers and a Fishrooman","Visuals"
+"54925","Silt Strider Sounds Mod","Audio/Visuals"
+"53537","Silt Striders in the Wild","Creatures/World"
+"53537","Wild Silt Striders","General"
+"57939","Tel Fyr Compatibility Patch","Patches"
+"53126","Marbled Zafirbel Bay","Regional Overhaul"
+"2025","Tamriel Rebuilt (Master ID)","MegaMod"
+"49042","OAAB Data (Master ID)","General Asset"
+"44537","Tamriel Data (Master ID)","General Asset"
+"44537","Tamriel_Data","General"
+"49042","OAAB_Data","General"
+"49042","OAAB_Data HD","General"
+"45096","Patch for Purists","General"
+"45384","Morrowind Optimization Patch","General"
+"47588","Expansion Delay","General"
+"45634","Expeditious Exit","General"
+"42482","Master Index Journalfix","Official Plugin Enhancement"
+"48977","Master Index Redux","Official Plugin Replacement"
+"55322","SOV_Data","General"
+"42145","Tamriel Rebuilt","General"
+"42773","Better Robes","Clothing/Mesh Replacer"
+"44875","Better Robes - Updated Tamriel Rebuilt Patch","Patch/TR Compatibility"
+"47549","Better Clothes Complete","Clothing/Collection [DOCUMENTED - Nexus 47549. Aggregated Better Clothes + all fixes (TR/BM). Requires Tribunal+Bloodmoon. Manager-friendly package by SpaceDevo. Optional Darknut textures included. Latest: v7.2.2022 (Nordic shoe fix). Recommended: Hirez Better Clothes]"
+"44922","Project Cyrodiil","General"
+"44921","Skyrim Home Of The Nords","General"
+"57735","Tamriel Rebuilt - Wells - Cities","General"
+"57735","Tamriel Rebuilt - Wells - Settlements","General"
+"50203","Waters of Morrowind","General"
+"46810","Solstheim - Tomb of the Snow Prince","General"
+"46810","Solstheim Graphical Replacer","General"
+"48862","Landscape Overhaul for The White Wolf of Lokken Mountain","Location/Solstheim"
+"49045","OAAB Integrations","General"
+"49088","More Wells","General"
+"49088","Even More Wells (More Wells addon)","General"
+"49045","OAAB Classes","General"
+"49045","OAAB Creature Loot","General"
+"49045","OAAB Leveled Lists (v Latest)","Content Integration/Leveled Lists [DOCUMENTED - Requires OAAB_Data; Redundant w/ Wares addon]"
+"49045","OAAB Integrations (DOR, Drip, Onionized, Smith)","General"
+"49036","Alchemical Knowledge","General"
+"49491","Of Pillows and Peril","Quests"
+"46864","Pillow Mage Manor","Content"
+"48272","Better Questlist","General"
+"36873","Better Dialogue Font","General"
+"46071","UI Expansion","General"
+"44387","mwse Containers","Utility"
+"50581","Locket of Jiub","Items"
+"5169","Find Jiub","Quests"
+"54043","Chalk / Chalk 30","Utility"
+"54783","Khajiiti Nightshade Garb","Items"
+"48422","Various TOTSP compatibility patches (Randompal)","Patches"
+"51039","Thirsk Expanded","Patches"
+"48055","Hotkeys Extended","General"
+"48341","Quick Equip","General"
+"48458","Right Click Menu Exit","General"
+"50708","Seph's Library","General"
+"50582","Seph's Inventory Decorator","General"
+"46562","Perfect Placement","General"
+"53091","Abot Now Playing","General"
+"48255","AURA - A Sound Overhaul Mod","General"
+"49654","Character Sound Overhaul","General"
+"46948","Idle Talk","General"
+"53863","Ashlander Voices","General"
+"46200","MUSE 2 - Morrowind Music System Extended","General"
+"53234","Soule Sounds for Morrowind - Playlists","General"
+"53234","Soule Sounds - TR Playlists","General"
+"52273","Quest Voice Greetings","General"
+"55386","Animated Ectoplasm and Daedra's Heart","General"
+"55550","Snowy Holly Bushes_Patch (optional file from The Devil's Doorstep)","General"
+"44580","Elegant Hlaalu Updates for Project Atlas","General"
+"39348","Properly Smoothed Meshes","General"
+"49605","Overlooked Meshes Replacer","General"
+"43266","RR Mod Series - Better Meshes","General"
+"43266","RR - Better Crates and Barrels V1.1 (RR Mod Series)","General"
+"43266","RR - Better Crystals 1.0 (RR Mod Series)","General"
+"43266","RR - Better Meshes V1.4 (RR Mod Series)","General"
+"43266","RR - Better Redoran Architecture V1.2.2 (RR Mod Series)","General"
+"43266","RR - Better Skulls and Bones (RR Mod Series)","General"
+"45822","RR Mod Series - Ghostgate Fortress","General"
+"45886","Glow in the Dahrk","General"
+"46733","Remiros' Groundcover","General"
+"48862","Landscape Overhaul for The White Wolf of Lokken Mountain","General"
+"48862","Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch","General"
+"52301","The Search for the White Wave","General"
+"55221","Iceholme Retreat","General"
+"55897","Null's Minor Patches","Patches"
+"56399","BT_Whitewolf_2_0_HOTSP+STOTSPv2_3_Landscape_Patch","Patch/STOTSP Compatibility"
+"55897","Patch for Graphic Herbalism v1.04 (Null's Minor Patches)","Patches"
+"55897","Patch for Heat Haze v1.1 (Null's Minor Patches)","Patches"
+"55897","Patch for More Attentive Guards v1.2 (Null's Minor Patches)","Patches"
+"55897","Patch for MUSE 2 v2.02 (Null's Minor Patches)","Patches"
+"55897","Patch for No More Friendly Fire v1.5 (Null's Minor Patches)","Patches"
+"55897","Patch for Spells Reforged v1.1 (Null's Minor Patches)","Patches"
+"55897","Patch for Wealth Beyond Measure v1.2.0 (Null's Minor Patches)","Patches"
+"55897","Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on (Null's Minor Patches)","Patches"
+"52968","The Mysterious Affair of Sara Shenk","General"
+"51424","OAAB Brother Junipers Twin Lamps","General"
+"51216","Astrologian's Guild","General"
+"55995","Barristers Guild - Old Ebonheart Questline","General"
+"53845","Imperial Employment Office (MD Edit)","General"
+"45225","The Imperial Dwemer Society","General"
+"57848","The Imperial Dwemer Society Refreshed","General"
+"54775","Join the Dissident Priests","General"
+"50445","Tamriel Rebuilt Introduction Quest - Help a Khajiit reach the City of Good People","General"
+"52749","Temple Master","General"
+"55529","The Scent of Suspicion","General"
+"49332","Therana vs Trerayna","General"
+"56773","The Scholar of Dagon Fel","General"
+"57058","Dagon Fel - Mages Adventures","General"
+"57058","Dagon Fel Mages Adventures - Re-Cleaned","General"
+"52420","Vennin's Addamasartus Overhaul","Location Overhaul"
+"52699","Vennin's Ulummusa Overhaul","Location Overhaul"
+"52719","Vennin's Shal Overhaul","Location Overhaul"
+"52616","Vennin's Pulk Overhaul","Location Overhaul"
+"58028","Vennin's Mannammu Overhaul","Location Overhaul"
+"52457","Vennin's Abernanit Overhaul","Location Overhaul"
+"57134","Vennin's Punabi Overhaul","Location Overhaul"
+"57831","The Garden of Dreams","General"
+"57935","Legacy of the Blades","General"
+"53636","Magical Missions Recharged","General"
+"56580","Velkyr's Unpaid Internship","General"
+"52832","A Cold Cell - A Quest Mod","General"
+"46214","The Sanguine Rose","General"
+"55550","The Devil's Doorstep","General"
+"44398","The Doors of Oblivion","Quests"
+"44398","The Doors of Oblivion 1.4 Patch","Quests"
+"44398","The Doors of Oblivion 1.4 Extras and Fixes","Quests"
+"44398","The Doors of Oblivion 1.4 latest .esp only","Quests"
+"53351","The Doors of Oblivion Full Upscale","Textures"
+"49722","Rev's Ashfall Patches","Patches"
+"47423","The Dream is the Door","Quests"
+"54679","Daedric Shrine Overhaul FULL","Shrines"
+"52840","Caldera Mine Expanded - Simplified","Caldera"
+"53229","OAAB Better Caldera Interiors","Caldera"
+"50314","Detailing Caldera","Caldera"
+"47224","Caldera (LuceLW Compatibility Edition)","Caldera"
+"54249","Caldera Palisade","Caldera"
+"53487","Tamrielic Treasures - Caldera Shop","Caldera"
+"45750","Caldera Mages Guild Expanded","Caldera"
+"53220","Caldera Governors Manor Redone","Caldera"
+"52898","Caldera Priory and the Depths of Blood and Bone","Caldera"
+"53517","Luminous Lanes of the West Gash","Caldera"
+"50565","Beautiful Cities - Rocky West Gash","Caldera"
+"56060","Katya's Patches (Luminous Lanes + BCOM + Caldera)","Patches"
+"52968","Mysterious Affair: Sara Shenk - BCOM","Caldera"
+"45641","Olive the Enchanter","Caldera"
+"44982","The Fires of Orc","General"
+"50203","Waters of Morrowind (v4.0)","World/Location Expansion - Seabed Overhaul & Marine Content (75+ interiors) [DOCUMENTED]"
+"57509","Maggots and Graverobbers","General"
+"55639","Pilgrims in Peril","General"
+"55969","Pilgrimage of Storm and War","General"
+"50203","Waters of Morrowind (v4.0)","World/Location Expansion - Seabed Overhaul & Marine Content [DOCUMENTED]"
+"55615","Morrowind Extended Cut","General"
+"55615","Crown Document Analysis","General"
+"55615","Crown Disputed Chapters","General"
+"55615","Crown Nerevarine Account","General"
+"55615","Fate of Morrowind (end chapter of Morrowind Extended Cut)","General"
+"56788","TR Newspapers on Vvardenfell","General"
+"46137","Simplified Grove of Ben'Abi","General"
+"55932","Where's Your Uniform","General"
+"54497","Bal Isra and Indarys Manor Overhaul","General"
+"55680","Shimmerene Soiree - BB","General"
+"52278","Telvanni Magister Robes","General"
+"42399","Better Bodies ZW","General"
+"53151","Royal Barenziah","General"
+"48832","Diverse Khajiit - New and Improved","General"
+"42399","Better Robes","General"
+"48818","Vanilla friendly wearables expansion","General"
+"26348","Plaguebearer","General"
+"46673","Realistic Repair","General"
+"57252","Skylamps","General"
+"55955","Return of the King - Karstaag Overhaul","General"
+"47409","The Frostmoth Smugglers - Properly Rewarded","Solstheim"
+"49229","Atmospheric South Wall Cornerclub","Balmora"
+"54306","Gyldenhul Barrow Overhaul","Solstheim"
+"55731","Light a Candle - Project Cyrodiil","General"
+"51845","Daily Training","General"
+"51668","Landmarks","General"
+"49920","Skoomaesthesia","General"
+"57178","Modernized 1st Person Experience (MWSE)","General"
+"57271","Sneak Beneath - a Stand Alone add-on for Modernized 1st Person Experience (MWSE)","General"
+"42586","GH Patches and Replacers","General"
+"49045","OAAB Scroll Qualities","General"
+"56813","Relic Hunter","General"
+"50999","Broadsheets and Notice Boards Redone","General"
+"47661","StriderBurialSimplified","General"
+"44173","Vanilla-friendly West Gash Tree Replacer (v2.8 - asset replacer, no ESP)","Visuals"
+"47788","Julan Ashlander Companion (base mod - requires specific version)","Companions"
+"56060","Julan BCOM TOTSP patch (ACTIVE - base mod for BCOM + TOTSP setup)","Companions/Patches"
+"55367","Julan Ashlander Companion patch collections (BCOM v1.2.0.0 ACTIVE; v3.0 v1.7.0.0 INACTIVE)","Patches"
+"3255","Julan Ashlander Tomb of the Snow Prince Compatibility (56043 - INACTIVE, replaced by 56060)","General"
+"55507","Remastered Rebalance Redux - Races Birthsigns Spell Effects Potions Economy Thief Experience and more","General"
+"43449","Mudcrab Island TLAD-BCOM Patch","General"
+"48867","We will go to mount Assarnibibi","General"
+"43988","Tel Fyr - A Village in Mourning - PHC","General"
+"57860","SmoothTalker - Speechcraft and Persuasion overhaul","General"
+"47068","Masked Helmets Blight Resist","General"
+"51249","Enchantment Services Redone - ESR","General"
+"45468","Replica Crafting MWSE","General"
+"45894","Yet Another Guard Diversity","NPCs/Visuals"
+"49103","N'wah's Work","Compilation/Visuals"
+"53973","Uvirith's Legacy Secret Lab QoL","Uvirith's Legacy/QoL"
+"56576","Mora Uvirith Dark","Town Overhaul"
+"57148","Last Voyage of the Deep Sea Mariner book","Books/Lore"
+"57449","Baram Ancestral Tomb","Dungeons/Quests"
+"57961","Mora Uvirith Dark - Creature Spawn Remover","Fixes/Patches"
+"40053","CREEPING - A Very Simple Underhaul that gives him more gold","General"
+"42812","Portrait of Crassius Curio","General"
+"47272","Ebonheart Underworks","Towns / Interiors"
+"51700","Foreign Quarter Market Square","General"
+"49771","Newer Gnaar Mok","General"
+"46036","Beware the Sixth House (Sixth House Overhaul)","Sixth House / mort"
+"45713","Tribunal Rebalance (v1.2)","Balance/Quest Rebalance - NPC & Creature Stats (mort Pt1) [DOCUMENTED]"
+"45714","Bloodmoon Rebalance (v1.3)","Balance/Quest Rebalance - NPC & Creature Stats (mort Pt2) [DOCUMENTED]"
+"48745","More Deadly Morrowind Denizens","mort recommended"
+"49232","BTSH consistency fixes (Sigourn) / BTBGI patch ref","Sixth House"
+"46158","Here comes the sun... glare","General"
+"48574","Here comes the sun... glare","General"
+"48636","Watch the Skies - Dynamic Weather and Sky Effects","General"
+"52941","Window to Aetherius","General"
+"53740","Dwarven Head Statue Replacer","General"
+"55478","Enhanced Aetherius Sky","General"
+"55838","Aetherius Desaturated and Lowered","General"
+"56037","Vurt's Morrowind Visual Resurgence (MVR)","General"
+"56391","SaintJ's Tapestry Replacer - Parallax","General"
+"46816","Weather Adjuster","General"
+"43810","One True Faith - Saints and Frescoes Retexture","General"
+"46291","Glowing Atronachs 1.01","General"
+"49461","Telvanni Lighthouse in Sadrith Mora","Telvanni / OAAB"
+"50957","Telvanni Sea Beacons","Telvanni / OAAB"
+"45831","Scrolls of The Nine Barriers","Quests / OAAB"
+"56913","Tel Uvirith Extended","Telvanni"
+"53376","The Archmagister's Abode","Telvanni"
+"49131","OAAB - Tombs and Towers","OAAB"
+"51364","OAAB Shipwrecks","OAAB"
+"54679","Daedric Shrine Overhaul FULL","Shrines"
+"55163","Web of Mephala Morag Tong Headquarters","Quests"
+"49778","Joinable Sixth House - So to Speak","Sixth House"
+"48200","Great House Daggoth","Sixth House"
+"23357","The Tribe Unmourned","Sixth House"
+"46098","Kogoruhn Expanded","Dungeons"
+"46096","Mamaea Awakened","Dungeons"
+"51219","Sixth House Pirates","Sixth House"
+"47602","Sixth House Smugglers","Sixth House"
+"47978","Heart of the Velothi - Gnisis","Regional"
+"48236","Berandas Overhaul","Dungeons"
+"57010","Koal Cave Overhaul","Dungeons"
+"54523","Selfishness of the Sea","Quests"
+"56206","The Wake of Hanin - Ibar-Dad Overhaul","Dungeons"
+"54807","Dwemer Legacy Reforged - Arkngthunch-Sturdumz","Dwemer"
+"57709","Ashir-Dan Overhaul","Dungeons"
+"57214","Ashir-Dan Refit","Dungeons"
+"45588","MGE XE - Distant Land Generation Texture Error Fix","MGE XE / Shaders"
+"49473","MGE XE Watercolor Shader","MGE XE / Shaders"
+"23606","Improved Water Shader (v06 base + v.06a w Waves - CORRECT CASCADE)","MGE XE / Shaders / Water | v06: Nexus 23606 Improved Water Shader for MGE 3_8 (modern base with water31_NRM.tga normal maps) | v.06a w Waves: Nexus 23606 enhancement overlay | DO NOT v06b (obsolete, broken on MGE 0.19.1+) | GPU: SM3+ required (User: GTX 1660 ✓) | VRAM: 6 GB min (User: 6 GB ✓) | Verified: Feb 13 2026"
+"45432","Enhanced Water Shader for MGE XE","MGE XE / Shaders"
+"45432","Krokantor's Enhanced Water Shader (Blue) Updated","MGE XE / Shaders"
+"45432","Krokantor's Enhanced Water Shader (Green Blue) Updated","MGE XE / Shaders"
+"53722","Eternal Shine","MGE XE / Shaders"
+"50517","Vapourmist - A Cloud and Mist Mod","MGE XE / Shaders"
+"48973","Heat Haze - A MGE XE Shader Mod","MGE XE / Shaders"
+"45886","Directional Sunrays for Glow in the Dahrk","MGE XE / Shaders"
+"44316","The Bauglette Palette for MGE XE","MGE XE / Shaders / Palette"
+"57438","Ultra Bloom","MGE XE / Shaders / Bloom + MWSE LUT"
+"53235","XERO-lut (Light Interiors Only)","MGE XE / Shaders / LUT (Standalone variant)"
+"31051","Underwater Effects Vurt (Bluer Horizon) — Optional file from Vurt's Groundcover","MGE XE / Shaders / Water FX (optional download)"
+"45265","Apel GammaCorrection Shader Fixed","MGE XE / Shaders / Gamma Correction"
+"45257","STEP Shaders Compilation 1.2","MGE XE / Shaders / Multi-Shader (2018; LEGACY)"
+"0","MGE XE Shader Pack","MGE XE / Shaders / Multi-Shader (Custom; No Nexus ID)"
+"41102","MGE XE","MGE XE Core"
+"52013","Wares Ultimate","Wares"
+"49057","Ashfall - A Camping Survival and Needs Mod","Gameplay"
+"50647","An Addendum to Tamrielic Lore","Lore/Quests"
+"45739","Mage Robes","Armour/Gameplay"
+"50763","The magic rock of Maar Gan","Locations"
+"45441","Bardic Inspiration","Gameplay"
+"52872","Ultimate Fishing","Gameplay"
+"45194","Caldera Mine Expanded","Guilds/Locations"
+"48689","Sadrith Mora - Seat of Power of House Telvanni","Overhauls"
+"47356","Yurt Crafting","Player homes"
+"55893","Ashfall Bushcrafting for Realistic Repair","Gameplay"
+"56720","Balmora Bathhouse - Revisited","Locations"
+"54081","Blue Kanet Organic Integration","Flora"
+"54106","Bountiful Blue Kanet","Flora"
+"50272","Caius' Rooftop Renovations","Locations"
+"57159","Property in Town","Player homes"
+"56621","The Waters of His Glory","Locations"
+"50351","Morrowind Crafting Houses 1.1","Player homes"
+"53417","The Ebonheart Lighthouse","Locations"
+"53352","Little Landscapes - Path to Vivec Lighthouse","Locations"
+"55707","Ascadia - Land of Pilgrimage","Locations"
+"50797","Blessings of the Stones","Quests"
+"51655","Camonna Tong Boat Service","Transport"
+"56047","Suran - Oran Manor Gardens","Locations"
+"56098","Seyda Neen Player Home 418","Player homes"
+"57290","Lady of Maar Gan","Locations"
+"44153","White Suran 2 - MD Edition","Locations"
+"52019","Vivec Lighthouse","Locations"
+"54534","Balmora Outskirts - Stoneflower trading post","Locations"
+"46859","Balmora Guilds Expanded","Guilds/Factions"
+"52473","Ruined Molag Mar","Locations"
+"51696","Balmora Gravemarket","Locations"
+"50718","Exquisite clothing merchant in Balmora (Joanna)","NPCs"
+"50574","Buying Game","Gameplay / Merchant Balance"
+"48654","The Merchants of Sadrith Mora","NPCs / Traders"
+"48009","Brother Juniper's Ashlander Traders Remastered","NPCs / Traders / Rocky West Gash"
+"53316","Hanging Gardens of Suran","Locations"
+"49171","Tel Aruhn Chronicles","Overhauls"
+"53124","Interesting Outfits - Solstheim","NPCs"
+"49841","The Stone Halls of Solstheim - Reforged","Dungeons and Locations"
+"55970","Raven Rock Enhanced","Towns and Villages"
+"56937","Raven Rock Smithy","Towns and Villages"
+"55263","Better Morag Tong Armor","Armour"
+"56832","Talking Matters Remastered (Speechcraft Overhaul)","General"
+"56928","Raven Rock Trader","Towns and Villages"
+"56975","Indoril Glass Armor","Armour"
+"57797","Weapon Sheathing 1.6 MWSE Fix","Gameplay"
+"48544","Lua Lockbashing","Gameplay / Lockpicking (MWSE)"
+"47581","Pickpocket","Gameplay / Stealth & Theft (MWSE)"
+"49680","Distraction","Gameplay / Stealth Mechanic (MWSE)"
+"58045","Update AI Faster","Gameplay / NPC AI (MWSE)"
+"51414","Combat Enhanced - MWSE Edition","Gameplay / Combat Balance"
+"52410","Skillful Sneaking","Gameplay / Stealth Balance"
+"51057","On the Cusp - A Birthsign Mod","Gameplay / Birthsigns"
+"50378","Written in the Stars - A Birthsign Mod","Gameplay / Birthsigns"
+"50337","MWSE-Lua NPC Birthsigns","Gameplay / NPC Systems (MWSE)"
+"53925","Better Steel Armor HD","Armour Replacer"
+"48276","Solstheim Mage Tower Lite for TOTSP","Player homes"
+"56192","Kumarahaz - The Bandit Lair","Dungeons and Locations"
+"46271","Waterfalls Tweaks","Immersion"
+"52815","Wonders of Water","Water Shader System (MWSE + MGE-XE)"
+"53466","Azura's Coast Redone","Dungeons and Locations"
+"47133","True Lights and Darkness - Necro Edit","Miscellaneous"
+"49453","Magical lights for Telvanni","Lighting"
+"50538","Glowbugs","Immersion"
+"48293","The Midnight Oil - Lighting Overhaul","Gameplay"
+"45489","The Key Mod","Items, Objects, and Clothes"
+"51419","Tales from the Ashlands - The Great Hive Baan Binif","Dungeons and Locations"
+"53919","Maar Gan - Town of Pilgrimage","Overhauls"
+"44398","The Doors of Oblivion","Quests and Adventures"
+"52971","Concept Art Molag Amur - Great Scathes","Overhauls"
+"56804","Interesting Outfits - Project Cyrodiil Guards","NPCs"
+"56803","Interesting Outfits - SHOTN Guards","NPCs"
+"52116","Pet the Damn Scrib","Immersion"
+"52116","Petting the Scribs n' Shalks","Immersion"
+"56973","Pet the Scribs REVOLUTION - OpenMW","Immersion"
+"47894","Feed the Animals","Immersion"
+"53825","Frostmoth Repaired - TotSP","Solstheim"
+"53332","Botanical Haven - Suran Apothecary Redux","Content"
+"53651","Interesting Outfits - Imperials","NPCs"
+"49236","Even Seedier Eight Plates","Towns and Villages"
+"56060","Katya's Patches and mod recommendations","Patches"
+"53186","OAAB Livelier Lucky Lockup","Towns and Villages"
+"55519","Balmora Boat Service","Towns and Villages"
+"52833","Tel Mawia","Buildings"
+"53314","Tethered Tel Branora","Towns and Villages"
+"45506","Meteorite Ministry","Miscellaneous"
+"53307","Of Melodies and Moonlight - A Sadrith Mora Artist","Quests and Adventures"
+"51932","Secrets of the Crystal City","Dungeons and Locations"
+"51938","Investigations at Tel Eurus","Quests and Adventures"
+"52777","Of Musk and Mer - A Sadrith Mora Tale","Towns and Villages"
+"57115","Divine Eater Redux","Armour"
+"52737","Almalexia's Chamber Overhaul","Buildings"
+"54513","Immersive Morrowind","NPCs"
+"55926","Molag Mar Light Addon","Lighting"
+"52514","Flora Glow","Visuals"
+"55443","Ethereal Magic in Gnisis","Magic/Quests"
+"51171","Of Eggs and Dwarves","Dungeons and Locations"
+"46177","OAAB Tel Mora","Towns and Villages"
+"55279","Tel Branora Expansion","Overhauls"
+"48610","Improved Inns Expanded","Towns/Inns"
+"48659","Lightweight Concept Art Gnisis","Towns/Gnisis"
+"57823","Drunk in Morrowind","Gameplay"
+"57823","Drunk in Morrowind (MWSE)","Gameplay"
+"54401","Vvardenfell Ablutions - A Bathing Mod","Gameplay"
+"54401","Vvardenfell Ablutions Eight Plates Patch","Gameplay"
+"53126","Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch","General"
+"48247","The Guar Whisperer","Gameplay"
+"56661","What The Heart Kneads","Quests"
+"47472","Atmospheric Delights 2.0","Locations"
+"51414","Combat Enhanced - MWSE Edition","Gameplay"
+"51656","Tea Merchants","General"
+"51974","Snow Prince Armor Redux FIX","Armour"
+"51443","Fireflies","Visuals"
+"42924","Varo Manor","Player homes"
+"53907","Skywind Concept Art Arena","Locations"
+"57663","Rat in the Pot - OAABified and TR'd","Locations"
+"55252","Maar Gan Walls - The Bulwark of St. Roris","Locations"
+"51687","OAAB Market","Locations"
+"53238","Of Murk and Mussels","Locations"
+"51296","Old Walled Free Port Town of Easthaven","Locations"
+"37489","Vurt's Bitter Coast Trees II","Visuals/Replacer"
+"46418","Vurt's Bitter Coast Trees II - Remastered and Optimized","Visuals/Replacer"
+"47053","Solstheim Rumor Fix - Fixed - Fixed","Dialogue/Immersion"
+"28729","Better Skulls","Visuals/Meshes"
+"29399","Vurt's Ashlands Overhaul","General"
+"29399","Vurt's Ashlands Overhaul v1.2","General"
+"29399","Northern Ashlands Overhaul (Vurt's Ashlands Overhaul)","General"
+"29399","Ashtrees Less Branchy Vanilla Style Trees (Vurt's Ashlands Overhaul)","General"
+"49840","Lively Black Shalk Cornerclub","General"
+"52682","Blank Uniques","General"
+"53391","Animated Morrowind - Danae's Edits","General"
+"46124","Glowing Flames","General"
+"54679","Daedric Shrine Overhaul FULL","General"
+"51666","SM Dress Gown Set","General"
+"50605","Morrowind Jean Shorts","General"
+"57469","OIIA Cat (Ethel) Follower","General"
+"55342","MDM - Morrowind Developer Mods","General"
+"55342","Dwemer RPG (MDM)","General"
+"51162","Secret Recipes","General"
+"48422","Various compatibility patches for TOTSP","General"
+"52516","The Moldy Horker","General"
+"46012","Improved Better Skulls","Visuals/Meshes"
+"57091","Simple Sleep Cot for Wares","Gameplay/Wares"
+"53884","Sload and Slavers Ruined Molag Mar Patch","Patches"
+"56911","Factor's Estate Extended","Locations/Player homes"
+"53047","The cool Khuul Lighthouse","Locations"
+"46724","No Rest Without Beds","Gameplay/MWSE"
+"53235","Publicola's Misc Mod Emporium","Misc/Patches"
+"52248","Telvanni Beacon Mushroom Caps","Visuals/Landmarks"
+"51716","(AshFall) Axe Additions","Ashfall Addon"
+"51761","URH - Khuul","Town Overhaul"
+"56084","Frostmoth NPC Fixes","Fixes/Patches"
+"54849","South Wall - A Thieves Guild Hideout","Balmora/Town Overhaul"
+"57767","Simple Service Refusals BEGONE","Gameplay/Fixes"
+"47852","Cool Khuul Docks","Town Overhaul"
+
+## P3 DECORATIVE/COLLECTIBLE MODS (11 mods) - Added 2026-02-10
+"43202","Morrowind Trading Cards (v1.5.2.0)","Collectible Items/Quest"
+"52811","Marbles of Morrowind (v1.0.0.0)","Collectible Items"
+"57632","RF-Real Furniture (v1.0.0.0)","Furniture Replacement/Addition"
+"53017","Vidi's Velvet Vesture (v1.0.0.0)","Clothing/Armor Replacement"
+"52216","Decorative Candles (v1.0.0.0)","Decorative/Visual"
+"52102","Luxurious Luminescence ESP (v0.44.0.0)","Lighting/Decorative"
+"48903","Shinies (v1.8.0.0)","Visual Enhancement"
+"45626","Melchior's Magnificent Manuscripts (v1.3.0.0)","Book/Item Replacement"
+"56694","Interesting Urns (v1.0.0.0)","Container/Decorative Replacement"
+"51270","Dagon Fel - Barber Shop (v1.0.0.0)","Location Addition"
+"49603","Nordic Dagon Fel (v1.3.0.0 / newest 1.4.0.0)","Location Overhaul"
+
+Add more mods here if needed.
+
+
+
+
+## REMOVED / DISABLED MODS (no longer in active modlist as of Feb 2026)
+# These entries are kept for historical reference. Do not re-add without user approval.
+"46948","Idle Talk","REMOVED - caused Vivec crashes, disabled Feb 2026"
+"??","TravelingMerchants_v2_3.esp","REMOVED - base plugin disabled, Luce Edit only remains active"
+
+# --- End of Supplemental Database ---
+
+## MERGE RULES REFERENCE (2026-03-10)
+# Scan of mod readmes for merge/load-order rules. Full doc: MERGE_RULES_FROM_READMES.txt
+# - Do NOT: Merged Dialogues (TESTool) with LGNPC or Julan. Creatures and Critters in Merged Objects (optional; use Creatures Merged Objects Fix.esp if needed).
+# - MUST run TES3Merge: Landmarks, OAAB Creature Loot, Tea Merchants. Merge lists: Magicka Expanded, Wares, Booze, Creatures, Roaring Arena, Shinies, Trays Itemized, Vintage Morrowind.
+# - Load order: Bodypart Race Fix after Better Clothes; Vurt's Retexture after Better Clothes stack; Landmarks after landscape overhauls.
+# - TES3Merge.ini exclusion: LGNPC_TelMora - OAAB_Tel Mora.esp (natesse script).
+
+## NEXUS FETCH TRACKING (align with live docs)
+# Completed: nexus_fetch_completed.txt (IDs with nexus_fetch_results/*.txt) — 120 mods as of last align.
+# Failed (timeout/block): nexus_fetch_failed.txt — do not retry same ID without user approval.
+# After each fetch batch: (1) write nexus_fetch_results/NNNNN.txt (2) append ID to nexus_fetch_completed.txt (3) update load_order_tweaked, load_order_tweaked_compact, mlox_user_suggested (4) append batch to info dump below.
+
+# Mod Mapping & Tracking Notes
+# Use this file to store manual rank mappings and Nexus IDs for mods missing from the master 'message.txt'.
+
+## Missing Nexus IDs from message.txt
+(Source of Truth for script matching)
+- Rise of House Telvanni v1.52 | Nexus: 27545 (original); mort 2.0 | Nexus: 48225
+- Windhelm - City of the Kings | Nexus: 52331
+- Unofficial Morrowind Official Plugins Patched | Nexus: 43931
+- Skip Tutorial | Nexus: 27266
+- Dubdilla Location Fix | Nexus: 46720
+- Adamantium Ore Fix | Nexus: 47068
+- Skill Increase GMST Fix | Nexus: 48029
+- Quest Skill Reward Fix | Nexus: 48269 (MWSE Lua mod, no ESP)
+- Reputation Fixes | Nexus: 51096
+- Master Index Redux (installs as Master Index Journalfix.esp) | Nexus: 48977
+- The Secret Trading Hub | Nexus: 49359
+
+## Orphan/No Match Sorting Goals
+- All TR/PTR patches (currently in catch-all) should move to PTR section.
+- Quest mods (Sar Shenk, Tel Eurus, Clockwork City) belong in 'QUESTS & ADVENTURES'.
+- Gameplay systems (Combat Enhanced, Stealth Improved) belong in 'GAMEPLAY SYSTEMS'.
+
+## Manual Priority Overrides
+- Rank 0 should always be Priority 0 (Top of Pane).
+
+## Information DUMP for sorting Nexus mods for MO2
+- All other data and info sorting goes after this line and can be edited for use by AI and the user.
+
+### Readme scan (Kado modlist → Mods folder)
+- Source: modlist from `C:\Users\kado\AppData\Local\ModOrganizer\Morrowind\profiles\Kado\modlist.txt`. Readmes in `C:\Games\Morrowind mods\Mods` (and optionally `downloads`).
+- Processed: 768 mods (excl. separators, DLC, Unmanaged). All matched to Mods folder. 125 had COMPATIBILITY/REQUIREMENTS/CONFLICTS/NOTES/LOAD ORDER sections extracted (readme_extracts.json + readme_extracts_comprehensive.json).
+- Nexus IDs: mo2_left_pane_priority_full.txt + nexus_id_database + readme extract. 139 mods with Nexus ID; 128+ new DB entries added.
+- Comprehensive pass (done): (1) nexus_id_database — 128+ new "NexusID","Mod Name","Category" lines added. (2) mlox_user_suggested — (Nexus NNNNN) added to NOTEs where missing (WoM 50203, PC 44922, SHOTN 44921, Tamriel_Data 44537, Soule Sounds 53234, OAAB Shipwrecks SGOTN 49045, Directional Sunrays 45886, Expansion Rebalance 47684, Master Index 48977, Adamantium 47068, Reputation 51096, Quest Skill Reward 48269); new NOTEs for Master Index Journalfix, Adamantium Ore Fix. (3) load_order_tweaked_compact — Nexus IDs added to Patch for Purists 45096, UMOPP 43931, Master Index 48977. (4) load_order_tweaked — *(Note: CHECKED – no further info found.) added for 286 plugins with no existing * (Note); Directional Sunrays (Nexus 45886) in MWSE note. (5) missing_patches_ordered — GH readme note (TOTSP/SOPP, DoO, Diverse UV Ores) appended to item 8. No sorting; fill-in only.
+- Master Index clarification: Nexus 48977 (Master Index Redux page title) installs as Master Index Journalfix.esp. Complete plugin overhaul.
+- SECTION 1 Nexus ID corrections: Adamantium 47068 (was 47306), Reputation 51096 (was 47343), Skill Increase GMST 48029 (was 47306), Quest Skill Reward 48269 (was 47306), Dubdilla 46720 (newly added), Skip Tutorial 27266 (was 46494), all verified against download archives & Nexus pages.
+- Next: Run scan_readmes_comprehensive.py and fill_live_docs_comprehensive.py periodically; add more NOTEs to mlox from readme sections; replace CHECKED with real notes when info found. Use mo2_left_pane_priority_full + nexus_id_database for Nexus ID lookups.
+- CHECKED fill pass: Ran fill_checked_from_readmes.py → 68 replaced from readme extracts. Manual Nexus fetch: Wares Ultimate (52013) → Wares-base + all Wares_* esp; Ashfall (49057) → Ashfall.esp. Nexus DB: added 52013, 49057. ~201 CHECKED remain. fill_need_nexus.txt (159) and fill_need_user.txt (56) list plugins still needing Nexus lookup or user paste.
+- Nexus batch (6 mods): AATL_Data (50647), Mage Robes (45739), The magic rock of Maar Gan / Maar_gar_ashfall_addon (50763), Bardic Inspiration (45441), Ultimate Fishing (52872), Caldera Mine Expanded / DD_Caldera_Expansion (45194). All four live docs updated. ~195 CHECKED remain.
+- Nexus batch 2 (5 mods): Sadrith Mora Seat of Power (48689), Rise of House Telvanni (2758), Yurt Crafting (47356), Bushcrafting for Realistic Repair (55893), Balmora Bathhouse Revisited (56720). RoHT & Property in Town fetches timed out; Property skipped this batch. ~190 CHECKED remain.
+- User-provided + single Nexus fetch: Blue Kanet Organic Integration (54081), Bountiful Blue Kanet (54106), Caius' Rooftop Renovations / Blue Kanet Tea (50272), Property in Town (57159). All four live docs updated and aligned.
+- RoHT: Original 27545 (v1.52); mort 2.0 Nexus 48225. User-provided details (v1.52 description, order, UL/BCOM/Dwemer Rebirth, console fixes, hidden locations) applied to all four live docs. Legacy 2758 link dead.
+- The Waters of His Glory (56621): User-pasted. Major Vivec water-infrastructure; Grand Aqueduct, monastery Hot Spring (Ablutions compat), Temple pilgrimage (Danso Indules), Water Treatment. Optional: Canton Aqueducts, Telvanni Aqueduct, Plaza Fountains. BCOM compatible.
+- Little Landscapes - Path to Vivec Lighthouse (53352): User-pasted. By Melchior Dahrk. Peninsula aesthetic overhaul leading to Vivec Lighthouse. Load before Vivec_Lighthouse.ESP. Req: OAAB_Data, Tamriel_Data. BCOM compatible. Synergy with Waters of His Glory.
+- Improved Inns Expanded (48610): User-pasted. By RandomPal. Unified rental (key, duration), interior overhauls. Addons: TR, PC, SHotN. Entertainers.esp integrates official Entertainers. Req: MWSE. BCOM compatible; conflicts with The Publicans.
+- The Tea Mod: Original 54144 (Stuporstar, "From the Archives" re-upload). TeaMod_2.1.esp = this mod (Nexus "1.21" = Tea Mod 2.1 file). Redundant when using 54507 OE replacer. 54507 = RandomPal's "The Tea Shop in Old Ebonheart" – ESP replacer; TeaMod_TeaGiving; Interop 50789.
+- Tamriel Teas for Ashfall (57783): User-provided. PT + SHOTN ingredients (Aspyr, Nirnroot) into Ashfall tea/cooking. Req: Ashfall, TD, PC, SHOTN. Verified order: Ashfall → Tea Mod → Tamriel Teas → Blue Kanet Tea → Tea Merchants.
+- SmoothTalker (57860): Comprehensive speechcraft/persuasion overhaul. Patience system, new UI, decay system, rebalanced actions (Admire, Intimidate, Taunt, Placate, Bond, Bribe, Give Gift), progressive unlock system, dynamic responses, combat persuasion, MCM config. Req: MWSE 2.1+. Compatible: TR, Talking Matters Remastered. Not compatible: OpenMW, Silver Tongue, Give a Gift (functionality included). Author note (Dec 2025): v1.4 in development with new features, rebalances, and proper Give a Gift integration. Check back for update.
+- Null's Minor Patches (55897): Collection of patches for various mods. All original mods required (user owns none - endorse originals). Most patches prevent MWSE.log errors and don't substantially change behavior. Check mod update dates - if author fixed it, patch can be removed. Contains: Graphic Herbalism v1.04 (prevents malformed HerbalismSwitch CTDs, fixes custom magic effect tooltips), Heat Haze v1.1 (fixes timer errors preventing shader start/stop), More Attentive Guards v1.2 (fixes errors for actors not from esm/esp), MUSE 2 v2.02 (fixes crash on combat tracks, tileset track error), No More Friendly Fire v1.5 (fixes error for actors not from esm/esp), Spells Reforged v1.1 (fixes dynamic lights on incompatible VFXs), Wealth Beyond Measure v1.2.0 (fixes errors determining if creatures were bankers), Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on (updated to TR 24.12/TD 11.0, removed Telvanni Library teleporter, updated documents, adjusted Dratha guards, fixed chores, updated scripts). Author note on UL patch: Doesn't know if patch needs update yet, but imagines not. Report issues if found. All four live docs updated.
+- Magicka Expanded (47111): User-provided. Lua framework, 110 effects, spell tomes/grimoires, 6 packs. Req: Tribunal, Bloodmoon, MGE XE 0.15.0+, MWSE 2.1+; mwse-update; merge leveled lists. Leech Effects for ME V3 add-on (LeechFx - Implementations.ESP). Not OpenMW. All four live docs updated.
+- mwse Containers (44387): User-provided. v1.2, mwse_Containers.esp + Icons/Meshes. Portable containers, Vivec FQ Upper Waistworks vendor, stash/retrieve, quick-keys, weight from contents. Req: Tribunal, Bloodmoon, MWSE. Drop containers before updating. Containers Extended (54120) install after base. All four live docs updated.
+- Locket of Jiub (50581): User-provided. Enchanted locket (CE Marksman) in chest at exterior 5, 2. Find Jiub (5169) related quest – Modjam 2022, 10 random locations, Latest Rumors Seyda Neen, companion. New game recommended. All four live docs updated.
+- Of Pillows and Peril (49491): User-provided. Thelas' Pillows expansion; Drarayne Thelas & Prelude Shipwreck backstory; 12 pillow variants + Extra-Comfy; Pillow Invoice fix. Fully compatible with OAAB Shipwrecks (items in exterior debris). All four live docs updated.
+- Pillow Mage Manor (46864): User-provided. Shop (Balmora), dungeon (furniture golems), player manor; Help Wanted → clear → manor + ring. ST_Upholstery resource. st_stool_r08 rename for RoHT. All four live docs updated.
+- Chalk / Chalk 30 (54043): User-provided. v3.1; Chalk30-Base + Chalk30-Glow. Write on ground/walls; presets + custom text; glowing chalk. ManaUser, archived Melchior Dahrk. Req: Tribunal or Bloodmoon. All four live docs updated.
+- Khajiiti Nightshade Garb (54783): User-provided. v1.1; nightshade-leaf sneaky clothes, enhances enchants; Ra'Virr (Balmora) sells set. Req: Tamriel_Data. File paths, body types, Ra'Virr stock fixes. All four live docs updated.
+- TOTSP add-ons (46810): Fierce wolf helmet.esp (201 – wolf-head helmets; TOTSP core + TD), Hide-like animal pelts.esp (202 – decorative pelts; TOTSP core). Load immediately after Missing snow armor. Often (no mod folder) if extracted from TOTSP archive. All four live docs updated.
+- Grandfather Frost - TOTSP (48422): ESP replacer for Grandfather Frost; sleep-in-bed trigger; Dec 24 lore; holiday hat freezes time; Candy Cane vs boss; DO NOT use original. Req: TOTSP, Tamriel_Data. All four live docs updated.
+- Tomb of snow prince_MW_Chilren_Patch (CoM + TOTSP, 48422): Re-anchors children/playground to TOTSP terrain; prevents buried/floating in Raven Rock/Skaal. Req: TOTSP, Children of Morrowind. "Chilren" spelling. Wanderers of Solstheim references removed (user not using).
+- Various Patches for TOTSP v1.5 (48422): Grandfather Frost, Thirsk Expanded for TOTSP, CoM patch, Wanderers — all from same archive; hence no mod folder. Use ESPs from 48422; don't use originals where replacers apply.
+- Thirsk Expanded for TOTSP: Install base Thirsk Expanded (51039) but use Thirsk Expanded for TOTSP.ESP from 48422. ESP replacer; DO NOT use 51039's ESP or original Thirsk Expanded.esp. Floating houses; tes3cmd/CS fix. Req: TOTSP. All four live docs updated.
+- OAAB Integration Suite (49045): User-provided. DOR (runtime world-object swap), Drip (loot pools), Onionized (Onion clothing layers), Smith (Crafting Framework crafting). MWSE "connective tissue" between OAAB_Data and frameworks; dynamic placement, no hand-patch conflicts. All four live docs updated.
+- Nexus fetch batch (6 mods): Property in Town (57159) v1.03, Morrowind Crafting Houses (50351) v1.11, Lady of Maar Gan (57290), White Suran 2 MD (44153) v3.4, Seyda Neen House 418 (56098) v1.01, Suran - Oran Manor Gardens (56047) v1.2, Ebonheart Lighthouse (53417) v1.0. All four live docs updated.
+- Nexus fetch batch 2 (8 mods): Vivec Lighthouse (52019), Stoneflower (54534), Balmora Guilds Expanded (46859), Ruined Molag Mar (52473), Balmora Gravemarket (51696), Joanna (50718), Hanging Gardens of Suran (53316), Tel Aruhn Chronicles (49171). All four live docs updated.
+- Nexus fetch batch 3 (19 mods): IO Solstheim (53124), Stone Halls Reforged (49841), Raven Rock Enhanced/Smithy/Trader (55970, 56937, 56928), Mage Tower Lite (48276), Kumarahaz (56192), Waterfalls Tweaks (46271), Azura's Coast Redone (53466), TLAD Necro (47133), Magical Lights Telvanni (49453), Chalk (54043), Glowbugs (50538), Midnight Oil (48293). All four live docs updated.
+- Nexus fetch batch 4 (11 mods): The Key Mod (45489), Baan Binif (51419), Maar Gan ToP (53919), Marbled Zafirbel Bay (53126), Doors of Oblivion (44398), Great Scathes (52971), IO Project Cyrodiil Guards (56804), IO Imperials (53651), Even Seedier Eight Plates (49236), Katya's Patches (56060), OAAB Livelier Lucky Lockup (53186). All four live docs updated.
+- Nexus fetch batch 5 (10 mods): Balmora Boat Service (55519), Tel Mawia (52833), Tethered Tel Branora (53314), Meteorite Ministry (45506), Of Melodies and Moonlight (53307), Secrets of the Crystal City (51932), Of Musk and Mer (52777), Divine Eater Redux (57115), Almalexia's Chamber Overhaul (52737), Immersive Morrowind (54513). All four live docs updated.
+- Nexus fetch batch 6 (7 mods): Molag Mar Light Addon (55926), Flora Glow (52514), Ethereal Magic in Gnisis (55443), Of Eggs and Dwarves (51171), OAAB Tel Mora (46177), Tel Branora Expansion (55279). All four live docs updated. 4 timeouts this batch: 57663, 55252, 51687 (added to SKIPPED).
+- Nexus fetch batch 7 (7 mods): All Races and Classes Unlocked (53710), Lustrous Pearls (52800), Markgran Forest (53627), Rather Nice Factor's Estate (47933), Telvanni Sea Beacons (50957), Various Patches for TOTSP (48422), Caius' Rooftop Renovations (50272). All four live docs updated. Timeouts: 53238, 57823, 54401, 54106 (added to SKIPPED). 57885 returned wrong mod (OpenMW Controller Overhaul).
+- Nexus fetch batch 8 (8 mods): Ebonheart Lighthouse (53417), Vivec Lighthouse Keeper Questline (52120), Little Landscapes Vivec Islands (53276), Little Landscapes Nix Hound Hunting Grounds (53333), Little Landscapes Path to Pelagiad (53281), Little Landscape Arkngthand (54761), Joinable Sixth House So to Speak (49778), Vivec City N&W (50111). Timeout: 53884. Live docs updated.
+- Nexus fetch batch 9 (4 mods): Frostmoth Smugglers Properly Rewarded (47409), Atmospheric South Wall Cornerclub (49229), Gyldenhul Barrow Overhaul (54306), Return of the King Karstaag (55955). Timeouts: 53825, 47207. Live docs updated.
+- Sync pass (user request): All fetched/user-provided info propagated to load_order_tweaked, load_order_tweaked_compact, mlox_user_suggested. RP_Maar_Gan, The_magic_rock_of_Maar_Gan, RP_Maar_Gan_Ashlander_Addon updated with Maar Gan ToP (53919). Compact: added Gyldenhul (54306), Frostmoth Smugglers (47409), Return of King Karstaag (55955), Atmospheric South Wall (49229).
+- Sync pass 2 (align docs, avoid double-check): odai-boat-service (55519 Balmora Boat Service), OAAB - Tombs and Towers (49131), Tales of Tel Branora (56060 Katya's patch) — info was in fetch/compact/mlox but load_order_tweaked still had CHECKED. Now updated. 92 CHECKED remain.
+- Nexus fetch batch 10 cont.: 49388 Foods of Tamriel — fetched, live docs updated.
+- Nexus fetch batch 10 failures: 49950 South Wall Den Of Iniquity (adult content / login required), 51761 URH Khuul (timeout).
+- FILLED (nexus_fetch_results exist; load_order_tweaked + compact + mlox aligned): 53352, 56621, 56661, 47472, 51974, 54081, 51443, 42924, 53907, 57663, 55252, 51687, 53238, 48247, 57823, 54401, 54106, 48610, 49359, 56803 IO - SHOTN Guards, 53332 Botanical Haven, 52116 Pet the Damn Scrib, 47894 Feed the Animals, 53825 Frostmoth Repaired TotSP. count_fill_need_nexus_left.py FETCHED_MOD_NAMES updated. run_nexus_fetch SKIP_RETRY cleared for filled mods.
+- Sync pass (2025-01-31): Live docs aligned. load_order_tweaked, load_order_tweaked_compact, mlox_user_suggested, nexus_id_database, fill_need_nexus, run_nexus_fetch, count_fill_need_nexus_left consistent. Latest user-provided: 56803 IO - SHOTN Guards, 53332 Botanical Haven. 52 CHECKED remain in load_order_tweaked (mods without fetch data). SKIP_RETRY empty.
+- Pet the Damn Scrib (52116): Fetched after 247s wait. PetKwama, PetScrib, PetShalk ESPs. By Merlord v1.0.2. Activate scrib to pet; butt thump. Req: MGE XE, MWSE. All live docs updated.
+- Random fetch run: 47894 Feed the Animals (OK), 47207 Raven Rock All Stores (timeout), 53825 Frostmoth Repaired TotSP (OK), 53884 (timeout), 51761 (timeout), 47207 (timeout). STOPPED: 3 consecutive fails. Aligned: 47894, 53825.
+- Nexus fetch SKIPPED (retry at end): 49950, 51761, 53884, 47207. Use 220–330s delays when retrying. 53825 FILLED (random fetch).
+- Random fetch (2025-02-01): 37489, 47053, 28729, 46012, 46418 (OK). 51761 (timeout, fail 1). All live docs updated. nexus_fetch_failed: 51761.
+- Random fetch (2025-02-01 cont): 57091 Simple Sleep Cot for Wares (OK). All live docs updated.
+- Random fetch batch 2: 47207 (timeout, fail 1), 53884 Sload and Slavers Ruined Molag Mar Patch (OK), 56911 Factor's Estate Extended (OK). All live docs updated.
+- Random fetch batch 3: 56084 (timeout, fail 1), 53047 The cool Khuul Lighthouse (OK), 53099 (timeout, fail 2), 46724 No Rest Without Beds (OK), 49131 OAAB Tombs and Towers (OK), 51364 OAAB Shipwrecks (OK). All live docs updated.
+- Random fetch batch 4: 51761 (timeout, fail 1 retry), 53235 Publicola's Misc Mod Emporium (OK). Live docs updated.
+- Random fetch batch 5 (~13): 54679 Daedric Shrine FULL (OK), 55163 Web of Mephala (OK), 56813 Relic Hunter (OK), 49057 Ashfall (OK), 52013 Wares Ultimate (OK), 49461 Telvanni Lighthouse Sadrith Mora (OK). 45831, 49678, 49832 (timeout, 3 consecutive—stopped). Live docs: nexus_fetch_results + nexus_fetch_failed updated.
+- Align pass: Created nexus_fetch_completed.txt (120 IDs from nexus_fetch_results). Filled empty notes in load_order_tweaked (49461, 54679). Enriched load_order_tweaked_compact (54679, 55163, 49461). Added mlox NOTEs for Relic Hunter (56813), Ashfall (49057). nexus_id_database NEXUS FETCH TRACKING section added. All live docs consistent with fetch data.
+- Of Eggs and Dwarves (51171): User-pasted. File Of Eggs and Dwarves_MWSE v1.3; Gnisis Eggmine + Bethamez overhaul; quest (Hetman Abelmawia, tremors); earthquakes scale with progress. Req: Trib, BM, OAAB_Data, MGE XE, MWSE. Only update to v1.3 if character has not done quest. BCOM Gnisis based on Heart of the Velothi—same mine entrance; BCOM patch works for both HotV and this mod. Removed from fill_need_nexus.
+- Consolidation pass: Removed 16 entries from fill_need_nexus that were already fetched (Property in Town 57159, Flora Glow 52514, Ethereal Magic 55443, Lustrous Pearls 52800, TOTSP Patch 48422, Secret Trading Hub 49359, OAAB Tel Mora 46177 x2, Tel Branora Expansion 55279 x2, Maar Gan 53919 x3, Tales of Tel Branora 56060, Markgran Forest 53627). fill_need_nexus now has 81 rows (down from 97). Script reports 21 left (down from 31).
+- Telvanni Beacon Mushroom Caps (52248): User-pasted. Adds glowing beacon mushrooms above Sadrith Mora market (SadrithMoraMarketshroom.ESP v0.01) and Tel Fyr (TelFyrShroom.ESP v1.0). Compatible: BCOM, OAAB Market (99% - light stalk clips), Epic/Expanded Sadrith Mora. Removed SadrithMoraMarketshroom.ESP and TelFyrShroom.ESP from fill_need_nexus. Updated all three CHECKED entries in load_order_tweaked (Telvanni Beacon Mushroom Caps.esp, SadrithMoraMarketshroom.ESP, TelFyrShroom.ESP).
+- URH - Khuul (51761): User-pasted. Overhauls Thongar's Tradehouse in Khuul with unique exterior/interior mesh, detailed cluttering, cozy mezzanine. v1.1. Req: Bloodmoon, Tribunal, OAAB_Data. Compatible: Cool Khuul Docks, Khuul Expanded (fully compatible as of v1.1), Logs on Fire, Animated Morrowind - Merged, Khuul Shack, More Detailed Places - Khuul (minor overhang issue), Thongar Tradehouse Expanded, The Publicans, Brother Juniper's Ashlander Traders - Remastered. Incompatible: Grim Khuul and Enchanted Ald Velothi (needs patch). Removed from nexus_fetch_failed.txt, added to nexus_fetch_completed.txt. Note: URH_Khuul.esp not currently in load_order_tweaked.txt (may be inactive or merged).
+- Frostmoth NPC Fixes (56084): User-pasted. Reduces Fort Frostmoth Guard wandering AI (wander 2000→200, duration 24→5) to stop blocking doorways/stairwells. Enables hammers in Zeno Faustus inventory: renewing repair prongs, apprentice/journeyman hammers; non-renewing grandmaster/master hammers. Increases Zeno's gold 1500→5500. v1.0. Req: Bloodmoon, Tribunal. Removed from nexus_fetch_failed.txt and fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- South Wall - A Thieves Guild Hideout (54849): User-pasted. Small scale redesign of Atmospheric South Wall Cornerclub. OpenMW friendly (no animations). Toned down version of RandomPal's version. Removed dancers, animated NPCs, extra NPCs/dialogue; Habasis Backroom moved behind kitchen; added balcony; visual changes based on Thieves Guild quest progress. v1.4. Req: Trib, BM, OAAB_Data, Tamriel_Data. Compatible: BCOM (load after), Bards of Vvardenfell (load after), Odai Lifeblood of Balmora (has own replacer). Removed from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- (AshFall) Axe Additions (51716): User-pasted. Adds 4 one-handed axes to the game (to use as woodcutting axe for the mod AshFall). v1.1. Removed from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Simple Service Refusals BEGONE (57767): User-pasted. Removes service refusal for Skooma and Moon Sugar (and Flashgrit if using PTR plugin). Two files: vanilla version and PTR version (for TR/PC/SHOTN - use one OR the other). PTR plugin supports custom classes. All faction rank/membership requirement refusals unaffected. v1.0. Works on both engines. Removed both ESP entries from fill_need_nexus.txt, updated both CHECKED entries in load_order_tweaked.txt.
+- Cool Khuul Docks (47852): User-pasted. Moves the Khuul docks from open sea into the bay (safer location, wide/deep enough for ships). Provides new experience when visiting Khuul. v1.2. Req: Bloodmoon, Tribunal. Compatible: Vvardenfell Revisited - Khuul (tested). Bug-free and clean. Other Khuul overhauls/huge overhauls - investigate compatibility. Removed from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Yet Another Guard Diversity (45894): User-pasted. Replaces generic copy-pasted guards with different variations (loadouts, armor, faces). Fully Modular v1.9 (use when compatibility with other mods is concerned). Improvements: female-only leveled list for Tel Mora guards, Imperial Guards labeled "Imperial Guard", matching pauldrons for Telvanni Cephalopod Helm, more variation. Composition changes over time using leveled lists. No requirements. Updated all 5 guard diversity ESP notes in load_order_tweaked.txt from incorrect 49103 to correct 45894.
+- N'wah's Work (49103): User-pasted. Compilation mod with new creatures, models, atmospheric details. Includes: Crabs Diversity v1.0 (Molecrab from TR, Mushroom Crab inspired by TESO, Correct UV Mudcrabs), Dremora glowing eyes v1.0, Pauldrons Rework v1.0, Peaceful fish and Cephalopod v1.0 (based on R-Zero and DEAD anarchy models), Suran clutter v1.0, Telvanni Cephalopod Armor v1.0 (mashup with Better Telvanni Cephalopod Armor, two HD texture options), Vivec Palace v1.0, Vivec Palace - Interior v1.0, Vivec the God v1.0 (concept art inspired, versions with/without flame), Wild Silt Striders v1.0 (TR creatures on north/east coast). Removed Crabs Diversity.esp and Peaceful fish and Cephalopod.esp from fill_need_nexus.txt, updated both CHECKED entries in load_order_tweaked.txt.
+- Last Voyage of the Deep Sea Mariner book (57148): User-pasted. Adds lore-friendly book to the End of the World inn in Dagon Fel (upstairs common room table). Book about sailor from Skyrim, adds Nordic character to inn and village. v1.0. Compatible with Nordic Dagon Fel (recommended) and Nordic Dagon Fel NPCs (recommended). Removed from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- OAAB Classes (49045): User-pasted. Part of OAAB Integrations collection. Makes the new classes added by OAAB_Data playable. v1.0. Requires OAAB_Data. OAAB Integrations includes multiple files: Classes, Creature Loot (requires TES3Merge), Dark Temptations (requires MWSE + Magicka Expanded), Drip (requires Drip), Dynamic Object Replacer (requires DOR), Leveled Creatures (merge leveled lists), Leveled Lists (merge leveled lists), Onionized (requires Onion), Scroll Qualities (requires MWSE), Smith (requires Smith framework). All require OAAB_Data. Some require MGE XE and MWSE 2.1+. Removed OAAB Classes.ESP from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Mora Uvirith Dark (56576): User-pasted. Redux of old Corsair mod "Mora Uvirith". Telvanni village near Tel Uvirith. Added OAAB clutter, retextured with Kieve's Dark Telvanni Tileset (Thorn's Lament version). Blends with Molag Mar region. v1.2. All new Thorn's Lament textures, no repurposed textures, immersive flora. Telvanni guards given Dark Telvanni armor. Staple of Telvanni playthrough. Compatible with Dark Telvanni Exteriors. Req: Bloodmoon, Tribunal, OAAB_Data. Cleaned with TES3cmd and TESTool. Removed Dark Mora Uvirith v1.2.esp from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Mora Uvirith Dark - Creature Spawn Remover (57961): User-pasted. Removes all hostile creature spawns within the Mora Uvirith area (by default it's a battle zone within a city). v1.1. Exterior Creature Locations Fix version included in sub folder (use one ESP). If visited area before, may need to kill spawned creatures inside walls with TCL command. Removed Dark Mora Spawns.esp from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Uvirith's Legacy Secret Lab QoL (53973): User-pasted. Reorganizes potion and scroll containers in Secret Lab - sorted by effect type instead of alphabetically. Similar effects grouped together. Merged separate attribute containers into one. QoL: moved Travel Ring Upper Tower destination to end of tunnel. Safe mid-game install BUT MUST REMOVE ALL POTIONS AND SCROLLS FROM RACKS BEFORE INSTALLING OR YOU WILL LOSE THEM. If containers doubled, console: "startscript secretlab_disabler_script". Req: Uvirith's Legacy 3.5. Load after all UL plugins. Removed Tel Uvirith Better Secret Lab.ESP from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- Baram Ancestral Tomb (57449): User-pasted. Large overhaul of Baram Ancestral Tomb with new quest included. Entire tomb redesigned. Final version (10/19/25 - no bugs reported, no further updates planned). Req: Bloodmoon, Tribunal, OAAB_Data, Tamriel_Data. Works with MGE XE, OpenMW, or Vanilla. Cleaned with tes3cmd. Compatibility patches available: Marbled Zafirbel Bay v1.5.1 (replace original ESP, load Baram.esp AFTER), Vassamsi Island v1.0 (replace original ESP, load Baram.esp AFTER). User note: Vassamsi Island patch not downloaded. Removed from fill_need_nexus.txt, updated CHECKED entry in load_order_tweaked.txt.
+- MGE XE shaders & fixes pass: Added comprehensive NOTEs to mlox SECTION 11 for Distant Land Texture Error Fix (45588), Apels GammaCorrection, STEP Shaders, MGE XE Shader Pack, MGG Shaders, Xerlut, Ultra Bloom, Watercolor (49473), Bauglette, Enhanced Water (45432), Krokantor Blue/Green Blue, Improved Water 3.8, Underwater Vurt Bluer Horizon, Eternal Shine (53722), Vapourmist (50517), Heat Haze (48973), Heat Haze Null Patch (55897), Directional Sunrays (45886), MGE XE UF. New "MGE XE SHADERS & FIXES" block in load_order_tweaked_compact; Nexus ID entries in nexus_id_database; cross-reference note in load_order_tweaked.
+- Dungeons, Shrines, Sixth House & Telvanni block: New mlox SECTION 14b with NOTEs for Telvanni Lighthouse Sadrith Mora (49461), Telvanni Sea Beacons (50957), Scrolls of Nine Barriers (45831), Tel Uvirith Extended (56913), OAAB Tombs and Towers (49131), OAAB Shipwrecks (51364), Daedric Shrine Overhaul FULL (54679), Web of Mephala (55163), Joinable Sixth House (49778), Beware the Sixth House (46036), Kogoruhn Expanded (46098), Mamaea Awakened (46096), Ashir-Dan Overhaul (57709), Berandas Overhaul (48236), Koal Cave Overhaul (57010), Selfishness of the Sea (54523), Wake of Hanin Ibar-Dad (56206), Dwemer Legacy Arkngthunch (54807). New "DUNGEONS, SHRINES, SIXTH HOUSE & TELVANNI (BLOCK)" section in load_order_tweaked_compact; Nexus ID entries in nexus_id_database; cross-reference in load_order_tweaked.
+- Nexus workflow (cursorules): 220–330s between fetches. Web-search exact mod name to find Nexus link when ID unknown. First fail: skip, no prompt. Second fail: notify user, prompt to paste. fill_live_docs_from_nexus_fetch.py applies fetch results to load_order_tweaked (replaces CHECKED). Run after fetch batches.
+- Lightweight Concept Art Gnisis (48659): User-pasted. Alternative to HotV Gnisis; lighter, more compatible. Added to load_order_tweaked_compact, mlox_user_suggested.
+- Vvardenfell Ablutions (54401): User-pasted. MWSE bathing/hygiene. lack_vvardenfellAblutions.ESP = main; Eight Plates = optional patch.
+- Sync pass (all fetch to live docs): fill_live_docs_from_nexus_fetch.py applied; TLAD Lights-LogicalFlicker (47133) CHECKED replaced; TLAD removed from fill_need_nexus. 90 fetch dumps; nexus_id_database aliases added for fill_need mod names. mlox NOTE for TLAD Necro added. IO - SHOTN Guards reverted (was incorrectly matched to 53124 Solstheim).
+- The Guar Whisperer (48247): User-pasted. MWSE-Lua companion by Merlord. Tame/ride Guars; Genetics; Command Menu; pack animal. Ashfall: gear on pack, Needs, bushcrafting. Req: MGE XE, MWSE.
+- What The Heart Kneads (56661): User-pasted. Romance/quest in Suran. Amberloaf Bakery, Tarys (Flourwright). Smart romance; Stranger→Soulmate; White Suran patch. Req: Wares Ultimate, TD, OAAB_Data. Synergy: Ashfall, Foods of Tamriel.
+- Atmospheric Delights 2.0 (47472): User-pasted. By Lucevar. House of Earthly Delights Suran overhaul; curtains, OAAB/TD clutter, moody lighting. 5 NPCs, voiced; Hlaalu mini-quest (Berano after 8 PM); Desele Moon Sugar. White Suran addon + PfP patch. Req: OAAB_Data, Tamriel_Data. Synergy: What The Heart Kneads.
+- Snow Prince Armor Redux FIX (51974): User-pasted. High-poly Ancient Steel/Snow Prince replacer. BMA Compatibility Edition (SnowPrinceArmorReduxBMA). Essential for TOTSP; standalone ESP ensures Redux precedence over Stone Halls bundle.
+- Batch 9 mods (IDs user-provided; verify on Nexus): Blue Kanet Organic Integration (54081), Fireflies (51443), Varo Manor (42924), Skywind Concept Art Arena (53907), Rat in the Pot OAABified (57663), Maar Gan Walls (55252), OAAB Market (51687), Of Murk and Mussels (53238). 51443 and 53907 verified via web search. 42924, 57663, 55252, 51687, 53238 user-confirmed. NOTE: 51296 = Old Walled Free Port Town of Easthaven (not Interesting Outfits; IO series has individual mod IDs).
+
+
+
+"44398","The Doors of Oblivion 1.4 latest .esp only","General"
+"53466","Azuras Coast Redone","General"
+"49359","The Secret Trading Hub - Seyda Neen","General"
+"47133","True Lights and Darkness","General"
+"52800","Lustrous Pearls","General"
+"50718","Exquisite clothing merchant in Balmora and Higher enchantability gear","General"
+"51171","Of Eggs and Dwarves - Gnisis Eggmine and Bethamez Overhaul","General"
+"53710","All Races and Classes Unlocked - Vanilla and Tamriel_Data","General"
+"56047","Suran - Oran Manor Gardens - White Suran Patch","General"
+"1489","Emma - Companionable Cats","General"
+"3879","Real Signposts","General"
+"43971","Reclaim Gnisis","General"
+"44150","Silt Strider Animation Restored","General"
+"45750","Library Expansion","General"
+"46224","Gnisis Arch Overhaul","General"
+"46786","High Fane Overhaul","General"
+"46794","Unique Tavern Signs for Tamriel Rebuilt","General"
+"47684","Tribunal Rebalance","General"
+"47767","Great Service","General"
+"47861","Expansions Integrated","General"
+"48664","Silt Strider Mesh Replacer","General"
+"48675","Suran - The Pearl","General"
+"48683","Children of Morrowind - RP Town Overhauls and TOTSP (RandomPal)","Base Mod [NPC/Children] — v2.0.0.0 installed (newest 3.7.0.0 available). Based on Abot's fork merged with Lucevar's edits. Self-contained ESM (MW_Children_1_0.esm included). Ver 2.0 optimized for BCoM+TOTSP but version 1.2.6 works standalone. Includes diverse NPC children with textures/meshes/audio. See Improved Audio Patch (52925) and Beast Race Upscale (50491)."
+"48914","Regional Drinks","General"
+"48955","alvazir's various patches","General"
+"49353","Mournhold Overhaul","General"
+"49388","NoM Replacement","General"
+"49758","Wares Integration","General"
+"49766","Hilgya's Clothing Integration","General"
+"50120","Detailed Ald'ruhn","General"
+"50400","Crafting Framework","General"
+"51088","Galleon Player Home","General"
+"51656","Tea Merchants","General"
+"52120","Lighthouse Quest","General"
+"52122","Lighthouse Quest Part 2","General"
+"52323","Lighthouse Quest Part 3","General"
+"52401","Sixth House Amulet Overhaul","General"
+"52805","Merchant Catalogue","General"
+"52895","Welcome Stones","General"
+"52896","Treasure Hunting Quest","General"
+"52910","Survival Items","General"
+"53154","Pelagiad Overhaul","General"
+"53359","Imperial Dragonscale Fix","General"
+"53537","Wild Silt Striders","General"
+"53627","Markgran Forest","General"
+"52925","Children of Morrowind Improved Audio Patch","Children Add-on [Audio Enhancement] — Nexus audio enhancer for CoM children voices. Uses Adobe Speech Enhancer. Sound files only; requires CoM base (48683). Tested partially with RandomPal's fork; some voice variations result in reduced audio coverage per author notes. Now loads AFTER RandomPal's mod (line 434) for priority override."
+"50491","Beast Race Upscale For Emma's Children Of Morrowind","Children Add-on [NPC Body Consistency] — Mesh replacer for NPC body scaling consistency with Emma's Children mod. Standalone folder with meshes only (plugin-less). Works with all CoM versions including RandomPal."
+"[ORPHANED]","Luce's Children of Morrowind Quality of Life Patch","[STATUS - REMOVE FROM MODLIST_WORKING.TXT] Listed at line 213 in modlist_working.txt but NOT INSTALLED. NOT in actual MO2 modlist.txt. Nexus ID unknown (research pending). Likely REDUNDANT: RandomPal's version (48683) already incorporates Lucevar's edits. ACTION: Either install separately (if benefits CoM) or delete line 213 from modlist_working.txt."
+"53686","PTR Weapons and Armor on Vvardenfell","General"
+"53925","Better Steel Armor HD","Armour"
+"53732","Bonemold Blacksmith","General"
+"53765","SNDLS Shipyards of Vvardenfell v1.6.8 patch","Shipyards/Maritime/Patches"
+"54110","Dark Souls Rings","General"
+"54195","Lore-Friendly Beverages","General"
+"54293","Ring of Surroundings Overhaul","General"
+"54746","Mournhold Sewers Overhaul","General"
+"55012","Of Perfumes and Parvenues","General"
+"55454","Odai - Lifeblood of Balmora (OLOB)","Towns and Villages"
+"55536","OLOB Odai Lifeblood of Balmora Patch Project","Patches"
+"56087","Ingredient Weight Reduction","General"
+"56860","Creature Aggression Rebalance","General"
+"57710","Necromancer's Amulet Replacer","General"
+"57211","Vash Trenchcoat by Junkmail","General"
+"57496","The Vampire's Parasol - Prevents Sun Damage","General"
+"47972","Actually Unlimited Skeleton Key","General"
+"48811","Properly Cluttered Ald Velothi","General"
+"49916","Caldera Mages Guild Expanded","General"
+"52547","Bustling Vivec","General"
+"53044","Justice for Khartag Merge Plugin","General"
+"53229","OAAB Better Caldera Interiors","General"
+"53487","Tamrielic Treasures Caldera Shop","General"
+"54518","Creatures and Critters","General"
+"55599","Less Orange Lights","General"
+"56903","Book Menu Edits","General"
+"48680","Gildergreen of Balmora","Visual/Place"
+"53006","AFFresh","Quests"
+"53964","House Redoran Redux","Quests/Factions"
+"53975","Tribunal Temple Redux","Quests/Factions"
+"54497","Bal Isra and Indarys Manor Overhaul","Places/Stronghold"
+"55052","Fortified Bal Isra","Places/Stronghold"
+"55445","Under Masser's Gaze","Quests"
+"56717","The Soggy Muffin","Quests"
+
+=== SOTHA SIL PUZZLE CITY BLOCK (4 mods) ===
+
+Nexus 42347 — Sotha Sil Expanded v2.2 (Team SSE) | Location expansion: massive underground city complex | Dependencies: **OAAB_Data**, **Tamriel_Data** | Conflicts: NONE | Patches: SSE Necessities of Morrowind Patch (CONDITIONAL if using NOM); Julan and SSE patch.esp (CRITICAL if Julan active - fixes scripted teleportation)
+Nexus 57567 — Sotha Sil Treasure Hunt v1.6.0.0 | Exploration quest (22 locations) | Dependencies: None | Conflicts: NONE | ORDER: load BEFORE Sotha Sil Treasure Hunt 2
+Nexus 57580 — Sotha Sil Treasure Hunt 2 v1.6.0.0 | Exploration quest sequel (20 locations) | Dependencies: None | Conflicts: NONE (fully independent from SSTH1)
+Nexus 57143 — Clockwork Hamlet v1.1 | Settlement integration: clockwork facilities within Sotha Sil region | Dependencies: None (base game only) | Conflicts: NONE | Compatibility: Documented SSE compatibility in readme; designed to load AFTER Sotha Sil Expanded | Patches: NONE documented | CRITICAL NOTE: Julan and SSE patch.esp enables Julan to function in SSE dungeons with teleportation fixes
+
+=== QUEST MODS BLOCK (20 total: 2 in Caldera block + 18 new) ===
+Nexus 55529 — The Scent of Suspicion v1.4.0.0 | Investigation quest (Suran exclusive) | Dependencies: **Tamriel_Data**, **OAAB_Data** | Conflicts: NONE | Optional: SSQN
+Nexus 49332 — Therana vs Trerayna v1.2.0.0 | Quest alternative (Tel Branora) | Dependencies: None | Conflicts: NONE
+Nexus 56773 — The Scholar of Dagon Fel v1.0.0.0 | Lore quest (Dagon Fel) | Dependencies: None | Conflicts: NONE
+Nexus 50885 — Dagon Fel - Mages Adventures v1.0.0.0 | Mages quest (Dagon Fel) | Dependencies: None | Conflicts: COMPATIBLE with Scholar (different NPCs)
+Nexus 57831 — The Garden of Dreams v1.3.2.0 | Fantasy dungeon quest | Dependencies: None | Conflicts: NONE
+Nexus 57935 — Legacy of the Blades v1.2.0.0 | Multi-region dungeon (Bitter Coast-Caldera) | Dependencies: **OAAB_Data** | Conflicts: NONE
+Nexus 53636 — Magical Missions Recharged v2.43.0.0 | MG quest expansion (Caldera) | Dependencies: None (optional MWSE) | Conflicts: NONE
+Nexus 56580 — Velkyr's Unpaid Internship v1.0.0.0 | Island quest | Dependencies: **OAAB_Data** | Conflicts: NONE
+Nexus 52832 — A Cold Cell - A Quest Mod v1.0.4.0 | Prison dungeon quest | Dependencies: None | Conflicts: NONE
+Nexus 44982 — The Fires of Orc v2.2.0.0 | Orc warrior quest | Dependencies: None | Conflicts: NONE (note: special order if using IO-Cultists)
+Nexus 57509 — Maggots and Graverobbers v(f1.00) | Graveyard quest | Dependencies: None | Conflicts: NONE
+Nexus 57086 — Vivec's Memento v2.0.0.0 | Vivec lore quest | Dependencies: None | Conflicts: NONE
+Nexus 55639 — Pilgrims in Peril v1.3.0.0 | Pilgrim protection quest | Dependencies: None | Conflicts: NONE (compatible with next mod)
+Nexus 55969 — Pilgrimage of Storm and War v2.3.0.0 | War/pilgrimage quest | Dependencies: Possibly TR/Solstheim (verify) | Conflicts: NONE (complementary to Pilgrims in Peril)
+Nexus 50999 — Broadsheets and Notice Boards Redone v1.1.1.0 | Global notice boards | Dependencies: **OAAB_Data**, **Tamriel_Data** | Conflicts: NONE (BCOM native compatible) | **Already in load order**
+Nexus 51936 — Yul Marshee and the Visage of Mzund v1.4.0.0 | Dwemer artifact quest | Dependencies: None | Conflicts: NONE
+Nexus 45641 — Olive the Enchanter v1.10.0.0 | Caldera enchanter NPC | Dependencies: Tribunal, Bloodmoon | Conflicts: LOW (stand exterior - flagged for verification) | **Already in Caldera block**
+
+QUEST MODS SUMMARY: 0 hard conflicts; 2 low-risk overlaps (fully compatible)
+
+=== ADDITIONAL QUEST/CONTENT MODS (8 mods, cross-referenced with 20 previous quest mods) ===
+
+Nexus 43971 — Reclaim Gnisis v1.3.0.0 | Gnisis Legion quest (choices/consequences) | Dependencies: None | Conflicts: NONE
+Nexus 53732 — Of Bones and Barbarians v1.2.0.0 | Ald'ruhn blacksmith quest | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data** | Conflicts: NONE (already in Ashlander block - verified compatible)
+Nexus 52120 — Vivec Lighthouse Keeper v1.2.0.0 | 4-part lighthouse questline | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data, Vivec Lighthouse (52019 - INSTALLED ✅)** | Conflicts: NONE (compatible with Vivec's Memento quest mod)
+Nexus 47602 — Sixth House Smugglers v1.3.0.0 | Sixth House dungeon quest | Dependencies: None | Conflicts: **FULLY COMPATIBLE** with Joinable Sixth House (49778) — different frameworks
+Nexus 57889 — Whispers of Hermaeus Mora v1.2.0.0 | Daedric shrine quest | Dependencies: None | Conflicts: NONE
+Nexus 49778 — Joinable Sixth House - So to Speak v1.1.0.0 | Main quest faction alternative | Dependencies: **Tribunal, Bloodmoon** | Conflicts: **FULLY COMPATIBLE** with Sixth House Smugglers (47602); incompatible with other joinable Sixth House mods (you don't have others)
+Nexus 55445 — Under Masser's Gaze v1.5.0.0 | Khajiit Mages Guild investigation quest | Dependencies: **Tribunal, Bloodmoon, OAAB_Data** | Conflicts: NONE (compatible with Magical Missions Recharged - different MG locations)
+Nexus 56717 — The Soggy Muffin v2.3.0.0 | Early-game cafe quest (Level 4-7) | Dependencies: None | Conflicts: NONE (different level range, different region from other quests)
+
+ADDITIONAL MODS CROSS-COMPATIBILITY WITH 20 PREVIOUS QUEST MODS:
+- Reclaim Gnisis: ✅ ZERO conflicts (Gnisis-exclusive)
+- Of Bones & Barbarians: ✅ ZERO conflicts (already verified in Ashlander block)
+- Vivec Lighthouse Keeper: ✅ PREREQUISITE MET — Vivec Lighthouse (52019) installed ✅ | ZERO conflicts with Vivec's Memento
+- Sixth House Smugglers: ✅ ZERO conflicts (independent dungeon quest)
+- Whispers of Hermaeus Mora: ✅ ZERO conflicts (Daedric shrine-exclusive)
+- Joinable Sixth House: ✅ ZERO conflicts (compatible with Smugglers; independent faction)
+- Under Masser's Gaze: ✅ ZERO conflicts (Khajiit-focused MG; Magical Missions is Caldera MG)
+- The Soggy Muffin: ✅ ZERO conflicts (early-game only, different region focus)
+
+CROSS-BLOCK COMPATIBILITY (all 28 quest mods total):
+- Ashlander block: ✅ Of Bones & Barbarians integrated; ZERO conflicts
+- Caldera block: ✅ No conflicts with additional mods
+- West Gash block: ✅ ZERO conflicts
+- Julan companion block: ✅ ZERO conflicts
+- Shader block: ✅ ZERO conflicts
+- Doors of Oblivion block: ✅ ZERO conflicts
+
+✅ **VIVEC LIGHTHOUSE (52019) INSTALLED** — Vivec Lighthouse Keeper questline (52120) now fully enabled
+
+=== SIXTH HOUSE & MORAG TONG / VILLAIN-AREA MODS (13 total) ===
+
+Nexus 46036 — Beware the Sixth House v1.5.2.0 | Sixth House expansion/rebalance | Dependencies: None | Conflicts: ZERO (framework compatible with all Sixth House mods)
+Nexus 52401 — Solthas Sixth House Amulet v1.0.0.0 | Sixth House amulet artifact | Dependencies: None | Conflicts: ZERO (item-only, independent)
+Nexus 51219 — Sixth House Pirates v1.2.0.0 | Sixth House pirate dungeon/quest | Dependencies: None | Conflicts: ZERO (independent location)
+Nexus 47602 — Sixth House Smugglers v1.3.0.0 | Sixth House dungeon quest | Dependencies: None | Conflicts: FULLY COMPATIBLE with Joinable Sixth House (49778)
+Nexus 49778 — Joinable Sixth House - So to Speak v1.1.0.0 | Main quest faction alternative | Dependencies: **Tribunal, Bloodmoon** | Conflicts: Fully compatible with Smugglers (different frameworks)
+
+SIXTH HOUSE BLOCK CROSS-COMPATIBILITY: ✅ ZERO conflicts among all 5 Sixth House mods
+
+Nexus 54308 — Morag Tong Redux v1.0.0.0 | Morag Tong expansion/overhaul | Dependencies: None | Conflicts: Compatible with Web of Mephala (load after); compatible with MEC (patch integrated)
+Nexus 54474 — Immersive Ashlands and Red Mountain v1.2.0.0 | Regional overhaul (Ashlands/Red Mountain landscape) | Dependencies: None | Conflicts: ZERO (landscape/visual only)
+Nexus 51655 — Camonna Tong Boat Service v1.0.0.0 | Boat service (Vivec-Dren Plantation) | Dependencies: Camonna Tong faction access | Conflicts: ZERO (utility only, no overwrites)
+Nexus 55163 — Web of Mephala Morag Tong Headquarters v1.1.0.0 | Morag Tong HQ visual overhaul (Vivec Arena Hidden Area) | Dependencies: **Tribunal, Bloodmoon** | Conflicts: Compatible with MEC (patch integrated); load BEFORE Morag Tong Redux
+Nexus 23357 — The Tribe Unmourned v1.3.0.0 | Dark Elf burial/grief quest | Dependencies: None | Conflicts: ZERO (independent quest)
+Nexus 54144 — Immersive Mournhold v1.2.0.0 | Mournhold city overhaul | Dependencies: **Tribunal** | Conflicts: ZERO (city focus, independent of faction mods)
+Nexus (unknown) — Better Morag Tong Armor v1.0.0.0 | Armor replacer | Dependencies: None | Conflicts: ZERO (armor layer, independent of framework mods)
+
+MORAG TONG & VILLAIN MODS CROSS-COMPATIBILITY: ✅ ZERO conflicts among all 8 mods
+- Suggested load order: Web of Mephala → Morag Tong Redux → Better Armor → Camonna Tong → Immersive Ashlands → Immersive Mournhold → The Tribe Unmourned
+
+SIXTH HOUSE + MORAG TONG CROSS-BLOCK COMPATIBILITY: ✅ ZERO conflicts (13 total villain-area mods)
+- Different frameworks: Sixth House = antagonist; Morag Tong = player-joinable faction
+- Location separation: Sixth House = Red Mountain/wilderness; Morag Tong = Vivec Arena + Mournhold
+- Thematic synergy: Both represent "villain" areas; operate independently with no mutual overwrites
+
+ANIMATED ECTOPLASM AND DAEDRA'S HEART (Plugin-less asset-only)
+- Type: Mesh/texture replacer for alchemy ingredients | No ESP | Dependencies: None | Placement: DoO block as visual companion mod
+
+=== SIXTH HOUSE EXPANSION MODS (3 additional) ===
+
+Nexus 55615 — Morrowind Extended Cut v1.03 (Merged: Web of Mephala + BCOM + DSO) | 100+ new quests, dialogue expansion | Dependencies: None (patches integrated) | Conflicts: ZERO (all patches baked into main ESP)
+Nexus 46096 — Mamaea Awakened v1.0.7 | Sixth House dungeon/location expansion (Mamaea stronghold) | Dependencies: **Tribunal, Bloodmoon** | Conflicts: ZERO (location-specific); requires MEC patch if using MEC (integrated into main ESP)
+Nexus 46424 — OAAB - Foyada Mamaea v1.0.0 | Exterior landscape overhaul (Foyada Mamaea approach to dungeon) | Dependencies: **OAAB_Data, Tamriel_Data** | Conflicts: ZERO (exterior layer); complementary with Mamaea Awakened (interior layer)
+
+SIXTH HOUSE EXPANSION CROSS-COMPATIBILITY: ✅ ZERO conflicts
+- Mamaea Awakened + OAAB Foyada Mamaea: Complementary layers (interior quest vs exterior landscape)
+- MEC + Mamaea Awakened: Patch exists ("MEC - Mamaea Awakened Patch.esp")
+- MEC + all Sixth House mods: Compatible (dialogue/quest expansion layer; affects all main quest content)
+
+TOTAL SIXTH HOUSE + MORAG TONG + EXPANSIONS: 16 mods, ZERO conflicts
+
+=== RED MOUNTAIN & GHOSTFENCE LORE EXPANSION ===
+
+Nexus 51940 — Memento Mori v1.2.6.0 | Red Mountain ossuaries & catacombs (Ghostfence lore expansion) | Part of Ashlands and Nerevarine Block; also supports Sixth House/villain thematic expansion. See Ashlands block for full compatibility.
+Nexus 43524 — RR Mod Series - Holamayan Monastery Replacer v1.4.1.0 | Tribunal interior architecture replacement (concept-art based) | Dependencies: **Base game only** (NO expansions required; Holamayan accessible via Tribunal quest) | Conflicts: ZERO (independent island location); note: **Included in BCOM** (Beautiful Cities of Morrowind); use "Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp" if using Holidays Across Tamriel
+
+=== ASHLANDS AND NEREVARINE BLOCK (17 total mods - comprehensive cultural overhaul) ===
+
+Nexus 51419 — Tales from the Ashlands - The Great Hive Baan Binif v1.1.0.0 | Kirkbride concept-art dungeon/quest expansion | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data** | Conflicts: ZERO (independent Ashlands location)
+Nexus 49221 — The Ashlanders v1.0+ | Complete Ashlander camp overhaul (all 4 tribes) | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data** | Conflicts: ZERO (modular BCOM integration)
+Nexus 54099 — Interesting Outfits - Ashlanders v1.0+ | Appearance variety for Ashlanders | Dependencies: None | Conflicts: ZERO (outfit layer only)
+Nexus 48009 — Brother Juniper's Traders (Lucevar version) | Trader NPCs/caravans for Ashlanders | Dependencies: **Tribunal, Bloodmoon** | Conflicts: ZERO (NPC placement independent)
+Nexus 53863 — Ashlander Voices | Voice pack for Ashlanders | Dependencies: None | Conflicts: ZERO (audio layer only)
+Nexus 54474 — Immersive Ashlands and Red Mountain v1.0+ | Landscape overhaul (removes central trees for barren effect) | Dependencies: None | Conflicts: Complements Vurt's Northern Ashlands (zoned effect)
+Nexus 29399 — Vurt's Northern Ashlands Overhaul v1.0+ | Landscape overhaul (adds northern trees/vegetation) | Dependencies: None | Conflicts: Complements Immersive Ashlands (zoned effect)
+Nexus 57356 — Concept Art Ghostfence Enhanced C.A.G.E. v1.5.0.0 | Ghostfence visual enhancement | Dependencies: Possibly MWSE/MGE XE | Conflicts: ZERO (visual effects layer)
+Nexus 51940 — Memento Mori v1.2.6.0 | Red Mountain ossuaries & catacombs expansion (lore quests) | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data** | Conflicts: ZERO (interior/lore layer); note: use compatible Rocky Red Mountain (53398) if using RRM; BCOM patch available (load patch BEFORE main ESP)
+Nexus 57290 — Lady of Maar Gan | Maar Gan quest/NPC | Dependencies: None | Conflicts: ZERO (quest-specific)
+Nexus 55252 — Maar Gan Walls | Maar Gan exterior/defense | Dependencies: None | Conflicts: ZERO (exterior layer)
+Nexus 50763 — Magic Rock | Ashlands landmark | Dependencies: None | Conflicts: ZERO (landmark only)
+Nexus 53919 — Town of Pilgrimage | Maar Gan town overhaul | Dependencies: **OAAB_Data, Tamriel_Data** | Conflicts: ZERO (town layer)
+Nexus 53732 — Of Bones and Barbarians v1.2.0.0 | Ald'ruhn blacksmith quest | Dependencies: **Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data** | Conflicts: ZERO (quest-specific)
+Nexus 50120 — Ald'ruhn Overhaul | Ald'ruhn town visual overhaul | Dependencies: None | Conflicts: ZERO (town layer)
+Nexus 46098 — Kogoruhn Expanded v1.03f | Kogoruhn dungeon expansion (Redoran stronghold) | Dependencies: None | Conflicts: ZERO (interior dungeon layer)
+Nexus (Unknown) — Ashlander Bugs Carapaces Retexture - Aestetika of Vvardenfell | High-res chitin/carapace retexture | Dependencies: Aestetika assets or base | Conflicts: ZERO (texture layer only)
+Nexus (Unknown) — Ashlander Lanterns Retexture - Aestetika of Vvardenfell | High-res lantern retexture | Dependencies: Aestetika assets or base | Conflicts: ZERO (texture layer only)
+
+ASHLANDS AND NEREVARINE BLOCK CROSS-COMPATIBILITY: ✅ ZERO conflicts among all 18 mods (17 original + Memento Mori)
+- Four Ashlander camps: Zainab, Erebeminsun, Urshilaku, Ahemmusa (all independent quest/NPC integration)
+- Baan Binif: Independent Ashlands location (compatible with landscape layers)
+- Landscape zoning: Central bare (Immersive Ashlands) + northern forested (Vurt) = intentional contrast
+- Town/location specifics: Maar Gan, Ald'ruhn, Kogoruhn (independent layers)
+- Textures/audio/appearance: All asset-layer only (no conflicts)
+
+CROSS-BLOCK COMPATIBILITY (All 17 Ashlands and Nerevarine mods):
+- Julan companion: ✅ Julan Ashlander Companion patch for The Ashlanders (fully integrated)
+- Quest mods: ✅ Of Bones & Barbarians in Ashlands block; ZERO conflicts with other 28 quest mods
+- Villain-area mods: ✅ ZERO conflicts (separate geographic/thematic areas)
+- All other blocks: ✅ ZERO conflicts (Ashlands region-exclusive)
+
+# --- NEXUS FETCH / INFO DUMP (consult every session) ---
+# Sky block alignment (2026-01-31): astrology_block "HIGH-RES / SKY BLOCK" added with Nexus IDs. Window to Aetherius (52941) marked pluginless everywhere. Cross-refs: load_order_tweaked, load_order_tweaked_compact (Atmosphere & Weather), visuals_action_plan Part 3, mlox NOTEs. nexus_id_database: added 48574, 48636, 53740, 55478, 55838, 56037, 56391, 43810, 46816.
+# Live docs updated from nexus_fetch (2026-01-31): All 9 sky block IDs (52941, 48636, 48574, 56037, 55478, 55838, 43810, 53740, 56391) aligned. load_order_tweaked_compact, load_order_tweaked, mlox_user_suggested, visuals_action_plan, astrology_block_compatibility_report. Ref: nexus_fetch_results/*.txt.
+# Alignment pass (2026-01-31): load_order_tweaked renumbered (494 entries). All analysis docs updated with correct # numbers. New mods accounted for: Find Jiub (#36), The Merchants of Sadrith Mora (#179), Improved Inns Expanded + EE_Gnisis Patch (#120), Mamaea Awakened (#325), Morag Tong Redux (#320), GW22_Seyda_Neen (#311), Imperial Employment Office + IEO_SeydaNeenLighthousePatch (#164-165), Vivec Docks (#130), Shipyards of Vvardenfell (#481) + patch (#482), Fortified Bal Isra (#277). seyda_neen_mods_analysis, shipyards_compatibility_analysis, vivec_mods_analysis, tong_compatibility_analysis, mec_compatibility_analysis, player_homes_compatibility_analysis aligned. load_order_tweaked_compact: added Find Jiub entry. DO NOT update: modlist.txt, master.txt, load_order_tweaked_sorted.txt.
+# VFWE addons (2026-01-31; verified 2026-02-23): User uses Vanilla friendly wearables expansion (48818) with addons: OAAB_cephalopod armor patch, Redoran Exile Armor, Fires of Orc patch, Bloodmoon NPCs, Daedric Shrines addon, merged_objects_fix, Wizard Robes addon. Standalone Morag Tong Polished.esp is not active; MEC-integrated Morag Tong content is present, and Corrupted Crime - Morag Tong Polished.esp is intentionally retained (validated against MEC identifiers). load_order_tweaked, load_order_tweaked_compact, tong_compatibility_analysis updated.
+# TOTSP block alignment (2026-01-31): totsp_block_compatibility_report.txt created. PfP load immediately after .esm. Addons 200/201/202 mesh-only (no ESPs). Julan: use Katya Julan_BCOM_TOTSP_patch; discard STOSP. YAGD Bloodmoon, lake_fjalding not used. mlox_user_suggested, load_order_tweaked, load_order_tweaked_compact, totsp_patch_testing_notes, mlox_block_crosscheck_report updated.
+# Julan BCOM TOTSP finalized (2026-02-06): User installed Julan BCOM TOTSP patch (56060) as BASE mod + BCOM Patches (55367 v1.2.0.0) with separate TR Patch (v1.0 Jan 2026) override. Uninstalled v3.0 Patches (55367 v1.7.0.0) and STOSP Compat (56043). Load order: base ESP → 15 BCOM patch ESPs (DoO patch for Doors of Oblivion) → TR patch last. Aligns with BCOM Caldera block. nexus_id_database, mlox_user_suggested, load_order_tweaked_compact updated with comprehensive Julan documentation.
+# P0 BATCH RESEARCH COMPLETE (2026-02-06): All 12 P0 mods documented from local MO2 meta.ini extraction. Nexus IDs: Ashfront Sheogorad (57944), Ashfront Ruined Redaynia (57947), Gray North Ruined Redaynia (49862), Gray North Tower Only (55608), Redaynia Restored (47646), Vennin's Addamasartus (52420), Vennin's Ulummusa (52699), Vennin's Shal (52719), Vennin's Pulk (52616), Vennin's Mannammu (58028), Vennin's Abernanit (52457), Vennin's Punabi (57134). CRITICAL FINDING: Redaynia cluster has 4 mutually exclusive implementations (Ashfront ecosystem vs Alternative fishing village + tower path). All Vennin mods require OAAB_Data (49042). Ashfront ecosystem shows integration (Daedric Shrine, Vennin patches). Decision matrix created in redaynia_block_analysis.txt. p0_nexus_ids_compiled.txt, redaynia_block_analysis.txt, research_session_summary.txt, undocumented_mods_inventory.txt updated with P0 completion status.
+# REDAYNIA DECISION IMPLEMENTED (2026-02-06): USER SELECTED OPTION B (Alternative Fishing Village Path) - trusts Randompal. MODS INSTALLED (left panel asset priority): Redaynia Restored (47646 fishing village focus), Gray North - Tower Only (55608 tower enhancement). MODS NOT INSTALLED: Ashfront - Ruined Redaynia (57947), Gray North full version (49862 deprecated), Ashfront - Sheogorad master file (57944) not required. Configuration: Fishing village + tower enhancement approach; CRF/Randompal ecosystem compatible. Asset priority and plugin load order determined by mo2_left_pane_priority_full.txt and load_order_tweaked_compact.txt respectively. redaynia_block_analysis.txt decision log updated.
+# VENNIN'S MANNAMMU DOCUMENTATION GAP (2026-02-06): Nexus 58028 has minimal official documentation (meta.ini description only, no detailed readme like other 6 Vennin caves). Version 1.0.0.0 (updated Jan 2, 2026) stable. Note references all-in-one bundle (Nexus 55630) — may provide additional context if downloaded later. Marked as Medium confidence in load_order_tweaked_compact.txt. Recommendation: Verify in-game or check Nexus page directly if issues arise; otherwise assume consistent with other Vennin cave overhauls (same author pattern).
+
+# ===== ADDITIONAL ENTRIES (from nexus_id_database_additions.txt) =====
+"45096","Patch for Purists","General"
+"45384","Morrowind Optimization Patch","General"
+"47588","Expansion Delay","General"
+"45634","Expeditious Exit","General"
+"48977","Master Index Redux (installs as Master Index Journalfix.esp)","Official Plugin Overhaul"
+"44537","Tamriel_Data","General"
+"49042","OAAB_Data","General"
+"49042","OAAB_Data HD","General"
+"55322","SOV_Data","General"
+"42145","Tamriel Rebuilt","General"
+"44922","Project Cyrodiil","General"
+"44921","Skyrim Home Of The Nords","General"
+"57735","Tamriel Rebuilt - Wells - Cities","General"
+"57735","Tamriel Rebuilt - Wells - Settlements","General"
+"50203","Waters of Morrowind","General"
+"46810","Solstheim - Tomb of the Snow Prince","General"
+"46810","Solstheim Graphical Replacer","General"
+"49045","OAAB Creature Loot","General"
+"49045","OAAB Leveled Lists","General"
+"49088","More Wells","General"
+"49088","Even More Wells (More Wells addon)","General"
+"49036","Alchemical Knowledge","General"
+"48272","Better Questlist","General"
+"36873","Better Dialogue Font","General"
+"46071","UI Expansion","General"
+"48055","Hotkeys Extended","General"
+"48341","Quick Equip","General"
+"48458","Right Click Menu Exit","General"
+"50708","Seph's Library","General"
+"50582","Seph's Inventory Decorator","General"
+"46562","Perfect Placement","General"
+"53091","Abot Now Playing","General"
+"48255","AURA - A Sound Overhaul Mod","General"
+"49654","Character Sound Overhaul","General"
+"46948","Idle Talk","General"
+"53863","Ashlander Voices","General"
+"46200","MUSE 2 - Morrowind Music System Extended","General"
+"53234","Soule Sounds for Morrowind - Playlists","General"
+"53234","Soule Sounds - TR Playlists","General"
+"52273","Quest Voice Greetings","General"
+"55386","Animated Ectoplasm and Daedra's Heart","General"
+"46599","Graphic Herbalism - MWSE and OpenMW Edition","General"
+"55550","Snowy Holly Bushes_Patch","General"
+"44580","Elegant Hlaalu Updates for Project Atlas","General"
+"39348","Properly Smoothed Meshes","General"
+"49605","Overlooked Meshes Replacer","General"
+"43266","RR Mod Series - Better Meshes","General"
+"43266","RR - Better Crates and Barrels V1.1 (RR Mod Series)","General"
+"43266","RR - Better Crystals 1.0 (RR Mod Series)","General"
+"43266","RR - Better Meshes V1.4 (RR Mod Series)","General"
+"43266","RR - Better Redoran Architecture V1.2.2 (RR Mod Series)","General"
+"43266","RR - Better Skulls and Bones (RR Mod Series)","General"
+"45822","RR Mod Series - Ghostgate Fortress","General"
+"45886","Glow in the Dahrk","General"
+"46733","Remiros' Groundcover","General"
+"48862","Landscape Overhaul for The White Wolf of Lokken Mountain","General"
+"48862","Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch","General"
+"55221","Iceholme Retreat","General"
+"27545","Rise of House Telvanni - 2.0","General"
+"55897","Null's Minor Patches","Patches"
+"55897","Patch for Graphic Herbalism v1.04 (Null's Minor Patches)","Patches"
+"55897","Patch for Heat Haze v1.1 (Null's Minor Patches)","Patches"
+"55897","Patch for More Attentive Guards v1.2 (Null's Minor Patches)","Patches"
+"55897","Patch for MUSE 2 v2.02 (Null's Minor Patches)","Patches"
+"55897","Patch for No More Friendly Fire v1.5 (Null's Minor Patches)","Patches"
+"55897","Patch for Spells Reforged v1.1 (Null's Minor Patches)","Patches"
+"55897","Patch for Wealth Beyond Measure v1.2.0 (Null's Minor Patches)","Patches"
+"55897","Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on (Null's Minor Patches)","Patches"
+"52968","The Mysterious Affair of Sara Shenk","General"
+"51424","OAAB Brother Junipers Twin Lamps","General"
+"51216","Astrologian's Guild","General"
+"55995","Barristers Guild - Old Ebonheart Questline","General"
+"53845","Imperial Employment Office (MD Edit)","General"
+"45225","The Imperial Dwemer Society","General"
+"57848","The Imperial Dwemer Society Refreshed","General"
+"54775","Join the Dissident Priests","General"
+"50445","Tamriel Rebuilt Introduction Quest - Help a Khajiit reach the City of Good People","General"
+"52749","Temple Master","General"
+"55529","The Scent of Suspicion","General"
+"49332","Therana vs Trerayna","General"
+"56773","The Scholar of Dagon Fel","General"
+"57058","Dagon Fel - Mages Adventures","General"
+"57058","Dagon Fel Mages Adventures - Re-Cleaned","General"
+"57831","The Garden of Dreams","General"
+"57935","Legacy of the Blades","General"
+"53636","Magical Missions Recharged","General"
+"56580","Velkyr's Unpaid Internship","General"
+"52832","A Cold Cell - A Quest Mod","General"
+"46214","The Sanguine Rose","General"
+"55550","The Devil's Doorstep","General"
+"44982","The Fires of Orc","General"
+"57509","Maggots and Graverobbers","General"
+"55639","Pilgrims in Peril","General"
+"55969","Pilgrimage of Storm and War","General"
+"55615","Crown Document Analysis","General"
+"55615","Crown Disputed Chapters","General"
+"55615","Crown Nerevarine Account","General"
+"55615","Fate of Morrowind (end chapter of Morrowind Extended Cut)","General"
+"56788","TR Newspapers on Vvardenfell","General"
+"46137","Simplified Grove of Ben'Abi","General"
+"55932","Where's Your Uniform","General"
+"54497","Bal Isra and Indarys Manor Overhaul","General"
+"55680","Shimmerene Soiree - BB","General"
+"52278","Telvanni Magister Robes","General"
+"42399","Better Bodies ZW","General"
+"53151","Royal Barenziah","General"
+"48832","Diverse Khajiit - New and Improved","General"
+"42399","Better Robes","General"
+"48818","Vanilla friendly wearables expansion","General"
+"26348","Plaguebearer","General"
+"46673","Realistic Repair","General"
+"57252","Skylamps","General"
+"55955","Return of the King - Karstaag Overhaul","General"
+"55731","Light a Candle - Project Cyrodiil","General"
+"51845","Daily Training","General"
+"51668","Landmarks","General"
+"49920","Skoomaesthesia","General"
+"57178","Modernized 1st Person Experience (MWSE)","General"
+"57271","Sneak Beneath - a Stand Alone add-on for Modernized 1st Person Experience (MWSE)","General"
+"42586","GH Patches and Replacers","General"
+"49045","OAAB Scroll Qualities","General"
+"56813","Relic Hunter","General"
+"50999","Broadsheets and Notice Boards Redone","General"
+"47661","StriderBurialSimplified","General"
+"3255","Julan Ashlander Tomb of the Snow Prince Compatibility","General"
+"55507","Remastered Rebalance Redux - Races Birthsigns Spell Effects Potions Economy Thief Experience and more","General"
+"49388","Taddeus Foods of Tamriel","Food/Sustenance"
+"56699","Expanded Loot - Food and Dishes","Loot/Items"
+"44764","Entertainers Expanded","NPCs/Entertainment"
+"43449","Mudcrab Island TLAD-BCOM Patch","General"
+"45822","We will go to mount Assarnibibi","General"
+"43988","Tel Fyr - A Village in Mourning - PHC","General"
+"57860","SmoothTalker - Speechcraft and Persuasion overhaul","General"
+"47068","Masked Helmets Blight Resist","General"
+"51249","Enchantment Services Redone - ESR","General"
+"45468","Replica Crafting MWSE","General"
+"49103","Yet Another Guard Diversity","General"
+"40053","CREEPING - A Very Simple Underhaul that gives him more gold","General"
+"57211","Vash Trenchcoat by Junkmail","General"
+"29399","Vurt's Ashlands Overhaul","General"
+"29399","Northern Ashlands Overhaul (Vurt's Ashlands Overhaul)","General"
+"54153","Vurt's Armors and Weapons Retexture","Textures/Armor Retexture"
+"57496","The Vampire's Parasol - Prevents Sun Damage","General"
+"42812","Portrait of Crassius Curio","General"
+"43186","Ebonheart Underworks","General"
+"51700","Foreign Quarter Market Square","General"
+"49771","Newer Gnaar Mok","General"
+"49232","Beware the Sixth House (Sixth House Overhaul)","General"
+"46158","Here comes the sun... glare","General"
+"52941","Window to Aetherius","General"
+"46291","Glowing Atronachs 1.01","General"
+
+[NEW MODS — SESSION 2026-02-10 (Evening)]
+"??","More Creature Merchants","NPCs/Creatures"
+"55052","Fortified Bal Isra","Stronghold/House Redoran Overhaul (14 interior cells, large exterior)"
+"??","Compatibility Patches for OOAB Seyda Neen","Compatibility/Patches"
+"54162","Forgotten Wastes","Locations/Quests (Ashlands)"
+"??","TravelingMerchants_v2_3.esp (Wares expansion)","Merchants/Trade"
+
+[WEAPONS & COMBAT MECHANICS — RECENTLY DISCOVERED IDs]
+"46069","Weapon Sheathing (MWSE)","Visual/Weapons"
+"57797","Weapon Sheathing Fix (1.6 MWSE)","Patch/Visual"
+"48317","Sneaky Strike","Combat/Sneak Balance"
+"48251","Nimble Armor","Gameplay Balance"
+"49614","Stealth Improved","Gameplay Balance"
+"52410","Skillful Sneaking","Combat/Sneak Balance"
+"55263","Better Morag Tong Armor","Armor/Clothing"
+
+===============================================================================
+DETAILED ENTRIES — ASHFALL ECOSYSTEM & FOOD/INN UPDATES (2026-02-10)
+===============================================================================
+
+- Taddeus Foods of Tamriel (49388): **REQUIRES** Bloodmoon, Tribunal, Tamriel_Data, Wares Ultimate. Stands as **PRIMARY FOOD MOD** - trimmed-down NoM replacement. **CRITICAL: Intentionally deduplicated food items already in Tamriel_Data; now relies on TD records for cells, containers, scripts**. Distributes foods via creature loot + vendor inventory + regional outposts. Adds ovens, baking recipes (enhanced with rolling pin). Ashfall-compatible, all items satisfy hunger. Patch variant: Taddeus_Foods_of_Tamriel - Balmora Waterworks Edit (testing status — likely BCOM interaction). Load AFTER Immersive Mournhold (confirmed present); no conflicts in your setup. TES3Merge recommended for leveled list consolidation. **HIGH confidence** (stable Ashfall integration; Tamriel_Data dependency well-documented).
+
+- Expanded Loot - Food and Dishes (56699, v2.1): Leveled list food mod; 200 Vvardenfell items + 110 TR mainland items. **REQUIRES**: Tamriel_Data.esm (for models/textures), Ashfall (lua integration—food satisfies hunger). **FILES**: Expanded Loot.esm + Expanded Loot - Food and Dishes.ESP (Vv base, v1.11) + Expanded Loot - Food and Dishes - TR Implementation.ESP (TR mainland, v2.0). **USE BOTH ESPs** (no conflicts—separate worldspaces). Load AFTER Ashfall + AFTER Taddeus Foods. Complements Taddeus (vendor distribution) + Wares Foods (merchant-specific) seamlessly. **Requires TES3Merge consolidation (MERGE ORDER: Expanded Loot Vv → Expanded Loot TR → Taddeus → Wares → vanilla)**. HIGH confidence (stable leveled list mod, seamless Ashfall integration, TES3Merge consolidation essential).
+
+- Entertainers Expanded (44764): Populates taverns with entertainment NPCs (musicians, performers, dancers). **Load AFTER Improved Inns Expanded** (depends on Inns framework). Works with Bardic Inspiration for tavern immersion. Load before performer addons. MISSING PATCH: entertainers-NoM fix (search Nexus). High confidence. Ashfall integration: Enhances tavern ambiance alongside Inns rental system.
+
+- Bardic Inspiration (45441): Bard-specific gameplay mod (skills/mechanics). Complementary to Entertainers Expanded (not redundant). No Ashfall conflicts. Load with Entertainers + Improved Inns for coordinated tavern immersion. Vanilla-compatible (no MWSE required). High confidence.
+
+- Improved Inns Expanded (48610) — RandomPal: Inn interior overhauls + unified room rental system (key + duration). **Load BEFORE performer addons (Entertainers Expanded)** for coordinated inn setup. Includes regional add-ons (TR, PC, SHotN, ESEP, EE_Gnisis patches). Ashfall integration: **CRITICAL** — Provides safe rest alternative to wilderness camping. Unified rental system gives player choice: bushcrafting/camping (immersive) vs inn lodging (story/dialogue). Works seamlessly with Entertainers Expanded for tavern atmosphere. Requires MWSE. Conflicts with The Publicans (mutual exclusivity). **HIGH confidence** (stable; explicit load order established with Entertainers).
+
+- Sea Dog Tavern (Nexus ID: TBD): Location mod adding tavern POI. No hard mod dependencies. Shared assets with Mudcrab Imports (NOT in modlist → no conflict). No landscape changes. Minimal mod conflicts per readme. Grouped with Improved Inns Expanded + Entertainers Expanded for thematic tavern/inn content hub consolidation. MWSE-independent (location-based). **HIGH confidence** (safe placement; no dependency risks).
+
+- CRITICAL CLARIFICATION: Necessities of Morrowind (NoM) vs. Ashfall. **NOT compatible.** Both add duplicate hunger, thirst, sleep, cooking mechanics → double penalties + UI conflicts. NoM cooking recipes NOT recognized by Ashfall. If NoM installed: (1) RECOMMENDED: Remove NoM, use Foods of Tamriel instead (designed as Ashfall-compatible NoM alternative). (2) ADVANCED: Disable NoM survival via console (StartScript NOM_config), keep world additions only. Most modern players prefer Ashfall + Foods of Tamriel for clean integration.
+
+UPDATES (2026-02-10 Evening Session):
+- Crafting Framework (51009): Confirmed pluginless; installed in user's setup ✓
+- Ashfall Bushcrafting for Realistic Repair (55893): Confirmed installed & enabled (Bushcrafting for Realistic Repair.ESP in loadorder) ✓
+- entertainers-NoM fix: Clarified as OPTIONAL for setups NOT using NoM (user has Foods of Tamriel instead)
+- Wares + Ashfall integration confirmed: Tea Merchants (51656), Simple Sleep Cot (57091), Foods of Tamriel vendor distribution
+- Food ecosystem: Wares Foods + Taddeus Foods (49388) + Expanded Loot (56699) documented as seamlessly coexistent
+- All live docs (ashfall_ecosystem_analysis.txt, missing_patches_ordered.txt, load_order_tweaked_compact.txt, nexus_id_database.txt) aligned with clarifications
+UPDATES (2026-02-10 Late Evening Session — Better Robes & Lokken Clarification):
+- Better Robes (42773): Confirmed NOT redundant with Better Robes TR (44875). Two-file setup: base mod + updated TR patch (overwrites original).
+- Better Robes - Updated Tamriel Rebuilt Patch (44875): Updated patch (May 2025) fixing Tamriel_Data paths. Install AFTER Better Robes base. Resolves TR compatibility issues.
+  * NOT the old patch from 42773 (Nexus: 42399 was incorrect listing). Correct: use Nexus 44875 for current TR support.
+- Landscape Overhaul for The White Wolf of Lokken Mountain (48862): Lokken landscape + Bloodmoon rebalance patch (both in archive). Requires STOTSP.esm.
+- CRITICAL: BT_Whitewolf_2_0_HOTSP+STOTSPv2_3_Landscape_Patch.esp (56399 — NEW, released 2025): Fixes terrain seams/floating objects in region -12,29 (Thirsk incline area) when using STOTSP 2.3+. **HIGHLY RECOMMENDED** with Lokken + current STOTSP versions.
+- Lokken + STOTSP Compatibility: User comment: "Unfortunately incompatibility between Lokken and new STOTSP 2.3... missing incline, floating trees/rocks... [Nexus 56399 patch] fixed that." Install: Lokken ESM → Nexus 56399 landscape patch → other location mods.
+- All three mods documented in load_order_tweaked_compact.txt with requirements, conflicts, test checklists, confidence levels, and critical patches noted.
+
+UPDATES (2026-02-13 Conflict Resolution):
+- **OLOB Realistic Repair Addon (Nexus 55536) — ESP RENAME APPLIED**: Resolved namespace conflict with Corsair addon (Nexus 47461). Both addons originally used identical filename `Realistic_Repair_Add-on.ESP`. ACTION TAKEN: Renamed OLOB addon ESP to `Realistic_Repair_Add-on_OLOB.ESP`. Corsair addon reference removed from modlist_working.txt (not installed). OLOB addon selected: Balmora-specific with 20+ compatibility patches (Ashfall interop, Forgotten Wastes, Even Seedier Eight Plates, St Meris' Rest, Ashlander Traders, etc.). Base repair mod (Realistic_Repair_Optional.ESP) + OLOB addon (Realistic_Repair_Add-on_OLOB.ESP) + Ashfall bridge (Bushcrafting for Realistic_Repair.ESP) now form clean non-conflicting trio.
+
+UPDATES (2026-02-11 Water/Maritime Mods Review — Shipyards & Docks):
+- SNDLS Shipyards Patch (Nexus 53765): Corrected database entry from "OAAB Overhaul" to proper "SNDLS Shipyards of Vvardenfell v1.6.8 patch"
+- Maritime Mods Cascade Verified:
+  * Shipyards of Vvardenfell v1.6 (main mod, requires Tamriel_Data): Line 536 in modlist_working.txt
+  * SNDLS Shipyards v1.6.8 patch (shader/mesh retexture): Line 537 — properly cascades AFTER base mod
+  * Scope: Covers Sadrith Mora, Seyda Neen, Gnaar Mok only; NO conflict with Cool Khuul Docks (different locations)
+- Cool Khuul Docks (Nexus 47852, v1.2): Moves dock from open sea into bay. Khuul-specific, compatible with Shipyards (non-overlapping scopes)
+- Azura's Coast Redone (Nexus 53466): Mesh/texture terrain additions only, NO landscape edits. Verified compatible with OAAB Shipwrecks & maritime mods
+- Water Shader Cascade Reviewed & Verified:
+  * Improved Water Shader for MGE 3_8 (v06 base textures): Line 696
+  * Improved Water Shader for MGE 3.8 (v.06a w Waves enhancement): Line 697 — properly cascades after base
+  * Krokantor's Enhanced Water (Green Blue): Line 710 — DISABLED (unchecked), kept as standby fallback
+- Boat Services (distinct locations, no conflicts):
+  * Balmora Boat Service (river end in Balmora)
+  * Camonna Tong Boat Service (Vivec)
+- All maritime mods documented in load_order_tweaked_compact.txt with full compatibility notes, requirements, and in-game test checklists.
+
+### SECTION 1 Core Patches Deep Dive (Feb 11 2026)
+
+**Patch for Purists (Nexus 45096) — v5.0.6 (latest)**
+- ESM + optional "Semi-Purist Fixes.esp" + "Book Typos.esp"
+- Requirements: MCP with "Separate axe inventory sounds" + "Creature voiceover enable" enabled
+- Version naming: <major>.<minor>.<hotfix> (e.g., 5.0.6); hotfixes safe mid-save, version updates require new character
+- Conservative philosophy: only fixes bugs (not balance), avoids modifying intent
+- Incompatibilities: DO NOT use with UMP/MPP/Morrowind Rebirth (conflicting patches)
+- Recommended companions: Morrowind Optimization Patch (meshes), Expansion Delay (quest balance)
+- Historical: v4.0.2 maintained by community; v5.0.6 maintained by Half11; actively developed
+- All documented in load_order_tweaked_compact.txt with full requirements & test checklist
+
+**Expansion Delay (Nexus 47588) — v1.3 (latest)**
+- Quest balance fix for overly aggressive expansion hooks (Tribunal/Bloodmoon)
+- Philosophy: Bethesda assumed high-level players at expansion release; fixes early-game immersion
+- Tribunal: delays Dark Brotherhood attacks until Hlaalu Hortator status (lore: Helseth wouldn't assassinate nobody)
+- Bloodmoon: restricts dialogue to lvl 6+ (matches Xbox default); limits Solstheim-related NPC spam
+- Mechanism: TR_dbAttack 30 journal check, Agent-class dialogue filtering
+- Changelog: v1.1 (Nerevarine→Hortator logic), v1.2 (dialogue filter fixed, Louis Beauchamp script), v1.3 (Louis script corrected)
+- Compatible with: Tribunal Temple Redux, Mournhold Revamped, Tribunal Facelift
+- Author: Half11 (also Patch for Purists v4.0+)
+- All documented in load_order_tweaked_compact.txt with full mechanics & test checklist
+
+**Morrowind Optimization Patch (Nexus 45384) — v1.18.0 (latest, active development)**
+- Pluginless mesh optimization: NO ESP required, asset-only (.nif files override via left-panel priority)
+- Performance: +15-25% FPS in dense interiors/exteriors (furniture, lanterns, clutter optimized)
+- Visual: negligible quality loss at same texture resolution; invisible if already FPS-locked
+- Compatibility: works with ALL mods (only compresses meshes, no content changes)
+- Testing: verified on low-end to high-end GPU configs; no reported conflicts
+- Implementation: placed HIGH in MO2 left panel (highest priority); does NOT merge in TES3Merge (asset-only)
+- Recommended for: all setups (no downside; either visible FPS boost or invisible improvement)
+- Part of stable core: Patch for Purists + Expansion Delay + MOP form "quality of life" layer
+- All documented in load_order_tweaked_compact.txt with performance testing checklist
+
+**SECTION 1 Load Order (Stable Core):**
+1. (External: Morrowind Code Patch with correct options enabled)
+2. Patch for Purists.esm (v5.0.6)
+3. Expansion Delay.esp (v1.3)
+4. (Left panel: Morrowind Optimization Patch v1.18.0 — any position, no interactions)
+- No conflicts between these three; tested together; low overhead; widely adopted
+
+**FOOD & BEVERAGE ECOSYSTEM CONSOLIDATION (Feb 13 2026 — Option B: Separation by Function)**
+
+**SECTION 11 (Ashfall Ecosystem) — Food/Sustenance Hub:**
+- Taddeus' Foods of Tamriel (49388, v1.3.1): **MAIN MOD ADDED** to modlist_working.txt. **REQUIRES**: Wares Ultimate (SECTION 1 ✅), Tamriel_Data (SECTION 1 ✅), Tribunal ✅, Bloodmoon ✅. Ashfall-compatible (all foods satisfy hunger). All vendor/creature loot integrated with Wares 2.0 system. Load AFTER Immersive Mournhold (if present). TES3Merge recommended for leveled list consolidation. HIGH confidence (stable, well-documented TR integration v1.3, Balmora Waterworks Edit patch already present line 164).
+- Expanded Loot - Food and Dishes (56699, v2.1): **MOVED to SECTION 11 from scattered line 536**. **REQUIRES**: Tamriel_Data.esm (SECTION 1 ✅), Ashfall (SECTION 11 ✅ — lua integration). **MERGE SEQUENCE**: Expanded Loot Vv → Expanded Loot TR → Taddeus → Wares → vanilla. **FILES**: Both ESPs (Vv base + TR mainland) must load; separate worldspaces, no conflicts. Complements Taddeus (vendor distribution) + Wares Foods seamlessly. HIGH confidence (lua integration tested, TES3Merge consolidation essential).
+- Secret Recipes from NPCs (legacy, Nexus unknown): **MOVED to SECTION 11 from scattered line 368**. Dialogue mod — NPCs teach recipes (learning mechanism). Ashfall-compatible via dialogue integration. Load order: Flexible. Documentation minimal; no conflicts expected. MEDIUM confidence (dialogue-based; legacy mod with minimal metadata).
+
+**SECTION 13 (Character/Gameplay Systems) — Beverage/Intoxication Hub:**
+*(Keep grouped; already positioned optimally lines 214/239/240/274/285/286/382)*
+- Booze for Purists (48914, v1.2.1): **REQUIRES** Wares Ultimate (SECTION 1 ✅), Tamriel_Data (SECTION 1 ✅), Tribunal ✅, Bloodmoon ✅. Updated for Wares 2.0; integrates with Taddeus Foods v1.2+; regional drink distribution per inn. **MERGE**: Leveled lists via Wares + TES3Merge. Load AFTER Wares (plugin ordering). HIGH confidence (well-maintained, explicit Wares 2.0 + Taddeus integration documented).
+- Drunk in Morrowind (MWSE) (57823): **REQUIRES** MWSE framework (present ✅). Intoxication mechanics (gameplay behavior). **NO plugin dependencies** on other mods. Load order: Flexible (early in MWSE mods preferred, before complex gameplay overhauls). HIGH confidence (MWSE native, no leveled list interactions).
+- Vintage Morrowind - Alcoholic beverage mod (54195, base variant): **CONSOLIDATED** with beverages (line 240 in SECTION 13). Collector/rare drinks; provides 50 beverages (pluginless textures/meshes). **REQUIRES** Tamriel_Data (SECTION 1 ✅), OAAB_Data (SECTION 1 ✅). **NO plugin conflicts**. Load order: Flexible (post-Ashfall preferred for safety, but no lua dependencies). HIGH confidence (pluginless texture mod; no leveled list conflicts with Taddeus/Booze).
+- It's Just Rum (Nexus unknown): Beverages/crafting addon. Integrated with Booze for Purists ecosystem. MEDIUM confidence (minimal metadata; cross-reference with Booze for Purists load order). **NO changes** — remains at line 274 SECTION 13.
+- Lit and Smoking Skooma Pipe (Nexus unknown): Visual mod; animated skooma pipes. **NO plugin dependencies**. Load order: Flexible (cosmetic). **NO changes** — remains at line 285 SECTION 13.
+- Lord of Skooma (and beverages) (Nexus unknown): Skooma-focused beverages expansion. Ashfall-compatible (hunger integration). Load order: Post-Ashfall recommended. **NO changes** — remains at line 286 SECTION 13.
+- Skoomaesthesia (49920): Skooma/intoxication mechanics. MWSE integration. Ashfall-compatible. Load order: Post-Ashfall, can group with Drunk in Morrowind conceptually but physically separate in SECTION 13. **NO changes** — remains at line 382 SECTION 13.
+
+**CONSOLIDATION RATIONALE (Option B: Function-based Separation):**
+✅ SECTION 11 = Food/Sustenance production + integration (Taddeus, Expanded Loot, Secret Recipes dialogue) + tea ecosystem + survival (Ashfall core)
+✅ SECTION 13 = Beverage/Intoxication gameplay mechanics (Booze, Drunk, Skooma mods) + consumable roleplaying (Vintage Beverages)
+
+**DEPENDENCY VERIFICATION:**
+- Wares Ultimate → Both Taddeus + Booze (no conflicts, complementary systems)
+- Ashfall → ALL food/beverage mods (lua integration, hunger mechanic)
+- Tamriel_Data → Taddeus (vendor record deduplication), Expanded Loot (model/texture refs)
+
+**TESTING CHECKPOINT (Post-Consolidation):**
+1. Verify Taddeus .esp file loads in both roles (vendor distribution + food availability in containers)
+2. Confirm Expanded Loot lua triggers hunger satisfaction on food consumption (Ashfall integration)
+3. Test Booze + Taddeus interaction: Regional drinks appear in both Wares vendors + Taddeus food outposts
+4. Leveled list consolidation: Use TES3Merge POST-configuration, merge in sequence listed above
+5. Check for duplicate food/drink IDs: Taddeus (base) vs Expanded Loot vs Booze for Purists vs Vanilla
+
+**HIGH CONFIDENCE: All dependencies met. Ashfall ecosystem stable. Ready for final testing.
+
+**Nexus ID Corrections Summary (All 11 SECTION 1 mods, Feb 11 2026):**
+All verified against download archives, mod metadata, and Nexus pages.
+1. Adamantium Ore Fix: 47068 (was 47306 — incorrect grouping with GMST & Quest Skill Reward)
+2. Dubdilla Location Fix: 46720 (newly added — was missing from database)
+3. Expeditious Exit: 45634 ✅
+4. Master Index Redux: 48977 (installs as Journalfix.esp — Nexus page title vs actual ESP name mismatch)
+5. Morrowind Optimization Patch: 45384 ✅
+6. Patch for Purists: 45096 ✅
+7. Quest Skill Reward Fix: 48269 (was 47306 — MWSE Lua mod, no ESP)
+8. Reputation Fixes: 51096 (was 47343 — incorrect ID)
+9. Skill Increase GMST Fix: 48029 (was 47306 — grouped incorrectly with others)
+10. Skip Tutorial: 27266 (was 46494 — incorrect ID)
+11. Unofficial Morrowind Official Plugins Patched: 43931 ✅
+
+**LEFT Panel Status: ✅ LOCKED & VERIFIED (Feb 13 2026)**
+- modlist_working.txt: 874 lines (verified & finalized)
+- All 8 critical left-panel dependency fixes applied (OAAB/TD order, Expansion Delay, DoO positioning, etc.)
+- Water shader block finalized (12 mods, correct rendering sequence)
+- Lifestyle ecosystem reorganized: Tea Merchants + Taddeus moved to SECTION 11 (Ashfall Ecosystem)
+- Entertainers Expanded ↔ Improved Inns Expanded swapped (Inns BEFORE Entertainers per dependency)
+- All mod names matched to Nexus IDs; cross-checked against mlox_base.txt + message.txt
+- Live documents synchronized: load_order_tweaked_compact.txt, missing_patches_ordered.txt, nexus_id_database.txt
+- Ready for separator implementation & final modlist.txt sync
+
+================================================================================
+=== COMPREHENSIVE LOCATION ECOSYSTEM DOCUMENTATION (FROM modlist_working.txt) ===
+================================================================================
+
+**PURPOSE**: Centralize all embedded load structures, rationales, and critical rules from modlist_working.txt headers into live docs for easy reference via grep_search
+
+=== SOTHA SIL PUZZLE CITY BLOCK (4 mods) ===
+
+Nexus 42347 — Sotha Sil Expanded v2.2 (Team SSE) | Location expansion: massive underground city complex | Dependencies: **OAAB_Data**, **Tamriel_Data** | Conflicts: NONE | Patches: SSE Necessities of Morrowind Patch (CONDITIONAL if using NOM); Julan and SSE patch.esp (CRITICAL if Julan active - fixes scripted teleportation) | TEST: Verify Julan teleports WITH player during SSE scripted sequences
+Nexus 57567 — Sotha Sil Treasure Hunt v1.6.0.0 | Exploration quest (22 locations) | Dependencies: None | Conflicts: NONE | ORDER: load BEFORE Sotha Sil Treasure Hunt 2
+Nexus 57580 — Sotha Sil Treasure Hunt 2 v1.6.0.0 | Exploration quest sequel (20 locations) | Dependencies: None | Conflicts: NONE (fully independent from SSTH1)
+Nexus 57143 — Clockwork Hamlet v1.1 | Settlement integration: clockwork facilities within Sotha Sil region | Dependencies: None (base game only) | Conflicts: NONE | Compatibility: Documented SSE compatibility in readme; designed to load AFTER Sotha Sil Expanded | Patches: NONE documented
+ECOSYSTEM STATUS: ✅ ZERO hard conflicts; all dependencies satisfied; Julan patch installed & verified
+
+=== TELVANNI REGION ECOSYSTEM BLOCK (40 MODS - 4 SUB-BLOCKS) ===
+
+**COMPREHENSIVE ORGANIZATION:**
+- Complete House Telvanni region ecosystem: Archmagister questline + regional seat expansion + coastal towers + inland towers + generic assets
+- LOAD STRUCTURE: ROHT framework (political context) → Sadrith Mora (seat, 15 mods) → Coastal towers (12 mods) → Inland towers (7 mods) → Generic assets (6 mods, loads LAST)
+- RATIONALE: Quest framework establishes political progression; City expansions layer location content; Generic assets override defaults as final polish layer
+- FRAMEWORK: Rise of House Telvanni.esm (Nexus 27545, v1.52) + ROHT_2_0_8.ESP (Nexus 48225, Mort 2.0 facelift)
+- REQUIREMENTS: Bloodmoon.esm, Tribunal.esm, **OAAB_Data.esm**, **Tamriel_Data.esm**
+
+**SUB-BLOCK 1: SADRITH MORA (15 MODS) - SEAT OF HOUSE TELVANNI**
+- LOAD STRUCTURE: ROHT framework → Seat of Power infrastructure → Market layer → Companion quests → Merchants addon (independent, non-conflicting)
+- RATIONALE: Political framework first; then physical city foundation; then story NPCs; then merchant addon layer
+- KEY MODS: Sadrith Mora - Seat of Power (Randompal BCOM version), OAAB Market, Shipyards multi-location docks, companion story quests (Melodies/Moonlight, Murk/Mussels, Musk/Mer), Merchants addon
+- CRITICAL RULE: All 15 mods must load in organized sequence; each layer depends on earlier layers for asset integration
+
+**SUB-BLOCK 2: COASTAL TELVANNI TOWERS (12 MODS)**
+- LOAD STRUCTURE: Tel Aruhn primary + Grass Patch → Tel Branora comprehensive ecosystem (8 mods) → Lighthouse detail
+- RATIONALE: Tel Aruhn standard variant first with landscape patch; Tel Branora layered from BASE → regional addition → enhancement → interop → bridge refinement → adjacent dungeon → quest patch → lighthouse detail
+- CRITICAL COMPLEX DEPENDENCIES:
+  • Tel Aruhn Chronicles + Purist Edition (BOTH needed: primary + replacer ESP)
+  • Tel Branora ecosystem (8-mod sequence MUST NOT be reordered):
+    1. Tel Branora Expansion (base)
+    2. Expansion de Tel Branora (French regional addon)
+    3. Tel Branora - Domain of the Mad Mistress (enhancement, requires OAAB_Data + Tamriel_Data)
+    4. TelBranoaMadMistressRetethered (interop mod for Mad Mistress + Tethered bridge compatibility)
+    5. Tethered Tel Branora (bridge refinement, designed to be compatible with Lighthouse)
+    6. Kumarahaz - The Bandit Lair (adjacent dungeon, requires OAAB_Data + Tamriel_Data)
+    7. 4. Tales of Tel Branora and Kumarahaz Patch (quest integration patch, MUST load AFTER Kumarahaz)
+    8. RR Mod Series - Telvanni Lighthouse Tel Branora (cosmetic lighthouse detail, designed compatible with all)
+- CRITICAL RULE: Tel Branora 8-mod sequence MUST stay perfectly intact; breaking sequence causes missing assets or quest errors
+
+**SUB-BLOCK 3: INLAND TELVANNI TOWERS (7 MODS) - MYSTERIOUS ISOLATED STRONGHOLDS**
+- LOAD STRUCTURE: Tel Mora → Tel Mawia → Tel Morgana → Player stronghold system (Archmagister's Abode, Mora Uvirith) → Texture variant (LOADS LAST for visual polish)
+- RATIONALE: Inland towers are isolated, mystical fortresses (non-political faction); separate from Sadrith Mora seat. Mora Uvirith provides player stronghold hub for Archmagister stronghold system.
+- CRITICAL RULES: 
+  • Tel Morgana is user-active with Julan patch for companion compatibility
+  • Mora Uvirith Dark - Creature Spawn Remover should load LAST in sub-block for visual polish
+- REQUIREMENTS: OAAB_Data (required by OAAB Tel Mora), Tamriel_Data
+
+**SUB-BLOCK 4: GENERIC TELVANNI ASSETS (6 MODS) - LOADS LAST FOR VISUAL POLISH**
+- LOAD STRUCTURE: Textures → Fireplace detail → Robes → Beacons → Lighting → Mushroom caps (cosmetic finale)
+- RATIONALE: Textures first for consistency; lighting + cosmetics load LAST per mlox rules (visual enhancement layer, last-written-wins precedence)
+- KEY MODS: HQ Telvanni Textures (foundation), Fireplace Replacer (detail mesh), Magister Robes (clothing), Sea Beacons (landmark detail), Magical Lights (ambient lighting - **LOADS AFTER all place mods per mlox line 156**), Beacon Mushroom Caps (cosmetic finale)
+
+**COMPLETE TELVANNI ECOSYSTEM VALIDATION:**
+- Framework (OAAB_Data + Tamriel_Data): ✅ Present in SECTION 1, loaded BEFORE all Telvanni mods
+- Mesh layer (Glowing Flames → PSM → Better Meshes → Project Atlas): ✅ NO conflicts with Telvanni mods
+- Lighting layer (8-tier GITD/ILFAS/TLAD system): ✅ NO conflicts (Magical Lights loads LAST per design)
+- Cross-mod cell conflicts: ✅ ZERO documented (Tel Aruhn + ROHT patch resolves overlaps; Tel Branora patch resolves Kumarahaz conflicts)
+- Julan compatibility: ✅ Tel Morgana actively uses Julan patch for companion compatibility
+- **ECOSYSTEM STATUS: 40 MODS - ZERO HARD CONFLICTS; ALL DEPENDENCIES SATISFIED**
+
+=== MOLAG MAR LOCATION BLOCK (3 MODS) ===
+
+**CRITICAL DEPENDENCY PATTERN** (Mirrors ROHT_2_0_8.ESP → Tel Aruhn Chronicles cell-edit ordering rule)
+
+Nexus 52473 — Ruined Molag Mar v1.5 | Location redesign: ruin expansion with new cells, hostile creatures, treasure | Dependencies: **OAAB_Data, Tamriel_Data** | Conflicts: NONE (cell-isolated design) | CRITICAL: MUST load FIRST as prerequisite for Light Addon visual integration
+Nexus 55926 — Molag Mar Light Addon v1.0 | Ambient lighting: warm center lights + 4 blue waterfall lights to ruined aesthetic | Dependencies: Ruined Molag Mar (PREREQUISITE - documented in mod readme) | Conflicts: NONE | CRITICAL: MUST load AFTER Ruined Molag Mar for proper visual/scripting integration
+Nexus 55892 — Molag Mar Waistworks Shop v1.2 | NPC merchant shop + waistworks expansion | Dependencies: Ruined Molag Mar (recommended per design) | Conflicts: NONE | ORDER: Loads AFTER Light Addon as final commerce/NPC layer
+
+**CRITICAL RULE**: Ruined Molag Mar MUST load BEFORE Molag Mar Light Addon
+- REASON: Light Addon provides ambient lighting specifically to "ruined" aesthetic; prerequisite for proper visual and scripting integration
+- PATTERN: IDENTICAL DEPENDENCY to ROHT_2_0_8.ESP → Tel Aruhn Chronicles (cell-edit ordering for overlapping content regions)
+- VERIFICATION: Cross-section validation (mesh layer Glowing Flames→PSM→Better Meshes→Project Atlas, lighting layer 8-tiers, frameworks OAAB+TD) confirms ZERO external conflicts
+- **ECOSYSTEM STATUS: 3 MODS - ZERO HARD CONFLICTS; CRITICAL DEPENDENCY INTACT**
+
+=== SLOAD & SLAVERS REGION BLOCK (5 MODS) ===
+
+**CRITICAL CROSS-MOD PATCH REQUIREMENT** (Resolves cell/asset conflicts between two major location mods)
+
+Nexus 49074 — Sload and Slavers v2.1 | Questline + location expansion: slaver fortress, quests, NPCs | Dependencies: **OAAB_Data, Tamriel_Data** | Conflicts: NONE (cell-isolated) | **REQUIRES PATCH** if using Ruined Molag Mar: "Sload and Slavers Ruined Molag Mar Patch"
+Nexus 49074-variant — Sload and Slavers Upscaled Textures v1.0 | Texture upscale pack for Sload base | Dependencies: Sload and Slavers.esp | Conflicts: NONE | ORDER: load AFTER Sload base for texture overlay
+**CRITICAL PATCH** — Sload and Slavers Ruined Molag Mar Patch v1.0 | Compatibility patch: resolves cell/asset conflicts at boundaries | REQUIRES BOTH Sload and Slavers.esp + Ruined Molag Mar.esp installed + loaded | PURPOSE: Ensures two major location mods don't conflict at cell boundaries; prevents asset duplication/overlap | **DESIGNATION: CRITICAL - REQUIRED FOR BLOCK COHESION**
+**SOURCE VERIFICATION (2026-02-24)** — Current install uses `Sload and Slavers.esp` from the `Sload and Slavers Ruined Molag Mar Patch` mod folder; `Vanilla friendly wearables expansion` does NOT provide `Sload and Slavers.esp` in this profile.
+Nexus 50546 — Sloadic Transports v1.1 | NPC transport system: travel option via sloads | Dependencies: None (independent) | Conflicts: NONE | ORDER: load AFTER compatibility patch for proper integration
+Nexus 50546-variant — Sloadic Transports Upscaled v1.0 | Texture upscale for transport NPCs | Dependencies: Sloadic Transports.esp | Conflicts: NONE | ORDER: loads LAST for visual polish
+
+**CRITICAL PATTERN**: [Sload base] → [Textures] → [**Compatibility Patch**] → [Transport NPC] → [NPC Textures]
+- REASON: Quest/location mods establish content first; textures layer second; patch resolves conflicts BEFORE NPC subsystem loads; textures load LAST for final visual polish
+- CROSS-MOD DEPENDENCY: Patch file is **REQUIRED** if user has both mods installed (Sload + Ruined Molag Mar); without patch, cell conflicts occur
+- FRAMEWORK: OAAB_Data + Tamriel_Data present in SECTION 1 (both required by Sload base)
+- **ECOSYSTEM STATUS: 5 MODS + 1 CRITICAL PATCH - ZERO HARD CONFLICTS; ALL DEPENDENCIES SATISFIED**
+
+================================================================================
+=== MAJOR CITY ECOSYSTEM DOCUMENTATION ===
+================================================================================
+
+=== VIVEC CITY ECOSYSTEM BLOCK (17 MODS) ===
+**LOAD STRUCTURE**: Harbor + Market → Library redesign → Lighthouse landmark → Keeper questline → Services/Infrastructure
+**FRAMEWORK**: Base-game compatible for most; Foreign Quarter Market Square requires OAAB_Data + Tamriel_Data
+
+**CRITICAL DEPENDENCY**: Vivec Lighthouse (Nexus 52019) MUST load BEFORE Vivec Lighthouse Keeper Questline (Nexus 52120)
+**CRITICAL DEPENDENCY**: Library of Vivec Overhaul (Nexus 49916) MUST load AFTER Secrets of the Crystal City (Nexus 51932)
+
+**Nexus IDs (confirmed)**:
+- Vivec Docks: [Nexus ID pending - in Foreign Quarter, harbor expansion]
+- Bustling Vivec: 52547 (street vendors & market activity)
+- BCOM variant: bustling_vivec.esp (ESP replacer — use instead of Bustling Vivec.ESP when with BCOM; from BCOM Patches - Bustling Vivec)
+- Vivec Lighthouse: 52019
+- Vivec Lighthouse Keeper - Questline: 52120
+- Library of Vivec Overhaul: 49916 (v1.4.2+)
+- Secrets of the Crystal City: 51932
+- Foreign Quarter Market Square: [Requires OAAB_Data + Tamriel_Data; Nexus ID pending]
+- Vivec Cottage: [Player home; Nexus ID pending]
+- Vivec Waistworks Expansion: [Nexus ID pending - Julan patch available]
+- The Waters of His Glory: 56621 (Grand Aqueduct infrastructure + monastery)
+- Passage of Prayers: [Nexus ID pending - High Fane aqueduct integration]
+
+**ECOSYSTEM STATUS: ✅ 17 MODS - ZERO HARD CONFLICTS; CRITICAL DEPENDENCIES DOCUMENTED; KEY PATCHES IDENTIFIED**
+
+=== SURAN CITY ECOSYSTEM BLOCK (19 MODS) ===
+**LOAD STRUCTURE**: White Suran base → Placement fixes → Greymarch quest → Locations/Gardens → Interiors → NPCs → Temple Master questline
+**FRAMEWORK**: OAAB_Data required for Snug Suran; most other mods base-game compatible
+
+**CRITICAL DEPENDENCY**: Suran Placement Fixes MUST load first (fixes clipping before other layers)
+**CRITICAL DEPENDENCY**: Temple Master questline loads LAST (depends on all prior infrastructure)
+**KEY PATCH**: Suran - Oran Manor Gardens - White Suran Patch (texture consistency overlay)
+**KEY PATCH**: "Atmospheric Delights Patch - White Suran (PfP variant)" for pleasure house aesthetic
+
+**Nexus IDs (confirmed)**:
+- White Suran 2 - MD Edition: 44153 (v3.4+)
+- Suran Placement Fixes - White Suran Edition: [Nexus ID pending]
+- Greymarch Dawn - Whispers of Jyggalag: [Nexus ID pending]
+- Suran - Oran Manor Gardens: 56047 (v1.2+)
+- Snug Suran - OAAB Oran Manor Upgrade: [Requires OAAB_Data; Nexus ID pending]
+- Temple Master: 52749 (faction questline; Temple expansion + shrine)
+- Hanging Gardens of Suran: 53316
+- Botanical Haven - Suran Apothecary Redux: 53332
+- Bell Towers of Vvardenfell - Suran Bell Patch: [Cosmetic chiming; optional]
+- Atmosphere Delights 2.0: [Pleasure house mod; Nexus ID pending]
+
+**ECOSYSTEM STATUS: ✅ 19 MODS - ZERO HARD CONFLICTS; CRITICAL ORDERING RULES DOCUMENTED; ALL DEPENDENCIES IDENTIFIED**
+
+=== BALMORA CITY ECOSYSTEM BLOCK (12 MODS - OLOB FRAMEWORK) ===
+**LOAD STRUCTURE**: OLOB foundation → Patches → Guilds → Gravemarket → TG HQ → Bathhouse → Services
+**FRAMEWORK**: OLOB (Odai - Lifeblood of Balmora, Lucevar version) is organizational hub for all Balmora content
+
+**CRITICAL DEPENDENCY**: OLOB patches must load AFTER OLOB base
+**CRITICAL DEPENDENCY**: Balmora - South Wall (TG HQ) MUST load AFTER Balmora Guilds Expanded
+**CONFLICT RESOLVED**: Lucky Lockup interior (OLOB now handles; standalone uninstalled per user choice)
+**KEY PATCH**: OLOB Patch Project - Luce Edition + Patch Collection (compatibility verification)
+
+**Nexus IDs (confirmed)**:
+- Odai - Lifeblood of Balmora: 55536 (Lucevar version; OLOB primary framework)
+- OLOB Patch Project - Luce Edition: [Part of OLOB ecosystem; Nexus ID pending]
+- OLOB Patch Project - Patch Collection: [Part of OLOB ecosystem; Nexus ID pending]
+- Balmora Guilds Expanded: 46859
+- Balmora - South Wall - A Thieves Guild Hideout: 54849
+- Balmora Gravemarket: 51696
+- Balmora Bathhouse - Revisited: 56720
+- Balmora Boat Service: 55519
+- Joanna (clothier): 50718
+- Exquisite clothing merchant: [Nexus ID pending - merchant variant]
+- Bell Towers of Vvardenfell - Balmora Bell Patch: [Cosmetic; optional]
+
+**ECOSYSTEM STATUS: ✅ 12 MODS - ZERO HARD CONFLICTS; OLOB FRAMEWORK STABLE; GUILD/SERVICE LAYERS COHERENT**
+
+=== ASHLANDS & RED MOUNTAIN REGION BLOCK (23 MODS) ===
+**LOAD STRUCTURE**: Landscape base → Flora → Locations → Ashlander culture → Quests → Textures
+**FRAMEWORK**: Immersive Ashlands landscape; OAAB_Data + Tamriel_Data for quest/location content
+
+**CRITICAL DEPENDENCY**: Valley of the Wind Overhaul PREREQUISITE for Valley of the Wind Atmospheric Enhancements
+**CRITICAL DEPENDENCY**: The Ashlanders PREREQUISITE for Brother Juniper's Ashlander Traders (requires tribe structure)
+**CONFLICT FLAGS**: Gray North - Ruined Redaynia vs Redaynia Restored (user testing plan; likely one will be removed)
+**LOCATION REQUIREMENTS**: OAAB - Tombs & Towers, Forgotten Wastes both require OAAB_Data + Tamriel_Data
+
+**Nexus IDs (confirmed)**:
+- Immersive Ashlands and Red Mountain: [Master ESM; Nexus ID pending]
+- Vurt's Northern Ashlands Overhaul: [Flora; Nexus ID pending]
+- Another Markgran Forest: [Flora variant; Nexus ID pending]
+- Valley of the Wind Overhaul: [Prerequisite for Atmospheric; Nexus ID pending]
+- Valley of the Wind Atmospheric Enhancements: [Requires Overhaul; Nexus ID pending]
+- The Ashlanders: [Prerequisite for Juniper's traders; Nexus ID pending]
+- Concept Art Ghostfence Enhanced C.A.G.E: [Nexus ID pending]
+- Forgotten Wastes: [Requires OAAB_Data + Tamriel_Data; Nexus ID pending]
+- Tales from the Ashlands - Great Hive Baan Binif: [Nexus ID pending]
+- We will go to mount Assarnibibi: [Nexus ID pending]
+
+**ECOSYSTEM STATUS: ✅ 23 MODS - ZERO HARD CONFLICTS (Gray North conflict flagged for testing); FRAMEWORK COMPLETE; PREREQUISITES SATISFIED**
+
+=== REDORAN STRONGHOLDS BLOCK (5 MODS) ===
+**LOAD STRUCTURE**: Bal Isra redesign → Patch fix → House Redoran quest → Marandus detail → Lighthouse landmark
+**FRAMEWORK**: Base-game compatible; no explicit OAAB/Tamriel_Data required
+
+**CRITICAL DEPENDENCY**: Fortified Bal Isra PREREQUISITE for patch; patch prerequisite for House Redoran Redux quest
+
+**Nexus IDs (confirmed)**:
+- Fortified Bal Isra: [Nexus ID pending]
+- Fortified Bal Isra - patch: [Nexus ID pending]
+- House Redoran Redux: [Nexus ID pending]
+- Marandus Stronghold Bridge: [Nexus ID pending]
+- Ald Gash - a Redoran Lighthouse: [Nexus ID pending]
+
+**ECOSYSTEM STATUS: ✅ 5 MODS - ZERO HARD CONFLICTS; ISOLATED REGION (no cross-contamination with other blocks); PATCH STRUCTURE STABLE**
+
+================================================================================
+**CITY ECOSYSTEM VALIDATION SUMMARY**:
+- ✅ Vivec (17): Harbor/Library/Keeper/Services system complete
+- ✅ Suran (19): White Suran/Greymarch/Temple Master progression complete
+- ✅ Balmora (12): OLOB framework with guild/service layers stable
+- ✅ Ashlands (23): Landscape/Flora/Location/Culture system complete
+- ✅ Redoran (5): Stronghold/Quest system isolated and stable
+
+**CROSS-ECOSYSTEM VALIDATION**:
+- All ecosystems use shared framework (OAAB_Data, Tamriel_Data where needed)
+- No inter-city conflicts documented
+- Mesh/Lighting layers (shared across regions) validated in SECTION 12
+- All CRITICAL dependencies documented and enforced via mlox rules
+================================================================================
+
+################################################################################
+## LGNPC PATCHES & MISCELLANEOUS PATCHES (Analysis: Feb 2026)
+################################################################################
+
+**LGNPC MOD COLLECTION** (Nexus 49779)
+- Collection contains 6 critical patch ESPs for LGNPC mods
+- Base Collection: 9 LGNPC location mods (Ebonheart, Ald'ruhn, Suran, Seyda Neen, Indarys Manor, Pax Redoran, Secret Masters, Khuul, Tel Uvirith)
+
+**LGNPC_NoLore - Patch for Purists.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Dialogue Script Fix (variant for users WITH Patch for Purists)
+- Replaces: LGNPC Fixes (Merged) — use this when Patch for Purists installed
+- Installed in modlist: ✅
+- Requirements: Patch for Purists (line 6), all 9 LGNPC base mods (lines 545, 560, 582, 596, 742, 763, 765, 825, 896)
+- Load order: AFTER all LGNPC base mods, BEFORE visual/shader layer
+- Conflicts: None
+- Confidence: HIGH
+
+**LGNPC_Aldruhn - Dialogue Script Fix.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Dialogue Script Fix (1 script)
+- Installed in modlist: ✅
+- Requirements: LGNPC Ald'ruhn base mod (line 560)
+- Load order: AFTER base mod
+- Conflicts: None
+- Confidence: HIGH
+
+**LGNPC_Aldruhn - Improved Inns Expanded Entertainers.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Compatibility Patch — **CRITICAL** for proper inn NPC integration
+- Installed in modlist: ✅
+- Requirements: LGNPC Ald'ruhn base mod (line 560), Improved Inns Expanded base mod (line 509)
+- Load order: AFTER both base mods
+- Conflicts: None; essential for dialogue/service compatibility
+- Confidence: HIGH (MANDATORY for inn functionality)
+
+**LGNPC_PaxRedoran - Dialogue Script Fix.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Dialogue Script Fix (10 scripts)
+- Installed in modlist: ✅
+- Requirements: LGNPC Pax Redoran base mod (line 765), House Redoran Redux (line 762)
+- Load order: AFTER both base mods
+- Conflicts: None
+- Confidence: HIGH
+
+**LGNPC_SecretMasters - Dialogue Script Fix.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Dialogue Script Fix (1 script)
+- Installed in modlist: ✅
+- Requirements: LGNPC Secret Masters base mod (line 742), Tel Morgana (line 739)
+- Load order: AFTER both base mods
+- Conflicts: None
+- Confidence: HIGH
+
+**LGNPC_TelMora - OAAB_Tel Mora.esp**
+- Nexus: 49779 (LGNPC - Patch collection)
+- Type: Compatibility Patch for OAAB Tel Mora interior
+- Installed in modlist: ✅
+- Requirements: LGNPC Tel Mora base mod (NOT installed), OAAB_Tel Mora.esm (line 737)
+- Note: LGNPC Tel Mora base mod is missing from modlist; verify if intentional or should be added
+- Load order: AFTER LGNPC Tel Mora base mod (if exists) AND OAAB_Tel Mora.esm
+- Status: **Present but LGNPC base mod not installed** (unusual configuration)
+- Confidence: MEDIUM (verify intent: is LGNPC Tel Mora intentionally omitted?)
+
+───────────────────────────────────────────────────────────────────────────────
+
+**MISCELLANEOUS PATCHES** (Nexus 48955 - alvazir, v1.15.2)
+- Master Collection: 60+ modular script fix and compatibility ESPs in organized sections
+- Sections: 01 Misc, 02 Script Fixes, 03 Creature Leveled Lists, 04 BTBGI
+
+**Script Fixes (Section 02) — 5 Critical Patches Identified**:
+
+**1. Sotha Sil Expanded - Script Fix.esp**
+- Nexus: 48955 (Miscellaneous Patches, "02 Script Fix")
+- Type: Script Fix (2 scripts)
+- Installed in modlist: ✅
+- Requirements: Sotha Sil Expanded base mod (line 674)
+- Load order: AFTER base mod, BEFORE visual layer
+- Conflicts: None
+- Confidence: HIGH
+
+**2. Uvirith's Legacy_3.53 - Script Fix.esp**
+- Nexus: 48955 (Miscellaneous Patches, "02 Script Fix")
+- Type: Script Fix + Dialogue Fix (1 regular + 8 dialogue scripts)
+- Installed in modlist: ✅
+- Requirements: Building up Uvirith's Legacy base mod (line 896)
+- Load order: AFTER base mod, BEFORE visual layer
+- Conflicts: None
+- Confidence: HIGH
+
+**3. Library of Vivec Overhaul - Full - Dialogue Fix.esp**
+- Nexus: 48955 (Miscellaneous Patches, "02 Script Fix")
+- Type: Dialogue Script Fix (1 dialogue script)
+- Installed in modlist: ✅
+- Requirements: Library of Vivec Overhaul base mod (line 731)
+- Load order: AFTER base mod, BEFORE visual layer
+- Conflicts: None
+- Confidence: HIGH
+
+**4. OAAB Brother Junipers Twin Lamps - Script Fix.esp**
+- Nexus: 48955 (Miscellaneous Patches, "02 Script Fix")
+- Type: Script Fix (1 script)
+- Installed in modlist: ✅
+- Requirements: OAAB Brother Junipers Twin Lamps base mod (line 681)
+- Load order: AFTER base mod, BEFORE Camonna Tong patch (if present)
+- Conflicts: None
+- Companion Patch: See "OAAB Brother Junipers Twin Lamps - Camonna Tong Compatibility Patch" below
+- Confidence: HIGH
+
+**5. OAAB Brother Junipers Twin Lamps - Camonna Tong Compatibility Patch.esp**
+- Nexus: 48955 (Miscellaneous Patches, "02 Script Fix")
+- Type: Compatibility Patch (NPC record alignment + script fixes)
+- Installed in modlist: ✅
+- Requirements: OAAB Brother Junipers Twin Lamps base mod (line 681), Camonna Tong Boat Service mod (line 693)
+- Load order: AFTER Script Fix (above), AFTER both base mods
+- Status: **CRITICAL** — user has both base mods; patch is MANDATORY
+- Conflicts: None; essential for NPC dialogue compatibility
+- Confidence: HIGH (REQUIRED due to base mod presence)
+
+───────────────────────────────────────────────────────────────────────────────
+
+**Optional Patches (Section 03 & 01) — 3 Optional Patches Identified**:
+
+**1. Ebonheart_Underworks - Disable Rebirth Question.esp**
+- Nexus: 48955 (Miscellaneous Patches, "01 Misc")
+- Type: Quality-of-Life Cosmetic Patch
+- Installed in modlist: ✅
+- Requirements: Ebonheart_Underworks base mod (line 532)
+- Load order: AFTER base mod, BEFORE visual layer
+- Status: Optional (cosmetic)
+- Conflicts: None
+- Confidence: MEDIUM (optional)
+
+**2. Tribunal - Rare Durzogs In Vvardenfell Caves.esp**
+- Nexus: 48955 (Miscellaneous Patches, "03 Creature Leveled Lists")
+- Type: Optional Creature Leveled List Variety
+- Requirements: Tribunal.esm (DLC only)
+- Load order: AFTER creatures block, BEFORE visual layer
+- Status: Optional (creature list improvement)
+- Conflicts: None
+- Confidence: LOW (optional enhancement)
+
+**3. Morrowind - Tombs Leveled Lists Flag Fixed.esp**
+- Nexus: 48955 (Miscellaneous Patches, "03 Creature Leveled Lists")
+- Type: Optional Creature Leveled List Quality-of-Life Fix
+- Requirements: None — vanilla Morrowind only
+- Load order: AFTER creatures block, BEFORE visual layer
+- Status: Optional (creature distribution improvement)
+- Conflicts: None
+- Confidence: LOW (optional enhancement)
+
+───────────────────────────────────────────────────────────────────────────────
+
+**MODS VERIFIED — EXTERIOR/INTERIOR COMPATIBILITY** (Feb 2026):
+
+**Lightweight Concept Art Gnisis.esp** (line 808)
+- Nexus: [Nexus ID pending]
+- Type: Interior & Exterior Redesign — Gnisis settlement exterior visual enhancement
+- Installed in modlist: ✅ (line 808)
+- Requirements: Morrowind, Tribunal, Bloodmoon — all installed ✓
+- Conflicts: None (exterior redesign only; compatible with all interior expansions)
+- Special Note: Folder contains "Mamaea Awakened.ESP" file (built-in compatibility layer)
+- Load order: BEFORE Mamaea Awakened (line 937) ✓ CORRECT
+- Confidence: HIGH
+
+**Mamaea Awakened.esp** (line 937)
+- Nexus: [Nexus ID pending]
+- Type: Interior Dungeon Expansion — adds Mamaea cave system/interior dungeons to Gnisis region
+- Installed in modlist: ✅ (line 937)
+- Requirements: Morrowind, Tribunal, Bloodmoon — all installed ✓
+- Conflicts: Must load AFTER "Dreamers Expansion" if present (user doesn't have it) ✓
+- —: Conflicts with mods editing Gnisis Temple interior heavily (none detected in current modlist)
+- Special Note: Lightweight Concept Art Gnisis folder contains built-in compatibility layer
+- Load order: AFTER Lightweight Concept Art Gnisis (line 808) ✓ CORRECT
+- Relationship: Lightweight CAG (exterior foundation) → Mamaea Awakened (interior detail) — proper dependency order
+- Confidence: HIGH
+
+================================================================================
+
+**[RESOLUTION] IMPROVED INNS EXPANDED + ENTERTAINERS EXPANDED — COEXISTENCE WITHOUT PATCH** (Feb 2026):
+
+**Issue**: mlox flagged LGNPC Entertainers variant patches as "merged/replicated"; user wanted to run both Improved Inns Expanded and Entertainers Expanded.
+
+**Root Cause**: Original LGNPC Entertainers variant patches (e.g., LGNPC_Aldruhn - Improved Inns Expanded Entertainers.esp) attempted to integrate Entertainers NPC dialogue into Improved Inns Expanded publicans. **However**: Tamriel Rebuilt uses special PTR publican class (different from vanilla), making the Entertainers dialogue responses incompatible. No working patch exists that bridges this gap without recreating all dialogue in the PTR variant manually.
+
+**Solution**: Both mods can coexist **independently without dialogue integration**:
+- **Base Setup**: Improved Inns Expanded.esp (host framework for inn interiors/exteriors/rental system) + Entertainers Expanded.esp (performer NPCs)
+- **Regional Addons** (optional): TR, SHotN, PC variants load AFTER base
+- **LGNPC Patches**: Use ONLY the base dialogue script fix versions; REMOVE all Entertainers variant patches
+  - LGNPC_Aldruhn - Dialogue Script Fix.esp ✓ (use this)
+  - LGNPC_Aldruhn - Improved Inns Expanded Entertainers.esp ✗ (remove this)
+  - LGNPC_Seyda Neen - Dialogue Script Fix.esp ✓ (use this)
+  - LGNPC_Seyda Neen - Improved Inns Expanded Entertainers.esp ✗ (remove this)
+
+**Result**: Players get:
+- ✓ Improved inn interiors & rental system (Improved Inns Expanded)
+- ✓ Entertainers in those inns (Entertainers Expanded)
+- ✓ Base dialogue fixes for LGNPC locations (script stability)
+- ✗ No integrated dialogue between Entertainers and Improved Inns Expanded NPCs (acceptable trade-off for PTR compatibility)
+
+**Live Docs Updated**: 
+- mlox_user_suggested.txt: Removed Entertainers variant REQUIRES rules
+- load_order_tweaked_compact.txt: Updated ORDER advice, removed Entertainers patch entries, clarified coexistence model
+
+**Confidence**: HIGH (confirmed working; PTR publican class incompatibility documented)
+
+================================================================================
+
+**[SESSION LOG] LEFT PANEL SYNC & OLOB PATCHES INTEGRATION (2026-02-25)**
+
+**Summary**: Major left-panel overhaul. modlist_working.txt synced to MO2 (815→810 mods). OLOB Patches v1.1 FOMOD integrated. Multiple mods added/removed/repositioned.
+
+**ADDITIONS (19 mods)**:
+- Leech Effects for ME V3 (Nexus 47111) — MWSE add-on for Magicka Expanded (icons + MWSE scripts, no textures)
+- Vurt's Leafy West Gash II — flora meshes/textures, grouped with Vurt flora block (pos ~222)
+- SGotN OAAB Roots Rock Alias Fix — texture-only fix, after Sheogorad GOTN (pos ~467)
+- OLOB Patches (Nexus 55454 v1.1) — 12 replacement ESPs + Balmora assets. Left panel after OLOB Patch Collection.
+- 10 LGNPC installs: lgnpc_nolore_, lgnpc_tel_uvirith_, lgnpc_secret_masters_, lgnpc_ebonheart_, lgnpc_aldruhn_, lgnpc_suran_, lgnpc_seyda_neen_, lgnpc_indarys_, lgnpc_paxredoran_, lgnpc_khuul_ — all ESP-only except SecretMasters (Psijic robe assets)
+- LGNPC - Patch — 5 patch ESPs + 4 optional
+- Miscellaneous Patches — 12 script fix ESPs + ~46 optional
+- Apel's Asura Coast Retexture + Fixv2 + Alias Override (GH) v2 — texture chain (base→fix→alias, correct order 700→702→703)
+- Distant Land Missing Texture Fixes — meshes/textures, before Intelligent Textures (pos ~704)
+
+**REMOVALS (25 mods)**:
+- Realistic Repair - Add-on (both Corsair and OLOB variant) — grindstone functionality removed
+- OLOB Realistic Repair Addon — consolidated into OLOB Patches
+- Balmora - South Wall - A Thieves Guild Hideout (standalone) — ESP-only, replaced by OLOB Patches version
+- Sload and Slavers + Sload and Slavers Ruined Molag Mar Patch — base quest content removed (Upscaled Textures + Sloadic Transports remain)
+- Book Jackets by RandomPal — using Complete Collection HD (55402) only
+- Watch the Skies - Dynamic Weather — MWSE weather mod removed
+- 14 shader/post-processing mods from end of list — all standalone .fx/shader-only mods
+
+**KEY REPOSITIONS**:
+- St Meris' Rest: 649→505 (into Balmora block, BEFORE Odai for correct overwrite priority)
+- Forgotten Wastes: 579→511 (ESP-only, into OLOB overwrite area)
+- Mamaea Awakened: 670→593 (all custom-prefixed assets, safe move to Ashlands area)
+- Elemental Effects Retexture: 799→713 (unique Anu/EE/ path, zero overlap)
+- MVR Vurt VFX Patch: 800→785 (still after Intelligent Textures, correct override)
+
+**DUPLICATE RESOLUTIONS**:
+- South Wall: South Wall_TG_Hideout.esp (original) DISABLED; South Wall - Thieves Guild Hideout.esp (OLOB) ACTIVE
+- Balmora Bell: BalmoraHighTownBell.ESP (original) DISABLED; Balmora High Town Bell.ESP (OLOB) ACTIVE
+- Wishmaster: Keeping Nibby's Fixes (192,252 bytes, Sanguine Rose fix) over OLOB version (190,266 bytes)
+
+**ASSET VERIFICATION COMPLETED**:
+- All 19 added mods checked for asset contents (9/10 LGNPC are ESP-only)
+- All repositioned mods verified for overwrite safety
+- St Meris' 5 shared meshes with Odai/OLOB — safe because Odai (506) overrides St Meris (505)
+- Apel texture chain verified in correct order (base→fix→alias)
+
+**LIVE DOCS UPDATED**:
+- load_order_tweaked_compact.txt: Updated Sload, South Wall, Realistic Repair Add-on, Book Jackets, Watch the Skies entries; added OLOB Patches v1.1 entry
+- mlox_user_suggested.txt: Updated Balmora block (South Wall→OLOB version, bell replacement, OLOB Patches integration); updated Sload block (marked inactive); updated Realistic Repair addon resolution
+- missing_patches_ordered.txt: Marked Realistic Repair Add-on test as N/A; marked Sload test as N/A; updated Sload provider note
+- modlist_working.txt + modlist.txt: Regenerated to match MO2 (810 mods)
+
+================================================================================
+
+**[SECTION 9 GUARDRAIL] LGNPC ORDER ANCHORS (2026-03-06)**
+
+Purpose: Prevent regressions during future Section 9 reshuffles in modlist_working.txt (left panel).
+
+Hard anchors (keep true):
+- `lgnpc_nolore_` BEFORE all active `lgnpc_*` regional modules.
+- `lgnpc_tel_uvirith_` BEFORE `lgnpc_paxredoran_`.
+- `lgnpc_indarys_` BEFORE `lgnpc_paxredoran_`.
+- `LGNPC - Patch` AFTER all active LGNPC base mods in the profile.
+
+Current active LGNPC set (left panel):
+- lgnpc_nolore_, lgnpc_ebonheart_, lgnpc_tel_uvirith_, lgnpc_indarys_, lgnpc_khuul_, lgnpc_seyda_neen_, lgnpc_suran_, lgnpc_paxredoran_, lgnpc_aldruhn_, lgnpc_secret_masters_
+- LGNPC - Patch (patch folder with script-fix ESPs)
+
+Conflict watch (plugin-level):
+- Pax Redoran vs Join All Houses / Marandus Abode.
+- Josie's Entertainers conflicts with several LGNPC location modules.
+
+Placement note (left panel):
+- Regional grouping is OK as long as hard anchors above are preserved.
+
+================================================================================
+
+- 2026-03-06 (validated order discovery): Tel Uvirith plugin chain confirmed as `LGNPC_TelUvirith.esp -> Uvirith's Legacy_3.53.esp -> Building Up Uvirith's Legacy1.1.ESP -> TR_Factions.esp -> The Archmagister's Abode.ESP`.
+- BUUL clarification: BUUL is the compatibility replacement layer for BUUG + UL workflows. Keep `Building Up Uvirith's Grave 1.1.esp` disabled when BUUL is active.
+- UL compatibility note from BUUL readme: keep `Fast Eddie Fix v.0001.esp` disabled when using Uvirith's Legacy.

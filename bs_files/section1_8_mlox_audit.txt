@@ -1,0 +1,310 @@
+﻿SECTION 1: 8/23 matched in mlox_base
+  [FOUND][OTHER] Tamriel_Data
+    - L814 OTHER: Tamriel_Data.esm]]]
+    - L2221 OTHER: ;; The TR addon has dependencies on Map 1 and Map 2 as well. For this rule we'll just check for Tamriel_Data.esm, which is where the armour information is held
+  [MISSING] OAAB_Data
+  [MISSING] OAAB_Data HD
+  [MISSING] SOV_Data
+  [MISSING] An Addendum to Tamrielic Lore Data
+  [MISSING] Morrowind Optimization Patch
+  [FOUND][OTHER] Unofficial Morrowind Official Plugins Patched
+    - L65 OTHER: Unofficial Morrowind Official Plugins Patched.ESP
+  [FOUND][OTHER] Patch for Purists
+    - L86 OTHER: Patch for Purists - Book Typos.ESP
+    - L87 OTHER: Patch for Purists - Semi-Purist Fixes.ESP
+  [MISSING] Wares Ultimate
+  [MISSING] All Races and Classes Unlocked - Vanilla and Tamriel_Data
+  [MISSING] Skip Tutorial
+  [MISSING] Expeditious Exit
+  [FOUND][OTHER] Master Index Journalfix
+    - L21262 OTHER: ;; @Master Index Journalfix [DeusXMachina]
+    - L21265 OTHER: DeusXMachina's "Master Index Journalfix" only works if you have the official "Master Index" plugin activated as well!
+  [MISSING] Magicka Expanded
+  [MISSING] Skills Module
+  [MISSING] Quest Skill Reward Fix
+  [MISSING] Skill Increase GMST Fix
+  [MISSING] Reputation Fixes
+  [FOUND][OTHER] Dubdilla Location Fix
+    - L40290 OTHER: Dubdilla Location Fix.ESP
+  [MISSING] Adamantium Ore Fix
+  [FOUND][OTHER] Expansion Delay
+    - L9596 OTHER: Expansion Delay.esp
+  [FOUND][OTHER] Bloodmoon Rebalance
+    - L66 OTHER: Bloodmoon Rebalance.esp
+  [FOUND][OTHER] Tribunal Rebalance
+    - L67 OTHER: tribunal rebalance.ESP
+
+SECTION 2: /26 matched in mlox_base
+  [FOUND][OTHER] Tamriel Rebuilt
+    - L234 OTHER: Grass Beta_Tamriel rebuilt.esp
+    - L251 OTHER: Grass_Tamriel Rebuilt.esp
+  [MISSING] Interesting Outfits - Tamriel Rebuilt Guards
+  [MISSING] Tamriel Rebuilt - Wells - Cities
+  [MISSING] Tamriel Rebuilt - Wells - Settlements
+  [MISSING] Tamriel Rebuilt Border
+  [MISSING] Project Cyrodiil
+  [MISSING] Project Cyrodiil Grass
+  [MISSING] Interesting Outfits - Project Cyrodiil Guards
+  [MISSING] Solstheim - Tomb of the Snow Prince
+  [MISSING] The Stone Halls of Solstheim - Reforged
+  [MISSING] Return of the King - Karstaag Overhaul
+  [MISSING] Interesting Outfits - Solstheim
+  [MISSING] Solstheim Graphical Replacer
+  [MISSING] Solstheim Rumor Rewritten
+  [MISSING] Landscape Overhaul for The White Wolf of Lokken Mountain
+  [MISSING] Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch
+  [MISSING] Raven Rock Enhanced
+  [MISSING] Raven Rock HD
+  [MISSING] Raven Rock Smithy
+  [MISSING] Raven Rock Trader
+  [MISSING] Solstheim Mage Tower Lite for TOTSP
+  [MISSING] TOTSP - Patch for Purists Patch for PfP 5.0.6
+  [MISSING] Thirsk Expanded-TOTSP compatible
+  [MISSING] Upscaled TotSP Textures
+  [MISSING] Various Patches for TOTSP
+  [MISSING] Tomb of the Snow Prince - PA and GitD Patch
+
+SECTION 3: /49 matched in mlox_base
+  [MISSING] The Crafting Framework
+  [MISSING] Ashfall - A Camping Survival and Needs Mod
+  [MISSING] Realistic Repair
+  [MISSING] Ashfall Bushcrafting for Realistic Repair
+  [MISSING] Carved wooden animals Ashfall integration
+  [MISSING] Gardening and Farming
+  [MISSING] More wells - an addon for Ashfall
+  [MISSING] Replica Crafting MWSE
+  [MISSING] Rev's Ashfall Patches
+  [MISSING] Ultimate Fishing
+  [MISSING] Yurt Crafting
+  [MISSING] Poison Crafting
+  [MISSING] (AshFall) Axe Additions
+  [MISSING] Adjustable Enchantment Capacity
+  [MISSING] Bigger Enchant Pools and Constant Effect
+  [MISSING] Enchant Drain - MWSE
+  [MISSING] Enchantment Services Redone - ESR
+  [MISSING] MM - Cast-On-Swing Enchantments
+  [MISSING] MultiEnchant
+  [MISSING] Olive the Enchanter
+  [MISSING] The Enchanting Emporium (aka The Telvanni Abolitionists)
+  [MISSING] The Spell Tomes - Magic Books of Morrowind to Study and Cast to
+  [MISSING] Tome of Spell Making n Hammer of Enchanting
+  [MISSING] UI Expansion
+  [MISSING] UI Expansion fEnchantmentMult Tooltip Patch
+  [MISSING] Chalk 30
+  [MISSING] Chalk for Wares
+  [MISSING] Hilgya the Seamstress for Wares
+  [MISSING] Korana's Mods for Wares
+  [MISSING] Simple Sleep Cot for Wares
+  [MISSING] More Creature Merchants
+  [MISSING] TravelingMerchants_v23
+  [MISSING] More Merchant Gold (Tamriel Rebuilt)
+  [MISSING] Adventurer Supplies
+  [MISSING] Buying Game
+  [MISSING] Give a Gift
+  [MISSING] Great Service
+  [MISSING] Price Balance (TR)
+  [MISSING] Enhanced Music Overhaul
+  [MISSING] MUSE 2 - Morrowind Music System Extended
+  [MISSING] Soule Sounds - TR Playlists
+  [MISSING] Soule Sounds for Morrowind
+  [MISSING] Expanded Sounds - Vanila Sound Levels
+  [MISSING] Character Sound Overhaul
+  [MISSING] Sea of Sound
+  [FOUND][OTHER] Quest Voice Greetings
+    - L30250 OTHER: ;; Quest Voice Greetings overwrites chargen captain's script, effectively breaking the chargen process
+    - L30252 OTHER: Quest Voice Greetings.ESP
+  [MISSING] Minor patches and fixes - Tamriel Quest Voices
+  [MISSING] Ashlander Voices
+  [MISSING] Resdayn Sonorant Apparati - Instruments of Tamriel
+
+SECTION 4: 2/41 matched in mlox_base
+  [MISSING] Kill Command
+  [MISSING] OIIA Cat (Ethel) Follower
+  [MISSING] Companionable Cats - featuring Cait's models
+  [MISSING] Corgi Companion
+  [MISSING] Cory - Dog Companion
+  [MISSING] The Guar Whisperer
+  [MISSING] The Imperial Dwemer Society Refreshed
+  [MISSING] Nibby's Fixes - Wishmaster Compatibility Patch
+  [MISSING] Scrolls of The Nine Barriers
+  [MISSING] A Cold Cell - A Quest Mod
+  [MISSING] Clockwork City Reborn
+  [MISSING] Clockwork City Reborn HD
+  [MISSING] Investigations at Tel Eurus
+  [FOUND][OTHER] Cutting Room Floor
+    - L19034 OTHER: Cutting Room Floor.esp
+    - L19035 OTHER: Cutting Room Floor - Travel.esp
+  [MISSING] Legacy of the Blades
+  [MISSING] An Addendum to Tamrielic Lore Main
+  [MISSING] Astrologian's Guild
+  [MISSING] Join the Dissident Priests
+  [MISSING] Velkyr's Unpaid Internship
+  [MISSING] Maggots and Graverobbers
+  [MISSING] Pilgrims in Peril
+  [MISSING] Of Pillows and Peril
+  [MISSING] Selfishness of the Sea
+  [MISSING] Pilgrimage of Storm and War
+  [MISSING] Find Jiub
+  [MISSING] Improved Inns Expanded
+  [FOUND][OTHER] Entertainers Expanded
+    - L11574 OTHER: ;; @Entertainers Expanded [adul]
+    - L11599 OTHER: [Entertainers-NoM Fix] makes "it possible to use the official mod Entertainers [, adul's "Entertainers Expanded"] and Necessities of Morrowind (By Thaddeus & Nymeria) together at the same time."
+  [MISSING] Bardic Inspiration
+  [MISSING] Drunk in Morrowind (MWSE)
+  [MISSING] Vintage Morrowind - Alcoholic beverage mod
+  [MISSING] It's Just Rum
+  [MISSING] Lit and Smoking Skooma Pipe
+  [MISSING] Lord of Skooma (and beverages)
+  [MISSING] Easy Bakery Distillery and Winery
+  [MISSING] Secret Recipes from NPCs
+  [MISSING] Expanded Loot - Food and Dishes
+  [MISSING] From the Archives - Stuporstar's The Tea Mod
+  [MISSING] Tamriel Teas for Ashfall
+  [MISSING] Tea Merchants - an addon for Ashfall
+  [MISSING] Interop for Ashfall and Stuporstar's Tea Mod
+  [MISSING] Blue Kanet Tea
+
+SECTION 5: 3/20 matched in mlox_base
+  [MISSING] Blue Kanet Organic Integration
+  [MISSING] Bountiful Blue Kanet
+  [MISSING] Comberry Bush and Ingredient Replacer
+  [MISSING] Epic Plants
+  [MISSING] Epic Plants - Atlas BC Mushrooms Textures
+  [MISSING] OAAB_Saplings
+  [MISSING] Remiros' Groundcover
+  [MISSING] Remiros Groundcover Textures Improvement
+  [FOUND][OTHER] Vurt's Groundcover
+    - L272 OTHER: Vurt's Groundcover - BC, AI, WG, GL.esp
+    - L273 OTHER: Vurt's Groundcover - Reeds.esp
+  [FOUND][OTHER] Flora Glow
+    - L12720 OTHER: ;; @Flora Glow 1.0 [Nigedo & Max_aka_NOBODY]
+    - L12725 OTHER: Flora Glow 1.0.esp
+  [MISSING] Cave Rat Remastered (Mihail Creatures)
+  [MISSING] Creatures and Critters
+  [FOUND][OTHER] Silt Striders in the Wild
+    - L32852 OTHER: lochnarus' "Silt Striders Are In Vvardenfell", Lingarn's "Silt Striders" and M6n6M6's "Silt Striders in the Wild" also place Silt Striders around Vvardenfell, either manually or by levelled list. You should consider whether you need to run all these mods.
+    - L32859 OTHER: Silt Striders in the Wild.esp]
+  [MISSING] Crabs Diversity
+  [MISSING] Fireflies
+  [MISSING] Nocturnal Moths
+  [MISSING] Peaceful fish and Cephalopod
+  [MISSING] Petting the Scribs n' Shalks
+  [MISSING] Skylamps
+  [MISSING] Somewhat Passive Healthy Wildlife (TD)
+
+SECTION 6: /25 matched in mlox_base
+  [FOUND][OTHER] Calendar
+    - L23179 OTHER: Calendar_Fix.esp
+  [MISSING] Better Dialogue Font
+  [MISSING] Vanilla Style HD Icons for Attributes and Skills
+  [MISSING] MWSE Scroll Icons
+  [MISSING] Vanilla friendly wearables expansion
+  [MISSING] Left Gloves User Interface
+  [MISSING] Ownership indicator - Red Hand from Oblivion
+  [MISSING] Antiscamp's Cursor
+  [MISSING] Simple Progress Bars
+  [MISSING] Slim Stats
+  [MISSING] Safebox's Compass
+  [MISSING] MWSE Clock Block
+  [MISSING] Seph's Library
+  [MISSING] Seph's HUD Customizer
+  [MISSING] Tooltips Complete
+  [MISSING] Visible Alchemy Success Chance
+  [MISSING] Better Questlist
+  [MISSING] inom - Inventory mouse wheel
+  [MISSING] Smart Take
+  [MISSING] Quick Equip
+  [MISSING] Quicker Keys
+  [MISSING] Hotkeys Extended
+  [MISSING] Perfect Placement
+  [MISSING] Seph's Inventory Decorator
+  [MISSING] Seph's Inventory Decorator 1.2.0 CE Enchant Patch
+
+SECTION 7: 4/70 matched in mlox_base
+  [MISSING] Sit Rest and Heal (Real Time Resting)
+  [MISSING] Dubaua Enhanced Critical
+  [MISSING] Casino Gambling - MWSE
+  [MISSING] 17 Percent Faster Walking
+  [MISSING] Andromedas Fast Travel
+  [MISSING] Map and Compass
+  [MISSING] Map and Compass - Morrowind Road Map
+  [MISSING] Real Signposts
+  [MISSING] Roadmarkers by ddfields
+  [MISSING] Moving Minecarts
+  [MISSING] Been There Done That
+  [MISSING] LDM - Context Matters (load before Juniper Twin Lamps)
+  [MISSING] Unique NPC Greetings
+  [MISSING] SHUT THE FUCK UP CALVUS
+  [MISSING] Combat Enhanced - MWSE Edition
+  [MISSING] Nimble Armor
+  [MISSING] Stealth Improved
+  [FOUND][OTHER] Pickpocket
+    - L23192 OTHER: ! "Morrowind [...] makes heavier things harder to steal, [TheOne&Only's "Pickpocket Fix"] makes heavier things easier to steal. Things appear easier for the wrong reason."
+    - L23193 OTHER: ! Rather than using this mod you should try the "Pickpocket overhaul" in the highly recommended "Morrowind Code Patch" by Hrnchamd.
+  [MISSING] Lua Lockbashing
+  [MISSING] On the Cusp - A Birthsign Mod
+  [MISSING] MWSE-Lua NPC Birthsigns
+  [MISSING] Hircine's Ring Prevents Nightly Werewolf Transformations
+  [MISSING] Skeleton Key Unlocks Slave Bracers
+  [MISSING] Alchemical Knowledge
+  [MISSING] Ingredients Rebalanced
+  [MISSING] Morrowind Crafting 3.1a Full (TR Edition)
+  [MISSING] OAAB Classes
+  [MISSING] OAAB Creature Loot
+  [MISSING] OAAB Pomegranates
+  [MISSING] OAAB Scroll Qualities
+  [MISSING] OAAB Shipwrecks
+  [MISSING] Less Lame Leveled Spawns
+  [MISSING] Leveled Filled Soul Gems
+  [MISSING] Magnificent Soul Gems
+  [MISSING] Perry's Odd Barrel (Essential Items)
+  [MISSING] Secret Master apparatus restored
+  [MISSING] The Key Mod
+  [MISSING] Lustrous Pearls
+  [MISSING] Luxurious Luminescence
+  [MISSING] LPFR_Marbles_Resource
+  [FOUND][OTHER] Chess Mod
+    - L38161 OTHER: "Adds a working chess board to the Upper Tower.[...] Fully compatible with other versions of the Chess mod. These are not required."
+  [MISSING] Collectable Dwemer Cards
+  [MISSING] Game of Three Cups
+  [MISSING] Nine-holes
+  [MISSING] 2008 Suzuki Swift 1.3L GL
+  [MISSING] AFFresh
+  [MISSING] Clayby's Cream Cheese and Cherry Cake
+  [MISSING] Borrowed Time
+  [MISSING] Expansions Integrated
+  [MISSING] Sermons and Preachers BCOM Version
+  [FOUND][OTHER] Holidays Across Tamriel - Vvardenfell
+    - L15672 OTHER: ;; @Holidays Across Tamriel - Vvardenfell 1.02 [Lord Berandas]
+    - L15675 OTHER: "The only issue I have found so far [with Lord Berandas' "Holidays Across Tamriel - Vvardenfell"] is with Nemon's Vivec Interiorator changing the layout of the upper floor of Vivec, Dralor Manor. Not a huge issue tho, just have to disable a few objects. "
+  [MISSING] Holidays Across Tamriel - Morrowind Mainland
+  [MISSING] Immersive Morrowind
+  [MISSING] Improved Temple Experience
+  [MISSING] Plaguebearer
+  [MISSING] Missing Dialogue Additions
+  [MISSING] PTR Tapestries and EEC assets on Vvardenfell
+  [FOUND][OTHER] RR Mod Series - Holamayan Monastery Replacer
+    - L25150 OTHER: "[Morrowind Community and Resdayn Revival Team's "RR Mod Series - Holamayan Monastery Replacer"] conflicts with Morrowind Rebirth.
+    - L31629 OTHER: ;; @RR Mod Series - Holamayan Monastery Replacer 1.1 [Morrowind Community and Resdayn Revival Team]
+  [MISSING] Luminous lanes of the West Gash
+  [MISSING] Abot Gameplay tweaks w Close Inspection
+  [MISSING] Abot Mod List Panel
+  [MISSING] Abot Now Playing
+  [MISSING] Abot Slo Mo
+  [MISSING] Skip to Main Menu
+  [MISSING] MGE XE UF
+  [MISSING] MOMW Patches
+  [MISSING] MWSE Config
+  [MISSING] Modernized 1st Person Experience (MWSE)
+  [MISSING] Mod patches and fixes Compendium
+  [MISSING] TES Construction Set fixed _ Morrowind Steam GOTY - GOG - Bethesda.net _ English - French (TESCS)
+
+SECTION 8: 0/6 matched in mlox_base
+  [MISSING] Animation Compilation
+  [MISSING] CompleteArmorJointsAdditions
+  [MISSING] Simply Walking (Remastered)
+  [MISSING] Sneak Beneath - a Stand Alone add-on for Modernized 1st Person Experience (MWSE)
+  [MISSING] ReAnimations v1 first person - Vanilla Morrowind
+  [MISSING] I Lava Good Mesh Replacer
+
+

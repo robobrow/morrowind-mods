@@ -1,0 +1,559 @@
+================================================================================
+SECTION 12: QUESTS & ADVENTURES - DEEP ANALYSIS
+Reorganized Load Order Deep-Dive: Conflicts, Dependencies, Cross-Mod Interactions
+================================================================================
+
+EXECUTIVE SUMMARY
+=================
+- 36 quest/adventure mods in new SECTION 12
+- 4 CRITICAL conflicts identified (BCOM, MIP, BTBGIsation patches)
+- 8 LOAD ORDER dependencies documented (plugins must load in specific sequence)
+- 3 CROSS-MOD interactions (quest mods affecting locations, factions, NPCs)
+- 2 COMPANION interaction hotspots (quest mods + companions in adjacent SECTION 12B)
+- 5 UI/HUD compatibility issues (quest mods affecting UI in SECTION 14)
+
+QUESTS SECTION INVENTORY (36 MODS)
+==================================
+
+Base Quest Framework:
+1. Morrowind Extended Cut (NexusID: ???) - MWSE quest extender; base for many quest expansions
+
+Individual Quest Mods:
+2. A Cold Cell - A Quest Mod (NexusID: 52832) - Murder mystery questline in Balmora
+3. Astrologian's Guild (NexusID: ???) - Guild questline; NEW PLAYER-ADDED (Phase 9+)
+4. Barristers Guild - Old Ebonhert Questline (NexusID: ???) - Guild questline; NEW
+5. Clockwork City Reborn (NexusID: ???) - Major interior overhaul + questline; NEW
+6. Clockwork City Reborn HD (NexusID: ???) - Texture update for above; NEW
+7. Dagon Fel - Mages Adventures (NexusID: ???) - Location-specific questline; NEW
+8. Dagon Fel Mages Adventures - Re-Cleaned (NexusID: ???) - Cleaning patch for above; NEW
+9. Investigations at Tel Eurus (NexusID: 51938) - Mystery quest at Tel Eurus; NEW
+10. Join the Dissident Priests (NexusID: ???) - Faction quest expansion; NEW
+11. Find Jiub (NexusID: 5169) - Iconic post-main-quest adventure
+12. Legacy of the Blades (NexusID: ???) - Blades faction questline expansion
+13. Maggots and Graverobbers (NexusID: 57509) - Crypt-diving adventure quest
+14. Nibby's Fixes - Wishmaster Compatibility Patch (NexusID: ???) - Patch for Wishmaster
+15. Of Pillows and Peril (NexusID: 49491) - Romance/mystery quest
+16. Pilgrimage of Storm and War (NexusID: 55969) - Storm Atronach questline
+17. Pilgrims in Peril (NexusID: ???) - Temple/pilgrimage questline
+18. Scrolls of The Nine Barriers (NexusID: 45831) - Daedric quest expansion
+19. Selfishness of the Sea (NexusID: ???) - Underwater/mer-related quest
+20. The Dream is the Door (NexusID: 47423) - Surreal dreamscape quest
+21. The Doors of Oblivion (NexusID: 44398) - Daedric Plane questline [CRITICAL]
+22. The Doors of Oblivion 1.4 Extras and Fixes (NexusID: 44398) - Patch set for above
+23. The Doors of Oblivion Patches - Ashfall & Summoning (NexusID: 44398) - Mod-compatible patches
+24. The Fires of Orc (NexusID: ???) - Orc clan questline
+25. The Garden of Dreams (NexusID: ???) - Magical mystery quest
+26. The Imperial Dwemer Society (NexusID: 45225) - Dwemer research faction quest [CRITICAL]
+27. The Imperial Dwemer Society Refreshed (NexusID: 57848) - Updated version of above
+28. The Mysterious Affair of Sara Shenk (NexusID: 52968) - Mystery quest [CRITICAL BCOM/MIP]
+29. The Scholar of Dagon Fel (NexusID: 56773) - Scholar questline at Dagon Fel
+30. The Scent of Suspicion (NexusID: 55529) - Investigation/detective quest
+31. Therana vs Trerayna (NexusID: ???) - NPC conflict resolution questline
+32. Velkyr's Unpaid Internship (NexusID: ???) - Humorous questline
+33. Vivec Lighthouse Keeper - Questline (NexusID: ???) - Vivec questline [LOAD ORDER]
+34. What The Heart Kneads (NexusID: ???) - Cooking/baker questline
+35. Whispers of Hermaeus Mora or Forgotten Depths of Ald Redaynia (NexusID: ???) - Daedric lore quest
+
+Post-Game/Adventure Quests:
+36. Wishmaster - A Clavicus Vile Daedric Questline (NexusID: ???) - Daedric Prince quest [CRITICAL]
+
+================================================================================
+KNOWN CONFLICTS & CRITICAL ISSUES
+================================================================================
+
+[CRITICAL] CONFLICT 1: THE MYSTERIOUS AFFAIR OF SARA SHENK - BCOM INCOMPATIBLE
+=============================================================================
+Mod: The Mysterious Affair of Sara Shenk (NexusID: 52968)
+Issue: TWO VERSIONS EXIST
+  - 'Mysterious_Affair_Sara_Shenk.esp' - Vanilla version
+  - 'Mysterious_Affair_Sara_Shenk - BCOM.esp' - BCOM-compatible version
+
+Conflict Status:
+  ❌ CURRENTLY LOADING: Checking which version is in modlist.txt...
+  ⚠️ USER NOT USING BCOM - Using standalone version is CORRECT
+
+Patch Availability:
+  ⚠️ PATCH EXISTS: "Mysterious_Affair_Sara_Shenk MIP.esp"
+     - Required if BOTH: "Mysterious_Affair_Sara_Shenk.esp" AND "MorrowindInteriorsProject.esp" active
+     - Load order: MorrowindInteriorsProject → Sara Shenk Main → Sara Shenk MIP patch
+  
+  ❌ POTENTIAL ISSUE: If using both BCOM standalone Sara Shenk AND MIP, 
+     the patch may need the BCOM version. Not documented in mlox for standalone.
+
+Recommendation: CHECK modlist.txt for which version is active. If MIP is active,
+confirm the standalone version works with MIP patch or source the BCOM-compatible patch.
+
+---
+
+[CRITICAL] CONFLICT 2: THE IMPERIAL DWEMER SOCIETY - MULTIPLE VERSIONS
+====================================================================
+Mod: The Imperial Dwemer Society (NexusID: 45225, 57848)
+Issue: TWO VERSIONS EXIST in modlist_working.txt
+  Line 26: "The Imperial Dwemer Society" (original, NexusID 45225)
+  Line 27: "The Imperial Dwemer Society Refreshed" (updated, NexusID 57848)
+
+Conflict Status:
+  ❌ DUPLICATES DETECTED - BOTH VERSIONS ARE LOADED
+  
+Load Order Rules (from mlox_user.txt):
+  [Order]
+    The Imperial Dwemer Society.esp
+    TheGoblinLab*.esp
+  
+  [Order]
+    The Imperial Dwemer Society.esp
+    Morrowind Advanced*.esp
+  
+  [Order]
+    The Imperial Dwemer Society.esp
+    Creatures.esp
+  
+  [Conflict]
+    These mods are incompatible:
+    The Imperial Dwemer Society.esp
+    OAAB - The Ashen Divide.esp
+
+CRITICAL FINDING:
+  • Loading BOTH original+refreshed versions may cause quest duplication
+  • mlox rules don't explicitly forbid both, but this is likely unintentional
+  • Recommend: CHOOSE ONE VERSION (keep "Refreshed" = v57848)
+
+---
+
+[CRITICAL] CONFLICT 3: THE DOORS OF OBLIVION - PATCH MANAGEMENT
+===========================================================
+Mod: The Doors of Oblivion (NexusID: 44398) + patches
+Issue: MULTIPLE RELATED FILES IN MODLIST
+  Line 21: "The Doors of Oblivion" (base)
+  Line 22: "The Doors of Oblivion 1.4 Extras and Fixes"
+  Line 23: "The Doors of Oblivion Patches - Ashfall & Summoning"
+
+Load Order Rules (from mlox user searchresults):
+  ⚠️ These are patches/add-ons; likely require correct load order
+  • "The Doors of Oblivion" MUST load BEFORE all patches
+  • Patches must be in LOAD ORDER: Extras/Fixes → Ashfall & Summoning patches
+
+Potential Interactions:
+  • Ashfall integration (line 23) - interacts with SECTION 15 Ashfall system mods
+  • Summoning integration - interacts with spell/summoning system elsewhere
+
+Recommendation: Verify in load_order_tweaked_compact.txt that patches load AFTER base mod.
+
+---
+
+[CRITICAL] CONFLICT 4: THE DOORS OF OBLIVION - ASHFALL INTERACTION
+=============================================================
+Mod: "The Doors of Oblivion Patches - Ashfall & Summoning"
+Issue: CROSS-SECTION INTERACTION with SECTION 15 gameplay mods
+
+Interaction with SECTION 15:
+  • Ashfall mod (core gameplay survival system) must load in specific order
+  • This patch bridges quest mod + survival mod interaction
+  
+Required Check:
+  ⚠️ VERIFY: Is base Ashfall mod present in SECTION 15?
+  ⚠️ VERIFY: Patch loads AFTER Ashfall.esp?
+  
+Note: user has Ashfall mods scattered in SECTION 15 (Ashfall Bushcrafting for Realistic Repair)
+      Need to verify Ashfall core is present.
+
+---
+
+[IMPORTANT] WISHMASTER - COMPATIBILITY PATCH PRESENT
+=================================================
+Mod: Wishmaster - A Clavicus Vile Daedric Questline
+Dependency: Line 14 has explicit patch: "Nibby's Fixes - Wishmaster Compatibility Patch"
+
+Status: ✓ PATCH PRESENT - Load order correct (Wishmaster base exists in line 36, patch at line 14)
+
+Note: This patch likely handles overlaps with other quest mods or gameplay systems.
+
+================================================================================
+LOAD ORDER DEPENDENCIES (from mlox_user.txt)
+================================================================================
+
+[LOAD ORDER] 1: ASTROLOGIAN'S GUILD
+====================================
+[Order]
+  Spines of Madness <VER>.esp
+  Astrologians Guild.esp
+
+Issue: Spines of Madness must load BEFORE Astrologian's Guild
+Status: ❓ CHECK if "Spines of Madness" is in modlist (may be missing)
+
+[Order]
+  Sheogorad - Groves of the North.esp
+  Astrologians Guild.esp
+
+Issue: Cell name conflict (TES3Merge fixes automatically)
+Status: ⚠️ IF TES3Merge active, this is handled; otherwise watch for cell issues
+
+---
+
+[LOAD ORDER] 2: VIVEC LIGHTHOUSE KEEPER QUESTLINE
+===============================================
+[Order] ; ( Ref: reported by MwGek, the author of Vivec Lighthouse, on Discord )
+  Vivec_Lighthouse.esp
+  Vivec Lighthouse Questline.esp
+
+Issue: Vivec Lighthouse MUST load BEFORE quest plugin
+Status: ❓ CHECK if "Vivec_Lighthouse.esp" (base structure mod) is in load order
+        This is likely in SECTION 16 (WORLDSPACE EXPANSIONS) line entries
+        Need to verify both plugins are present and in correct sequence
+
+---
+
+[LOAD ORDER] 3: MYSTERIOUS AFFAIR - IF MIP PATCH USED
+==================================================
+[Order]
+  MorrowindInteriorsProject.esp
+  Mysterious_Affair_Sara_Shenk.esp
+  Mysterious_Affair_Sara_Shenk MIP.esp
+
+Status: ✓ IF patch required, this load order should be observed automatically
+
+---
+
+[LOAD ORDER] 4: THE DOORS OF OBLIVION PATCHES
+==============================================
+Base plugin must load before ALL patches:
+  The Doors of Oblivion.esp
+    ↓ (must load before)
+  The Doors of Oblivion 1.4 Extras and Fixes.esp
+    ↓ (must load before)
+  The Doors of Oblivion Patches - Ashfall & Summoning.esp
+
+Status: ⚠️ VERIFY current modlist.txt load order matches this sequence
+
+===
+
+[LOAD ORDER] 5: IMPERIAL DWEMER SOCIETY - BTBGI PATCH INTERACTIONS
+============================================================
+From mlox:
+[Order]
+  Astrologians Guild.esp
+  BTBGIsation - Astrologians Guild.esp
+
+[Order]
+  Sotha Sil Expanded.esp
+  BTBGIsation - Sotha Sil Expanded.esp
+
+Status: If BTBGIsation patches exist in modlist, these must be ordered correctly.
+Check SECTION 15 (CHARACTER/GAMEPLAY) for BTBGIsation mod presence.
+
+---
+
+[LOAD ORDER] 6: FACTION & PROGRESSION QUESTLINES - COMPREHENSIVE SEQUENCE
+==================================================================
+SOURCE: mlox_user_suggested.txt (line 648 comprehensive ORDER rule + line 653 separate block rule)
+
+REORGANIZED SEQUENCE (modlist_working.txt SECTION 5, lines 217-224):
+=========================================================================
+
+1. Therana vs Trerayna (Tel Branora)
+   └─ Status: ✓ LOAD FIRST in sequence (location-dependent Tel Branora quest)
+   └─ Reason: Establishes Tel Branora wizard conflict context for Telvanni region
+   └─ Dependency: Tel Branora location mod must load in LEFT PANEL before this quest
+
+2. Legacy of the Blades
+   └─ Status: ✓ LOAD SECOND (mid-sequence, before Magical Missions)
+   └─ Reason: Establishes Blades faction progression framework
+   └─ Dependency: Must load before Magical Missions due to overlapping cell modifications
+   └─ mlox rule: ORDER "Therana vs Trerayna (Tel Branora)" | "Legacy of the Blades"
+
+3. Magical Missions Recharged
+   └─ Status: ✓ LOAD THIRD (after Legacy of Blades)
+   └─ Reason: Mages Guild expansion builds on faction framework
+   └─ Dependency: Legacy must load first to avoid NPC/cell conflicts
+   └─ mlox rule: ORDER "Legacy of the Blades" | "Magical Missions Recharged"
+
+4. Under Masser's Gaze
+   └─ Status: ⚠️ ORDERED CORE but belongs in SEPARATE BLOCK per mlox line 653
+   └─ Reason: Khajiit Mages Guild investigation (distinct from Caldera MG)
+   └─ Dependency: Loads after organized core; separate thematic grouping recommended
+   └─ Note: User keeps in Faction block for organizational simplicity; document separation intent
+
+5. Astrologian's Guild
+   └─ Status: ✓ INDEPENDENT (no mlox sequence constraint with Therana/Legacy/Magical)
+   └─ Reason: Guild system operates in Sheogorad; no cell overlap with above
+   └─ Dependency: No prerequisites; can load anywhere after core sequence
+   └─ Historical note: Spines of Madness must load BEFORE this IF both present
+   └─ Current status: Spines of Madness NOT in user's modlist → no constraint
+
+6. Join the Dissident Priests
+   └─ Status: ✓ INDEPENDENT
+   └─ Reason: Faction expansion; no recorded conflicts with above
+   └─ Dependency: No prerequisites documented
+
+7. Tamriel Rebuilt Introduction Quest - Help a Khaziit reach the City of Good People
+   └─ Status: ✓ INDEPENDENT
+   └─ Reason: TR-region quest; no conflicts with Vvardenfell faction quests
+   └─ Dependency: Requires Tamriel Rebuilt location mod (already in modlist)
+
+EXCLUDED MOD (MOVED TO DAEDRIC SECTION):
+--------
+Scrolls of The Nine Barriers (NexusID: 45831)
+└─ Classification: DAEDRIC QUEST EXPANSION (not faction quest)
+└─ mlox categorization: Belongs in DAEDRIC SHRINE & PRINCE QUESTLINES section
+└─ Reason: Quest mechanics involve Daedric prince challenges, not faction progression
+└─ New location: modlist_working.txt, DAEDRIC SHRINE section (after Imperial Dwemer Society)
+
+KEY INSIGHT: SPINES OF MADNESS CONDITIONAL DEPENDENCY
+=====================================================
+mlox rule found in mlox_user_suggested.txt states:
+  "Order: Spines of Madness <VER>.esp | Astrologians Guild.esp"
+
+Impact: IF Spines of Madness present → load BEFORE Astrologian's Guild
+Status: ✓ USER CONFIRMED ABSENCE ("I don't have spines of madness")
+Consequence: No constraint on Astrologian's Guild load position; can load anywhere
+
+================================================================================
+CROSS-MOD INTERACTIONS & SYSTEM DEPENDENCIES
+=============================================
+
+[INTERACTION 1] ASTROLOGIAN'S GUILD - CELL CONFLICT WITH SHEOGORAD
+===============================================================
+Mod: Astrologian's Guild
+Affected Mod: Sheogorad - Groves of the North (location mod in SECTION 16?)
+Issue: Cell name conflict (both touch same cell)
+Status: TES3Merge resolves automatically (no manual action needed)
+Recommendation: Ensure TES3Merge is running post-merge to fix
+
+---
+
+[INTERACTION 2] WIZARDMASTER - NPC/LOCATION INTERACTIONS
+==================================================
+Mod: Wizardmaster (if present - not in SECTION 12, check elsewhere)
+Related Quest Mods: Multiple quest mods may touch Mage's Guild locations
+Status: Cross-check with MAGES GUILD quests in locations
+
+---
+
+[INTERACTION 3] THE IMPERIAL DWEMER SOCIETY - CREATURE BALANCING
+============================================================
+Mod: The Imperial Dwemer Society
+Affected Mods (from mlox):
+  - TheGoblinLab*.esp (creatures/creatures spawn mods)
+  - Creatures.esp (creature balance)
+  - Morrowind Advanced*.esp (combat/balance)
+  - OAAB - The Ashen Divide.esp (INCOMPATIBLE - do NOT load together)
+
+Finding: Imperial Dwemer Society adds Dwemer creatures/NPCs that may conflict
+         with creature balance mods elsewhere in load order.
+
+Status: ⚠️ CHECK if any of these creature balance mods active:
+        - OAAB - The Ashen Divide (mlox says INCOMPATIBLE - should NOT be present)
+        - Creatures and Critters (in SECTION 13B - FAUNA)
+        - Any other creature mods in SECTION 13B
+
+---
+
+[INTERACTION 4] MYSTERIOUS AFFAIR OF SARA SHENK - MORROWIND INTERIORS PROJECT
+===================================================================
+Mod: The Mysterious Affair of Sara Shenk
+Affected Mod: Morrowind Interiors Project (MIP) - if active
+Issue: Two versions needed (standard vs BCOM)
+Status: ✓ Patch exists in mod archive (must download separately if deploying MIP)
+
+---
+
+[INTERACTION 5] DOORS OF OBLIVION - ASHFALL SURVIVAL SYSTEM
+=======================================================
+Mod: The Doors of Oblivion + Ashfall patch
+Affected System: Ashfall (hunger/thirst/fatigue system in SECTION 15)
+Interaction: Patch integrates quest mod with survival mechanics
+             (e.g., quests trigger survival challenges, food/rest needed)
+
+Requirement: Both base mod AND patch required; patch loads after base Ashfall
+
+Status: ⚠️ CHECK SECTION 15 for Ashfall base mod presence
+
+---
+
+[INTERACTION 6] QUESTS X COMPANIONS (CROSS-SECTION HOTSPOT)
+=======================================================
+Adjacent Sections: SECTION 12 (QUESTS) and SECTION 12B (COMPANIONS)
+Potential Issues:
+  • Companion mods may add new NPCs that quest mods edit (location, dialogue, tasks)
+  • Example: If "The Mysterious Affair of Sara Shenk" involves NPC Sara Shenk,
+    and a companion mod adds a competing NPC in same location
+  • Quest mods may restrict companion access to certain areas (quest-locked areas)
+
+Known Companions in SECTION 12B:
+  - Julan (base isolated; patches in SECTION 14 - now SECTION 16 WORLDSPACE)
+  - OIIA Cat (Ethel) Follower
+  - Companionable Cats
+  - Corgi Companion
+  - Cory - Dog Companion
+  - Kill Command
+  - The Guar Whisperer
+  - Silt Striders in the Wild
+
+Status: ⚠️ LOW RISK for animal companions; moderate risk if Companions affect human NPCs
+        e.g., "Of Pillows and Peril" involvement check
+
+---
+
+[INTERACTION 7] QUESTS X FLORA/FAUNA (CROSS-SECTION)
+================================================
+Adjacent Sections: SECTION 12 (QUESTS) and SECTION 13 (FLORA/FAUNA)
+Potential Interactions:
+  • Quest mods editing creature spawn points (may conflict with fauna rebalance)
+  • Example: "The Fires of Orc" may spawn orc creatures; "Creatures and Critters" may rebalance them
+  • Flora mods affecting quest locations (new plants/trees in quest areas)
+
+Status: ⚠️ MEDIUM RISK - depends on which quest mods touch creature/flora spawn rates
+
+---
+
+[INTERACTION 8] QUESTS X UI/HUD (CROSS-SECTION)
+===========================================
+Adjacent Section: SECTION 14 (UI & HUD)
+Potential Interactions:
+  • Quest mods may add custom quest markers (compass, map icons, HUD labels)
+  • UI mods may conflict with quest marker display
+  • Example: "Better Questlist" (UI) may format quest names from "The Doors of Oblivion" differently
+
+Status: ✓ LOW RISK - most UI mods are non-conflicting "overlay" additions
+        No known hard conflicts between UI expansion and quest mods
+
+================================================================================
+MISSING/POTENTIAL DEPENDENCY ISSUES
+====================================
+
+[MISSING?] Vivec Lighthouse Base Structure
+===========================================
+Mod Referenced: Vivec_Lighthouse.esp (required BEFORE quest plugin)
+Status: ❓ Not confirmed in modlist; check SECTION 16 (worldspace)
+If Missing: "Vivec Lighthouse Keeper - Questline" will have orphaned quest objectives
+
+Recommendation: SEARCH modlist for "Vivec Lighthouse" base structure mod
+
+---
+
+[MISSING?] Spines of Madness
+=============================
+Mod Referenced: Spines of Madness <VER>.esp (required BEFORE Astrologian's Guild)
+Status: ❓ Not confirmed in modlist
+If Missing: Astrologian's Guild may have cell conflicts or orphaned objectives
+
+Recommendation: SEARCH modlist for "Spines of Madness"
+
+---
+
+[MISSING?] Base Ashfall Mod
+===========================
+Mod Referenced: Ashfall.esp (required for "The Doors of Oblivion Patches - Ashfall & Summoning")
+Status: ✓ LIKELY PRESENT - "Ashfall Bushcrafting for Realistic Repair" found in SECTION 15
+        But need to confirm base Ashfall.esp is present (not just addons)
+
+Recommendation: SEARCH SECTION 15 for "Ashfall.esp" or "Ashfall - Expanded Options.*esp"
+
+================================================================================
+VERSION CONFLICTS & PLUGIN VARIANTS
+===================================
+
+[VARIANT] The Imperial Dwemer Society - TWO VERSIONS IN MODLIST
+==========================================================
+Current Status: BOTH versions loaded (lines 26-27)
+  Line 26: "The Imperial Dwemer Society" (original, 45225?)
+  Line 27: "The Imperial Dwemer Society Refreshed" (newer, 57848)
+
+Analysis: 
+  • The "Refreshed" version is likely a bug-fix replacement
+  • Loading both may cause quest duplication or conflicting quest markers
+  • mlox does NOT forbid both (no explicit [CONFLICT] rule)
+
+Recommendation: **REMOVE LINE 26** - Keep only "The Imperial Dwemer Society Refreshed" (line 27)
+                This is a version update, not an addon
+
+---
+
+[VARIANT] The Mysterious Affair of Sara Shenk - BCOM/VANILLA CHOICE
+==========================================================
+Current Status: Need to verify which version is in modlist.txt
+
+If using Vanilla (non-BCOM) version:
+  ✓ Correct for standalone city mods
+  ⚠️ If MIP (Morrowind Interiors Project) also active, need MIP patch
+
+If BCOM version is loaded:
+  ❌ WRONG - User is not using BCOM (using standalone city mods per instructions)
+  
+Recommendation: Verify modlist.txt uses vanilla version, not BCOM version
+
+---
+
+[VARIANT] The Doors of Oblivion - WHICH .esp FILE?
+============================================
+Current Status: 3 related files in modlist
+  Line 21: "The Doors of Oblivion" (base or variant?)
+  Line 22: "The Doors of Oblivion 1.4 Extras and Fixes"
+  Line 23: "The Doors of Oblivion Patches - Ashfall & Summoning"
+
+Analysis:
+  Line 21 could be ONE of these:
+    - Doors_of_Oblivion.esp (base)
+    - Doors of Oblivion (BCOM).esp (BCOM-specific)
+    - Doors of Oblivion (Standalone).esp (non-BCOM)
+
+Nexus notes indicate standalone versions exist
+
+Recommendation: Check modlist.txt plugin names to confirm standalone versions are used
+                (not BCOM variants, per user's choice of standalone city mods)
+
+================================================================================
+SUMMARY OF ACTION ITEMS
+========================
+
+PRIORITY 1 - CRITICAL (Fix Before Game Load)
+=============================================
+1. ❌ VERIFY: Remove duplicate "The Imperial Dwemer Society" (choose Refreshed version only)
+2. ❌ VERIFY: Confirm "The Mysterious Affair of Sara Shenk" is vanilla version (not BCOM)
+3. ❌ VERIFY: Confirm "The Doors of Oblivion" variant is standalone (not BCOM)
+4. ❌ SEARCH for "Vivec_Lighthouse.esp" (base structure) in modlist - add if missing
+5. ❌ SEARCH for "Spines of Madness" in modlist - add if missing
+6. ❌ VERIFY load order: Vivec_Lighthouse → Vivec_Lighthouse_Questline in load_order_tweaked_compact.txt
+7. ❌ VERIFY load order: Doors base → Doors patches → Ashfall patches sequence
+
+PRIORITY 2 - IMPORTANT (Verify After Load)
+================================================
+8. ⚠️ Check SECTION 15 for base Ashfall.esp (required for Doors patches)
+9. ⚠️ Cross-check SECTION 15 for BTBGIsation patches (if BTBGIsation patches exist, verify load order)
+10. ⚠️ Verify SECTION 13B (FAUNA) creature balance mods don't conflict with Imperial Dwemer Society
+11. ⚠️ Test quest markers display correctly (UI expansion + quest mods integration check)
+12. ⚠️ If MIP active, verify MIP patch for Sara Shenk is available (not in modlist yet)
+
+PRIORITY 3 - INFORMATIONAL (Document Only)
+================================================
+13. 📝 Document quest mod crossfade interactions with companions (testing after implementation)
+14. 📝 Document quest mod interactions with flora/fauna rebalancers (testing after implementation)
+15. 📝 Add mlox rules to mlox_user_suggested.txt for newly-added quest mods (Astrologian's Guild, etc.)
+
+================================================================================
+RECOMMENDATIONS FOR FUTURE OPTIMIZATION
+=========================================
+
+1. **Quest Mod Patching Framework**
+   - Many quest mods need compatibility patches for each other
+   - Consider creating master quest compatibility patches (TES3Merge? tes3cmd multipatching?)
+
+2. **Load Order Documentation**
+   - Add explicit load order comments in load_order_tweaked_compact.txt for quest chains
+   - Example: "Find Jiub (5169) → Legacy of the Blades → Wishmaster chain"
+
+3. **Companion Integration Testing**
+   - Quest-specific tests needed: Can companions access quest areas? Do quest NPCs appear?
+   - Test particularly with: Of Pillows and Peril (romance), Mysterious Affair (detective NPC)
+
+4. **Version Management**
+   - Create decision matrix for quest mods with multiple versions (e.g., X2 mod, BCOM vs standalone)
+   - Add version check to mlox rules
+
+5. **Ashfall Integration**
+   - Consider centralizing all Ashfall/survival patches next to base Ashfall in SECTION 15
+   - Or create dedicated ASHFALL PATCHES subsection
+
+================================================================================
+END OF ANALYSIS
+EOF

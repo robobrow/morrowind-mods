@@ -1,0 +1,237 @@
+================================================================================
+MLOX RULES (RIGHT SIDE) vs RANDOMPAL'S IMPLEMENTATION (LEFT SIDE)
+================================================================================
+Date: 2026-02-11
+Purpose: Understand if LEFT side follows mlox plugin rules or uses different logic
+
+================================================================================
+WHAT MLOX_BASE.TXT SAYS (RIGHT PANEL — PLUGIN LOAD ORDER):
+================================================================================
+
+[NearStart] — EARLY in plugin order:
+  - Morrowind.esm
+  - Tribunal.esm
+  - Bloodmoon.esm
+  - Bloodmoon Rebalance.esp ← REBALANCE PATCH goes EARLY
+  - tribunal rebalance.ESP ← REBALANCE PATCH goes EARLY
+
+[Order] — SPECIFIC SEQUENCE:
+  - Morrowind.esm BEFORE Tribunal.esm (order matters)
+  - Tribunal.esm BEFORE Bloodmoon.esm (order matters)
+
+KEY MLOX LOGIC FOR RIGHT SIDE:
+  1. Base expansions (Tribunal, Bloodmoon) should load EARLY (NearStart)
+  2. Rebalance patches should ALSO load EARLY
+  3. Data packs (Tamriel_Data, OAAB_Data) have NO specific order rule
+     - They're ESMs, so they float to top via ESM mechanics anyway
+     - No [ORDER] rule constrains OAAB vs Tamriel_Data
+     - No [ORDER] rule constrains Project Cyrodiil vs data packs
+  4. Rules for other mods define dependencies (REQUIRES Tamriel_Data.esm)
+     - But don't dictate absolute LEFT panel asset priority
+
+STATUS: mlox is designed for plugin load order (RIGHT), NOT asset priority (LEFT)
+
+================================================================================
+WHAT RANDOMPAL DOES (LEFT PANEL — ASSET PRIORITY ORDER):
+================================================================================
+
+PRIORITY 0002-0003 (ABSOLUTE TOP):
+  - DLC: Tribunal (ESM base expansion)
+  - DLC: Bloodmoon (ESM base expansion)
+
+PRIORITY 0005-0013 (EARLY — DATA PACKS & FRAMEWORKS):
+  - Core_separator
+  - OAAB_Data (ESM — foundation data)
+  - OAAB_Data (HD) (textures/meshes)
+  - Dr_Data (data pack)
+  - herbert lib (framework library)
+  - Tamriel_Data (ESM — foundation data)
+  - Patch for Tamriel_Data v11.0 (patch)
+  - Tamriel_Data Graveyard (addendum)
+  - SOV_Data (data pack)
+  - An Addendum to Tamrielic Lore Data (lore pack)
+
+PRIORITY 0022-0057 (GROUPED CONTENT — TAMRIEL REBUILT SECTION):
+  - TR_Mainland and ALL Tamriel Rebuilt content in one block
+  - 36 mods all related to Tamriel Rebuilt
+
+PRIORITY 0058-0075 (GROUPED CONTENT — PROJECT CYRODIIL SECTION):
+  - Project Cyrodiil and ALL Project Cyrodiil content in one block
+
+PRIORITY 0066-0075 (GROUPED CONTENT — SKYRIM HOME OF NORDS SECTION):
+  - SHOTN and all SHOTN-specific content together
+
+PRIORITY 0076-0080 (BUGFIXES SECTION):
+  - Patch for Purists (PfP.esm) ← EARLY, per mlox NearStart
+  - Expeditious Exit
+  - Expansion Delay
+  - Doors Anti Stuck
+  - Update AI Faster
+
+PRIORITY 0082-0116 (GROUPED CONTENT — SOLSTHEIM SECTION):
+  - Solstheim mods
+  - Bloodmoon Rebalance (0091) ← Loads HERE, NOT at top (CONTRARY to mlox NearStart!)
+  - Interesting Outfits - Solstheim
+
+PRIORITY 0266 (VERY LATE — CONTENT AREA):
+  - All Races and Classes Unlocked ← Loads HERE, NOT at top (far from data packs!)
+
+PRIORITY 0417 (EVEN LATER — TRIBUNAL CONTENT):
+  - Tribunal Rebalance ← Loads HERE, NOT early (CONTRARY to mlox NearStart!)
+
+PRIORITY 0502 (VERY LATE — WATER/SHADER AREA):
+  - Waters of Morrowind ← Loads HERE, NOT with core data packs!
+
+================================================================================
+COMPARISON MATRIX:
+================================================================================
+
+MOD                              | MLOX RULE (RIGHT)      | RANDOMPAL (LEFT)    | MATCH?
+---------------------------------+------------------------+---------------------+------
+Tribunal.esm                     | NearStart, Order 2nd  | Priority 0002       | ✓ EARLY
+Bloodmoon.esm                    | NearStart, Order 3rd  | Priority 0003       | ✓ EARLY
+Bloodmoon Rebalance.esp          | NearStart (line 66)   | Priority 0091       | ✗ LATE
+tribunal rebalance.ESP           | NearStart (line 67)   | Priority 0417       | ✗ VERY LATE
+OAAB_Data.esm                    | No [Order] rule       | Priority 0005       | — N/A (ESM)
+Tamriel_Data.esm                 | No [Order] rule       | Priority 0009       | — N/A (ESM)
+Project Cyrodiil                 | No [Order] rule       | Priority 0058       | — N/A
+Tamriel Rebuilt                  | No [Order] rule       | Priority 0029       | — N/A
+SOV_Data                         | No [Order] rule       | Priority 0012       | — N/A
+All Races and Classes            | No [Order] rule       | Priority 0266       | — N/A
+Waters of Morrowind              | No [Order] rule       | Priority 0502       | — N/A
+
+OBSERVATION:
+- Base expansion ESMs: ✓ Randompal follows mlox (early)
+- Rebalance patches: ✗ Randompal IGNORES mlox NearStart (loads late)
+- Data packs: — mlox has no rules, Randompal groups them early
+- Content packs: — mlox has no rules, Randompal groups by category
+
+================================================================================
+RANDOMPAL'S LIKELY PHILOSOPHY (DEDUCED):
+================================================================================
+
+HYPOTHESIS 1: LEFT is NOT for plugin order, it's for ASSET priority
+  - LEFT side (modlist) = visual asset overrides (textures, meshes, sounds)
+  - RIGHT side (plugin order) = game logic execution (scripts, quests, items)
+  - They're SEPARATE concerns, so no need to match
+
+HYPOTHESIS 2: LEFT side groups by CONTENT TYPE, not by execution order
+  - Rebalance patches (.esp files) have NO visual assets (optional)
+  - Therefore, they don't need priority in asset cascade
+  - Load them with their CONTENT (Solstheim mods load with rebalance)
+  - NOT at top with data foundations
+
+EVIDENCE FOR HYPOTHESIS 2:
+  - Bloodmoon Rebalance.esp is a plugin, not asset-heavy
+  - It loads with Solstheim content (0091), which is THEMATIC
+  - Tribunal Rebalance loads with Tribunal content much later (0417)
+  - All Races and Classes is pluginless/light, loads with content
+  - Waters of Morrowind (probably pluginless) loads with visual/water area
+
+HYPOTHESIS 3: LEFT side prioritizes DATA INHERITANCE over mlox rules
+  - Core data packs (OAAB, Tamriel, SOV) load TOP-TO-MID
+  - Content that BUILD ON them (TR, PC, SHOTN) load AFTER
+  - Rebalances load with their REGION/CONTENT
+  - This respects both inheritance AND logical grouping
+
+EVIDENCE FOR HYPOTHESIS 3:
+  - OAAB_Data before Tamriel_Data (OAAB provides foundational assets)
+  - Tamriel_Data before TR/PC (TR/PC build on it)
+  - TR content all grouped together as a BLOCK
+  - PC content all grouped together as a BLOCK
+  - Solstheim content all grouped with rebalance
+
+================================================================================
+EARLY BLOCKS IN RANDOMPAL'S MODLIST (0000-0100):
+================================================================================
+
+BLOCK 0000-0001 (MERGES - Unmanaged):
+  Merged Lands, XE Sky Variations
+  — WHY: These are outputs from TES3Merge/generation, not source mods
+
+BLOCK 0002-0003 (BASE DLC ESMs):
+  Tribunal, Bloodmoon
+  — WHY: Game requires these. mlox rules say EARLY. Randompal follows.
+
+BLOCK 0004 (SEPARATOR):
+  Core_separator
+  — WHY: Visual marker before core data packs
+
+BLOCK 0005-0020 (CORE DATA PACKS & FRAMEWORKS):
+  OAAB_Data (+ HD), Dr_Data, herbert lib, Tamriel_Data (+ patches), 
+  SOV_Data, Addendum to Tamrielic Lore, DoO, herbalism meshes, library stuff
+  — WHY: These are DATA FOUNDATIONS. Everything else builds on these.
+  — ORDER WITHIN BLOCK: OAAB before Tamriel (OAAB assets provide base layer)
+  — These enable all location/expansion mods that follow
+
+BLOCK 0021 (SEPARATOR):
+  PTR_separator
+  — WHY: Visual break before Tamriel Rebuilt section
+
+BLOCK 0022-0057 (TAMRIEL REBUILT — GROUPED SECTION):
+  TR_Mainland, TR patches, TR homes, TR quests, TR visual fixes
+  — WHY: All TR-related content grouped by LOCATION/MOD
+  — These all depend on Tamriel_Data (loaded earlier)
+  — Asset priority: TR assets can override Vvardenfell base if needed
+
+BLOCK 0058-0075 (PROJECT CYRODIIL — GROUPED SECTION):
+  PC_Data (implicit), PC homes, PC quests, PC visual fixes
+  — WHY: All PC-related content grouped by LOCATION/MOD
+
+BLOCK 0076-0080 (BUGFIXES):
+  Patch for Purists (esm!), Expeditious Exit, Expansion Delay
+  — WHY: FOUNDATION FIXES (before content is added)
+  — These fix vanilla/expansion bugs, so load early BUT after DLCs
+
+BLOCK 0082-0116 (SOLSTHEIM & BLOODMOON — GROUPED SECTION):
+  Solstheim overhaul mods, Bloodmoon Rebalance (loads with content!),
+  Interesting Outfits - Solstheim
+  — WHY: All Bloodmoon/Solstheim content grouped
+  — Rebalance loads with REGION, not plugin-execution priority
+
+================================================================================
+CONCLUSION:
+================================================================================
+
+RANDOMPAL DOES NOT FOLLOW MLOX RULES FOR LEFT SIDE:
+
+1. **mlox_base.txt ONLY applies to RIGHT panel (plugin order)**
+   - It has specific [Order] rules for PLUGINS
+   - But NO rules for ASSET priority on LEFT side
+
+2. **Randompal's LEFT side philosophy is DIFFERENT:**
+   - GROUP by CONTENT TYPE (TR, PC, Solstheim, Bugfixes)
+   - Put FOUNDATIONS first (data packs, libraries)
+   - Put PATCHES/REBALANCES with their REGION
+   - Respect INHERITANCE (data before content)
+   - NOT about plugin execution order
+
+3. **Why Bloodmoon Rebalance is late (LEFT) vs early (RIGHT)?**
+   - RIGHT (plugin order): Needs to execute early to patch Bloodmoon.esm entry
+   - LEFT (asset priority): Has minimal assets, so no priority needed
+     Load it with Solstheim content for LOGICAL grouping
+
+4. **mlox rules apply to RIGHT, not LEFT:**
+   - User is working on LEFT first (correct approach)
+   - When we move to RIGHT, we'll apply mlox rules then
+
+================================================================================
+IMPLICATIONS FOR modlist_working.txt SECTION 2:
+================================================================================
+
+OUR SECTION 2 (CONSOLIDATED) vs RANDOMPAL'S MODEL (DISTRIBUTED):
+
+IF we keep SECTION 2 consolidated:
+  - Should follow INHERITANCE model: Data packs first, content after
+  - Should follow ASSET LOGIC: Only reorder if visual conflicts exist
+  - Should NOT use mlox plugin rules (those are for RIGHT side)
+
+IF we adopt Randompal's distributed model:
+  - Separate SECTION 2 into DATA-ONLY
+  - Move TR, PC, SHOTN content to later SECTIONS
+  - Group Solstheim/Bloodmoon rebalance later
+  - Keep Patch for Purists early (foundation fix)
+
+RECOMMENDATION:
+  Either approach works, but need to make a conscious choice about
+  whether we're doing asset priority (Randompal style) or mixed.

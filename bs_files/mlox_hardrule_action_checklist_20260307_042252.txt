@@ -1,0 +1,96 @@
+HARDRULE_ACTION_CHECKLIST_JSON: c:\Games\Steam\steamapps\common\Morrowind\bs_files\mlox_hardrule_action_checklist_20260307_042252.json
+TOTAL_MODS: 839
+ORDER_VIOLATION_CANDIDATES: 3
+REQUIRES_WITH_MISSING_ALIAS_CANDIDATES: 1
+ACTIVE_CONFLICT_LINE_HITS: 12
+
+SECTION SUMMARY (mods | hard-pressure mods | order-violation involvement):
+- === SECTION 10: PLAYER HOMES & STRONGHOLDS ===: 34 | 5 | 0
+- === SECTION 12: VISUALS, MESH/TEXTURE OVERRIDES & SHADERS ===: 72 | 6 | 1
+- === SECTION 13: LEGACY TAIL BLOCK (MIXED, ORDER PRESERVED) ===: 20 | 2 | 0
+- === SECTION 13A: TAIL - SHADERS & WATER FX ===: 14 | 0 | 0
+- === SECTION 13B: TAIL - DAEDRIC QUEST ARC ===: 16 | 1 | 1
+- === SECTION 13C: TAIL - VISUAL OVERRIDES ===: 42 | 0 | 0
+- === SECTION 13E: TAIL - LOOT & ECONOMY ===: 13 | 1 | 0
+- === SECTION 13G: TAIL - AMBIENCE & VISUAL ECOSYSTEMS ===: 19 | 4 | 0
+- === SECTION 13H: TAIL - FINAL CUTOUT ===: 6 | 0 | 0
+- === SECTION 1: CORE DATA, FOUNDATIONS & FIXES ===: 26 | 6 | 0
+- === SECTION 2: WORLDSPACES & REGIONAL FOUNDATIONS ===: 42 | 4 | 2
+- === SECTION 3: FRAMEWORKS, CRAFTING, ECONOMY & AUDIO ===: 53 | 3 | 1
+- === SECTION 4: QUESTS, COMPANIONS & NARRATIVE CONTENT ===: 57 | 4 | 0
+- === SECTION 5: FLORA, FAUNA & CREATURE ECOSYSTEM ===: 25 | 1 | 0
+- === SECTION 6: UI, HUD & PLAYER UX ===: 30 | 0 | 0
+- === SECTION 7: GAMEPLAY SYSTEMS, IMMERSION & UTILITIES ===: 73 | 2 | 0
+- === SECTION 7A: MINI-GAMES & SOCIAL PLAY MODS ===: 4 | 0 | 0
+- === SECTION 8: ANIMATION & CORE MESH ===: 7 | 0 | 0
+- === SECTION 9: SETTLEMENTS, CITIES & REGION-SPECIFIC LOCATION STACKS ===: 286 | 17 | 0
+
+TOP ORDER VIOLATION CANDIDATES (first 120):
+- mlox_base:5574 | expect SnowPrinceArmorReduxBMA BEFORE The Stone Halls of Solstheim - Reforged | actual lines 678>56
+  rule: Snow Prince Armor Redux.ESP
+- mlox_base:19082 | expect Thirsk Expanded-TOTSP compatible BEFORE thirskexpandedv | actual lines 70>69
+  rule: Thirsk Expanded.esp
+- mlox_base:30252 | expect Mod patches and fixes Compendium BEFORE Quest Voice Greetings | actual lines 856>128
+  rule: Quest Voice Greetings.ESP
+
+REQUIRES CANDIDATES WITH MISSING ALIASES (first 120):
+- mlox_base:40699 | mod=White Suran 2 - MD Edition | missing=[...] requires [basswalker's] whitesuran2.esp, or [melchior dahrk's] whitesuran2_md_edition.esp
+  rule: "WhiteSuran2_patch_vurt.esp [...] requires [Basswalker's] WhiteSuran2.esp or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+
+PER-MOD HARD PRESSURE (ORDER/REQUIRES/CONFLICT > 0)
+- Tamriel_Data | ORDER=1 REQUIRES=16 CONFLICT=0 PATCH=2 NOTE=1
+- Unofficial Morrowind Official Plugins Patched | ORDER=46 REQUIRES=4 CONFLICT=22 PATCH=1 NOTE=1
+- Patch for Purists | ORDER=0 REQUIRES=0 CONFLICT=3 PATCH=0 NOTE=0
+- Skip Tutorial | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- Dubdilla Location Fix | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- Expansion Delay | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- Tamriel Rebuilt | ORDER=2 REQUIRES=14 CONFLICT=9 PATCH=4 NOTE=0
+- The Stone Halls of Solstheim - Reforged | ORDER=5 REQUIRES=0 CONFLICT=5 PATCH=0 NOTE=0
+- thirskexpandedv | ORDER=6 REQUIRES=2 CONFLICT=2 PATCH=2 NOTE=0
+- Thirsk Expanded-TOTSP compatible | ORDER=3 REQUIRES=0 CONFLICT=1 PATCH=1 NOTE=0
+- Chalk 30 | ORDER=2 REQUIRES=2 CONFLICT=0 PATCH=0 NOTE=0
+- Quest Voice Greetings | ORDER=1 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- Minor patches and fixes - Tamriel Quest Voices | ORDER=1 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- Cutting Room Floor | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- OAAB Brother Junipers Twin Lamps | ORDER=9 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=1
+- Entertainers Expanded | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- From the Archives - Stuporstar's The Tea Mod | ORDER=1 REQUIRES=1 CONFLICT=0 PATCH=1 NOTE=1
+- Silt Striders in the Wild | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- Real Signposts | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- Holidays Across Tamriel - Vvardenfell | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- RR Mod Series - Holamayan Monastery Replacer | ORDER=1 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- The Tea Shop in Old Ebonheart | ORDER=1 REQUIRES=1 CONFLICT=0 PATCH=1 NOTE=1
+- lgnpc_nolore_ | ORDER=23 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=2
+- lgnpc_ebonheart_ | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- Rise of House Telvanni v1_52 | ORDER=2 REQUIRES=0 CONFLICT=2 PATCH=8 NOTE=9
+- Tel Branora Expansion | ORDER=0 REQUIRES=1 CONFLICT=0 PATCH=0 NOTE=0
+- 4. Tales of Tel Branora and Kumarahaz Patch | ORDER=0 REQUIRES=1 CONFLICT=0 PATCH=0 NOTE=0
+- Fives toes guild | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- lgnpc_seyda_neen_ | ORDER=0 REQUIRES=0 CONFLICT=3 PATCH=0 NOTE=3
+- Provincial Bath Shoppe | ORDER=7 REQUIRES=0 CONFLICT=6 PATCH=0 NOTE=0
+- Provincial Bath Shoppe - Of Perfumes and Parvenues | ORDER=7 REQUIRES=0 CONFLICT=6 PATCH=0 NOTE=0
+- White Suran 2 - MD Edition | ORDER=4 REQUIRES=3 CONFLICT=2 PATCH=0 NOTE=1
+- lgnpc_suran_ | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0
+- OLOB Patch Project - Patch Collection | ORDER=2 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=1
+- lgnpc_aldruhn_ | ORDER=3 REQUIRES=0 CONFLICT=2 PATCH=1 NOTE=2
+- Sotha Sil Expanded | ORDER=3 REQUIRES=0 CONFLICT=0 PATCH=1 NOTE=0
+- The Tribe Unmourned | ORDER=4 REQUIRES=3 CONFLICT=6 PATCH=0 NOTE=0
+- Mudcrab Island | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- RF-Real Furniture | ORDER=4 REQUIRES=2 CONFLICT=1 PATCH=0 NOTE=0
+- lgnpc_tel_uvirith_ | ORDER=3 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=3
+- Uvirith's Legacy - 3.5 | ORDER=23 REQUIRES=12 CONFLICT=4 PATCH=0 NOTE=5
+- Building up Uvirith's Legacy | ORDER=3 REQUIRES=1 CONFLICT=2 PATCH=0 NOTE=0
+- SnowPrinceArmorReduxBMA | ORDER=5 REQUIRES=0 CONFLICT=5 PATCH=0 NOTE=0
+- Better Robes | ORDER=4 REQUIRES=0 CONFLICT=2 PATCH=4 NOTE=0
+- Better Robes - Updated Tamriel Rebuilt Patch | ORDER=1 REQUIRES=0 CONFLICT=0 PATCH=1 NOTE=0
+- Better Clothes Complete | ORDER=0 REQUIRES=2 CONFLICT=0 PATCH=0 NOTE=0
+- Better Bodies ZW | ORDER=4 REQUIRES=2 CONFLICT=0 PATCH=1 NOTE=0
+- Daggerfall Book Collection | ORDER=0 REQUIRES=0 CONFLICT=2 PATCH=0 NOTE=0
+- True Lights and Darkness - Necro Edit | ORDER=9 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- True Lights and Darkness | ORDER=3 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- Mod patches and fixes Compendium | ORDER=1 REQUIRES=0 CONFLICT=0 PATCH=0 NOTE=0
+- Morrowind Trading Cards | ORDER=4 REQUIRES=4 CONFLICT=0 PATCH=0 NOTE=0
+- Children of Morrowind for BCoM and TOTSP Patch (RandomPal) | ORDER=0 REQUIRES=5 CONFLICT=5 PATCH=5 NOTE=1
+- Vurt's Leafy West Gash II | ORDER=1 REQUIRES=0 CONFLICT=1 PATCH=2 NOTE=2
+- Vurt's Corals Redone | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=2
+- Vurt's Bitter Coast Trees II | ORDER=0 REQUIRES=0 CONFLICT=1 PATCH=0 NOTE=0

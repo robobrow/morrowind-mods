@@ -1,0 +1,154 @@
+﻿
+Record: CELL "vivec (5, -10)" Flags:0x0000 ()
+  NAME: Name:Vivec
+Record: CELL "vivec, telvanni (5, -11)" Flags:0x0000 ()
+  NAME: Name:Vivec, Telvanni
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:Ex_V_ban_vivec_01
+Record: CELL "vivec, foreign quarter (4, -10)" Flags:0x0000 ()
+  NAME: Name:Vivec, Foreign Quarter
+Record: CELL "vivec, arena (4, -11)" Flags:0x0000 ()
+  NAME: Name:Vivec, Arena
+  NAME: Name:vvc_arena_fighter_00
+  NAME: Name:vvc_arena_fighter_01
+  NAME: Name:vvc_arena_patron_00
+  NAME: Name:vvc_arena_armorer_00
+  NAME: Name:vvc_arena_smelter_00
+  NAME: Name:vvc_arena_fighter_02
+  NAME: Name:vvc_arena_patron_01
+  NAME: Name:vvc_arena_fighter_03
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_advert_02
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_advert_01
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_ban_arena_advert_01
+  NAME: Name:vvc_dr_ban_arena_advert_02
+  NAME: Name:vvc_dr_ban_arena_glory_01
+  NAME: Name:vvc_dr_ban_arena_honor_01
+  NAME: Name:vvc_dr_cnt_mon_ban_arena
+  NAME: Name:vvc_dr_cnt_mon_ban_arena
+  NAME: Name:vvc_m_arena_advert_04
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  ANAM: Owner_Actor:vvc_arena_armorer_00
+  NAME: Name:vvc_tr_act_banner_arena_01
+Record: CELL "vivec, st. olms (4, -12)" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms
+  NAME: Name:ex_vivec_g_02
+Record: CELL "vivec, temple (4, -13)" Flags:0x0000 ()
+  NAME: Name:Vivec, Temple
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:ex_vivec_g_02
+  NAME: Name:vvc_ex_v_statue_vivec_new
+Record: CELL "vivec, foreign quarter (3, -10)" Flags:0x0000 ()
+  NAME: Name:Vivec, Foreign Quarter
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:Ex_V_ban_vivec_01
+Record: CELL "vivec, redoran (3, -11)" Flags:0x0000 ()
+  NAME: Name:Vivec, Redoran
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:Ex_V_ban_vivec_01
+  NAME: Name:vvc_ex_v_ban_vivec_04a
+  NAME: Name:vvc_ex_v_ban_vivec_04a
+  NAME: Name:vvc_ex_v_ban_vivec_04a
+  NAME: Name:vvc_ex_v_ban_vivec_04a
+  NAME: Name:vvc_ex_v_ban_vivec_04a
+Record: CELL "vivec, st. delyn (3, -12)" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn
+Record: CELL "vivec, temple (3, -13)" Flags:0x0000 ()
+  NAME: Name:Vivec, Temple
+  NAME: Name:Ex_V_ban_vivec_01
+Record: CELL "vivec (2, -10)" Flags:0x0000 ()
+  NAME: Name:Vivec
+Record: CELL "vivec, hlaalu (2, -11)" Flags:0x0000 ()
+  NAME: Name:Vivec, Hlaalu
+  NAME: Name:Ex_V_ban_vivec_01
+Record: CELL "assemanu" Flags:0x0000 ()
+Record: CELL "vivec, black shalk cornerclub" Flags:0x0000 ()
+  NAME: Name:Vivec, Black Shalk Cornerclub
+Record: CELL "vivec, canon quarters" Flags:0x0000 ()
+  NAME: Name:Vivec, Canon Quarters
+Record: CELL "vivec, hall of justice" Flags:0x0000 ()
+  NAME: Name:Vivec, Hall of Justice
+Record: CELL "vivec, hlaalu records" Flags:0x0000 ()
+  NAME: Name:Vivec, Hlaalu Records
+Record: CELL "vivec, hlaalu treasury" Flags:0x0000 ()
+  NAME: Name:Vivec, Hlaalu Treasury
+Record: CELL "vivec, justice offices" Flags:0x0000 ()
+  NAME: Name:Vivec, Justice Offices
+Record: CELL "vivec, library of vivec" Flags:0x0000 ()
+  NAME: Name:Vivec, Library of Vivec
+Record: CELL "vivec, office of the watch" Flags:0x0000 ()
+  NAME: Name:Vivec, Office of the Watch
+Record: CELL "vivec, ordinator barracks" Flags:0x0000 ()
+  NAME: Name:Vivec, Ordinator Barracks
+Record: CELL "vivec, st. delyn canal north-one" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn Canal North-One
+Record: CELL "vivec, st. delyn canal north-two" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn Canal North-Two
+Record: CELL "vivec, st. delyn glassworker's hall" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn Glassworker's Hall
+Record: CELL "vivec, st. delyn potter's hall" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn Potter's Hall
+Record: CELL "vivec, st. delyn waist south-one" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Delyn Waist South-One
+Record: CELL "vivec, st. olms canal south-two" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Canal South-Two
+Record: CELL "vivec, st. olms farmers and laborers hall" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Farmers and Laborers Hall
+Record: CELL "vivec, st. olms tailors and dyers hall" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Tailors and Dyers Hall
+Record: CELL "vivec, st. olms tanners and miners hall" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Tanners and Miners Hall
+Record: CELL "vivec, st. olms waist north-two" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Waist North-Two
+Record: CELL "vivec, st. olms waist south-two" Flags:0x0000 ()
+  NAME: Name:Vivec, St. Olms Waist South-Two
+Record: CELL "vivec, telvanni alchemist" Flags:0x0000 ()
+  NAME: Name:Vivec, Telvanni Alchemist
+Record: CELL "vivec, telvanni canalworks" Flags:0x0000 ()
+  NAME: Name:Vivec, Telvanni Canalworks
+Record: CELL "vivec, tervur braven: trader" Flags:0x0000 ()
+  NAME: Name:Vivec, Tervur Braven: Trader
+Record: CELL "vivec, the lizard's head" Flags:0x0000 ()
+  NAME: Name:Vivec, The Lizard's Head
+
+

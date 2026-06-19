@@ -1,0 +1,13 @@
+# Merge behavior (TES3Merge / Merged Objects)
+
+**Date:** 2026-03
+
+---
+
+**Creatures (CREA):** Merged Objects retains the **last** script on each creature — i.e. the script from whichever plugin in the merge list loads last for that record. If a mod that only changes the creature’s script is merged earlier and another plugin that edits the same creature (e.g. without a script) is merged later, the result can be a creature with no script or the wrong script.
+
+**Implication:** For creatures that must keep a specific script (e.g. Dagoth Ur Voice Addon’s MrTSDagothUrCreature1/2), either exclude that addon from the merge so it loads **after** Merged Objects and wins, or ensure it is the last plugin in the merge that touches that creature.
+
+---
+
+Related: ERRORS_DEEP_DIVE (missing script sections C2, C3), BODYPART_SKELETON_NOTE (§4 merge caution for clothing).

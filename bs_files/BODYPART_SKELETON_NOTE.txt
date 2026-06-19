@@ -1,0 +1,52 @@
+# Body parts and skeleton (technical note)
+
+**Source:** User / engine behavior  
+**Date:** 2026-03
+
+---
+
+## 1. Skeleton in skinned models
+
+The copy of the skeleton inside skinned (body/clothing) NIFs mainly serves as an **origin** for the object. Some of Bethesda’s models and older NIF tooling (e.g. Blender 2.49b) can import/export skeletons inaccurately, but the game still behaves correctly because the authoritative resolution is elsewhere (e.g. first eponymous bone in the object’s subgraph).
+
+---
+
+## 2. First eponymous bone and body-part override
+
+Each bone used for skinning (and animation in vanilla; OpenMW caches initial node paths for animation) is the **first eponymous bone in the object's subgraph**.
+
+**Implication:** Attached body parts can **override** the skeleton. The effective skeleton is not only from the “base” body mesh; it can be influenced or overridden by the meshes attached as body parts (e.g. pants, shirt). Mixing a beast base body with humanoid body-part meshes (e.g. BC pants) can therefore produce node lookup failures or NiBound when the combined subgraph has conflicting or missing eponymous nodes.
+
+---
+
+## 3. Better Bodies: shape and slot trick
+
+- **Shape:** Better Bodies uses a **different body shape** than vanilla. Clothing authored to follow BB will fit BB; clothing authored for vanilla (or vice versa) will **clip** when mixed.
+
+- **Slot trick:** BB “frees” certain body slots for other uses by **combining** parts in the mesh. For example, **both legs are modeled as the right leg** in the visible mesh, so the **left** leg’s body slots are freed. Those slots can then be used for clothing (e.g. a revealing outfit) without turning any body part invisible—because there is no separate left-leg mesh to hide. So “left ankle” (and similar) slot warnings often mean “this slot is repurposed by BB for non-ankle clothing”; the engine may not find an eponymous node for that slot, hence the warning.
+
+---
+
+## 4. Merge caution (Better Clothes / BB-skeleton mods)
+
+Better Clothes (and other mods that use the BB skeleton) **set some biped slots as blank on purpose** in the ESP. If you **merge** those plugins (e.g. with TES3Merge), the merge can **restore** those slots from another plugin (e.g. vanilla or a mod that fills them), which **breaks** the intended behavior and can break most armor/clothing mods that depend on BC’s layout.
+
+**Takeaway:** Do not merge Better Clothes (or similar BB-skeleton mods) in a way that overwrites their intentional blank biped slots; or exclude them from the merge so their records win. (Source: community comment, 2019; still relevant.)
+
+**Suggested exclusions (TES3Merge.ini [FileFilters]):** Better Clothes Complete.ESP, Better Clothes Complete - Bodypart Race Fix.ESP, Better Robes.ESP, Better Robes TR.esp, Better Bodies.esp, Mage Robes.ESP. See TES3Merge.ini in repo.
+
+---
+
+## 5. What would merging help with (clothing / bodies / robes / heads)?
+
+- **Merging in general** reduces plugin count (one Merged Objects.esp instead of many) and can resolve conflicts by combining the “last wins” version of each record. That’s useful for gameplay mods, items, fixes, etc.
+
+- **For clothing/bodies/robes/heads:** Merging *could* combine multiple plugins’ edits to the same CLOT/BODY/ARMO into one record, but:
+  - Mods that **intentionally leave biped slots blank** (BC, Better Robes, BB-skeleton mods) can have their structure **overwritten** when the merge picks a version from another plugin (e.g. PfP, VFWE) that fills those slots. Result: broken armor/clothing.
+  - So for those mods, **excluding from merge** is safer: they stay as standalone plugins and their records win in load order. The cost is a few more plugins; the benefit is correct behavior.
+
+- **Heads:** Head/face replacers (e.g. MacKom, HD Heads) often edit NPC_, RACE, or body-part head records. Merging can mix them with other NPC edits; if the head mod’s layout matters, excluding it avoids wrong overwrites. Optional: exclude if you see wrong heads or duplicate NPC edits after a merge.
+
+---
+
+Reference: REMAINING_WARNINGS_ACTIONS (BC/C_M body part section), ERRORS_DEEP_DIVE (section E).

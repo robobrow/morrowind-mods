@@ -1,0 +1,149 @@
+{
+  "generated_at": "20260307_042538",
+  "active_plugin_count": 738,
+  "enabled_plugin_source_count": 738,
+  "order_violations": [],
+  "requires_issues": [
+    {
+      "mlox_line": 38174,
+      "subject_plugin": "UL_BookJackets_Add-on.esp",
+      "subject_owner_candidates": [
+        "Uvirith's Legacy - 3.5"
+      ],
+      "subject_owner": "Uvirith's Legacy - 3.5",
+      "subject_owner_line": 666,
+      "subject_owner_section": "=== SECTION 10: PLAYER HOMES & STRONGHOLDS ===",
+      "missing_requirements": [
+        "Book Jackets - Bloodmoon.esp",
+        "Book Jackets - Morrowind.esp",
+        "Book Jackets - Tribunal.esp",
+        "Librarian with Jackets BM Trib.esp",
+        "Rotate BM Trib.esp",
+        "[ALL [ANY Book Jackets - Morrowind - BookRotate.esp",
+        "[ANY Book Jackets - Bloodmoon - BookRotate.esp",
+        "[ANY Book Jackets - Tribunal - BookRotate.esp"
+      ],
+      "rule_excerpt": "[Requires]"
+    },
+    {
+      "mlox_line": 40698,
+      "subject_plugin": "WhiteSuran2_patch_vurt.esp",
+      "subject_owner_candidates": [
+        "White Suran 2 - MD Edition"
+      ],
+      "subject_owner": "White Suran 2 - MD Edition",
+      "subject_owner_line": 516,
+      "subject_owner_section": "=== SECTION 9: SETTLEMENTS, CITIES & REGION-SPECIFIC LOCATION STACKS ===",
+      "missing_requirements": [
+        "WhiteSuran2.esp",
+        "[...] requires [Basswalker's] WhiteSuran2.esp",
+        "[ANY WhiteSuran2_MD_Edition.esp",
+        "or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+      ],
+      "rule_excerpt": "[Requires]"
+    }
+  ],
+  "section_stats": {
+    "=== SECTION 1: CORE DATA, FOUNDATIONS & FIXES ===": {
+      "mods": 26,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 2: WORLDSPACES & REGIONAL FOUNDATIONS ===": {
+      "mods": 42,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 3: FRAMEWORKS, CRAFTING, ECONOMY & AUDIO ===": {
+      "mods": 53,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 4: QUESTS, COMPANIONS & NARRATIVE CONTENT ===": {
+      "mods": 57,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 5: FLORA, FAUNA & CREATURE ECOSYSTEM ===": {
+      "mods": 25,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 6: UI, HUD & PLAYER UX ===": {
+      "mods": 30,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 7: GAMEPLAY SYSTEMS, IMMERSION & UTILITIES ===": {
+      "mods": 73,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 7A: MINI-GAMES & SOCIAL PLAY MODS ===": {
+      "mods": 4,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 8: ANIMATION & CORE MESH ===": {
+      "mods": 7,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 9: SETTLEMENTS, CITIES & REGION-SPECIFIC LOCATION STACKS ===": {
+      "mods": 286,
+      "flagged_order": 0,
+      "flagged_requires": 1
+    },
+    "=== SECTION 10: PLAYER HOMES & STRONGHOLDS ===": {
+      "mods": 34,
+      "flagged_order": 0,
+      "flagged_requires": 1
+    },
+    "=== SECTION 12: VISUALS, MESH/TEXTURE OVERRIDES & SHADERS ===": {
+      "mods": 72,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13: LEGACY TAIL BLOCK (MIXED, ORDER PRESERVED) ===": {
+      "mods": 20,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13A: TAIL - SHADERS & WATER FX ===": {
+      "mods": 14,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13C: TAIL - VISUAL OVERRIDES ===": {
+      "mods": 42,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13B: TAIL - DAEDRIC QUEST ARC ===": {
+      "mods": 16,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13E: TAIL - LOOT & ECONOMY ===": {
+      "mods": 13,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13G: TAIL - AMBIENCE & VISUAL ECOSYSTEMS ===": {
+      "mods": 19,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    },
+    "=== SECTION 13H: TAIL - FINAL CUTOUT ===": {
+      "mods": 6,
+      "flagged_order": 0,
+      "flagged_requires": 0
+    }
+  },
+  "sources": {
+    "plugins_txt": "c:\\Users\\kado\\AppData\\Local\\ModOrganizer\\Morrowind\\profiles\\Kado\\plugins.txt",
+    "loadorder_txt": "c:\\Users\\kado\\AppData\\Local\\ModOrganizer\\Morrowind\\profiles\\Kado\\loadorder.txt",
+    "modlist_working": "c:\\Games\\Steam\\steamapps\\common\\Morrowind\\modlist_working.txt",
+    "mlox_base": "c:\\Games\\Steam\\steamapps\\common\\Morrowind\\mlox_base.txt"
+  }
+}

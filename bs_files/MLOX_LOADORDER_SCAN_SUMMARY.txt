@@ -1,0 +1,62 @@
+# mlox_user.txt vs loadorder.txt — Scan Summary
+
+**Source**: `C:\Games\Morrowind mods\mlox_user.txt`  
+**Target**: `loadorder.txt` (Kado profile)  
+**Date**: 2026-03-10
+
+## Totals
+
+- **Loadorder plugins**: 567
+- **Unique hits in mlox_user.txt**: 438
+- **Full report**: `bs_files/MLOX_LOADORDER_SCAN_FULL.txt` (every hit with context)
+
+---
+
+## ⚠️ CONFLICT rules — both plugins in loadorder
+
+| mlox rule | Your loadorder | Action |
+|-----------|----------------|--------|
+| **Holidays Across Tamriel** — mlox: "Use only one of these plugins" | You have BOTH: `Holidays Across Tamriel - Vvardenfell.esp` AND `Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp` | RR Holamayan mod is typically an addon to base HAT (loads after). mlox may treat them as mutually exclusive; verify readme — if RR mod requires base, your order is correct and mlox rule may be outdated. |
+| **White Suran** — Use only one: WhiteSuran2_MD_Edition.esp OR BCOM_White_Suran.esp | You have WhiteSuran2_MD_Edition.esp | ✓ OK — standalone only |
+| **correctUV Ore Replacer** — fixed vs respawning (pick one) | correctUV Ore Replacer_respawning.esp | ✓ OK — one variant |
+
+---
+
+## Notable ORDER rules (plugins you have)
+
+- **BCOM Rocky West Gash.esp** BEFORE **Caldera Priory.esp** — CRITICAL (Priory script depends on WG terrain)
+- **Ebonheart_Underworks.esp** BEFORE **Ebonheart_Underworks - Disable Rebirth Question.esp**
+- **Luminous lanes** base BEFORE **Luminous Lanes West Gash - BCOM - Caldera Mine** patch
+- **Odai - Lifeblood of Balmora.esp** BEFORE OLOB patches
+- **WhiteSuran2_MD_Edition.esp** BEFORE **Temple Master.esp**, BEFORE **Temple Master_Bell Towers_WS2 Patch.esp**
+- **Uvirith's Legacy_3.53.esp** BEFORE **UL_-_OAAB_Tel_Mora_Patch.esp**
+- **Merged Objects.esp** BEFORE **VFWE_merged_objects_fix.esp**
+- **OAAB_Data.esm** BEFORE **OAAB_Saplings.esm**, BEFORE **BT_Whitewolf_2_0_HOTV.esm**
+- **Tamriel_Data.esm** BEFORE **Cyr_Main**, **Sky_Main**, **Solstheim Tomb of The Snow Prince.esm**, **SOV_Data.esm**
+- **Quest Voice Greetings.ESP** BEFORE **Quick Character Creation** (you have Quest Voice Greetings)
+
+---
+
+## Heavily referenced plugins (10+ hits)
+
+Uvirith's Legacy_3.53.esp, LGNPC_TelUvirith.esp, TR_Factions.esp, Tamriel_Data.esm, OAAB_Data.esm, 
+AFFresh.esm, DD_Caldera_Expansion.esp, Solstheim Tomb of The Snow Prince.esm, 
+OAAB Brother Junipers Twin Lamps.esp, Merged Objects.esp, Imperial Factions.esp, 
+Nine-holes series, Library of Vivec Overhaul, The Doors of Oblivion 1.4.esp, 
+Concept_Arts_plantations.esp, LeFemmArmor.esp, LGNPC_SecretMasters.esp
+
+---
+
+## REQUIRES / PATCH rules (you have these)
+
+- **UL_-_OAAB_Tel_Mora_Patch.esp** — REQUIRES Uvirith's Legacy_3.53.esp AND OAAB_Tel Mora.esp ✓
+- **OAAB_Saplings Concept Arts plantations patch.esp** — REQUIRES Concept_Arts_plantations.esp ✓
+- **LGNPC_NoLore** — [Patch] with GfNL-LGNPC Patch (you have LGNPC_NoLore, check if GfNL patch needed)
+
+---
+
+## Luminous Lanes naming
+
+Your loadorder has: `luminous_lanes_west.esp`  
+mlox often references: `Luminous lanes of the West Gash.esp`, `Luminous Lanes West Gash - BCOM - Caldera Mine.esp`  
+→ Verify `luminous_lanes_west.esp` is the base or an alias; ORDER rules may use different filenames.

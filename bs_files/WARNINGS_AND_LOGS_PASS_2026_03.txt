@@ -1,0 +1,78 @@
+# Warnings.txt + MWSE.log + MGE XE log — Pass (with current docs)
+
+**Date:** 2026-03  
+**Context:** After body-part notes, merge exclusions, and MERGE_BEHAVIOR_NOTE.
+
+---
+
+## 1. Warnings.txt — Same 43 lines, categorized
+
+### Ignore (harmless / documented)
+
+| Lines | What | Why ignore |
+|-------|------|------------|
+| 1–8, 17 | Sadrith Mora cells + TR_S_m2_Galdalior + GLOB truncation | TR/dialogue version mismatch; cosmetic. See ERRORS_DEEP_DIVE §A. |
+| 15–16 | GLOB_ID truncated "KINDI_WAS_COT_CONDITION_INVENTO" | Harmless truncation. |
+| 29–31, 38–42 | BC_common_pants_01, C_M_Pants_Common_7, BC_common_pants_05/03 (Ankle/Knee/Upper Leg) | BB slot trick; body parts can override skeleton. Harmless unless you get a crash. See BODYPART_SKELETON_NOTE, REMAINING_WARNINGS §2. |
+
+### Scripts — optional fix or exclude from merge
+
+| Lines | What | Action (from ERRORS_DEEP_DIVE, MERGE_BEHAVIOR_NOTE) |
+|-------|------|-----------------------------------------------------|
+| 19 | natesse, max_lgnpc_NatesseTravel | LGNPC Tel Mora base not installed; already excluded from merge. Ignore or install base. |
+| 20–21 | dagoth_ur_1/2, MrTSDagothUrCreature1/2 | Exclude Dagoth Ur Voice Addon from merge; load after Merged Objects so script wins (merge keeps last script on CREA). |
+| 22–25 | GN Ruined Redaynia, empty script (4 objects) | Use RuinedRedaynia_EmptyScriptFix.esp (run tools/ruined_redaynia_empty_script_patch.py). |
+| 26 | ST_Golemn_Footstool_sum, PMM_Golemn_Summon_Scr | Use ST_Upholstery_Standalone.esp after resource. |
+
+### Keys — merge/order
+
+| Lines | What | Action |
+|-------|------|--------|
+| 27–28 | _MD_MageKey, key_vivec_jeweller | VFWE Definition Fix ESPs already before Merged Objects per user. If keys still missing in-game: add those ESPs into TES3Merge so merged NPCs get keys, or exclude those NPCs from merge. See ERRORS_DEEP_DIVE §B. |
+
+### Missing refs in scripts — fix only if feature breaks
+
+| Lines | What | Action |
+|-------|------|--------|
+| 32–37 | RpAddHoods, uvi_robot_*, Arach_clanlerstock, TL_CalderaUprising, wh_KIJournalScript_2 | Check mod/load order for mod that provides ref; fix only if that feature matters. See ERRORS_DEEP_DIVE §D. |
+
+---
+
+## 2. MWSE.log
+
+- **Startup:** MWSE 2.1.0-4721, MGE XE 0.19.1, MCP features listed; Lua mods load (Ashfall, Easy Escort, Graphic Herbalism, etc.).
+- **Warnings (non-fatal):**
+  - **Magicka Expanded:** One mod uses deprecated `include(OperatorJack.MagickaExpanded.magickaExpanded)`; should use `require(OperatorJack.MagickaExpanded)`. Optional: find and update the mod.
+  - **Crafting Framework:** Many “Found existing craftable X, merging” / “Object X is already registered” — normal when multiple mods register the same craftable; framework merges. No action.
+- **Crash captured (once):**
+  - **EXCEPTION_ACCESS_VIOLATION** in **NiBound::Update**.
+  - Stack: **Left Ankle**, **CLONE b_n_agt_m_neck** (Argonian male neck), **BodyPart**, **Bip01**. So: beast body (Argonian) + something using Left Ankle node → NiBound. Matches our body-part/skeleton docs (first eponymous bone, body parts can override; beast + humanoid part mismatch). FTG patch fixes that specific pants; if another outfit does the same, patch that CLOT or avoid it on beasts. See BODYPART_SKELETON_NOTE, REMAINING_WARNINGS.
+- **End of log:** Echo of Warnings.txt (same 43 lines). No extra MWSE errors there.
+
+---
+
+## 3. MGE XE / mgeHost64
+
+- **mgeXE.log:** Distant Land init, shaders (XERO-lut, Underwater, Sunshafts, Ultra Bloom, etc.), 36 shaders precached, distant statics/textures loaded. No errors.
+- **mgeHost64.log:** Host process started, distant landscape/worldspaces memory, “Morrowind process exited; exiting 64-bit host” (normal on game exit). No errors.
+
+---
+
+## 4. Summary vs current setup
+
+- **Warnings.txt:** No new categories; all items already covered in REMAINING_WARNINGS_ACTIONS and ERRORS_DEEP_DIVE. BC/C_M body-part lines = ignore. Script/keys/refs = optional or one-time fix as above.
+- **Merge:** TES3Merge.ini now excludes BC, Better Robes, Better Bodies, Mage Robes, Bodypart Race Fix (blank biped slots). LGNPC_TelMora and (recommended) Dagoth Ur Voice Addon excluded so scripts/creatures win. See BODYPART_SKELETON_NOTE §4, MERGE_BEHAVIOR_NOTE.
+- **Crash in MWSE.log:** One NiBound crash consistent with beast + humanoid body part; keep FTG patch and Beast Overhaul; patch any other CLOT that causes the same.
+- **MWSE warnings:** Deprecated Magicka Expanded load = optional update. Crafting Framework “already registered” = ignorable.
+- **MGE:** Clean.
+
+---
+
+## 5. Doc references
+
+- REMAINING_WARNINGS_ACTIONS_2026_03.txt  
+- ERRORS_DEEP_DIVE_2026_03.txt  
+- BODYPART_SKELETON_NOTE.txt  
+- MERGE_BEHAVIOR_NOTE.txt  
+- NIF_NODE_USAGE_REFERENCE.txt  
+- TES3Merge.ini (FileFilters)

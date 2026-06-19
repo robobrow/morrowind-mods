@@ -1,0 +1,99 @@
+# MO2 — Files to Hide So Place Mods Win (Mesh Conflicts)
+
+**Purpose**: Hide these files from mesh replacers so location-specific mods (Baar Dau, Bustling Vivec, Meteorite Ministry, etc.) show their custom meshes instead of generic replacer versions.
+
+**How**: In MO2, right-click a mod → "Hide..." → check the files below. The mod with the file NOT hidden will provide it.
+
+---
+
+## 1. BAAR DAU / MINISTRY OF TRUTH (you already did this)
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_prisonmoon_01.nif` | Project Atlas, MOP, Meteorite Ministry (Extras) | Baar Dau - Ministry of Truth ✓ |
+
+---
+
+## 2. METEORITE MINISTRY — Prison Moon Tail
+
+If using **Meteorite Ministry - Baar Dau Ministry patch** and the meteor trail/tail looks wrong or reverts to vanilla:
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_prisonmoon_tail.nif` | (Only in Meteorite Ministry; no PA/MOP conflict. Skip unless another mod adds it.) | Meteorite Ministry |
+
+---
+
+## 3. BUSTLING VIVEC — Floating Moonwindows Fix
+
+Bustling Vivec + Baar Dau can cause "floating moonwindow" objects near the Temple Canton. Hiding Vivec canton/window meshes from replacers may reduce conflicts (Bustling Vivec uses vanilla paths; MOP/PA override them).
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_w_01.nif` | Project Atlas, MOP | Vanilla / Bustling Vivec |
+| `Meshes\x\ex_vivec_w_02.nif` | Project Atlas, MOP | Vanilla / Bustling Vivec |
+| `Meshes\x\ex_vivec_w_03.nif` | Project Atlas, MOP | Vanilla / Bustling Vivec |
+| `Meshes\x\ex_vivec_w_c_01.nif` | Project Atlas | Vanilla / Bustling Vivec |
+| `Meshes\x\ex_vivec_w_e_01.nif` | Project Atlas, MOP | Vanilla / Bustling Vivec |
+| `Meshes\x\ex_vivec_w_g_01.nif` | Project Atlas, MOP | Vanilla / Bustling Vivec |
+
+---
+
+## 4. VIVEC CANTON HOUSING (ex_vivec_h_*)
+
+If Concept Art Palace, Library of Vivec Overhaul, or other Vivec overhauls look wrong (vanilla meshes overriding custom):
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_h_01.nif` through `ex_vivec_h_17.nif` | Project Atlas, MOP, Project Atlas - GiTD Patch (ex_vivec_h_16) | Place mod / vanilla |
+
+---
+
+## 5. VIVEC CANTON PLATFORMS (ex_vivec_pq_*, ex_vivec_pd_*)
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_pq_01.nif` … `ex_vivec_pq_04.nif` | MOP | Place mod |
+| `Meshes\x\ex_vivec_pd_01.nif` | MOP, Glow in the Dahrk | Place mod |
+| `Meshes\x\ex_vivec_palace_01.nif` | MOP | Place mod |
+| `Meshes\x\ex_vivec_c_01.nif` … `ex_vivec_c_04.nif` | MOP, Glow in the Dahrk | Place mod |
+
+---
+
+## 6. VIVEC WATERFALLS
+
+If **Better Waterfalls** conflicts with a mod that uses custom Vivec waterfall meshes:
+
+| File | Hide in | Let win |
+|------|---------|---------|
+| `Meshes\x\ex_vivec_waterfall_01.nif` | Better Waterfalls | Other mod |
+| `Meshes\x\ex_vivec_waterfall_03.nif` | Better Waterfalls | Other mod |
+| `Meshes\x\ex_vivec_waterfall_05.nif` | Better Waterfalls | Other mod |
+
+---
+
+## 7. QUICK REFERENCE — Hide These (Priority Order)
+
+**Already done:**
+- `ex_vivec_prisonmoon_01.nif` — Baar Dau rock ✓
+
+**If you see floating moonwindows or odd Vivec visuals:**
+- `ex_vivec_w_01.nif`, `ex_vivec_w_02.nif`, `ex_vivec_w_03.nif`
+- `ex_vivec_w_c_01.nif`, `ex_vivec_w_e_01.nif`, `ex_vivec_w_g_01.nif`
+
+**If Vivec canton housing looks wrong:**
+- All `ex_vivec_h_*.nif` (01–17)
+
+**Mods to hide from (in order of typical priority):**
+1. Project Atlas
+2. Project Atlas - GiTD Patch
+3. Morrowind Optimization Patch
+4. Meteorite Ministry (Extras only — keep main Meteorite Ministry meshes if using the Baar Dau patch)
+
+---
+
+## Notes
+
+- **Don't hide from Baar Dau** — that's the mod you want to win for the prison moon.
+- **Meteorite Ministry main folder** — if using Meteorite Ministry - Baar Dau patch, the main mod provides the tail; don't hide that unless you see issues.
+- **Test incrementally** — hide a few files, test in-game, then add more if needed.

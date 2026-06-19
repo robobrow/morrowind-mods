@@ -1,0 +1,18 @@
+SECTION9_DEEP_SORT_AUDIT_JSON: c:\Games\Steam\steamapps\common\Morrowind\bs_files\section9_deep_sort_audit_20260307_112324.json
+BLOCK_MODS: 281
+EDGES mlox_base=8 mlox_user=0 compact=5 readme_meta=111 robust=5
+VIOLATIONS: 1
+PROPOSED_MOVES: 6
+
+TOP VIOLATIONS (first 80):
+- Marbled Zafirbel Bay should be before Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch (score=4)
+  [metadata:PATCH_NAME:0] Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch name references base Marbled Zafirbel Bay
+  [readme:EXPLICIT_LINE:13] meta.ini: nexusDescription="Large overhaul of Baram Ancestral Tomb (w/ quest included)\n<br />\n<br />Entire Tomb redesigned\n<br />\n<br />Requires Tamriel_Data and OAAB_Data\n<br />\n<br />Works with MGE XE, OpenMW, or
+
+PROPOSED REPLACEMENTS (first 120 positions where changed):
+- pos 155: Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch -> Provincial Bath Shoppe
+- pos 163: Provincial Bath Shoppe -> Provincial Bath Shoppe - Of Perfumes and Parvenues
+- pos 164: Provincial Bath Shoppe - Of Perfumes and Parvenues -> Suran - Oran Manor Gardens
+- pos 174: Suran - Oran Manor Gardens -> Suran - Oran Manor Gardens - White Suran Patch
+- pos 175: Suran - Oran Manor Gardens - White Suran Patch -> Marbled Zafirbel Bay
+- pos 253: Marbled Zafirbel Bay -> Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch

@@ -1,0 +1,108 @@
+# FTG (Five Toes Guild) Pants Crash — Body Part Analysis & Fix
+
+**Date**: 2026-03  
+**Issue**: NiBound::Update crash when NPC wears FTG clothing `_VelHand_pants_vn` (reference `_hayman kard2_vn`).  
+**Cause**: Clothing uses body part IDs that expect a specific skeleton; your body/skeleton does not provide the expected nodes (Ankle, Knee, Upper Leg).
+
+---
+
+## 1. What FTG.esp Uses (from binary parse)
+
+### Clothing: _VelHand_pants_vn (Velvet Hand Pants)
+
+| Subrecord | Value |
+|-----------|--------|
+| **NAME**  | _VelHand_pants_vn |
+| **MODL**  | c\C_M_Pants_common_3c_GND.NIF (ground mesh) |
+| **FNAM**  | Velvet Hand Pants |
+| **ITEX**  | c\tx_pants_comm_3c.tga |
+| **CTDT**  | Type Pants, weight/value/enchant |
+| **INDX + BNAM** (×6) | Body part slots → body part record IDs |
+
+**Body part IDs referenced (BNAM):**
+
+- c_m_pants_common_3c_g   (Groin)
+- c_m_pants_common_3c_a   (Ankle)
+- c_m_pants_common_3c_k   (Knee)
+- c_m_pants_common_3c_ul  (Upper Leg)
+- c_m_pants_common_3c_a   (Ankle)
+- c_m_pants_common_3c_k   (Knee)
+- c_m_pants_common_3c_ul  (Upper Leg)
+
+So the pants use **six** body part records from the **C_M_Pants_common_3c** set (Groin, Ankle, Knee, Upper Leg, then same for the other leg).
+
+---
+
+## 2. Where Those Body Parts Come From
+
+- **FTG.esp does not define** c_m_pants_common_3c_* — it only references them.
+- They are almost certainly from **Better Clothes** (or another C_M_ clothing/body set) in another plugin.
+- Your Warnings.txt already reports the same kind of problem: *"Not able to find Ankle part in C_M_Pants_Common_7_A"* (and Knee, Upper Leg). So **C_M_Pants_*** body parts expect a skeleton that your current body mod does not provide.
+- The crash (NiBound::Update, Left Ankle, b_n_agt_m_neck) involved a **beast (Argonian)** NPC; C_M_ pants are built for humanoid skeletons, so the mismatch is expected.
+
+---
+
+## 3. Biped Slots Used by Pants
+
+Pants use these biped indices (for reference):
+
+- **4**  = Groin  
+- **17** = Right Ankle  
+- **18** = Left Ankle  
+- **19** = Right Knee  
+- **20** = Left Knee  
+- **21** = Right Upper Leg  
+- **22** = Left Upper Leg  
+
+FTG’s six INDX+BNAM pairs map to these slots with the C_M_Pants_common_3c_* body parts.
+
+---
+
+## 4. Fix: Patch FTG to Use Compatible Body Parts
+
+**Goal:** Override `_VelHand_pants_vn` so it uses **vanilla** (or another compatible) pants body part IDs instead of c_m_pants_common_3c_*.
+
+**Vanilla pants body part IDs (Morrowind.esm):**
+
+- Common pants: **common_pants_01**, **common_pants_01_a**, **common_pants_01_e**, **common_pants_01_u**, **common_pants_01_z**, **common_pants_02**, **common_pants_03**, **common_pants_03_b**, **common_pants_03_c**, **common_pants_04**, **common_pants_04_b**, **common_pants_05** (and variants).
+- The suffixes (_a, _e, _u, _z, _b, _c) are the per-slot body part records (e.g. ankle, knee, upper leg, groin).
+
+**Steps:**
+
+1. **Create a patch plugin** that has **FTG.esp** as a master.
+2. **Override the CLOT record** `_VelHand_pants_vn`:
+   - Keep NAME, MODL, FNAM, ITEX, CTDT, and the same **INDX** sequence (same biped slots).
+   - **Replace every BNAM** that currently points to `c_m_pants_common_3c_*` with the **corresponding vanilla** pants body part IDs from Morrowind.esm (e.g. use the same slots as **common_pants_03** or **common_pants_03_c**).
+3. In the Construction Set:
+   - Open Morrowind.esm + Tribunal.esm + Bloodmoon.esm + FTG.esp.
+   - Find **Clothing** → **common_pants_03** (or another vanilla pants). Note which **Body Part** records it uses for each slot (male/female).
+   - Find **Clothing** → **_VelHand_pants_vn** (FTG).
+   - Duplicate _VelHand_pants_vn into your patch, or edit a copy in the patch so that every **Body Part** (BNAM/CNAM) is replaced with the vanilla pants body part IDs you noted, **without** changing the mesh (MODL) or icon (ITEX) if you want to keep FTG’s look; only the body part references change.
+4. Save the patch and load it **after** FTG.esp.
+
+**If you use tes3cmd (Perl):**
+
+- Dump vanilla pants for reference:
+  - `tes3cmd dump --type CLOT --id common_pants Morrowind.esm`
+  - `tes3cmd dump --type BODY --id common_pants Morrowind.esm`
+- Dump FTG pants (already done conceptually above):
+  - `tes3cmd dump --type CLOT --exact-id _VelHand_pants_vn FTG.esp`
+- Then create a patch that redefines _VelHand_pants_vn with the same structure but BNAM/CNAM pointing at the vanilla body part IDs.
+
+---
+
+## 5. Shirt
+
+- **_velhand_shirt_vn** is also in FTG.esp. If you see similar crashes or warnings for the shirt, repeat the same process: find which body parts it uses and override them in the patch to vanilla (or another compatible) shirt body parts.
+
+---
+
+## 6. Summary
+
+| Item        | Current (crashes)     | Fix (patch)                |
+|------------|------------------------|----------------------------|
+| Clothing   | _VelHand_pants_vn      | Same record, in patch      |
+| Body parts | c_m_pants_common_3c_* | Vanilla common_pants_03_* (or equivalent) |
+| Meshes     | c\C_M_Pants_common_3c_GND.NIF, tx_pants_comm_3c.tga | Unchanged (optional: keep or switch to vanilla mesh path) |
+
+Once the patch is loaded after FTG.esp, the game will use your patch’s CLOT record and thus the vanilla (or compatible) body parts, avoiding the Ankle/Knee/Upper Leg node mismatch and the NiBound::Update crash.

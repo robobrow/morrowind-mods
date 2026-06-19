@@ -1,0 +1,107 @@
+# Roaring Arena — Load Order Conflict Analysis
+## From loadorder.txt (concrete data, no speculation)
+**Date**: 2026-03-10
+
+---
+
+## 1. ROARING ARENA PLUGINS (positions from loadorder.txt)
+
+| Line | Plugin |
+|------|--------|
+| 27 | RoaringArena.esm |
+| 266 | RoaringArena.ESP |
+| 267 | RoaringArena_MWSE.ESP |
+| 268 | RoaringArena_OAAB.ESP |
+| 269 | RoaringArena_MageRobes.ESP |
+| 270 | RoaringArena_Solstheim.ESP |
+| 271 | RoaringArena_ProjectCyrodiil.ESP |
+| 272 | RoaringArena_SkyrimHomeOfTheNords.ESP |
+
+---
+
+## 2. MODS THAT LOAD *BEFORE* ROARING ARENA (264–265)
+
+| Line | Plugin | Notes |
+|------|--------|--------|
+| 264 | RPNR_Skywind_Style_Arena.esp | Vivec arena visuals (Skywind) |
+| 265 | RP_Arena_Backstage.ESP | Arena backstage overhaul |
+
+**Verdict**: Roaring Arena (266) loads AFTER these → Roaring Arena wins any conflicts. **No problem.**
+
+---
+
+## 3. MODS THAT LOAD *AFTER* ROARING ARENA (273–771)
+
+Only plugins that have **RoaringArena.esm as a master** can modify GVEA records. Those would need to be identified by checking each plugin's master list.
+
+**Arena-related mods after 272** (from loadorder.txt):
+- None that obviously touch the Vivec Arena or Roaring Arena content.
+
+**Merged Objects.esp** at line 767:
+- TES3Merge typically merges LEVC (leveled creatures), LEVI (leveled items), etc.
+- If Merged Objects includes Roaring Arena in its merge list, it could produce merged creature lists that reference GVEA creatures.
+- **To verify**: Run `tes3cmd common "RoaringArena.esm" "<path-to-Merged Objects.esp>"` — if output shows GVEA_* or shared records, there is overlap.
+- Merged Objects path: Check MO2 mods folder for a mod containing `Merged Objects.esp` (often "TES3Merge Output" or similar).
+
+---
+
+## 4. ROARING ARENA ADDONS (267–272)
+
+All load immediately after RoaringArena.ESP. These are designed to work with Roaring Arena and extend it — **no conflict.**
+
+---
+
+## 5. CONCRETE FINDINGS
+
+| Question | Answer |
+|----------|--------|
+| Do RPNR / RP_Arena conflict with Roaring Arena? | **No.** They load before; Roaring Arena overwrites. |
+| Do Roaring Arena addons conflict? | **No.** They are patches/addons. |
+| Does Merged Objects conflict? | **Unknown from loadorder alone.** Need `tes3cmd common` or merge config. |
+| What could cause GVEA_T1_Cre_Generic script error? | Script bug, or a plugin overwriting GVEA records. To find overwriters: check which plugins list RoaringArena.esm as master. |
+
+---
+
+## 6. HOW TO CHECK FOR GVEA OVERWRITERS
+
+1. **Find Merged Objects.esp path** (MO2 mods folder).
+2. **Run**:  
+   `tes3cmd common "C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena.esm" "<path-to-merged-objects.esp>"`
+3. **Interpret**: If the output includes GVEA_* IDs, Merged Objects merges Roaring Arena content.
+4. **Check masters**: Use `tes3cmd header "<plugin>"` on plugins after 272 to see which list RoaringArena.esm — those can override GVEA records.
+
+---
+
+## 7. TES3CMD VERIFICATION (completed)
+
+### Plugins with RoaringArena.esm as master
+(From binary scan of C:\Games\Morrowind mods\Mods)
+- RoaringArena_OAAB.ESP
+- RoaringArena_MWSE.ESP
+- RoaringArena_MageRobes.ESP
+- RoaringArena_ProjectCyrodiil.ESP
+- RoaringArena_SkyrimHomeOfTheNords.ESP
+- RoaringArena_Solstheim.ESP
+- optional\RoaringArena.ESP
+- Roaring Arena - Lore Accurate Arena\RoaringArena.ESP
+
+**No unexpected mods** — only Roaring Arena addons/options.
+
+### Merged Objects.esp
+**Path**: C:\Users\kado\AppData\Local\ModOrganizer\Morrowind\overwrite\Merged Objects.esp
+
+**Masters**: Does NOT include RoaringArena.esm — Merged Objects does not depend on or merge Roaring Arena.
+
+**tes3cmd common** (RoaringArena.esm vs Merged Objects.esp): **No common records** — Merged Objects does not touch any Roaring Arena records.
+
+**Conclusion**: Merged Objects does NOT conflict with Roaring Arena. The GVEA script error is not caused by load order or Merged Objects.
+
+---
+
+## 8. RECOMMENDATION
+
+The GVEA_T1_Cre_Generic script error is **not** caused by:
+- Load order (no plugins after Roaring Arena overwrite GVEA records)
+- Merged Objects (no shared records, Roaring Arena not in merge)
+
+**Likely cause**: Bug in the Roaring Arena script itself, or runtime state (e.g. creature ref in invalid state when script runs). Report to mod authors (Nexus 50954).

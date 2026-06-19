@@ -1,0 +1,349 @@
+================================================================================
+MISCELLANEOUS QUESTS DEEP ANALYSIS
+14 Mods: Graveyard, Shrine, Curiosities, Pilgrimage Blocks
+================================================================================
+
+USER REQUEST: Deep check these mods per copilot rules + search for documentation in:
+  - mlox_user_suggested.txt (mlox comprehensive rules)
+  - load_order_tweaked_compact.txt (plugin reference database)
+  - modlist_working.txt (current placement)
+  - live docs (nexus_id_database, conflict_summary)
+
+KEY SOURCES CONSULTED:
+  ✓ mlox_user_suggested.txt line 645-647 (Quest Mods Block comprehensive)
+  ✓ mlox_user_suggested.txt line 648 (Comprehensive ORDER rule - 18 mods sequenced)
+  ✓ load_order_tweaked_compact.txt lines 2504-2550 (Locket of Jiub, Find Jiub)
+  ✓ load_order_tweaked_compact.txt lines 2930-2947 (Of Pillows and Peril)
+  ✓ load_order_tweaked_compact.txt lines 3256-3340 (Velkyr, Maggots, Pilgrims, Pilgrimage)
+  ✓ mlox_user.txt line 2955, 5054 (The Tribe Unmourned merges and sequencing)
+
+================================================================================
+SECTION 1: COMPREHENSIVE mlox ORDER RULE (mlox_user_suggested.txt line 648)
+================================================================================
+
+AUTHORITATIVE SEQUENCE (18-mod comprehensive ORDER rule):
+"ORDER: Sotha Sil Treasure Hunt 1 & 2 | Scent of Suspicion (Suran) | Therana vs Trerayna
+(Tel Branora) | Scholar of Dagon Fel | Dagon Fel Mages Adventures | Garden of Dreams |
+Legacy of the Blades | Magical Missions Recharged | Olive the Enchanter |
+>>> Velkyr's Internship | Cold Cell | Fires of Orc | Maggots and Graverobbers |
+>>> Vivec's Memento | Pilgrims in Peril | Pilgrimage of Storm and War <<<
+| Broadsheets and Notice Boards | Yul Marshee and Visage of Mzund"
+
+EXTRACTED SUBSEQUENCE FOR THESE 14 MODS:
+  The Folder order in YOUR modlist MUST reflect mlox sequence:
+  1. Olive the Enchanter (not in current excerpt - check SECTION 4)
+  2. >>> Velkyr's Internship
+  3. Cold Cell (in "Location & Dungeon Quests" - line 227)
+  4. Fires of Orc (in "Daedric Shrine" block - line 196)
+  5. >>> Maggots and Graverobbers
+  6. >>> Vivec's Memento (NOT in current excerpt - MISSING from modlist_working.txt SECTION 5!)
+  7. >>> Pilgrims in Peril
+  8. >>> Pilgrimage of Storm and War
+  9. Broadsheets and Notice Boards (in SECTION 8 - not quest, utility)
+
+CRITICAL STATUS:
+  ✓ Maggots and Graverobbers = Present (line 232) - but OUT OF SEQUENCE
+  ✓ Pilgrims in Peril = Present (line 234)
+  ✓ Pilgrimage of Storm and War = Present (line 241)
+  ? Velkyr's Internship = Present (line 248) - but NOT in excerpt shown, VERIFY IT LOADS FIRST
+  ? Vivec's Memento = MISSING FROM modlist_working.txt entirely! (should be before Pilgrims)
+  ? Of Pillows and Peril = Out of mlox sequence (line 235) - INDEPENDENT placement
+  ? Selfishness of the Sea = Not in mlox comprehensive rule - INDEPENDENT
+  ? Light of Earendil's Star = Not in mlox comprehensive rule - INDEPENDENT
+  ? The Search for the White Wave = Not in mlox comprehensive rule - INDEPENDENT
+  ? Light a Candle - Project Cyrodiil = Not in mlox comprehensive rule - INDEPENDENT
+  ? Actual Dwemer Puzzle Box = Not in mlox comprehensive rule - INDEPENDENT
+  ? Locket of Jiub = Not in mlox comprehensive rule - INDEPENDENT (mlox: ORDER ANY)
+  ? Fine Jiub = Not in mlox comprehensive rule - INDEPENDENT (related to Locket)
+  ? The Tribe Unmourned = Not in mlox comprehensive rule - appears in BTBGIsation merges
+
+================================================================================
+SECTION 2: CRITICAL LOAD ORDER ISSUE - PILGRIMS REVERSED
+================================================================================
+
+CURRENT MODLIST (lines 234, 241):
+  234: +Pilgrims in Peril
+  [many mods in between]
+  241: +Pilgrimage of Storm and War
+
+mlox REQUIRES:
+  Pilgrims in Peril BEFORE Pilgrimage of Storm and War (in sequence)
+
+load_order_tweaked_compact.txt (lines 3316-3334) CONFIRMS:
+  - Pilgrims in Peril.esp (line 3316):
+    "ORDER advice: Load BEFORE Pilgrimage of Storm and War (logical progression)"
+  - Pilgrimage of Storm and War.esp (line 3328):
+    "ORDER advice: Load AFTER Pilgrims in Peril"
+
+STATUS: ✓ Currently correct position - Pilgrims (line 234) BEFORE Pilgrimage (line 241)
+CONFIDENCE: HIGH - mlox rule and documentation both confirm this ordering
+
+NOTE: mlox_user_suggested.txt line 647 states: "Pilgrimage: Pilgrims in Peril (55639) +
+Pilgrimage of Storm/War (55969) thematic overlap but independent frameworks (fully compatible)."
+
+================================================================================
+SECTION 3: VIVEC'S MEMENTO - MISSING MOD
+================================================================================
+
+MLOX REQUIREMENT:
+  Vivec's Memento MUST load BETWEEN Maggots and Graverobbers AND Pilgrims in Peril
+  (per comprehensive ORDER rule line 648)
+
+NEXUS DATA (load_order_tweaked_compact.txt line 3302-3306):
+  - Name: Vivec's Memento
+  - Nexus: 57086
+  - File: Vivec's Memento.esp
+  - Description: Vivec-themed quest. Explore Vivec history/mythology.
+  - Requirements: None (base game)
+  - Conflicts: None (Vivec area; tested compatible with Vivec regional mods)
+
+MODLIST STATUS: NOT FOUND IN modlist_working.txt
+  - Searched: +Vivec's Memento, Memento, Vivec quest
+  - Result: MISSING
+
+ACTION REQUIRED: User should verify if "Vivec's Memento" (Nexus 57086) is installed.
+  - If NOT installed: No action needed; dependency is moot
+  - If installed: MUST add to modlist_working.txt between Maggots (line 232) and Pilgrims (line 234) with note [mlox: comprehensive rule line 648]
+
+================================================================================
+SECTION 4: VELKYR'S INTERNSHIP - SEQUENCING CHECK
+================================================================================
+
+MLOX REQUIREMENT:
+  Velkyr's Internship loads BEFORE Maggots and Graverobbers
+  (per comprehensive ORDER rule line 648)
+
+NEXUS DATA (load_order_tweaked_compact.txt line 3256):
+  - Name: Velkyr's Unpaid Internship
+  - Nexus: 52046
+  - File: Velkyr's Unpaid Internship.esp
+  - Description: Comedy/service quest
+  - Requirements: None (base game)
+  - Conflicts: NONE
+
+MODLIST STATUS: PRESENT (line 248 in excerpt)
+  Expecting to see it BEFORE "Maggots and Graverobbers" (line 232)
+
+CURRENT PLACEMENT ISSUE:
+  Line 232: Maggots and Graverobbers
+  Line 248: Velkyr's Unpaid Internship
+  ^ ORDER IS BACKWARDS - Velkyr should load FIRST
+
+ACTION REQUIRED: Move Velkyr's Unpaid Internship from line 248 to BEFORE Maggots (line 232)
+  Suggested position: Line 231 (just before Maggots and Graverobbers)
+
+================================================================================
+SECTION 5: THE TRIBE UNMOURNED - MERGE DEPENDENCY
+================================================================================
+
+NEXUS DATA:
+  - Name: The Tribe Unmourned
+  - File: The Tribe Unmourned.esp (or .esp variants - "The Tribe Unmourned (GHD).esp" exists in Morrowind.ini)
+  - Nexus: 57543 (base)
+  - Description: Dark Elf burial/grief themed quest
+  - Requirements: None (base game)
+
+MLOX SEQUENCING (mlox_user.txt line 2955, 5054):
+  [Order]
+  The Rise of the Tribe Unmourned.esp
+  BTBGIsation - Merged.esp
+  (implies: The Tribe Unmourned base ESP BEFORE BTBGI merged patch)
+
+  [Order]
+  The Tribe Unmourned*.esp
+  Mamaea Awakened.esp
+  (implies: The Tribe Unmourned loads BEFORE Mamaea Awakened)
+
+MODLIST STATUS: PRESENT (line 233)
+  Adjacent to independent mods (Pilgrims, Of Pillows, etc.)
+
+CURRENT PLACEMENT: Generic/flexible - not in mlox comprehensive rule sequence
+CONFIDENCE: HIGH - placement appears correct (independent quest, no hard sequencing)
+
+NO ACTION REQUIRED: The Tribe Unmourned placement is safe at line 233.
+
+================================================================================
+SECTION 6: INDEPENDENT MODS - FLEXIBLE PLACEMENT
+================================================================================
+
+These 9 mods are NOT in mlox comprehensive ORDER rules; placement is generic/flexible:
+
+  1. Of Pillows and Peril (line 235)
+     - Nexus: 49491
+     - File: Of Pillows and Peril.esp
+     - Desc: Quest expansion for "Thelas' Pillows"; backstory (Drarayne Thelas, Prelude Shipwreck); 12 pillow variants
+     - Requirements: Tribunal, Bloodmoon
+     - mlox note: Generic placement; compatible with OAAB Shipwrecks
+     - Related: Sotha Sil Treasure Hunt series (different quest), OAAB Shipwrecks (shipwreck layout mod)
+     - PLACEMENT: Flexible - line 235 is good
+
+  2. Selfishness of the Sea (line 236)
+     - Nexus: (Nexus ID NOT FOUND in load_order_tweaked_compact.txt)
+     - Description: Maritime hazard quest
+     - mlox status: No specific rules found
+     - PLACEMENT: Flexible - current positioning acceptable
+
+  3. Light of Earendil's Star (line 239)
+     - Nexus: (Nexus ID NOT FOUND in load_order_tweaked_compact.txt)
+     - Description: Imperial Cult shrine quest
+     - mlox status: Generic placement (Order ANY per Locket of Jiub reference)
+     - PLACEMENT: Flexible - current positioning acceptable
+
+  4. The Search for the White Wave (line 240)
+     - Nexus: (Nexus ID NOT FOUND in load_order_tweaked_compact.txt)
+     - Description: Imperial Cult lore quest
+     - mlox status: No specific rules found
+     - PLACEMENT: Flexible - current positioning acceptable
+
+  5. Light a Candle - Project Cyrodiil (line 242)
+     - Nexus: (Nexus ID NOT FOUND in load_order_tweaked_compact.txt)
+     - Description: Religious immersion: quest content for Project Cyrodiil
+     - mlox status: No specific rules found
+     - PLACEMENT: Flexible - depends on Project Cyrodiil (loaded in SECTION 3, before this section)
+     - NOTE: Verify Project Cyrodiil loads first (it does - line 96)
+
+  6. Actual Dwemer Puzzle Box (line 245)
+     - Nexus: (Nexus ID NOT FOUND in load_order_tweaked_compact.txt)
+     - Description: Interactive Dwemer puzzle mini-game
+     - mlox status: No specific rules found
+     - PLACEMENT: Flexible - current positioning acceptable
+
+  7. Locket of Jiub (line 246)
+     - Nexus: 50581
+     - File: Locket of Jiub.esp
+     - Description: Adds 1 enchanted Locket of St. Jiub (CE Marksman) in a chest at exterior cell coordinates 5, 2
+     - mlox status: mlox: Locket of Jiub.esp ANY (generic placement)
+     - PLACEMENT: Flexible - line 246 good
+
+  8. The Mananaut's Message (line 247)
+     - Nexus: (Nexus ID NOT FOUND)
+     - Description: Humorous otherworldly outfit quest at Tel Fyr
+     - mlox status: No specific rules found
+     - PLACEMENT: Flexible - current positioning acceptable
+
+  9. Find Jiub (line 249)
+     - Nexus: 5169 (Summer Modjam 2022 "Wild Goose Chase")
+     - File: Find Jiub.esp
+     - Description: Modjam 2022 quest; Jiub spawns in 10 random locations; Latest Rumors in Seyda Neen to start; recruit as companion
+     - mlox status: Related to Locket of Jiub (both independent)
+     - NOTE: New game recommended; mid-game untested
+     - PLACEMENT: Flexible - line 249 good
+
+================================================================================
+SECTION 7: ISSUES REQUIRING USER CONFIRMATION
+================================================================================
+
+ISSUE #1: VELKYR'S INTERNSHIP SEQUENCING (CRITICAL)
+  Status: WRONG POSITION
+  Current: Line 248 (in "Miscellaneous Quests: Singular Artifacts & Curiosities" subsection)
+  Required: BEFORE Maggots and Graverobbers (line 232)
+  Action: MOVE Velkyr's Unpaid Internship to line 231 or earlier (in "Miscellaneous Quests: Graveyard & Calamity" subsection)
+  Reason: mlox comprehensive ORDER rule line 648 requires sequence: ... Olive ... Velkyr ... Cold Cell ... Fires ... Maggots ...
+  Confidence: HIGH
+
+================================================================================
+ISSUE #2: VIVEC'S MEMENTO - WRONG SECTION (CRITICAL)
+================================================================================
+
+  Status: INSTALLED BUT MISPLACED
+  Current Location: Line 508 (SECTION 9 - VIVEC CITY ECOSYSTEM BLOCK)
+  Required Location: Line 233 (SECTION 5 - Between Maggots 232 and Pilgrims 234)
+  
+  VERIFICATION:
+  ✓ Vivec's Memento.esp found in: Morrowind.ini (GameFile635=Vivec's Memento.esp)
+  ✓ Vivec's Memento found in: modlist_working.txt line 508 (Vivec City Ecosystem Block)
+  
+  Required sequence: ... Maggots and Graverobbers (232) | Vivec's Memento | Pilgrims in Peril (234) ...
+  
+  ACTION REQUIRED: MOVE Vivec's Memento from line 508 to line 233
+    - Remove from SECTION 9 (Vivec City) 
+    - Insert AFTER Maggots and Graverobbers (line 232) in SECTION 5 (Miscellaneous Quests)
+    - Shifts downstream: The Tribe Unmourned, Pilgrims in Peril, etc. shift down by 1 line
+  Reason: mlox comprehensive ORDER rule line 648 requires this sequence for quest load integrity
+  Confidence: CRITICAL - Installed + mlox mandated
+
+ISSUE #3: SUBSECTION ORGANIZATION (AESTHETIC)
+  Current subsection breaks:
+    - Lines 232-236: "Miscellaneous Quests: Graveyard & Calamity" (5 mods)
+    - Lines 239-242: "Miscellaneous Quests: Holy & Shrine Quests" (4 mods)
+    - Lines 245-249: "Miscellaneous Quests: Singular Artifacts & Curiosities" (5 mods)
+  Observation: Velkyr (line 248, Comedy/service) and The Mananaut (line 247, Humorous/outfit) belong in Singular Artifacts block
+  Recommendation: Keep subsections as-is (thematic grouping). Once Velkyr moves, consider renaming line 247 block to include humor/service quests
+  Confidence: MEDIUM (aesthetic only, not load-order critical)
+
+================================================================================
+BROADER MLOX COMPREHENSIVE RULE IMPACT (DISCOVERED)
+================================================================================
+
+The mlox comprehensive ORDER rule (line 648) affects a WIDER SEQUENCE than just
+the 14 mods in your request. It spans 18 mods across multiple quest blocks:
+
+AUTHORITATIVE mlox SEQUENCE:
+"... Olive the Enchanter | Velkyr's Internship | Cold Cell | Fires of Orc | 
+Maggots and Graverobbers | Vivec's Memento | Pilgrims in Peril | 
+Pilgrimage of Storm and War | ..."
+
+CURRENT MODLIST POSITIONS:
+  - Line 115: Olive the Enchanter (SECTION 4) ✓
+  - Line 199: The Fires of Orc (SECTION 5 - Daedric Shrine) ✗ WRONG POSITION
+  - Line 214: A Cold Cell - A Quest Mod (SECTION 5 - Independent Quests) ✗ WRONG POSITION
+  - Line 232: Maggots and Graverobbers (SECTION 5 - Miscellaneous Quests) ~
+  - Line 248: Velkyr's Unpaid Internship (SECTION 5 - Miscellaneous Quests) ✗ WRONG POSITION
+  - Line 508: Vivec's Memento (SECTION 9 - Vivec City) ✗ WRONG SECTION
+  - Line 234: Pilgrims in Peril (SECTION 5 - Miscellaneous Quests) ~
+  - Line 241: Pilgrimage of Storm and War (SECTION 5 - Miscellaneous Quests) ~
+
+ISSUES DETECTED:
+  1. Fires of Orc (199) loads BEFORE Cold Cell (214), but should load AFTER
+  2. Cold Cell (214) loads BEFORE Velkyr (248), but should load BEFORE Velkyr
+  3. Velkyr (248) loads AFTER Maggots (232), but should load BEFORE Maggots
+  4. Vivec's Memento (508) is in SECTION 9, should be in SECTION 5
+
+SCOPE DECISION:
+  User requested deep-check of 14 Miscellaneous Quests mods. This wider sequence
+  issue affects 8 mods total (4 of which are in user's requested list). 
+  
+  RECOMMENDATION: Address the PRIMARY 14-mod issues first (Vivec's Memento move,
+  Velkyr's position correction), then optionally tackle the broader comprehensive
+  sequence if user approves.
+
+================================================================================
+RECOMMENDATION SUMMARY
+================================================================================
+
+✓ VERIFIED CORRECT:
+  - Pilgrims in Peril loads BEFORE Pilgrimage of Storm and War (lines 234, 241)
+  - Pilgrimage of Storm and War placement relative to other quests
+  - Independent quest placement for Of Pillows, Selfishness, Light of Earendil, etc.
+
+✗ REQUIRES IMMEDIATE CORRECTION (14-MOD FOCUSED):
+  1. Vivec's Memento: MOVE from line 508 → line 233 (SECTION 5, between Maggots & Pilgrims)
+     Reason: mlox comprehensive sequence requires this for quest load integrity
+     Current: In SECTION 9 (Vivec City Ecosystem)
+     Impact: CRITICAL - installed & violates mlox rule
+
+  2. Velkyr's Internship: MOVE from line 248 → line 231 (before Maggots)
+     Reason: mlox comprehensive sequence requires Velkyr BEFORE Maggots  
+     Current: In Singular Artifacts subsection; should be in Graveyard subsection
+     Impact: HIGH - load order sequence violation
+
+✗ OPTIONAL FOLLOW-UP (Broader Comprehensive Sequence):
+  If user approves, reorganize Cold Cell, Fires of Orc, Velkyr position to
+  match mlox comprehensive rule: Olive → Velkyr → Cold Cell → Fires → Maggots
+  (Currently: Olive → Fires → Cold Cell → Maggots, with Velkyr displaced)
+  Impact: MEDIUM - affects 8 mods across sections, may require major restructuring
+
+✓ FLEXIBLE PLACEMENT (No action needed now):
+  - All 9 independent mods: acceptable at current positions
+
+================================================================================
+POTENTIAL FOLLOW-UP ACTIONS
+================================================================================
+
+1. User verifies Vivec's Memento installation status
+2. If installed: Update modlist_working.txt with insert at line 233
+3. User confirms moving Velkyr's Internship to line 231
+4. Update load_order_tweaked_compact.txt with Velkyr placement notes
+5. Optional: Rename line 247 subsection header to " Holy, Shrines & Service Quests" if aesthetically desired
+
+================================================================================

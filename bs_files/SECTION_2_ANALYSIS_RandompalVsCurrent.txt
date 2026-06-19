@@ -1,0 +1,188 @@
+================================================================================
+SECTION 2 ANALYSIS: Randompal's message.txt vs Current modlist_working.txt
+================================================================================
+Date: 2026-02-11
+Purpose: Compare asset priority ordering (LEFT panel) for master data packs
+Source: message.txt (Randompal's reference) vs our current modlist_working.txt
+
+================================================================================
+RANDOMPAL'S PHILOSOPHY (message.txt):
+================================================================================
+
+Randompal SPREADS master data packs across the load order based on FUNCTION:
+
+1. **CORE PRIORITY (Lines 2-20):**
+   - "DLC: Tribunal" (line 2) — Base DLC ESM
+   - "DLC: Bloodmoon" (line 3) — Base DLC ESM
+   - (separator)
+   - "OAAB_Data" (line 5) — Core foundation data
+   - "OAAB_Data (HD)" (line 6) — OAAB textures/meshes
+   - "Dr_Data" (line 7) — Additional data pack
+   - "herbert lib" (line 8) — Framework library
+   - "Tamriel_Data" (line 9) — Core foundation data
+   - "Patch for Tamriel_Data v11.0" (line 10) — Tamriel_Data patch
+   - "Tamriel_Data Graveyard" (line 11) — Tamriel_Data addendum
+   - "SOV_Data" (line 12) — Sea of Despair data
+   - "An Addendum to Tamrielic Lore Data" (line 13) — Lore addon
+   - [Other mods like DoO, herbalism, meshes]
+   - "Seph's Library" (line 20) — Framework library
+
+2. **TAMRIEL REBUILT SECTION (Lines 22-57):**
+   - TR_Mainland and all TR-specific content GROUPED TOGETHER
+   - Then Tamriel Rebuilt, TR patches, TR homes, TR quests, etc.
+
+3. **PROJECT CYRODIIL SECTION (Lines 58-74):**
+   - Project Cyrodiil and all PC-specific content GROUPED TOGETHER
+
+4. **SKYRIM HOME OF NORDS SECTION (Lines 66-75):**
+   - SHOTN and its specific content grouped
+
+5. **BUGFIXES (Lines 76-80):**
+   - Patch for Purists, Expeditious Exit, Expansion Delay load LATE
+   - AFTER all data packs, BEFORE content mods
+
+6. **SOLSTHEIM/BLOODMOON SPECIFICS (Lines 82-116):**
+   - Bloodmoon Rebalance (line 91) — even LATER, with Solstheim content
+
+7. **TRIBUNAL REBALANCE** (Line 417) — VERY LATE, with Tribunal-specific content
+
+8. **MISC UNPACKS** (Line 266) — "All Races and Classes" loads LATE in content area
+
+9. **WATERS** (Line 502) — Waters of Morrowind loads with water mods, VERY LATE
+
+================================================================================
+OUR CURRENT APPROACH (modlist_working.txt SECTION 2):
+================================================================================
+
+We CONSOLIDATE all master data packs together (Lines 19-37):
+   Line 20: +All Races and Classes Unlocked - Vanilla and Tamriel_Data
+   Line 21: +An Addendum to Tamrielic Lore Data
+   Line 22: +Bloodmoon
+   Line 23: +Bloodmoon Rebalance
+   Line 24: +OAAB_Data
+   Line 25: +OAAB_Data HD
+   Line 26: +Project Cyrodiil
+   Line 27: +SOV_Data
+   Line 28: +Seph's Library
+   Line 29: +Skyrim Home Of The Nords
+   Line 30: +Solstheim - Tomb of the Snow Prince
+   Line 31: +Tamriel Rebuilt
+   Line 32: +Tamriel_Data
+   Line 33: +Tribunal
+   Line 34: +Tribunal Rebalance
+   Line 35: +Tribunal Temple Redux
+   Line 36: +Waters of Morrowind
+
+================================================================================
+KEY DIFFERENCES:
+================================================================================
+
+1. **Tribunal/Bloodmoon Base ESMs:**
+   - Randompal: AT TOP (priority lines 2-3, before all data packs)
+   - Current: MIDDLE of SECTION 2 (lines 22, 33)
+   → Current is PROBLEMATIC: Should be higher priority (base expansions should load first)
+
+2. **Bloodmoon Rebalance:**
+   - Randompal: MUCH LATER (line 91, with Solstheim content)
+   - Current: RIGHT AFTER Bloodmoon (line 23)
+   → Randompal's logic: Rebalance patches should load with their content, not at top
+
+3. **Tribunal Rebalance / Tribunal Temple Redux:**
+   - Randompal: MUCH LATER (lines 417+, with Tribunal-specific content)
+   - Current: Right after expansions (lines 34-35)
+   → Randompal's logic: Same as above
+
+4. **All Races and Classes**:
+   - Randompal: VERY LATE (line 266, with content mods)
+   - Current: FIRST in SECTION 2 (line 20)
+   → Randompal treats this as a CONTENT mod, not a foundation data pack
+
+5. **Project Cyrodiil & Skyrim Home of Nords:**
+   - Randompal: GROUPED with their own content sections (lines 58-75)
+   - Current: Lumped with foundation data packs (lines 26, 29)
+   → Randompal's logic: These are CONTENT expansions, not essential data foundations
+
+6. **Tamriel_Data & OAAB_Data positioning:**
+   - Randompal: OAAB_Data BEFORE Tamriel_Data (lines 5-9)
+   - Current: OAAB_Data BEFORE Tamriel_Data (lines 24-32)
+   → BOTH have OAAB first, so THIS IS CORRECT
+
+7. **Waters of Morrowind:**
+   - Randompal: VERY LATE (line 502, with water/shader mods)
+   - Current: END of SECTION 2 (line 36)
+   → Randompal treats as a visual refinement, not foundation
+
+================================================================================
+ASSET CONFLICT ANALYSIS:
+================================================================================
+
+**Do SECTION 2 mods have file conflicts with each other?**
+
+Core Data Packs (OAAB, Tamriel, SOV):
+- LIKELY: Minimal direct overlap (different regions, different object types)
+- PHILOSOPHY: Load order matters for INHERITANCE, not clash resolution
+  → Mods built on Tamriel_Data expect it loaded first
+  → OAAB_Data provides additional assets; no conflict with Tamriel
+  → SOV provides Sea of Despair content; minimal overlap
+
+Expansion Content (TR, PC, SHOTN):
+- LIKELY: No direct conflicts with foundation data packs
+- LIKELY: These add NEW areas, don't replace existing areas
+- ASSET INHERITANCE: They depend on Tamriel_Data/OAAB, so those should load first
+
+Rebalance Mods (Bloodmoon Rebalance, Tribunal Rebalance):
+- LIKELY: These are PLUGINS (non-pluginless), not asset replacers
+- LIKELY: Their asset impact is minimal; primarily quest/NPC/item data
+- RANDOMPAL'S LOGIC: Load with content, not with data foundations
+
+================================================================================
+RANDOMPAL'S LIKELY REASONING:
+================================================================================
+
+1. **Separate concerns:** Data foundations ≠ Content expansions ≠ Rebalance patches
+2. **Inheritance model:** Foundation data loads first so content can build on it
+3. **Asset priority:** Only materials with actual file conflicts need priority ordering
+4. **Plugin vs pluginless:** Rebalance ESPs don't conflict on assets; can load later
+5. **Grouping:** Related content loads together (all TR, all PC, all SHOTN)
+
+================================================================================
+RECOMMENDATION FOR OUR MODLIST:
+================================================================================
+
+Two possible approaches:
+
+**OPTION A: Keep consolidated SECTION 2 but FIX ordering to match asset logic**
+   - Move Tribunal/Bloodmoon to TOP of SECTION 2 (base expansions first)
+   - Move Bloodmoon Rebalance, Tribunal Rebalance, Tribunal Temple Redux LATER
+     (move to content mods section, not foundation data)
+   - Move All Races and Classes LATER (it's content, not foundation)
+   - Move Waters of Morrowind LATER (it's visual refinement)
+   - Keep OAAB, Tamriel, SOV early (they're foundations)
+
+**OPTION B: Adopt Randompal's model (spread modlist across sections)**
+   - SECTION 2: Only core data (OAAB, Tamriel, SOV, libraries)
+   - SECTION 3+: Move content expansions (TR, PC, SHOTN) to their own sections
+   - Later sections: Rebalances, quests, visual enhancements after content
+
+================================================================================
+NEXT STEPS:
+================================================================================
+
+DECISION NEEDED: Follow Randompal's distributed model, or consolidate SECTION 2?
+
+If consolidating SECTION 2:
+  - Move Tribunal/Bloodmoon to top of section
+  - Keep OAAB/Tamriel/SOV/libraries together
+  - Move "All Races and Classes" down to content area
+  - Move Rebalances to content area
+  - Move Waters down to content area
+
+If distributing (Randompal model):
+  - Create separate sections for TR, PC, SHOTN
+  - Create separate "Expansion Content" vs foundation data split
+  - Requires more refactoring of SECTIONS 3+
+
+ASSET CONFLICT RISK with consolidation:
+  - LOW: These mods are mostly non-overlapping
+  - The order matters for LOGIC (inheritance) not CONFLICT
+  - Current order (OAAB before Tamriel) is already asset-sound

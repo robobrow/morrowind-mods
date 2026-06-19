@@ -1,0 +1,3138 @@
+﻿
+> Record: GLOB "gvea_adv1" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv2" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv3" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv4" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv5" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv5
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv6" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv6
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv7" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv7
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv8" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv8
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_adv9" Flags:0x0000 ()
+    NAME: ID:GVEA_Adv9
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_alt1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Alt1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_alt2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Alt2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_arg1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Arg1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_arg2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Arg2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ashl1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_AshL1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ashl2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_AshL2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ayld1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Ayld1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ayld2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Ayld2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_begin1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Begin1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_begin2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Begin2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_begin3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Begin3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_bos1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Bos1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_bos2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Bos2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_bre1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Bre1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_bre2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Bre2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_buoy1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Buoy1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_buoy2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Buoy2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_chmr1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Chmr1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_chmr2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Chmr2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cmtng1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_CmTng1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cmtng2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_CmTng2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cre1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Cre1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cre2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Cre2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cyr1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Cyr1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_cyr2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Cyr2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_drem1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Drem1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_drem2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Drem2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_dres1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Dres1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_dres2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Dres2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_duad1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Duad1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_duad2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Duad2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_dun1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Dun1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_dun2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Dun2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_fg1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_FG1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_fg2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_FG2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet1c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet1C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet2c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet2C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet3c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet3C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet4" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_greet4c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Greet4C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_hrrf1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_HRRF1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_hrrf2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_HRRF2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_hlaa1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Hlaa1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_hlaa2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Hlaa2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ic1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IC1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ic2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IC2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_imga1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Imga1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_imga2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Imga2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_impl1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_ImpL1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_impl2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_ImpL2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_indr1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Indr1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_indr2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Indr2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend4" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend5" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd5
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend6" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd6
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend7" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd7
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intend8" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_IntEnd8
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intro1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Intro1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intro2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Intro2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intro3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Intro3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_intro4" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Intro4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_kha1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Kha1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_kha2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Kha2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_kptu1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Kptu1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_kptu2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Kptu2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mg1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MG1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mg2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MG2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_morc1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MOrc1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_morc2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MOrc2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mt1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MT1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mt2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_MT2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mao1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mao1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mao2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mao2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mid1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mid1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mid2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mid2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mid3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mid3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_mid4" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Mid4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_nor1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Nor1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_nor2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Nor2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ogr1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Ogr1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ogr2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Ogr2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_orc1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Orc1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_orc2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Orc2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_orind1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_OrinD1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_orind2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_OrinD2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_outl1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_OutL1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_outl2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_OutL2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_qwin1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_QWin1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_qwin2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_QWin2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_qwin3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_QWin3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rdt1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_RDT1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rdt2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_RDT2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rdrn1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Rdrn1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rdrn2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Rdrn2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_reach1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Reach1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_reach2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Reach2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_redx1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_RedX1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_redx2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_RedX2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rga1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Rga1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_rga2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Rga2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_shn1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Shn1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_shn2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Shn2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_skal1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Skal1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_skal2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Skal2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_sload1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Sload1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_sload2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Sload2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_slv1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Slv1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_slv2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Slv2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_tg1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_TG1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_tg2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_TG2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ttmp1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_TTmp1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_ttmp2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_TTmp2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_telv1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Telv1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_telv2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Telv2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win1" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win1
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win1c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win1C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win2" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win2c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win2C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win3" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win3
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win3c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win3C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win4" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win4
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win4c" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win4C
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win5" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win5
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win6" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win6
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ancrspch_win7" Flags:0x0000 ()
+    NAME: ID:GVEA_AncrSpch_Win7
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_announcer1blocker" Flags:0x0000 ()
+    NAME: ID:GVEA_Announcer1Blocker
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_arenaymax" Flags:0x0000 ()
+    NAME: ID:GVEA_ArenaYMax
+    FNAM: Type:(Float)
+    FLTV: Float:820.00
+> Record: GLOB "gvea_arenaymin" Flags:0x0000 ()
+    NAME: ID:GVEA_ArenaYMin
+    FNAM: Type:(Float)
+    FLTV: Float:-820.00
+> Record: GLOB "gvea_arena_ww_doorlocked" Flags:0x0000 ()
+    NAME: ID:GVEA_Arena_WW_DoorLocked
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_bralslv_fite" Flags:0x0000 ()
+    NAME: ID:GVEA_BralSlv_Fite
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_disablespectate" Flags:0x0000 ()
+    NAME: ID:GVEA_DisableSpectate
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_alt" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Alt
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_arg" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Arg
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_ashl" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_AshL
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_ayld" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Ayld
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_bos" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Bos
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_bre" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Bre
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_buoy" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Buoy
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_chmr" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Chmr
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_cmtng" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_CmTng
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_cre" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Cre
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_cyr" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Cyr
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_de" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_DE
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_drem" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Drem
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_dres" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Dres
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_duad" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Duad
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_fg" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_FG
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_hrrf" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_HRRF
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_hlaa" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Hlaa
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_ic" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_IC
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_imga" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Imga
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_impl" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_ImpL
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_indr" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Indr
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_kha" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Kha
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_kptu" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Kptu
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_mg" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_MG
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_morc" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_MOrc
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_mt" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_MT
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_mao" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Mao
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_nor" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Nor
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_ogre" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Ogre
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_orc" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Orc
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_orind" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_OrinD
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_rdt" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_RDT
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_rdrn" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Rdrn
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_rea" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Rea
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_redx" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_RedX
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_rga" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Rga
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_shn" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Shn
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_skal" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Skal
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_sload" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Sload
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_slv" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Slv
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_tg" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_TG
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_ttmp" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_TTmp
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_ft_telv" Flags:0x0000 ()
+    NAME: ID:GVEA_FT_Telv
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_fightersactive" Flags:0x0000 ()
+    NAME: ID:GVEA_FightersActive
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_forceclean" Flags:0x0000 ()
+>   NAME: ID:GVEA_ForceClean
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+  
+> Record: GLOB "gvea_hrcd_bd" Flags:0x0000 ()
+    NAME: ID:GVEA_HRCD_BD
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_hrcd_rn" Flags:0x0000 ()
+    NAME: ID:GVEA_HRCD_RN
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_jncs" Flags:0x0000 ()
+    NAME: ID:GVEA_Jncs
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_jncs2" Flags:0x0000 ()
+    NAME: ID:GVEA_Jncs2
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_joncistrigger" Flags:0x0000 ()
+    NAME: ID:GVEA_JoncisTrigger
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_npcfightcommence" Flags:0x0000 ()
+    NAME: ID:GVEA_NPCFightCommence
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_npcfightglob" Flags:0x0000 ()
+>   NAME: ID:GVEA_NPCFightGlob
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+  
+> Record: GLOB "gvea_no_crowd_sounds" Flags:0x0000 ()
+    NAME: ID:GVEA_No_Crowd_Sounds
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_no_echo" Flags:0x0000 ()
+    NAME: ID:GVEA_No_Echo
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pbetl" Flags:0x0000 ()
+    NAME: ID:GVEA_PBetL
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pbetr" Flags:0x0000 ()
+    NAME: ID:GVEA_PBetR
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pc_duel_schdg" Flags:0x0000 ()
+    NAME: ID:GVEA_PC_Duel_Schdg
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pc_fightswon" Flags:0x0000 ()
+    NAME: ID:GVEA_PC_FightsWon
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pvp_booked" Flags:0x0000 ()
+    NAME: ID:GVEA_PVP_Booked
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pvp_playerinpit" Flags:0x0000 ()
+    NAME: ID:GVEA_PVP_PlayerInPit
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_pvp_players" Flags:0x0000 ()
+    NAME: ID:GVEA_PVP_Players
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_playerbonus" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerBonus
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_playerdistignore" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerDistIgnore
+    FNAM: Type:(Short)
+    FLTV: Float:1.00
+> Record: GLOB "gvea_playerearns" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerEarns
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_playerneararena" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerNearArena
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_playershouldbefighting" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerShouldBeFighting
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_playerwinner" Flags:0x0000 ()
+    NAME: ID:GVEA_PlayerWinner
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_b5_vh" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_B5_VH
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_hh_bs" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_HH_BS
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_hr_am" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_HR_AM
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_hr_cd" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_HR_CD
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_il_gm" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_IL_GM
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_qd_mg_gm" Flags:0x0000 ()
+    NAME: ID:GVEA_QD_MG_GM
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_rewards_r1" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R1
+    FNAM: Type:(Short)
+    FLTV: Float:50.00
+> Record: GLOB "gvea_rewards_r2" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R2
+    FNAM: Type:(Short)
+    FLTV: Float:100.00
+> Record: GLOB "gvea_rewards_r3" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R3
+    FNAM: Type:(Short)
+    FLTV: Float:150.00
+> Record: GLOB "gvea_rewards_r4" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R4
+    FNAM: Type:(Short)
+    FLTV: Float:200.00
+> Record: GLOB "gvea_rewards_r5" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R5
+    FNAM: Type:(Short)
+    FLTV: Float:250.00
+> Record: GLOB "gvea_rewards_r6" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R6
+    FNAM: Type:(Short)
+    FLTV: Float:300.00
+> Record: GLOB "gvea_rewards_r7" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R7
+    FNAM: Type:(Short)
+    FLTV: Float:350.00
+> Record: GLOB "gvea_rewards_r8" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R8
+    FNAM: Type:(Short)
+    FLTV: Float:400.00
+> Record: GLOB "gvea_rewards_r9" Flags:0x0000 ()
+    NAME: ID:GVEA_Rewards_R9
+    FNAM: Type:(Short)
+    FLTV: Float:500.00
+> Record: GLOB "gvea_rival_orindil_dead" Flags:0x0000 ()
+    NAME: ID:GVEA_Rival_Orindil_Dead
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_rival_orindil_deployed" Flags:0x0000 ()
+    NAME: ID:GVEA_Rival_Orindil_Deployed
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_rival_orindil_spcdeployed" Flags:0x0000 ()
+    NAME: ID:GVEA_Rival_Orindil_SpcDeployed
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_rival_orindil_t1_deployed" Flags:0x0000 ()
+    NAME: ID:GVEA_Rival_Orindil_T1_Deployed
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_rothneth_bet_enable" Flags:0x0000 ()
+    NAME: ID:GVEA_RothNeth_Bet_Enable
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_t1lost" Flags:0x0000 ()
+    NAME: ID:GVEA_T1Lost
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_t1odds" Flags:0x0000 ()
+    NAME: ID:GVEA_T1Odds
+    FNAM: Type:(Float)
+    FLTV: Float:1.00
+> Record: GLOB "gvea_t2lost" Flags:0x0000 ()
+    NAME: ID:GVEA_T2Lost
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_t2odds" Flags:0x0000 ()
+    NAME: ID:GVEA_T2Odds
+    FNAM: Type:(Float)
+    FLTV: Float:2.00
+> Record: GLOB "gvea_wereb_spotecho" Flags:0x0000 ()
+    NAME: ID:GVEA_WereB_SpotEcho
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_wereb_spotted" Flags:0x0000 ()
+    NAME: ID:GVEA_WereB_Spotted
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_werew_spotecho" Flags:0x0000 ()
+    NAME: ID:GVEA_WereW_SpotEcho
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_werew_spotted" Flags:0x0000 ()
+    NAME: ID:GVEA_WereW_Spotted
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "mip_rain_enable" Flags:0x0000 ()
+    NAME: ID:MIP_Rain_Enable
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> Record: GLOB "gvea_arenaisopen" Flags:0x0000 ()
+    NAME: ID:GVEA_ArenaIsOpen
+    FNAM: Type:(Short)
+    FLTV: Float:0.00
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> 	;set every single global to 0
+  
+  	set GVEA_AncrSpch_Intro1 to 0
+  
+> ;The announcer will check the fighter globals to see who is present and decrement the global
+  
+> ;For each line the announcer says, a global will be enabled
+  
+> ;this global will tell the announcer echoer which lines to say
+  
+  
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> 		if ( GVEA_NPCFightGlob == 1 )
+  
+  			set triggerDelete to 1
+  
+> 	set GVEA_NPCFightGlob to 0
+  
+  	return
+  
+> 	if ( GVEA_NPCFightGlob == 1 ) ;an NPC duel has started
+  
+  		;Add the Champion intros, skip to talk state 3?
+  
+> 						set GVEA_NPCFightCommence to 1; Global that tells NPCs to fight
+  
+  						set matchDuration to 0.0
+  
+> 	endif ;end of if ( GVEA_NPCFightGlob == 1 ) ;an NPC duel has started
+  
+  endif ;end of if ( duelActive == 1 )
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> 	if ( GVEA_NPCFightGlob == 0 )
+  
+  		;include check for player vs NPC duels added by this mod once implemented
+  
+> 							; get odds globals for the 2 fighters, move the two fighters to different X, Y coords
+  
+  							set GVEA_QD_HR_CD to 1
+  
+> 			set GVEA_ForceClean to 1
+  
+  			set state to 2
+  
+> 			set GVEA_ForceClean to 1
+  
+  			FadeIn, 2.0
+  
+> 			set GVEA_ForceClean to 0
+  
+  			set state to 0
+  
+> 			set GVEA_ForceClean to 0
+  
+  			EnablePlayerControls
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	StopSound,	"GVEA_Crwd_Amb3"
+  
+> ;create a global for player fights 
+  
+  ;so dudes at doors won't tell you to go away right after a fight
+  
+> 				PlaceAtMe, GVEA_RaceGlobCleaner, 1, 0, 0
+  
+  			endif
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+> 	set GVEA_NPCFightGlob to 0 ;Lets the first announcer know he should not talk and the second should
+  
+  	set duelActive to 1
+  
+>  			set GVEA_NPCFightGlob to 1
+  
+  
+  
+> 			set GVEA_NPCFightGlob to 0
+  
+  			set npcDuelOnGoing to 0
+  
+> 		set GVEA_NPCFightGlob to 1 ;Lets the first announcer know he should talk and the second should not
+  
+  		;MessageBox, "A Player vs NPC duel should be occurring"
+  
+> 			set GVEA_NPCFightGlob to 1 ;Lets the first announcer know he should talk and the second should not
+  
+> 			;set global which enables NPC-host, disables Player-host announcer
+  
+  			set duelActive to 1
+  
+> 		set GVEA_NPCFightGlob to 0
+  
+  		set npcDuelOnGoing to 0
+  
+> 		PlaceAtMe, GVEA_RaceGlobCleaner, 1, 0, 0
+  
+  	endif
+  
+> 			set GVEA_NPCFightGlob to 0
+  
+  			set npcDuelOnGoing to 0
+  
+> 			PlaceAtMe, GVEA_RaceGlobCleaner, 1, 0, 0
+  
+  		endif
+  
+> 	if ( GVEA_NPCFightGlob == 1 )
+  
+  		if ( GVEA_NPCFightCommence == 0 ) ;NPCs have been placed for an NPC, duel has not yet started
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	set GVEA_Rival_Orindil_SpcDeployed to 0
+  
+> Record: SCPT "gvea_raceglobcleaner_s" Flags:0x0000 ()
+>   SCHD: ID:GVEA_RaceGlobCleaner_s  Num_Shorts:1  Num_Longs:0  Num_Floats:0  Data_Size:748  Local_Var_Size:7
+    SCVR: Script_Variables: doOnce
+    SCDT: Bytecode: (compiled script code)
+    SCTX: Script_Text:
+> begin GVEA_RaceGlobCleaner_s
+  
+  
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	if ( getHealth > 0 )
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> if ( GVEA_ForceClean == 1 )
+  
+  	disable
+  
+> ;Global gets set to 0 when fight ends, but gets set to 1 during new fight
+  
+  ;To avoid race condition, set a flag shouldBeGone when fight ends
+  
+> if ( GVEA_NPCFightGlob == 0 )
+  
+  	set GVEA_FightersActive to 0
+  
+> Record: ACTI "gvea_raceglobcleaner" Flags:0x0400 (Persistent)
+>   NAME: ID:GVEA_RaceGlobCleaner
+    MODL: Model:EditorMarker.nif
+    FNAM: Name:
+>   SCRI: Script:GVEA_RaceGlobCleaner_s
+  
+  Record: ACTI "gvea_t0r1_spawner" Flags:0x0400 (Persistent)
+    NAME: ID:GVEA_T0R1_Spawner
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PVP_Booked
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PVP_Players
+    INTV: Compare_Value:2
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PVP_Booked
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PVP_Players
+    INTV: Compare_Value:1
+    BNAM: Result:	set GVEA_PVP_Players to 2
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PVP_Booked
+    INTV: Compare_Value:0
+    BNAM: Result:	set GVEA_PVP_Booked to 1
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:20
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:1
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:1
+  
+  Record: INFO "121463865352918762" (Topic:book a fight) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+  
+  Record: INFO "20167273933177418786" (Topic:book a fight) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+   *SCVR: Index:2  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:PCRace
+    INTV: Compare_Value:6
+    BNAM: Result:	Choice, "This one wants to fight in the arena." 1, "Not right now." 2
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+    BNAM: Result:	Choice, "I want to fight in the arena." 1, "Not right now." 2
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_No_Echo
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_No_Echo
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_No_Crowd_Sounds
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_No_Crowd_Sounds
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_DisableSpectate
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_DisableSpectate
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerDistIgnore
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerDistIgnore
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:4
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:3
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Function)  Function:(Choice)  Comparison:(=)  Name:
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:45
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank9
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:40
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank8
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:35
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank7
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:30
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank6
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:25
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank5
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:20
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank4
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:15
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank3
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:1  Type:(Item)  Function:(Item_Type)  Comparison:(>=)  Name:GVEA_Chitin_Sickle_01
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:10
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank2
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:40
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:GVEA_PC_FightsWon
+    INTV: Compare_Value:5
+   *SCVR: Index:2  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:10
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+   *SCVR: Index:1  Type:(Journal)  Function:(Journal_Type)  Comparison:(=)  Name:GVEA_VArena_Rank1
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:2
+    BNAM: Result:	Player -> AddItem, gold_001, GVEA_PlayerEarns
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:1
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:0
+  
+  Record: INFO "19229499370410485" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerShouldBeFighting
+    INTV: Compare_Value:1
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+   *SCVR: Index:1  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:2
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+  
+  Record: INFO "686184171791030973" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:1
+  
+  Record: INFO "3244158981834519683" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:1
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_RothNeth_Bet_Enable
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightGlob
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+>  *SCVR: Index:2  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_NPCFightCommence
+    INTV: Compare_Value:0
+   *SCVR: Index:3  Type:(Local)  Function:(Variable_Compare)  Comparison:(=)  Name:bookieTracking
+    INTV: Compare_Value:0
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:0
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerWinner
+    INTV: Compare_Value:1
+    BNAM: Result:	set GVEA_PlayerWinner to 0
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerShouldBeFighting
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "20116177591849128607" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PlayerShouldBeFighting
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:DuelActive
+    INTV: Compare_Value:1
+  
+  Record: INFO "3247386423069210492" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "380292372134930407" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "8633111782613221158" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "2242168011904718110" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "21568306262635722467" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+  
+  Record: INFO "811624772665823377" (Greeting:greeting 1) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:1
+    BNAM: Result:	Goodbye
+  
+>  *SCVR: Index:0  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_PC_Duel_Schdg
+    INTV: Compare_Value:1
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(=)  Name:GVEA_Arena_WW_DoorLocked
+    INTV: Compare_Value:0
+    BNAM: Result:	Set GVEA_Arena_WW_DoorLocked to 1
+  
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:Random100
+    INTV: Compare_Value:66
+  
+  Record: INFO "182520520206736158" (Voice:hello) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:Random100
+    INTV: Compare_Value:33
+  
+  Record: INFO "1746025851147405487" (Voice:hello) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(<)  Name:Random100
+    INTV: Compare_Value:33
+  
+  Record: INFO "23136246832079918418" (Voice:hello) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(<)  Name:Random100
+    INTV: Compare_Value:50
+  
+  Record: INFO "11846247972475423338" (Voice:hello) Flags:0x0000 ()
+>  *SCVR: Index:1  Type:(Global)  Function:(Variable_Compare)  Comparison:(>=)  Name:Random100
+    INTV: Compare_Value:50
+  
+  Record: INFO "15570204482466025351" (Voice:hello) Flags:0x0000 ()
+
+

@@ -1,0 +1,3 @@
+load this after BoV_addon.esp and Valitys Bitter Coast
+
+It moves one tree in Seyda Neen to not stick out of the bathhouse

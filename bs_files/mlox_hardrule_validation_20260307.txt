@@ -1,0 +1,42 @@
+mlox_base hard-rule validation (2026-03-07)
+
+Scope
+- Input modlist: modlist_working.txt (839 enabled left-panel mods)
+- Full per-mod crossref: mlox_base_full_modlist_crossref_20260307_042104.txt
+- Hard-rule extraction pass: mlox_hardrule_action_checklist_20260307_042252.txt
+
+Result summary
+- ORDER violation candidates detected by raw alias scan: 3
+- REQUIRES missing-alias candidates detected by raw alias scan: 1
+- After manual validation against mlox context + actual mod folder plugin layout:
+  - True actionable left-panel ORDER violations: 0
+  - True actionable REQUIRES violations: 0
+
+Validated candidate review
+
+1) SnowPrinceArmorReduxBMA BEFORE The Stone Halls of Solstheim - Reforged
+- mlox line: [Order] Better Morrowind Armor.esp -> Snow Prince Armor Redux.ESP
+- Why flagged: The Stone Halls of Solstheim - Reforged contains optional/Snow Prince Armor Redux.ESP
+- Validation: false positive for current stack; this is an optional bundled patch alias, not a hard relationship between these two mod folders.
+- Action: no move.
+
+2) Thirsk Expanded-TOTSP compatible BEFORE thirskexpandedv
+- mlox lines involve Thirsk Expanded.esp / Thirsk Expanded Family.esp ordering with Less Generic Bloodmoon patch plugins.
+- Why flagged: both thirskexpandedv and Thirsk Expanded-TOTSP compatible contain optional Thirsk Expanded.esp aliases.
+- Validation: false positive from duplicate optional plugin name in different containers.
+- Action: no move.
+
+3) Mod patches and fixes Compendium BEFORE Quest Voice Greetings
+- mlox line says Quest Voice Greetings.ESP should load before Quick Character Creation.esp.
+- Why flagged: Mod patches and fixes Compendium includes Quest Voice Greetings.ESP among many plugins; dedicated Quest Voice Greetings mod also contains the same plugin.
+- Validation: false positive for left-panel folder order (duplicate plugin packaging, line is about plugin load order with Quick Character Creation, not folder precedence between these two mods).
+- Action: no move.
+
+REQUIRES candidate review
+- WhiteSuran2_patch_vurt.esp requires WhiteSuran2.esp OR WhiteSuran2_MD_edition.esp.
+- Validation: rule text parsing included bracketed prose as a token and reported a fake missing alias; no concrete unmet dependency was found in current left-panel ordering from this hit.
+- Action: no move.
+
+Conclusions
+- Current left-panel structure shows no hard ORDER/REQUIRES violations from mlox_base that are safe to auto-apply from alias-only matching.
+- Next reliable enforcement step (optional) is plugin-active-state-aware validation against right-panel plugin selections, then map confirmed plugin requirements back to left-panel parent mod folders.

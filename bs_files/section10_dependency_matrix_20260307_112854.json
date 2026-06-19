@@ -1,0 +1,843 @@
+{
+  "results": [
+    {
+      "mod": "Magical Mainland Homes v3.0",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Magical Mainland Homes v3.0.ESP"
+      ]
+    },
+    {
+      "mod": "The Talanian Estate",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Talanian Estate.ESP"
+      ]
+    },
+    {
+      "mod": "Lakeside Manor - Ascadian Isles player home",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"I couldn’t find a player home that suited exactly what I wanted, so I decided to make my own. This is my first mod and my first time using the Construction Set, so feedback is welcome!\\n<br />\\n<br />\\n<br />[center][b][size=3]Lakeside Manor "
+        },
+        {
+          "file": "ReadMe_LakesideManor.txt",
+          "line": 5,
+          "text": ":: REQUIREMENTS ::"
+        },
+        {
+          "file": "ReadMe_LakesideManor.txt",
+          "line": 13,
+          "text": "• IMPORTANT: Don't forget to place Lakeside Manor AFTER Tribunal, Bloodmoon, Tamriel_Data and OAAB_Data in your load order."
+        },
+        {
+          "file": "ReadMe_LakesideManor.txt",
+          "line": 16,
+          "text": "• Any mod that changes the exterior cells Ascadian Isles Region \"0, -5\" and \"0, -6\" will likely be incompatible with this mod."
+        }
+      ],
+      "plugins": [
+        "Lakeside Manor.esp"
+      ]
+    },
+    {
+      "mod": "Nerevar's Pocket Sanctuary",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Pocket Sanctuary.ESP"
+      ]
+    },
+    {
+      "mod": "Cloud Storage Warehouse - storage resource for packrats",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[color=#ffff00][center][b][size=3][i][/i][/size][/b][b][i][size=3]A modder's resource for fast, safe, storage from anywhere in Morrowind[/size][/i][size=3].[/size][/b][/center][/color]\\n<br />[size=3][b][i][center][/center][/i][/b][/size][cen"
+        },
+        {
+          "file": "modders instruction.txt",
+          "line": 12,
+          "text": "Lets say they installed my “Cloud Storage for Inn's and Tavern’s” mod and stored a lot of items... but then decide they don't want those chests any more... so they uninstall that mod... BUT DO NOT deactivate the CSW mod... they then install your mod that is co"
+        },
+        {
+          "file": "modders instruction.txt",
+          "line": 19,
+          "text": "“tw_cloud_storage.esm” must be made a master for any compatible mod."
+        },
+        {
+          "file": "Readme_CSW.txt",
+          "line": 23,
+          "text": "Requirements:"
+        }
+      ],
+      "plugins": [
+        "tw_cloud_storage.esm",
+        "tw_cloud_storage.esp"
+      ]
+    },
+    {
+      "mod": "Mudcrab Island TLAD-BCOM Patch",
+      "status": "move",
+      "violations": [
+        {
+          "source": "name",
+          "tag": "PATCH_NAME",
+          "line": 0,
+          "before": "Mudcrab Island",
+          "after": "Mudcrab Island TLAD-BCOM Patch",
+          "rule": "Mudcrab Island TLAD-BCOM Patch should follow Mudcrab Island"
+        }
+      ],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[b][size=5]MUDCRAB ISLAND TLAD/BCOM/Ashfall PATCH (v2.4)[/size][/b]\\n<br />\\n<br />By Booze (B00ze64) 2021-07\\n<br />\\n<br /> B00ze64@zoho.com (best)\\n<br /> B00ze64@hotmail.com (if you must)\\n<br /> Note that hotmail spam filters suck mail l"
+        },
+        {
+          "file": "Docs/Mudcrab_Island_Readme.txt",
+          "line": 5,
+          "text": "Requires Tribunal and Bloodmoon"
+        },
+        {
+          "file": "Docs/Mudcrab_Island_Readme.txt",
+          "line": 74,
+          "text": "The file name of every mesh, sound file, and my own textures starts with the prefix \"MI_\". Those textures that are the work of others, do not: Barbus' textures (fireplaces and clocks) start with \"bar_\", Blk's textures start with \"Blk_\", and Cait's textures hav"
+        },
+        {
+          "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+          "line": 2,
+          "text": "MUDCRAB ISLAND TLAD/BCOM/Ashfall PATCH (v2.4)"
+        },
+        {
+          "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+          "line": 33,
+          "text": "you must make sure ASEE or other mods affecting that cell load before"
+        },
+        {
+          "file": "Docs/Mudcrab_Island_TLAD-BCOM-Readme.txt",
+          "line": 111,
+          "text": "- Some scenery in ports had to be edited for BCOM compatibility."
+        }
+      ],
+      "plugins": [
+        "Mudcrab Island TLAD.esp"
+      ]
+    },
+    {
+      "mod": "Mudcrab Island",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"My first actual mod - three years in the making&#33; (started in June 2006, released in June 2009)\\r<br />\\r<br />This mod creates a small but nice house on an island along Azura&#39;s Coast. It is called Mudcrab Island because a certain temu"
+        },
+        {
+          "file": "Readme - Mudcrab Island.txt",
+          "line": 5,
+          "text": "Requires Tribunal and Bloodmoon"
+        },
+        {
+          "file": "Readme - Mudcrab Island.txt",
+          "line": 74,
+          "text": "The file name of every mesh, sound file, and my own textures starts with the prefix \"MI_\". Those textures that are the work of others, do not: Barbus' textures (fireplaces and clocks) start with \"bar_\", Blk's textures start with \"Blk_\", and Cait's textures hav"
+        }
+      ],
+      "plugins": [
+        "Mudcrab Island.esp"
+      ]
+    },
+    {
+      "mod": "Karthwasten House for Sale - Wheatfield Home",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"A house for Karthwasten city from Skyrim Home of the Nords, a province mod by Project Tamriel﻿. With a quest to buy it.\\n<br />It is intended to be a realistic way to live comfortably for the PC while on SHotN playthrough.\\n<br />There's plen"
+        }
+      ],
+      "plugins": [
+        "Karthwasten_WheatField_Home_1_3.esp"
+      ]
+    },
+    {
+      "mod": "The Crimson Watch",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "CrimsonWatch.ESP"
+      ]
+    },
+    {
+      "mod": "Tamriel Rebuilt Bal Foyen House for Sale",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "TR_Seaside_House_Bal Foyen v2_1.esp"
+      ]
+    },
+    {
+      "mod": "Tamriel Rebuilt Ald Iuval Small Home",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Ald_Iuval_SmallHome.ESP"
+      ]
+    },
+    {
+      "mod": "Welcome to McDagoth's",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "McDs.ESP"
+      ]
+    },
+    {
+      "mod": "The Banshee - Player home - New dock and Boat travel from Gnisis",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "tw_TheBanshee.esp"
+      ]
+    },
+    {
+      "mod": "Pillow Mage Manor",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "docs/Pillow Mage Manor Readme.txt",
+          "line": 37,
+          "text": "NoM and MC resources are limited in their use to retaining compatibility with those mods, which is why they're not included in the resource esp."
+        },
+        {
+          "file": "docs/ST Upholstery and Furniture Resource Credits.txt",
+          "line": 7,
+          "text": "NoM and MC resources are limited in their use to retaining compatibility with those mods, which is why they're not included in the resource esp."
+        }
+      ],
+      "plugins": [
+        "Pillow Mage Manor.esp",
+        "ST_Upholstery_and_Furniture_Resource.esp"
+      ]
+    },
+    {
+      "mod": "Balmirak 3 Remiros",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"March 24. 2021\\n<br />\\n<br />Balmirak 3.0\\n<br />This mod adds a port west of Balmora on the Bitter Coast with a player house. No quests.\\n<br />Added to hill west of Balmora.\\n<br />29 interiors.\\n<br />29 NPCs.\\n<br />\\n<br />Balmirak 2.0\\"
+        }
+      ],
+      "plugins": [
+        "Rem_BCBRAK.esp",
+        "Rem_WGBRAK.esp"
+      ]
+    },
+    {
+      "mod": "Balmirak",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"March 24. 2021\\n<br />\\n<br />Balmirak 3.0\\n<br />This mod adds a port west of Balmora on the Bitter Coast with a player house. No quests.\\n<br />Added to hill west of Balmora.\\n<br />29 interiors.\\n<br />29 NPCs.\\n<br />\\n<br />Balmirak 2.0\\"
+        },
+        {
+          "file": "MO Balmirak 3  Info.txt",
+          "line": 21,
+          "text": "Requirements:"
+        }
+      ],
+      "plugins": [
+        "MOBalmirak3.esp",
+        "Vurt Balmirak - BC, AI, WG, GL.esp"
+      ]
+    },
+    {
+      "mod": "Bal Foyen Seaside Home",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"This mod adds a small seaside home to Andothren / Bal Foyen. The home is furnished, decorated, and free to move into. I made this home specifically for my character but figured others might enjoy it. Requires Tamriel_Data and Tamriel Rebuilt."
+        }
+      ],
+      "plugins": [
+        "fw_kheevahouse_v1.2.ESP"
+      ]
+    },
+    {
+      "mod": "Iceholme Retreat",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[center][b][color=#6fa8dc][size=5]Iceholme Retreat[/size][/color][/b]\\n<br />[size=3]by Katya Karrel and [url=https://next.nexusmods.com/profile/RuffinVangarr/about-me?gameId=100]Ruffin Vangarr[/url]﻿[/size][/center]\\n<br />[size=3]A Nord mer"
+        }
+      ],
+      "plugins": [
+        "Iceholme retreat_TOTSP Solstheim.ESP",
+        "Iceholme Retreat_No Solstheim Edits.ESP",
+        "Iceholme retreat_Vanilla Solstheim.ESP"
+      ]
+    },
+    {
+      "mod": "HelnimHousepod-CloudStorageAddon",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Helnim_House_Pod-CloudStorageAddon.ESP"
+      ]
+    },
+    {
+      "mod": "Helnim Housepod",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Helnim_House_Pod.ESP"
+      ]
+    },
+    {
+      "mod": "Daifathom Retreat",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"This mod adds a small apartment as a player home to Godsreach, on the end closest to the Royal Palace.\\n<br />\\n<br />[b]FEATURES[/b]\\n<br />[list]\\n<br />[*]Plenty of storage, with heavy chests and empty bookshelves.\\n<br />[*]Gorgeous new a"
+        }
+      ],
+      "plugins": [
+        "Daifathom Retreat - Immersive Mournhold Variation.ESP",
+        "Daifathom Retreat.ESP"
+      ]
+    },
+    {
+      "mod": "House Portal - Gain a Stronghold at the End",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "house_portal.esp"
+      ]
+    },
+    {
+      "mod": "Factor's Estate Extended",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[b]Factor's Estate Extended[/b]\\n<br />\\n<br />This mod extends the Factor's estate in Raven Rock. Mod only adds static objects — everything else must be acquired and placed directly during the game.\\n<br />- An improved house mesh by CemKey,"
+        },
+        {
+          "file": "ReadМe Factor's Estate Extended GITD version.txt",
+          "line": 33,
+          "text": "Requirements:"
+        }
+      ],
+      "plugins": [
+        "Factor's Estate Extended.esp"
+      ]
+    },
+    {
+      "mod": "Carefully Cluttered Cozy Cat Cottage",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "docs/Carefully Cluttered Cozy Cat Cottage Readme.txt",
+          "line": 7,
+          "text": "1. Requirements"
+        },
+        {
+          "file": "docs/Carefully Cluttered Cozy Cat Cottage Readme.txt",
+          "line": 13,
+          "text": "Requirements"
+        }
+      ],
+      "plugins": [
+        "Carefully Cluttered Cozy Cat Cottage.esp"
+      ]
+    },
+    {
+      "mod": "Brina Cross House for Sale - A Project Cyrodiil Player Home",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Brina Cross House v1.esp"
+      ]
+    },
+    {
+      "mod": "RF-Real Furniture",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[b]Important, please read in full![/b]\\n<br />\\n<br />First of all, thank you to all the active modders who keep this fantastic game alive in terms of content and visuals. Of course, this also applies to the modders who did this many years ag"
+        },
+        {
+          "file": "Readme - Lady E's Extravaganza.txt",
+          "line": 14,
+          "text": "Requirements:"
+        },
+        {
+          "file": "Readme - Real Furniture - Dongle's Delights.txt",
+          "line": 14,
+          "text": "Requirements:"
+        },
+        {
+          "file": "Readme - Real Furniture.txt",
+          "line": 11,
+          "text": "Requirements:"
+        }
+      ],
+      "plugins": [
+        "RF - Bethesda Furniture.esp",
+        "RF - Furniture shop.esm",
+        "RF - Lady E's Extravaganza.esp",
+        "RF- Dongle's Delights.esp"
+      ]
+    },
+    {
+      "mod": "Varo Manor",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Varo Manor 3.6.esp"
+      ]
+    },
+    {
+      "mod": "lgnpc_tel_uvirith_",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 18,
+          "text": "6. Compatibility"
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 87,
+          "text": "is a replacement, not a patch."
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 91,
+          "text": "problems or conflicts that result in your un-installing the mod."
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 117,
+          "text": "- Compatible with Uvirith's Legacy."
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 146,
+          "text": "- Restored original graphics of new object to improve compatibility"
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 155,
+          "text": "- Resolved compatibility issues with Rise of House Telvanni and"
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 157,
+          "text": "- Cleaned dialog entries that could have contributed to mod conflicts."
+        },
+        {
+          "file": "LGNPC_TelUvirith_Readme.txt",
+          "line": 166,
+          "text": "establishing proper load order for LGNPC mods."
+        }
+      ],
+      "plugins": [
+        "LGNPC_TelUvirith.esp"
+      ]
+    },
+    {
+      "mod": "Uvirith's Legacy - 3.5",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"*****************************************************************************\\n<br />Uvirith's Legacy - 3.5\\n<br />\\n<br />A mod by Stuporstar.\\n<br />Uploaded with the Authors Permission.\\n<br />Contact: SarahDiMento@gmail.com.\\n<br />******"
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 6,
+          "text": "Some plug-ins are made specifically to add compatibility with different mods."
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 11,
+          "text": "The Chess Add-on has no other requirements: it does NOT require Soralis' Chess to function."
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 16,
+          "text": "These add-ons are contained in a separate Addons folder to prevent people from loading them without checking the requirements first."
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 63,
+          "text": "Here are the full instructions for save-cleaning and using the patch:"
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 65,
+          "text": "1. Load your last save with UL 3.0. still loaded. If you have stuff to get out of the containers in the tower, do that now. If you intend to use the Bag of Holding patch, make sure the dummy bag is in your inventory. Leave your UL companions at home. Once you'"
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 68,
+          "text": "4. Unload Uvirith's Legacy 3.0 (and the 3.0 TR add-on if you're using it). Replace with the 3.1 versions. If you're using the Bag of Holding patch, keep it loaded."
+        },
+        {
+          "file": "UL_READMEFIRSTIMEANIT.txt",
+          "line": 70,
+          "text": "6. Load your cleaned savegame with UL 3.1. If you're using the Bag of Holding patch, open your bag again to continue the script. All the stuff will be reloaded into the bag. If these were scripted items with do-once conditions, the scripts might fire again (li"
+        }
+      ],
+      "plugins": [
+        "Stinkers 2.0 to 3.0 Upgrader.esp",
+        "UL_3.5_RoHT_1.52_Add-on.esp",
+        "UL_3.5_TR_16.12_Add-on.esp",
+        "UL_AshArmor_DivineDomina.esp",
+        "UL_AshArmor_Plangkye.esp",
+        "UL_MWSE_Companions_v2.esp",
+        "UL_TLM_Ambiance.esp",
+        "UL_Upgrader_MWSE.esp",
+        "UL_WeaponRotate_Addon.esp",
+        "UL_3.5_MWSE_Add-on.esp",
+        "UL_BookJackets_Add-on.esp",
+        "UL_Chess_Add-on.esp",
+        "UL_CoM_Add-on.esp",
+        "Uvirith's Legacy_3.53.esp"
+      ]
+    },
+    {
+      "mod": "Uvirith's Legacy - 3.5 and ROHT 1.52 Compatability Patch",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 8,
+          "text": "installationFile=Uvirith's Legacy - 3.5 and ROHT 1.52 Compatability Patch.zip"
+        },
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"*****************************************************************************\\n<br />Uvirith's Legacy - 3.5\\n<br />\\n<br />A mod by Stuporstar.\\n<br />Uploaded with the Authors Permission.\\n<br />Contact: SarahDiMento@gmail.com.\\n<br />******"
+        }
+      ],
+      "plugins": [
+        "UL_3.5_RoHT_1.52_Add-on~1.esp",
+        "UL_3.5_RoHT_1.52_Add-on.esp"
+      ]
+    },
+    {
+      "mod": "Uvirith's Legacy Secret Lab QoL",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [],
+      "plugins": [
+        "Tel Uvirith Better Secret Lab.ESP"
+      ]
+    },
+    {
+      "mod": "Building up Uvirith's Legacy",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 12,
+          "text": "2. Requirements"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 16,
+          "text": "6. Conflicts/Known Errors"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 28,
+          "text": "This is a BETA attempt to patch together two of the most popular Tel Uvirth Stronghold mods, Uvirith's Legacy(UL) by StuporStar, and Building up Uvirith's"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 30,
+          "text": "Requirements by REPLACING the .esp of BuUG. As previously Stated, this is a BETA, and thus doesn't allow all features to remain. You WILL loose the options"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 34,
+          "text": "Hlendrisa also includes some LGNPC dialog for LGNPC Tel Uvirith, this does not conflict with the LGNPC project but allows those who do not use it to access"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 39,
+          "text": "Notes/Spoilers. The Bloodmoon and Tribunal Alchemy patches are in a seperate folder, sorry everyone, there was no room for Srikandi's ingrediants."
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 47,
+          "text": "v 1.0: Fixed error with door to interior, no longer conflicts with vinella game or a stronghold expansion"
+        },
+        {
+          "file": "Building Up Uvirith's Legacy Readme.txt",
+          "line": 56,
+          "text": "This mod Requires morrowind and nothing else, it can run without any telvanni stronghold expansion. (you will get the Vinella Stronghold interior)"
+        }
+      ],
+      "plugins": [
+        "Building Up Uvirith's Legacy1.1.ESP",
+        "Fast Eddie Fix v .0001.esp"
+      ]
+    },
+    {
+      "mod": "The Archmagister's Abode",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[size=4][b][u]Overview:[/u][/b][/size]\\n<br />\\n<br />This mod started off as an update to my old mod Uvirith's Manor. However, when attempting to update, I discovered that I didn't really like anything that I had done with the place anymore,"
+        }
+      ],
+      "plugins": [
+        "The Archmagister's Abode.ESP"
+      ]
+    },
+    {
+      "mod": "Tel Uvirith Extended",
+      "status": "stay",
+      "violations": [],
+      "hard_links": [],
+      "readme_evidence": [
+        {
+          "file": "meta.ini",
+          "line": 13,
+          "text": "nexusDescription=\"[b]Tel Uvirith Extended[/b]\\n<br />\\n<br />This mod extends the Tel Uvirith estate. Mod only adds static objects — everything else must be acquired and placed directly during the game.\\n<br />\\n<br />Lower tower\\n<br />- Removed the Centurion"
+        },
+        {
+          "file": "ReadМe Tel Uvirith Extended GITD version.txt",
+          "line": 38,
+          "text": "Requirements:"
+        }
+      ],
+      "plugins": [
+        "Tel Uvirith Extended.ESP"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "mod": "Mudcrab Island TLAD-BCOM Patch",
+      "after": "Mudcrab Island",
+      "reason": "Mudcrab Island TLAD-BCOM Patch should follow Mudcrab Island"
+    }
+  ],
+  "compact_hits": [
+    {
+      "line": 468,
+      "mods": [
+        "Factor's Estate Extended"
+      ],
+      "text": "Factor's Estate Extended (Nexus: 56911) - Raven Rock estate expansion. Static objects, improved mesh (CemKey), tower alchemy, work desk, fireplace. Pirate443 v1.0. Req: Trib, BM, OAAB_Data, Tamriel_Data. Recommended: Glow in the Dahrk, Perfect Placement. Disti"
+    },
+    {
+      "line": 1617,
+      "mods": [
+        "Pillow Mage Manor"
+      ],
+      "text": "- Asset support for Tamriel_Data, OAAB_Data, Beautiful Cities of Morrowind, Ashfall, Foreign Quarter Market Square, Under-Skar, AATL_Data, and Pillow Mage Manor."
+    },
+    {
+      "line": 1625,
+      "mods": [
+        "Pillow Mage Manor"
+      ],
+      "text": "Pillow Mage Manor (Nexus 46864)"
+    },
+    {
+      "line": 1627,
+      "mods": [
+        "Pillow Mage Manor"
+      ],
+      "text": "- File: Pillow Mage Manor.esp. Optional resource: ST_Upholstery_and_Furniture_Resource.esp (usable without main ESP)."
+    },
+    {
+      "line": 1643,
+      "mods": [
+        "Iceholme Retreat"
+      ],
+      "text": "- Description: Trading post/tavern on Balmora outskirts; Khajiit bard Possya, bantam guar meat, egg mine quest. Buy room 2000g. Rec: Iceholme Retreat, Ald'Ruhn Ancestral Refuge; BCOM, Illuminated Order (Lucevar 54814); Devilish Rocky West Gash 2.2+."
+    },
+    {
+      "line": 2479,
+      "mods": [
+        "RF-Real Furniture"
+      ],
+      "text": "RF-Real Furniture"
+    },
+    {
+      "line": 2481,
+      "mods": [
+        "RF-Real Furniture"
+      ],
+      "text": "- Files: RF-Real Furniture.esp (main) / RF-Dongles Delights.esp (optional) / RF-Ladyesextravaganza.esp (optional)"
+    },
+    {
+      "line": 2598,
+      "mods": [
+        "Varo Manor"
+      ],
+      "text": "Varo Manor (Nexus 42924) - File: Varo Manor 3.6.esp (#304) - Note: Player home south of Pelagiad. Book Sorter, Ingredient Sorter. WARNING: Raesaria Varo vanishes on manor key use—complete dialogue first. Visit basement once before library sorter. Confidence: H"
+    },
+    {
+      "line": 2599,
+      "mods": [
+        "Varo Manor"
+      ],
+      "text": "Varo Manor (BCOM Version)"
+    },
+    {
+      "line": 2601,
+      "mods": [
+        "Varo Manor"
+      ],
+      "text": "- File: Varo Manor.esp"
+    },
+    {
+      "line": 2610,
+      "mods": [
+        "Varo Manor"
+      ],
+      "text": "- Test checklist: 1. Reach level 10; check for \"Varo Manor\" topics. 2. Verify sorted status in the library. 3. Check for exterior clipping with neighboring Caldera buildings."
+    },
+    {
+      "line": 2696,
+      "mods": [
+        "Tel Uvirith Extended"
+      ],
+      "text": "Tel Uvirith Extended"
+    },
+    {
+      "line": 2701,
+      "mods": [
+        "The Archmagister's Abode"
+      ],
+      "text": "The Archmagister's Abode"
+    },
+    {
+      "line": 2703,
+      "mods": [
+        "The Archmagister's Abode"
+      ],
+      "text": "- File: The Archmagister's Abode.ESP"
+    },
+    {
+      "line": 2706,
+      "mods": [
+        "Building up Uvirith's Legacy"
+      ],
+      "text": "- Compatibility: Does not modify vanilla Tel Uvirith interiors—Uvirith's Legacy, etc. fully compatible. Exterior mods OK if they don't change vanilla lights or top of tower. Building Up Uvirith's Legacy/Grave compatible. Original Uvirith's Manor incompatible."
+    },
+    {
+      "line": 2707,
+      "mods": [
+        "Building up Uvirith's Legacy",
+        "The Archmagister's Abode"
+      ],
+      "text": "- Validated chain (2026-03-06): LGNPC_TelUvirith.esp -> Uvirith's Legacy_3.53.esp -> Building Up Uvirith's Legacy1.1.ESP -> TR_Factions.esp -> The Archmagister's Abode.ESP."
+    },
+    {
+      "line": 2711,
+      "mods": [
+        "Uvirith's Legacy Secret Lab QoL",
+        "Building up Uvirith's Legacy"
+      ],
+      "text": "- ORDER advice: Load between Building up Uvirith's Legacy and Uvirith's Legacy Secret Lab QoL."
+    }
+  ]
+}
