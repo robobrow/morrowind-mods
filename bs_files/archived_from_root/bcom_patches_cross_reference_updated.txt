@@ -1,0 +1,465 @@
+BCOM Patches Cross-Reference - Updated with Actual Patch Names
+================================================================
+Date: 2026-01-31
+
+ROHT PATCHES STATUS:
+===================
+✓ Rise of House Telvanni
+  - BCOM_ROHT_Patch.ESP
+  - YOU HAVE: ROHT v1.52 + ROHT_2_0_8.ESP
+  - ACTION: INSTALL (CRITICAL)
+
+✓ Rise of House Telvanni 2.0
+  - ROHT_2_0_8.ESP
+  - YOU HAVE: ROHT_2_0_8.ESP in load order (#760)
+  - ACTION: INSTALL (compare versions - BCOM may have updated version)
+  - NOTE: Tel Aruhn Chronicles also includes ROHT_2_0_8.ESP - use BCOM version if newer
+
+✓ ROHT - SMSOP_patch.ESP (from Sadrith Mora - Seat of Power)
+  - YOU HAVE: Sadrith Mora - Seat of Power (48689)
+  - ACTION: Install from Sadrith Mora mod files
+
+✓ Tel Aruhn Chronicles ROHT patch (from Tel Aruhn Chronicles)
+  - ROHT_2_0_8.ESP
+  - YOU HAVE: Tel_Aruhn_Chronicles.ESP (#271)
+  - ACTION: Install from Tel Aruhn Chronicles mod files (but use BCOM version if newer)
+
+BCOM PATCHES - INSTALLATION GUIDE:
+==================================
+
+DEFINITELY INSTALL (You Have These Mods):
+------------------------------------------
+
+✓ Patch for Purists
+  - YOU HAVE: Patch for Purists.esm (#4)
+  - ACTION: INSTALL
+
+✓ Animated Morrowind
+  - YOU HAVE: Animated Morrowind (53391) - Danae's Edits (#252)
+  - ACTION: INSTALL (use regular version, NOT OpenMW version unless you use OpenMW)
+  - NOTE: Verify compatibility - BCOM uses "merged" version, you have standalone
+
+✓ Broadsheets and Notice Boards
+  - YOU HAVE: Broadsheets and Notice Boards.esp (#254)
+  - ACTION: INSTALL
+
+✓ Tel Aruhn Chronicles quest and Yansirramus Overhaul addon
+  - YOU HAVE: Tel_Aruhn_Chronicles.ESP (#271)
+  - ACTION: INSTALL
+
+✓ Magical Missions Recharged
+  - YOU HAVE: Magical Missions Recharged (in modlist)
+  - ACTION: INSTALL
+
+✓ GITD Telvanni Dormers
+  - YOU HAVE: GITD_Telvanni_Dormers.ESP (#61)
+  - ACTION: INSTALL
+
+✓ Abots Boats
+  - YOU HAVE: TOTSP_abot_Boats_patch.esp (#382)
+  - ACTION: INSTALL (both ESPs: BCOM_abot_boats.esp + abotBoats.esp)
+
+✓ Abots Boats TOTSP Addon
+  - YOU HAVE: TOTSP_abot_Boats_patch.esp (#382)
+  - ACTION: INSTALL (TOTSP_abotBoats.esp - verify if same as your current patch)
+
+✓ Tamriel Rebuilt
+  - YOU HAVE: TR_Mainland.esm (#8)
+  - ACTION: INSTALL (CRITICAL)
+
+✓ Foreign Quarter Market Square
+  - YOU HAVE: Foreign Quarter Market Square.esp (#1080)
+  - ACTION: INSTALL
+
+✓ Province Cyrodiil
+  - YOU HAVE: Project Cyrodiil (Cyr_Main.esm #12)
+  - ACTION: INSTALL
+
+✓ Ebonheart Underworks
+  - YOU HAVE: Ebonheart_Underworks.esp (#839)
+  - ACTION: INSTALL
+
+✓ Yet Another Guard Diversity - Regular
+  - YOU HAVE: Yet Another Guard Diversity - Imperial.ESP (#57)
+  - ACTION: INSTALL (Regular version)
+  - NOTE: Also available in Waterworks version if you use Balmora Waterworks
+
+✓ Bustling Vivec
+  - YOU HAVE: Bustling Vivec.ESP (#1087)
+  - ACTION: INSTALL (choose "Bustling Vivec - Reworked" if you prefer that version)
+
+✓ Suran Underworld
+  - YOU HAVE: Suran Underworld (in modlist)
+  - ACTION: INSTALL (use "Suran Underworld - TOTSP" version since you have TOTSP)
+
+✓ Welcome Home
+  - YOU HAVE: Welcome Home (in modlist)
+  - ACTION: INSTALL (use "Welcome Home - TOTSP" version since you have TOTSP)
+
+✓ Bounty Hunter Assignments
+  - YOU HAVE: Bounty Hunter Assignments (in modlist)
+  - ACTION: INSTALL
+
+✓ Holidays Across Tamriel
+  - YOU HAVE: Holidays Across Tamriel (in modlist)
+  - ACTION: INSTALL
+
+✓ Realistic Repair Addon
+  - YOU HAVE: Realistic Repair (in modlist)
+  - ACTION: INSTALL
+
+✓ True Light and Darkness
+  - YOU HAVE: True Lights and Darkness - Necro Edit (#1212)
+  - ACTION: INSTALL (TLAD Full - Still - Necro Colors.esp)
+
+✓ Uvirith Legacy Patch
+  - YOU HAVE: Uvirith's Legacy_3.53.esp (#699) + UL_3.5_RoHT_1.52_Add-on.esp (#762)
+  - ACTION: INSTALL (this is the BCOM-compatible version of UL)
+
+✓ Correspondances of Morrowind
+  - YOU HAVE: Correspondances of Morrowind (in modlist)
+  - ACTION: INSTALL
+
+✓ Unique Banners and Signs
+  - YOU HAVE: Unique Banners and Signs (in modlist)
+  - ACTION: INSTALL (use Waterworks version if you use Balmora Waterworks)
+
+✓ Vality's Bitter Coast for Vurt's BC Trees
+  - YOU HAVE: Vurt's Bitter Coast Trees II (#175)
+  - ACTION: INSTALL (use "Vurt's BC Trees" version, not regular version)
+
+✓ NPC Schedules
+  - YOU HAVE: NPC Schedules (in modlist)
+  - ACTION: INSTALL
+
+✓ Velothi Wall Art
+  - YOU HAVE: Velothi Wall Art (in modlist)
+  - ACTION: INSTALL (includes both Velothi Wall Art.ESP and Velothi Wall Art Re-Addon.ESP)
+
+✓ MWSE Containers
+  - YOU HAVE: mwse Containers (#829)
+  - ACTION: INSTALL
+
+✓ Starfire NPCs Addon
+  - YOU HAVE: Starfire NPCs (in modlist)
+  - ACTION: INSTALL (choose regular or "only interiors and telemages" version)
+
+✓ Morag Tong Expanded
+  - YOU HAVE: Morag Tong Expanded (in modlist)
+  - ACTION: INSTALL
+
+✓ Area of Effect Arrows
+  - YOU HAVE: Area of effect Arrows (in modlist)
+  - ACTION: INSTALL
+
+✓ Guild of Vampire Hunters
+  - YOU HAVE: Guild of Vampire Hunters (in modlist)
+  - ACTION: INSTALL
+
+✓ Sload and Slavers
+  - YOU HAVE: Sload and Slavers (#1092)
+  - ACTION: INSTALL
+
+✓ Ashfall Interop
+  - YOU HAVE: Ashfall (#826) + Tel Aruhn Chronicles well addon (#837)
+  - ACTION: INSTALL (MWSE script for wells)
+
+✓ Logs on Fire
+  - YOU HAVE: Logs on Fire (in modlist)
+  - ACTION: INSTALL
+
+CONSIDERING INSTALLING (Marked for Your Review):
+------------------------------------------------
+
+? LGNPC Pax Redoran
+  - YOU SAID: "I am thinking about doing the lgnpc pax redoran at least"
+  - STATUS: Not currently installed
+  - ACTION: INSTALL PATCH IF YOU INSTALL THE MOD
+  - NOTE: Your load order mentions compatibility with LGNPC Pax Redoran (#290)
+
+? Traveling Merchants
+  - YOU SAID: "also maybe travelling merchants"
+  - STATUS: Not currently installed
+  - ACTION: INSTALL PATCH IF YOU INSTALL THE MOD
+  - OPTIONS: Regular version or "Stonewood Pass Reworked" version
+
+? Welcome to the Arena
+  - YOU SAID: "also maybe welcome to the arena if I can't figure out a good setup"
+  - STATUS: Not currently installed (you use Skywind Concept Art Arena instead)
+  - ACTION: INSTALL PATCH IF YOU INSTALL THE MOD
+  - OPTIONS: Regular version or "Open Arena" version
+  - NOTE: Your current mod says "MUST disable BCOM - Open Vivec Arena.esp" - confirms conflict
+
+? Store Entrance Chimes
+  - YOU SAID: "possible also store entrance chimes"
+  - STATUS: Not currently installed
+  - ACTION: INSTALL PATCH IF YOU INSTALL THE MOD
+
+✓ Gildergreen
+  - YOU HAVE: GildergreenOfBalmora.esp (#156) - INSTALLED
+  - ACTION: INSTALL PATCH (Regular version or "Waterworks" version if you use Balmora Waterworks)
+  - NOTE: Archived mod (Nexus: 48680) - adds Gildergreen tree to Balmora plaza
+
+SKIP (Mods Not Installed):
+---------------------------
+
+✗ Abots Gondoliers
+  - YOU HAVE: Not installed
+  - ACTION: SKIP
+
+✗ Abots Silt Striders
+  - YOU HAVE: Not installed (modlist shows "-Abot's Silt striders")
+  - ACTION: SKIP
+
+✗ Animated Morrowind for OpenMW
+  - YOU HAVE: Not using OpenMW (you use MWSE/MGE XE)
+  - ACTION: SKIP
+
+✗ An Issue of Thrust
+  - YOU HAVE: Not installed
+  - ACTION: SKIP
+
+✗ Apartments of Morrowind
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Arvesa - An Armingers Tale
+  - YOU HAVE: Not installed
+  - ACTION: SKIP
+
+✗ Ashlander Traders Remastered
+  - YOU HAVE: OAAB Brother Junipers Twin Lamps instead (#414)
+  - ACTION: SKIP (different mod)
+
+✗ Caius' Rooftop Renovations
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install - Waterworks version available)
+
+✗ Caldera Governor Manor
+  - YOU HAVE: Caldera Governors Manor Redone (#1017) - different mod
+  - ACTION: SKIP (you use different mod)
+
+✗ Cephalopod Armor
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install - multiple versions available)
+
+✗ Concept Art Plantations
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Dartboards Expanded
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Ebonheart Underworks
+  - ALREADY LISTED ABOVE - INSTALL
+
+✗ Faction Living Quarters
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Far From Home
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Ghastly Glowyfence Patch
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Glass Domes
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ High Art
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Illuminated Order Improved
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Imperial Employment Office (MD Edit)
+  - YOU HAVE: Not installed (modlist shows "-Imperial Employment Office (MD Edit)")
+  - ACTION: SKIP
+
+✗ Imperial Legion Expansion
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Imperials Go Home
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install - Gatehouses Addon version available)
+
+✗ Julan The Ashlander Companion
+  - YOU HAVE: Already have Julan patches installed (#596-237)
+  - ACTION: SKIP (you already have Julan_BCOM_TOTSP_patch.esp - this may be redundant)
+
+✗ LGNPC FQ
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Lights Ald-ruhn
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Main Quest Enhancers
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install - Waterworks version available)
+
+✗ Main Quest Overhaul
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Mamaea Awakened
+  - YOU HAVE: Not installed (modlist shows "-Mamaea Awakened")
+  - ACTION: SKIP
+
+✗ Mandas Manor
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Master Index Redux
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Moonlight On the Odai River
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Morrowind Anticheese
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Morrowind Crafting
+  - YOU HAVE: Not installed (modlist shows "-Morrowind Crafting 3.1a Full (TR Edition)")
+  - ACTION: SKIP (Waterworks version available if you install)
+
+✗ No Trespassing - Merged
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ OAAB Foyada Mamaea
+  - YOU HAVE: Not installed (modlist shows "-OAAB - Foyada Mamaea")
+  - ACTION: SKIP
+
+✗ OAAB Pomegranates
+  - YOU HAVE: Not installed (modlist shows "-OAAB Pomegranates")
+  - ACTION: SKIP
+
+✗ Pillow Mage Manor
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Racer Dust Arms and Armor
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Red Mountain Reborn
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install - Kogoruhn Expanded patch-fix available)
+
+✗ Redoran Patrols
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Shabby Seyda Neen
+  - YOU HAVE: OAAB Seyda Neen - Damp Little Squat (53765) instead
+  - ACTION: SKIP (you use different mod - Damp Little Squat)
+
+✗ Siege at Firemoth
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Striderport Lights
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Suran Underworld - Dock Expansion Patch
+  - YOU HAVE: Suran Underworld (in modlist)
+  - ACTION: CHECK - may need this additional patch
+
+✗ The Cottage
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ The Lamp
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ The Publicans
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Vivec City - Clutter
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Vivec City - Lights
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Vivec City - Street Vendors
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+✗ Vivec Illuminated Palace Redux
+  - YOU HAVE: Not installed
+  - ACTION: SKIP (unless you plan to install)
+
+INSTALLATION CHECKLIST:
+=======================
+
+CRITICAL (Must Install):
+[ ] Patch for Purists
+[ ] Rise of House Telvanni
+[ ] Rise of House Telvanni 2.0
+[ ] Tamriel Rebuilt
+
+HIGH PRIORITY (You Have These Mods):
+[ ] Animated Morrowind (NOT OpenMW version)
+[ ] Broadsheets and Notice Boards
+[ ] Tel Aruhn Chronicles quest and Yansirramus Overhaul addon
+[ ] Magical Missions Recharged
+[ ] GITD Telvanni Dormers
+[ ] Abots Boats
+[ ] Abots Boats TOTSP Addon
+[ ] Foreign Quarter Market Square
+[ ] Province Cyrodiil
+[ ] Ebonheart Underworks
+[ ] Yet Another Guard Diversity - Regular (or Waterworks if you use Balmora Waterworks)
+[ ] Bustling Vivec (or Reworked version)
+[ ] Suran Underworld - TOTSP version
+[ ] Welcome Home - TOTSP version
+[ ] Bounty Hunter Assignments
+[ ] Holidays Across Tamriel
+[ ] Realistic Repair Addon
+[ ] True Light and Darkness
+[ ] Uvirith Legacy Patch
+[ ] Correspondances of Morrowind
+[ ] Unique Banners and Signs (or Waterworks version)
+[ ] Vality's Bitter Coast for Vurt's BC Trees
+[ ] NPC Schedules
+[ ] Velothi Wall Art
+[ ] MWSE Containers
+[ ] Starfire NPCs Addon
+[ ] Morag Tong Expanded
+[ ] Area of Effect Arrows
+[ ] Guild of Vampire Hunters
+[ ] Sload and Slavers
+[ ] Ashfall Interop
+[ ] Logs on Fire
+
+CONSIDERING (Install If You Install These Mods):
+[ ] LGNPC Pax Redoran (you said "at least")
+[ ] Traveling Merchants (you said "maybe")
+[ ] Welcome to the Arena (you said "maybe if I can't figure out a good setup")
+[ ] Store Entrance Chimes (you said "possible")
+[ ] Gildergreen (you said "possible" - deleted mod, Waterworks version available)
+
+NOTES:
+======
+- For mods with "Waterworks" versions, use those if you use Balmora Waterworks mod
+- For mods with "TOTSP" versions, use those since you have TOTSP installed
+- Compare ROHT_2_0_8.ESP versions - use BCOM version if newer
+- Julan patch may be redundant since you already have Julan_BCOM_TOTSP_patch.esp
+- Welcome to the Arena conflicts with your Skywind Concept Art Arena - only install if you switch

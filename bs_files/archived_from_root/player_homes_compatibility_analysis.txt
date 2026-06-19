@@ -1,0 +1,556 @@
+PLAYER HOMES COMPATIBILITY ANALYSIS
+===================================
+Generated: 2026-01-31
+Source: load_order_tweaked.txt, Nexus Mods, mlox rules, codebase search
+
+OVERVIEW
+--------
+This document analyzes all player home mods in your load order, their requirements, 
+compatibility issues, and potential conflicts with other mods (especially Property in Town 
+which adds 19 homes across multiple settlements).
+
+================================================================================
+PLAYER HOME MODS IDENTIFIED
+================================================================================
+
+1. Property in Town.esm (#19)
+   - Nexus: 57159
+   - Version: 1.03
+   - Description: Adds 19 purchasable player homes via "property in town" dialogue topic
+   - Requirements: Tamriel_Data.esm (MANDATORY)
+   - Locations Added (from Nexus description):
+     * Hlaalu: Balmora (Dwelling + Manor), Suran (Vacation Home), Vivec Hlaalu Waist South-One, 
+       Hla Oad (Shack), Seyda Neen (Shack)
+     * Redoran: Ald-ruhn (Large Hut), Maar Gan (Hut), Vivec Redoran Waist North-One, 
+       Ald Velothi (Shack)
+     * Telvanni: Sadrith Mora (House), Vivec Telvanni Waist West-Two, Vos (Farmhouse)
+     * Temple: Vivec St. Delyn Waist North-Two, Vivec Foreign Waist South-Two
+     * Imperial: Caldera (House + Hut), Pelagiad (House)
+     * Misc: Urshilaku Camp (Yurt)
+   - Note: Nexus page shows cell list in image format. Author states mod "touches nearly every 
+     settlement" and cell list is provided in mod description image.
+   - Compatibility Notes:
+     * Author states: "Because this mod touches nearly every settlement in the game, patching 
+       for town overhauls -- especially those involving terrain edits -- will likely be necessary."
+     * All edited cells listed in mod description (see Nexus page)
+     * Homes are "fully furnished but intentionally barebones" - no auto-sort/rent systems
+   - Status: ✅ INSTALLED
+
+2. The Banshee (tw_TheBanshee.esp) (#120)
+   - Nexus: 51088
+   - Version: 1.08
+   - Description: Galleon player home and new "Gnisis Dock Region"
+   - Features: Local boat travel from Gnisis, pet Drogz (Jefferson), ship cats, requires finding whistle
+   - Requirements: Not specified (likely Tribunal/Bloodmoon)
+   - Location: Gnisis (adds new dock region)
+   - Compatibility Notes:
+     * Load order shows: Loads after Gnisis overhauls (Concept art Gnisis, Guard Diversity)
+     * mlox_user_suggested.txt: ORDER rule places it after HotV - Gnisis.ESP
+   - Status: ✅ INSTALLED
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds a "Seyda Neen, Shack" but NOT explicitly 
+     mentioned for Gnisis. However, Property in Town edits many cells - check if Gnisis dock 
+     region conflicts with terrain edits.
+
+3. Varo Manor (Varo Manor.esp) (#141)
+   - Nexus: 42924
+   - Version: 3.8 (BCOM Version)
+   - Description: Massive player manor in Caldera with quest to obtain it
+   - Requirements: 
+     * OAAB_Data.esm (MANDATORY)
+     * Tamriel_Data.esm (MANDATORY)
+     * Entertainers Plugin (MANDATORY - likely Entertainers Expanded.esp)
+   - Location: Caldera
+   - Quest: Speak to NPCs in Caldera about "latest rumors" (Level 10+). Speak to Raesaria Varo 
+     *before* entering the manor with the key to complete the quest.
+   - Features: Book Sorter (Library 2F), Ingredient Sorter (Alchemy Lab Basement)
+   - Important: Visit the basement *before* using the book sorter to initialize scripts.
+   - Compatibility Notes:
+     * mlox_user_suggested.txt: CONFLICT with Beautiful Cities of Morrowind Monolithic - 
+       MUST use BCOM-compatible version (which you have)
+     * Load order: Loads after CalderaGovernorsManor.ESP, before Improved Inns Expanded - Entertainers
+   - Status: ✅ INSTALLED (BCOM version)
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds TWO homes in Caldera (House + Hut). 
+     Check if Varo Manor location conflicts with Property in Town's Caldera properties.
+
+3b. Varo Manor 3.6 (Varo Manor 3.6.esp) (#325)
+   - Nexus: 42924
+   - Version: 3.6 (Original version)
+   - Description: Player home south of Pelagiad (DIFFERENT LOCATION from BCOM version)
+   - Features: Book Sorter, Ingredient Sorter
+   - Location: South of Pelagiad (NOT in Caldera)
+   - Important: WARNING - Raesaria Varo vanishes on manor key use—complete dialogue first. 
+     Visit basement once before library sorter.
+   - Status: ✅ INSTALLED (Original version - different location from #141)
+   - Note: This is the ORIGINAL Varo Manor location (south of Pelagiad). The BCOM version 
+     (#141) moves it to Caldera. Having both gives you TWO Varo Manors in different locations.
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds a "Pelagiad, House". Check if Varo Manor 3.6 
+     location conflicts with Property in Town's Pelagiad property.
+
+4. Pillow Mage Manor (Pillow Mage Manor.esp) (#81)
+   - Nexus: 46864
+   - Version: 1.3
+   - Description: Furniture shop in Balmora (next to clothier), dungeon (furniture golems), 
+     player manor below. "Help Wanted" notice → clear cursed manor → get manor + loot; 
+     ring to summon golems & teleport. ~Level 20 dungeon.
+   - Requirements: None (base game only)
+   - Location: Balmora (shop corner next to clothier, manor below)
+   - Features: Portable furniture, switchable lights (brighter/darker/colors), furniture resource
+   - Compatibility Notes:
+     * mlox_user_suggested.txt: CONFLICT with RoHT add-on - **PENDING** manual rename of 
+       activator 'st_stool_r08' to 'st_stool_r08a' in the ESP
+     * ORDER: Load before Furniture Catalogue.esp
+     * Furniture Catalogue mod lists Pillow Mage Manor as compatible asset source
+   - Status: ✅ INSTALLED
+   - ⚠️ ACTION REQUIRED: Rename 'st_stool_r08' → 'st_stool_r08a' in Pillow Mage Manor.esp 
+     if using UL_3.5_RoHT_1.52_Add-on.esp
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds TWO homes in Balmora (Dwelling + Manor). 
+     Check if Pillow Mage Manor location conflicts with Property in Town's Balmora properties.
+
+5. CaiusHome (CaiusHome.ESP) (#372)
+   - Nexus: 57011
+   - Description: Adds more storage containers to Caius Cosades' house in Balmora
+   - Requirements: Tribunal, Bloodmoon (from Nexus fetch results)
+   - Location: Balmora (Caius Cosades' house - vanilla location)
+   - Features: 2 chests (armor/weapons), 2 sacks (alchemy/enchanting), small box (letters/quest items), 
+     shelf (display items). All containers 9999 weight.
+   - Compatibility Notes:
+     * Vanilla-friendly - only adds containers, doesn't change structure
+     * Should be compatible with most Balmora overhauls
+   - Status: ✅ INSTALLED
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds TWO homes in Balmora. CaiusHome modifies 
+     Caius' vanilla house, which Property in Town might also reference. Check for dialogue 
+     conflicts if Property in Town adds "property in town" topic to Caius.
+
+6. Tel Mawia (Tel Mawia.ESP) (#327)
+   - Nexus: 52833
+   - Version: 1.0 (Danteson)
+   - Description: Telvanni tower over Mawia; clear undead, keep as player home
+   - Requirements: 
+     * Tribunal.esm (MANDATORY)
+     * Bloodmoon.esm (MANDATORY)
+     * OAAB_Data.esm (MANDATORY)
+     * Levitation required (gameplay requirement)
+   - Location: Over Mawia (Telvanni tower)
+   - Compatibility Notes:
+     * No known conflicts mentioned
+     * Loads late in order (#327)
+   - Status: ✅ INSTALLED
+   - ⚠️ NO CONFLICT: Property in Town doesn't add homes in Mawia area.
+
+7. Seyda Neen House 418 (Seyda Neen House 418.esp) (#128)
+   - Nexus: 56098
+   - Version: 1.01
+   - Description: Small purchasable house near silt-strider; buy from Socucius Ergalla 
+     (unlock "specific place" in Seyda Neen)
+   - Requirements: Tribunal, Bloodmoon, Tamriel_Data
+   - Location: Seyda Neen (near silt-strider)
+   - Features: Quest reactivity, caretaker, mail box
+   - Compatibility Notes:
+     * Compatible with: OAAB Seyda Neen - Damp Little Squat, BCOM
+   - Status: ✅ INSTALLED
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds a "Seyda Neen, Shack". Check if House 418 
+     location conflicts with Property in Town's Seyda Neen property.
+
+8. Morrowind Crafting Houses (Morrowind Crafting Houses 1.1.esp) (#80)
+   - Nexus: 50351
+   - Version: 1.11
+   - Description: Four purchasable houses (Balmora vendor, Ald Velothi); unfurnished, 
+     for crafting/furniture mods
+   - Requirements: None (no Trib/Bloodmoon req)
+   - Locations: Balmora (vendor sells), Ald Velothi
+   - Compatibility Notes:
+     * Unfurnished houses designed for crafting/furniture mods
+     * Different purpose than Property in Town (furnished homes)
+   - Status: ✅ INSTALLED
+   - ⚠️ POTENTIAL CONFLICT: Property in Town adds homes in Balmora and Ald Velothi. 
+     Check if Crafting Houses locations conflict with Property in Town properties.
+
+================================================================================TELVANNI STRONGHOLD EXPANSIONS (Tel Uvirith)
+================================================================================
+
+OVERVIEW: Multiple stronghold mods for Tel Uvirith. User is currently using the hybrid 
+"Building up Uvirith's Legacy" which combines features of Uvirith's Legacy interiors with 
+Building up Uvirith's grave (BuUG) exterior features. The Archmagister's Abode provides 
+optional rooftop upgrades that are compatible with all stronghold choices.
+
+1. Building up Uvirith's Legacy (Building Up Uvirith's Legacy1.1.ESP) (#246)
+   - Nexus: 53865
+   - Version: 1.1.0
+   - Author: Artimisfowl3rd (re-upload/patch); original hybrid concept by StuporStar + Mike "Acheron"
+   - Description: Hybrid mod combining the superior interiors of Uvirith's Legacy with selected 
+     exterior/functional features from Building up Uvirith's grave (BuUG). Features Hlendrisa 
+     (master dwemer crafter, animunculi creation), expanded town layout, relocated alchemy nest 
+     (in Tella Hamme's house), improved stronghold functionality.
+   - Requirements:
+     * Morrowind vanilla ✅
+     * ASSETS from both Uvirith's Legacy AND Building up Uvirith's grave (both asset packages required)
+   - Location: Tel Uvirith (Telvanni stronghold)
+   - Version history:
+     * v1.1: Allows animunculi repair via Hlendrisa
+     * v1.01: Fixed door bugs, alchemy nest appearance
+     * v1.0: Removed vanilla stronghold conflicts
+   - Conflicts:
+     * CRITICAL: Mutually exclusive with Building Up Uvirith's Grave 1.0 (original standalone)
+       - Choose ONE: Either BuUL (hybrid) or BuUG (standalone), NOT both
+     * CRITICAL: Fast Eddie Fix v.0001.esp is INCOMPATIBLE when using BuUL + Uvirith's Legacy
+     * Compatible with interior-only mods (Uvirith's Legacy interiors, LGNPC Tel Uvirith)
+     * Compatible with The Archmagister's Abode (rooftop additions don't modify interiors/base exterior)
+   - Installation: Requires asset merging from both UL and BuUG mods
+   - Confidence: MEDIUM (hybrid approach, beta-status but stable)
+   - Status: ✅ INSTALLED (currently active in your load order)
+
+2. Building Up Uvirith's Grave 1.0 - 2025 Bug Fixes (Building Up Uvirith's Grave 1.0.esp) — NOT INSTALLED
+   - Nexus: 56736
+   - Version: 1.0 (with v1.04 bug fixes from ShadowOfWar)
+   - Author: Mike "Acheron" (original); ShadowOfWar (re-upload with bugfixes)
+   - Description: Original standalone town-building mod for Uvirith's Grave. Provides extensive 
+     exterior stronghold expansion with modular construction: Fighter's Guild, Mage Guild, Thieves' 
+     Guild, Temple, Twin Lamps, Mine Office, Morag Tong, Legion Fort branch, marketplace, residences. 
+     Includes Hlendrisa character and companion construction (Fast Eddie advancement).
+   - Requirements: Morrowind vanilla ✅
+   - Optional alchemy patches:
+     * BUUG Alchemy - Bloodmoon.esp
+     * BUUG Alchemy - Tribunal.esp
+     * BUUG Alchemy - Srikandi.esp (not in Purist version)
+   - Variants: Main (standard) or Purist (removes Srikandi ingredient dialogue)
+   - Conflicts:
+     * CRITICAL: Mutually exclusive with Building up Uvirith's Legacy (this is the ALTERNATIVE choice)
+     * Incompatible with interior mods (Uvirith's Legacy interiors, LGNPC Tel Uvirith)
+     * Incompatible with Fast Eddie Fix v.0001.esp
+     * Clean status: 2025 version CLEANED with tes3cmd; original archive is DIRTY
+   - Confidence: MEDIUM-HIGH (original author, 2025 fixes comprehensive, stable)
+   - Status: NOT INSTALLED (alternative option; currently using BuUL hybrid instead)
+   - Note: DIFFERENT from BuUL hybrid - this is standalone, no interior mod compatibility
+
+3. The Archmagister's Abode (plugin-less mod; no ESP) — NOT IN LOAD ORDER
+   - Nexus: 53376
+   - Version: Latest
+   - Description: Adds exclusive rooftop manor turret + overlook platform/skyport to top of Tel Uvirith. 
+     Automatically enabled after achieving Archmagister rank in House Telvanni. Features detailed 
+     interior (main area, storage/display, lab, teleportation ring) and exterior skyport for airship 
+     docking. Minor lighting overhaul using OAAB_Data Telvanni Lights.
+   - Requirements:
+     * Morrowind ✅
+     * Optional: Airship mod (Yul Marshee, Visage of Mzund recommended)
+     * Optional: MGE XE (for distant land support)
+   - Installation:
+     * Core: Copy Data Files folder
+     * MGE XE optional: Merge mge3 folder; regenerate distant land; add TheArchmagister'sAbode.ovr 
+       to distant statics overrides
+   - Activation: Rooftop additions only appear AFTER becoming Archmagister of House Telvanni
+   - Conflicts:
+     * INCOMPATIBLE: Original Uvirith's Manor (replaced by this mod)
+     * COMPATIBLE: Uvirith's Legacy & Building up Uvirith's Legacy (doesn't modify vanilla interiors)
+     * COMPATIBLE: Building Up Uvirith's Grave (compatible if rooftop/lighting not heavily modified)
+     * Generally compatible with most Telvanni expansions
+   - Confidence: HIGH (plugin-less, well-tested, clear compatibility)
+   - Status: NOT INSTALLED (but recommended to add to your setup)
+   - Author recommendations: Pair with airship mod for full skyport functionality; documented as 
+     compatible with "Telvanni Trifecta"
+
+================================================================================
+TELVANNI STRONGHOLD LOAD ORDER ANALYSIS
+================================================================================
+
+CURRENT SETUP:
+- Building up Uvirith's Legacy1.1.ESP (#246) - HYBRID (UL interiors + BuUG exterior features)
+- Assumes Uvirith's Legacy assets are loaded for interiors
+- Rise of House Telvanni (ROHT_2_0_8.ESP #76) installed and compatible
+
+ROHT COMPATIBILITY:
+- ✅ COMPATIBLE: Building up Uvirith's Legacy works with Rise of House Telvanni
+  * ROHT modifies Tel Uvirith quest content and Telvanni locations
+  * BuUL handles exterior/interior stronghold changes separately
+  * No additional patch required (UL_3.5_RoHT_1.52_Add-on.esp applies to both UL and BuUL setups)
+  * Archmagister rank achievement (via ROHT) triggers The Archmagister's Abode rooftop unlock
+  * See roht_compatibility_analysis.txt for full ROHT compatibility matrix
+
+CONFLICTS ANALYSIS:
+- ✅ NO CONFLICT: BuUL is positioned after location/content mods, before patches
+- ✅ NO CONFLICT: ROHT orders correctly with BuUL (ROHT.esm → ROHT_2_0_8.ESP → BuUL)
+- ✅ NO CONFLICT: Building Up Uvirith's Grave 1.0 NOT loaded (only one stronghold choice)
+- ✅ NO CONFLICT: The Archmagister's Abode (not loaded, but compatible if added)
+- ⚠️ VERIFY: Ensure Fast Eddie Fix v.0001.esp is NOT loaded (incompatible with BuUL + UL)
+- ⚠️ VERIFY: Alchemy patches for BuUG are NOT loaded (you're using BuUL, not standalone BuUG)
+
+IDEAL LOAD ORDER RECOMMENDATIONS FOR TELVANNI:
+-----------------------------------------------
+
+IF STAYING WITH CURRENT SETUP (Building up Uvirith's Legacy hybrid):
+
+   1. Load order for BuUL is correct at #246 (after location mods, before patches)
+   2. ADD The Archmagister's Abode (plugin-less asset mod - no load order required)
+      - Place in left-panel at HIGH priority (after core Tel Uvirith, before cosmetic overlays)
+      - This adds rooftop upgrades without any conflicts
+   3. Ensure UVIRITH'S LEGACY interior assets are installed and loaded
+   4. DO NOT load:
+      * Building Up Uvirith's Grave 1.0.esp (standalone alternative only)
+      * BUUG Alchemy patches (designed for standalone BuUG, redundant with BuUL)
+      * Fast Eddie Fix v.0001.esp (incompatible with BuUL)
+
+IF SWITCHING TO STANDALONE BuUG (alternative approach):
+
+   Current Order: #246 (Building up Uvirith's Legacy1.1.ESP)
+   Change to:    #246 (Building Up Uvirith's Grave 1.0.esp)
+   
+   Load with alchemy patches:
+   - #246 Building Up Uvirith's Grave 1.0.esp
+   - #247 BUUG Alchemy - Bloodmoon.esp (if using Bloodmoon ingredients)
+   - #248 BUUG Alchemy - Tribunal.esp (if using Tribunal ingredients)
+   
+   Notes on switching:
+   - Requires different asset set (BuUG only, not UL interiors)
+   - Remove Uvirith's Legacy interior assets from left-panel
+   - More comprehensive exterior town building options
+   - Less interior customization (no interior mod compatibility)
+   - Standalone BuUG originally incompatible with interior mods
+
+COMPLETE TELVANNI CONFIGURATION (RECOMMENDED):
+-----------------------------------------------
+
+LEFT-PANEL ASSET ORDER (approximate):
+1. Core location mods (Beautiful Cities, etc.) — BEFORE
+2. Uvirith's Legacy asset folder (required for BuUL interiors)
+3. Building up Uvirith's Legacy (mod folder)
+4. The Archmagister's Abode (mod folder) — optional rooftop additions
+5. Cosmetic overlays (textures, retexture mods) — AFTER
+
+RIGHT-PANEL PLUGIN ORDER:
+- #246: Building up Uvirith's Legacy1.1.ESP
+
+IDEAL FINALIZED SETUP:
+✅ Building up Uvirith's Legacy1.1.ESP (hybrid stronghold)
+✅ The Archmagister's Abode (rooftop upgrades - ADD THIS)
+✅ BOTH compatible with each other
+✅ Ready for endgame Archmagister content after achieving rank
+
+CONFLICT ANALYSIS
+================================================================================
+
+CRITICAL CONFLICTS TO CHECK:
+----------------------------
+
+1. Property in Town vs. The Banshee (Gnisis)
+   - Property in Town: ✅ NO CONFLICT - Gnisis is NOT in the property list (no home added there)
+   - The Banshee: Adds new "Gnisis Dock Region"
+   - Status: ✅ SAFE - No conflict. Property in Town doesn't add homes in Gnisis, only edits 
+     dialogue for "property in town" topic (may add dialogue but no cell edits in Gnisis).
+
+2. Property in Town vs. Varo Manor BCOM (Caldera)
+   - Property in Town: Adds TWO homes in Caldera (House + Hut)
+   - Varo Manor BCOM: Adds massive manor in Caldera
+   - Status: ⚠️ POTENTIAL CONFLICT - Both add player homes in Caldera. Property in Town author 
+     states v1.03 "Redid Balmora and Caldera exterior edits to fix autodirtying as an esm" - 
+     indicates exterior cell edits. Varo Manor BCOM is designed for BCOM compatibility, but 
+     Property in Town may still conflict if it edits the same cells.
+   - Action: Test in-game. Check if Varo Manor location overlaps with Property in Town's Caldera 
+     House or Hut. If conflicts, may need load order adjustment (Property in Town.esm loads early 
+     #19, Varo Manor loads #141 - Property in Town will win conflicts if same cells).
+
+2b. Property in Town vs. Varo Manor 3.6 (Pelagiad)
+   - Property in Town: Adds "Pelagiad, House"
+   - Varo Manor 3.6: Adds manor south of Pelagiad (exterior cell, not in Pelagiad itself)
+   - Status: ✅ LIKELY SAFE - Varo Manor 3.6 is "south of Pelagiad" (separate exterior cell), 
+     while Property in Town's "Pelagiad, House" is likely an interior or different exterior 
+     location within Pelagiad town cell.
+   - Action: Test in-game to verify no terrain conflicts. Property in Town v1.03 changelog mentions 
+     "Fixed a crash in Pelagiad dialogue" and "Rewrote lines for [...] Pelagiad" - indicates 
+     dialogue edits, but cell edits unknown without seeing the cell list image.
+
+3. Property in Town vs. Pillow Mage Manor (Balmora)
+   - Property in Town: Adds TWO homes in Balmora (Dwelling + Manor)
+   - Pillow Mage Manor: Shop + manor below in Balmora (corner next to clothier)
+   - Status: ⚠️ POTENTIAL CONFLICT - Both add player homes in Balmora. Property in Town v1.03 
+     changelog states "Redid Balmora and Caldera exterior edits" - indicates exterior cell edits. 
+     Pillow Mage Manor is in a specific location (corner next to clothier), but Property in Town 
+     may edit nearby cells or use same building.
+   - Action: Test in-game. Check if Property in Town's Balmora Dwelling or Manor conflicts with 
+     Pillow Mage Manor location. Property in Town.esm loads early (#19), Pillow Mage Manor loads 
+     #81 - Property in Town will win conflicts if same cells.
+
+4. Property in Town vs. Seyda Neen House 418 (Seyda Neen)
+   - Property in Town: Adds "Seyda Neen, Shack"
+   - Seyda Neen House 418: Purchasable house near silt-strider
+   - Status: ⚠️ POTENTIAL CONFLICT - Both add player homes in Seyda Neen. House 418 is "near 
+     silt-strider" (specific location), Property in Town adds a "Shack" (location unknown without 
+     cell list). Both may edit Seyda Neen exterior cells.
+   - Action: Test in-game. Check if Property in Town's Seyda Neen Shack conflicts with House 418 
+     location. Property in Town.esm loads early (#19), House 418 loads #128 - Property in Town 
+     will win conflicts if same cells. House 418 mod author states compatibility with OAAB Seyda 
+     Neen Damp Little Squat and BCOM, so may be designed to avoid conflicts.
+
+5. Property in Town vs. Morrowind Crafting Houses (Balmora, Ald Velothi)
+   - Property in Town: Adds homes in Balmora and Ald Velothi
+   - Crafting Houses: Adds purchasable houses in Balmora (via vendor) and Ald Velothi
+   - Action: Verify if locations overlap. Crafting Houses are unfurnished (for crafting), 
+     Property in Town homes are furnished - different purposes but may conflict if same cells.
+
+6. Fortified Bal Isra (Nexus: 55052)
+   - ESP Filename: Fortified Bal Isra.esp (#277)
+   - Version: 1.11
+   - Status: ✅ INSTALLED
+   - Description: Extensive overhaul of House Redoran stronghold (Bal Isra), turning it from 4 houses 
+     with a wall around them into a fully-fledged fortress town on a major road. Replaces 4 buildings 
+     with 14 interior cells and large exterior. Fixes tower after Tamriel Data broke it, fixes collision 
+     in dining room.
+   - Requirements: Bloodmoon, Tribunal, Glow in the Dahrk, OAAB_Data, Tamriel_Data
+   - Compatibility Notes:
+     * Compatible with House Redoran Redux (doesn't modify stronghold)
+     * Compatible with LGNPC Indarys Manor (LGNPC filters by NPC ID, not cell name)
+     * INCOMPATIBLE with Bal Isra and Indarys Manor Overhaul (replaced by this mod)
+     * Changes cell names and moves NPCs to different cells from vanilla (may cause issues with 
+       dialogue mods that filter by cell name, but LGNPC filters by NPC ID so should be compatible)
+     * Can be installed mid-playthrough (recommended before building stronghold)
+   - Fix Available: "Fortified Bal Isra Fix" from Google Drive (adds back old TR Redoran building/tower 
+     meshes for newer TR_Data versions)
+   - Load Order: #277 (after RP_Maar_Gan #276, before LGNPC_IndarysManor)
+   - Notes: This is a player home/stronghold mod, not just a location overhaul. It's the House Redoran 
+     stronghold that players can build and customize.
+
+KNOWN CONFLICTS (FROM DOCUMENTATION):
+--------------------------------------
+
+1. Pillow Mage Manor vs. RoHT Add-on
+   - Conflict: Activator ID 'st_stool_r08' used by both
+   - Solution: **PENDING** - Rename 'st_stool_r08' → 'st_stool_r08a' in Pillow Mage Manor.esp
+   - Status: ⚠️ ACTION REQUIRED (noted in load_order_tweaked.txt line 601)
+
+2. Varo Manor vs. BCOM Monolithic
+   - Conflict: Incompatible with monolithic BCOM
+   - Solution: ✅ RESOLVED - Using BCOM-compatible version (Varo Manor.esp v3.8 BCOM)
+
+REQUIREMENTS CHECK:
+-------------------
+
+✅ Property in Town: Tamriel_Data.esm - INSTALLED
+✅ Varo Manor: OAAB_Data.esm, Tamriel_Data.esm, Entertainers Plugin - INSTALLED
+✅ Tel Mawia: Tribunal, Bloodmoon, OAAB_Data - INSTALLED
+✅ Seyda Neen House 418: Tribunal, Bloodmoon, Tamriel_Data - INSTALLED
+✅ CaiusHome: Tribunal, Bloodmoon - INSTALLED
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+TELVANNI STRONGHOLD SETUP (NEW):
+--------------------------------
+
+✅ KEEP: Building up Uvirith's Legacy1.1.ESP (#246) - Hybrid stronghold (optimal choice)
+✅ ADD: The Archmagister's Abode (plugin-less; no load order needed)
+   - Provides rooftop manor turret + skyport at endgame (after Archmagister rank)
+   - Fully compatible with BuUL hybrid setup
+   - Enables airship docking platform (recommend pairing with airship mod)
+   - Asset-only installation (copy Data Files + optional MGE XE distant land support)
+
+⚠️ DO NOT LOAD:
+   - Building Up Uvirith's Grave 1.0.esp (standalone alternative; MUTUALLY EXCLUSIVE with BuUL)
+   - BUUG Alchemy patches (designed for standalone BuUG; BuUL uses different alchemy system)
+   - Fast Eddie Fix v.0001.esp (incompatible with BuUL + Uvirith's Legacy)
+   - Original Uvirith's Manor (replaced by The Archmagister's Abode)
+
+GENERAL PLAYER HOMES SETUP:
+---------------------------
+
+IMMEDIATE ACTIONS:
+-----------------
+
+1. **Fix Pillow Mage Manor Conflict** ⚠️ ACTION REQUIRED
+   - Open Pillow Mage Manor.esp in TES Construction Set
+   - Find activator 'st_stool_r08'
+   - Rename to 'st_stool_r08a'
+   - Save ESP
+   - This prevents conflict with UL_3.5_RoHT_1.52_Add-on.esp
+
+2. **Verify Property in Town Cell Edits** ✅ COMPLETED
+   - ✅ Checked Property in Town Nexus page (57159)
+   - ✅ Confirmed property locations from description:
+     * Gnisis: ✅ NO PROPERTY (The Banshee safe)
+     * Caldera: ⚠️ 2 properties (House + Hut) - potential conflict with Varo Manor BCOM
+     * Balmora: ⚠️ 2 properties (Dwelling + Manor) - potential conflict with Pillow Mage Manor
+     * Seyda Neen: ⚠️ 1 property (Shack) - potential conflict with House 418
+     * Pelagiad: ⚠️ 1 property (House) - likely safe with Varo Manor 3.6 (south of town)
+   - Note: Full cell list shown in image on Nexus page (not extractable as text). Author states 
+     mod "touches nearly every settlement" and v1.03 specifically mentions exterior edits for 
+     Balmora and Caldera.
+
+3. **Test In-Game** (RECOMMENDED)
+   - Visit each location where Property in Town adds homes
+   - Check for:
+     * Terrain clipping/floating objects
+     * Missing buildings or duplicate buildings
+     * Dialogue conflicts (multiple "property in town" topics)
+     * Quest conflicts (if Property in Town quests interfere with Varo Manor quest)
+
+LOAD ORDER SUGGESTIONS:
+----------------------
+
+Current order looks reasonable:
+- Property in Town.esm loads early (#19) - Good for ESM
+- The Banshee loads after Gnisis overhauls (#120) - Appropriate
+- Varo Manor loads after Caldera overhauls (#141) - Appropriate
+- Pillow Mage Manor loads mid-order (#81) - Appropriate
+- Seyda Neen House 418 loads after SNDLS (#128) - Appropriate
+- Building up Uvirith's Legacy loads mid-order (#246) - Appropriate for stronghold
+
+Consider:
+- If Property in Town conflicts are found, may need to load Property in Town.esm AFTER 
+  conflicting player home ESPs (unusual but possible if Property in Town's edits override 
+  other homes)
+- The Archmagister's Abode should load in left-panel at HIGH priority (asset-based, no ESP ordering needed)
+
+COMPATIBILITY PATCHES TO CHECK:
+-------------------------------
+
+1. Property in Town patches for:
+   - BCOM (if using monolithic - you're using modular, so may not need)
+   - Town overhauls (check Nexus page for available patches)
+
+2. Varo Manor:
+   - ✅ Already using BCOM-compatible version
+   - No other patches needed
+
+3. Pillow Mage Manor:
+   - Furniture Catalogue compatibility - ✅ Already noted in load order (ORDER rule)
+
+4. Building up Uvirith's Legacy:
+   - ✅ Compatible with most stronghold expansion mods
+   - ✅ Compatible with The Archmagister's Abode (rooftop additions)
+   - ⚠️ Incompatible with Building Up Uvirith's Grave 1.0 (choose ONE only)
+
+================================================================================
+SUMMARY
+================================================================================
+
+INSTALLED PLAYER HOMES & STRONGHOLDS: 10+ mods
+- Property in Town.esm (19 homes across settlements)
+- The Banshee (Gnisis)
+- Varo Manor BCOM (Caldera) - #141
+- Varo Manor 3.6 (South of Pelagiad) - #325 (DIFFERENT from BCOM version)
+- Pillow Mage Manor (Balmora)
+- CaiusHome (Balmora - storage only)
+- Tel Mawia (Telvanni tower)
+- Seyda Neen House 418 (Seyda Neen)
+- Morrowind Crafting Houses (Balmora, Ald Velothi - unfurnished)
+- Building up Uvirith's Legacy (Tel Uvirith - hybrid stronghold) #246
+- The Archmagister's Abode (Tel Uvirith rooftop upgrades - NOT YET INSTALLED but recommended)
+
+TELVANNI STRONGHOLD STATUS:
+✅ Building up Uvirith's Legacy1.1.ESP (#246) - Hybrid interior + exterior
+✅ Compatible with The Archmagister's Abode (rooftop additions)
+⚠️ Alternative: Building Up Uvirith's Grave 1.0.esp (standalone; NOT installed)
+⚠️ Fast Eddie Fix v.0001.esp (if present, DISABLE - incompatible)
+⚠️ BUUG Alchemy patches (if present, DISABLE - not used with BuUL)
+
+KNOWN ISSUES:
+- ⚠️ Pillow Mage Manor: Needs activator rename for RoHT compatibility
+- ⚠️ Property in Town: May conflict with other player homes in shared locations (needs verification)
+- ✅ Telvanni stronghold: Setup is optimal (BuUL compatible with Archmagister's Abode)
+
+ALL REQUIREMENTS MET: ✅ Yes
+
+NEXT STEPS:
+1. Fix Pillow Mage Manor activator conflict
+2. Verify Property in Town cell edits don't conflict with other homes
+3. ADD The Archmagister's Abode to modlist (copy Data Files folder)
+4. Test in-game at each player home location
+5. Check Nexus for Property in Town compatibility patches if conflicts found

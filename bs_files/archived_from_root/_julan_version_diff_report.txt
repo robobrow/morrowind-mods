@@ -1,0 +1,46 @@
+﻿Julan Version Diff Report
+Generated: 2026-02-25 17:48:01
+
+=== Julan and SME patch.esp ===
+Cell refs: 10
+OK_CELL|Sadrith Mora, Colette Galeau: Bookseller
+MISSING_CELL|Sadrith Mora, Doren Manor
+SUGGEST_CELL|Sadrith Mora, Doren Manor => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Doren Manor => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Doren Manor => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Doren Manor => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Doren Manor => Sadrith Mora, Anis Seloth: Alchemist
+MISSING_CELL|Sadrith Mora, Dral Manor
+SUGGEST_CELL|Sadrith Mora, Dral Manor => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Dral Manor => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Dral Manor => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Dral Manor => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Dral Manor => Sadrith Mora, Anis Seloth: Alchemist
+OK_CELL|Sadrith Mora, Elcatil: Enchanter
+MISSING_CELL|Sadrith Mora, Great House Dres Consulate
+SUGGEST_CELL|Sadrith Mora, Great House Dres Consulate => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Great House Dres Consulate => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Great House Dres Consulate => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Great House Dres Consulate => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Great House Dres Consulate => Sadrith Mora, Anis Seloth: Alchemist
+OK_CELL|Sadrith Mora, Heldreni Sadalvel: Fine Clothier
+OK_CELL|Sadrith Mora, Redras Andrano: Armorer
+MISSING_CELL|Sadrith Mora, Sadryon Plantation: Manor
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Manor => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Manor => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Manor => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Manor => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Manor => Sadrith Mora, Anis Seloth: Alchemist
+MISSING_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Slave Shack => Sadrith Mora, Anis Seloth: Alchemist
+MISSING_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack => Sadrith Mora
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack => Sadrith Mora, Gateway Inn
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack => Sadrith Mora, Gateway Inn: West Wing
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack => Sadrith Mora, Wolverine Hall: Mage's Guild
+SUGGEST_CELL|Sadrith Mora, Sadryon Plantation: Storage Shack => Sadrith Mora, Anis Seloth: Alchemist
+Actor refs: 2

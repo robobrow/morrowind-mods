@@ -1,0 +1,379 @@
+================================================================================
+VIVEC MODS - QUICK REFERENCE CONFLICT MATRIX
+================================================================================
+
+CELL EDITING SUMMARY - Which mods edit which Vivec cells?
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                        EXTERIOR CELLS EDITED                              │
+├────────────────────────────────────────────────────────────────────────────┤
+│                                                                            │
+│ VIVEC CANALS (Water areas):                                               │
+│ ├─ Vivec Canal Lanterns.ESP      ✓  (floating lanterns)                  │
+│ ├─ Bustling Vivec.ESP            ✓  (street vendors, market clutter)    │
+│ └─ Library of Vivec Overhaul.ESP  ✗  (interior-focused; not canals)    │
+│                                                                            │
+│ VIVEC FOREIGN QUARTER:                                                    │
+│ ├─ Vivec Docks.esp               ✓  (docks, buildings, NPCs)            │
+│ ├─ Vivec Canal Lanterns.ESP      ✓  (lanterns in water)                 │
+│ ├─ Bustling Vivec.ESP            ✓  (street clutter)                    │
+│ └─ Library of Vivec Overhaul.ESP  ✗  (different emphasis)               │
+│                                                                            │
+│ VIVEC TEMPLE CANTON:                                                      │
+│ ├─ Bustling Vivec.ESP            ✓  (cell 3,-13; floating moonwindows) │
+│ ├─ Vivec Canal Lanterns.ESP      ✓  (canal decorations)                │
+│ ├─ Library of Vivec Overhaul.ESP  ✗  (Hall of Wisdom interior edits)   │
+│ └─ Note: Temple floaters from Baar Dau mod (separate; not analyzed)     │
+│                                                                            │
+│ ISLAND NEAR VIVEC DOCKS:                                                 │
+│ ├─ Vivec Cottage.esp             ✓  (cottage + underground ruin)       │
+│ ├─ Vivec Docks.esp               ✗  (nearby but different cell)         │
+│ ├─ ⚠️ Japanese House.esp          ✗  (separate mod; CONFLICTS if both) │
+│ └─ Siltstrider area              ✓  (cottage placement area)            │
+│                                                                            │
+│ PENINSULA SOUTH OF EBONHEART (Lighthouse location):                      │
+│ ├─ Vivec Lighthouse.ESP          ✓  (lighthouse structure + interior)  │
+│ ├─ Vivec Docks.esp               ✗  (foreign quarter; distant)         │
+│ └─ Vivec Lighthouse Keeper.esp   ✓  (questline edits; uses interior) │
+│                                                                            │
+│ DISTANT EXTERIOR REGIONS (used for quests/dungeons):                     │
+│ ├─ Library of Vivec Overhaul.ESP:                                        │
+│ │  ├─ Ashlands Region -4, 11 (Redoran hut for quest)                  │
+│ │  ├─ Azuras Coast Region 19, 1 (beach area)                          │
+│ │  └─ Grazelands Region 8, 8 (massive dungeon entrance)               │
+│ └─ Other Vivec mods: ✗ (do not edit these cells)                       │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│                        INTERIOR CELLS EDITED                              │
+├────────────────────────────────────────────────────────────────────────────┤
+│                                                                            │
+│ LIBRARY OF VIVEC:                                                        │
+│ ├─ Library of Vivec Overhaul.ESP  ✓  (COMPLETE REDESIGN - primary edit)│
+│ ├─ Library of Vivec Overhaul - TR Patch.ESP   ✓  (replaces above)     │
+│ ├─ Other Vivec mods               ✗  (do not edit library)             │
+│ └─ ⚠️ Version conflict: Can't use main + TR Patch (same ESP filename) │
+│                                                                            │
+│ VIVEC, HALL OF WISDOM:                                                   │
+│ ├─ Library of Vivec Overhaul.ESP  ✓  (walls off 4 paths to library)   │
+│ ├─ Potential conflict: ⚠️ Other mods modifying Hall Wisdom            │
+│ └─ Current Vivec mods: ✗ (no conflicts detected)                      │
+│                                                                            │
+│ VIVEC, CANALWORKS:                                                       │
+│ ├─ Vivec Docks.esp               ✓  (door to new docks added)          │
+│ ├─ Potential conflict: ⚠️ Other Foreign Quarter mods                  │
+│ └─ Other Vivec mods: ✗ (do not edit Canalworks)                       │
+│                                                                            │
+│ VIVEC LIGHTHOUSE (Interior chamber):                                     │
+│ ├─ Vivec Lighthouse.ESP          ✓  (interior structure + NPC)        │
+│ ├─ Vivec Lighthouse Keeper.esp  ✓  (quest edits to interior)         │
+│ └─ ✅ Designed compatibility (questline extension)                     │
+│                                                                            │
+│ QUEST DUNGEONS (from Library Overhaul):                                  │
+│ ├─ Book of Shadows dungeon locations (new cells created by LVO)        │
+│ ├─ Grazelands dungeon entrance (cell 8,8)                             │
+│ └─ Other Vivec mods: ✗ (do not interfere with quest dungeons)         │
+│                                                                            │
+│ VIVEC COTTAGE - ISLAND UNDERGROUND:                                      │
+│ ├─ Vivec Cottage.esp             ✓  (underground Velothi ruin)        │
+│ ├─ Siltstrider area nearby       ✓  (cottage location context)        │
+│ └─ Other Vivec mods: ✗ (do not edit island)                           │
+│                                                                            │
+│ MISSING / NO INTERIOR EDITS:                                             │
+│ ├─ Vivec's Ash Mask              ✗  (cosmetic only; no ESP = no cells) │
+│ ├─ Vivec's Memento               ✗  (quest cells TBD; no overlap)     │
+│ └─ Vivec Canal Lanterns          ✗  (exterior only; no interiors)     │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+CONFLICT RISK MATRIX (Detailed)
+================================================================================
+
+PAIRWISE COMPATIBILITY CHECKLIST:
+
+[ ] Bustling Vivec.ESP                    vs  [ ] Library of Vivec Overhaul.ESP
+    ├─ Both edit Vivec exterior areas
+    ├─ BV: Street vendors, market clutter
+    ├─ LVO: Hall of Wisdom interior routing, exterior dungeon cells
+    ├─ ⚠️ MINOR RISK: Both may reference Vivec Temple Canton (cell 3,-13)
+    ├─ ⚠️ NOTE: Floating moonwindow objects in cell (3,-13) from Baar Dau interaction
+    └─ ASSESSMENT: ✅ COMPATIBLE (author designed to avoid conflicts)
+
+[ ] Bustling Vivec.ESP                    vs  [ ] Vivec Docks.esp
+    ├─ BV: Street vendors across Vivec general areas
+    ├─ VD: Foreign Quarter + Canalworks additions
+    ├─ Different focus areas; BV is ambient, VD is structural
+    └─ ASSESSMENT: ✅ COMPATIBLE (no cell overlap)
+
+[ ] Bustling Vivec.ESP                    vs  [ ] Vivec Canal Lanterns.ESP
+    ├─ BV: Street-level vendor placement
+    ├─ VCL: Water-level lantern decoration
+    ├─ Vertical separation; different elements
+    └─ ASSESSMENT: ✅ COMPATIBLE (different zones)
+
+[ ] Library of Vivec Overhaul.ESP         vs  [ ] Vivec Docks.esp
+    ├─ LVO: Library interior + Hall Wisdom + distant dungeons
+    ├─ VD: Foreign Quarter + Canalworks
+    ├─ LVO Hall Wisdom may route to docks area
+    └─ ASSESSMENT: ✅ COMPATIBLE (different primary focus)
+
+[ ] Library of Vivec Overhaul.ESP         vs  [ ] Vivec Canal Lanterns.ESP
+    ├─ LVO: Interior-focused with exterior dungeons
+    ├─ VCL: Canal decorations only
+    └─ ASSESSMENT: ✅ COMPATIBLE (completely separate)
+
+[ ] Library of Vivec Overhaul.ESP         vs  [ ] Vivec Cottage.esp
+    ├─ LVO: Library + Hall Wisdom + remote dungeons
+    ├─ VC: Island cottage + underground ruin
+    ├─ Geographically distinct locations
+    └─ ASSESSMENT: ✅ COMPATIBLE (no cell overlap)
+
+[ ] Library of Vivec Overhaul.ESP         vs  [ ] Vivec Lighthouse.ESP
+    ├─ LVO: Library interior + Vivec city cells
+    ├─ VL: Peninsula (south of Ebonheart, near Vivec)
+    ├─ Distant locations; LVO doesn't edit peninsula
+    └─ ASSESSMENT: ✅ COMPATIBLE (different areas entirely)
+
+[ ] Vivec Docks.esp                       vs  [ ] Vivec Cottage.esp
+    ├─ VD: Foreign Quarter docks (north side of Vivec)
+    ├─ VC: Island cottage (south side, separate location)
+    ├─ No geographic overlap
+    └─ ASSESSMENT: ✅ COMPATIBLE (completely different locations)
+
+[ ] Vivec Docks.esp                       vs  [ ] Vivec Canal Lanterns.ESP
+    ├─ VD: Structural docks and buildings
+    ├─ VCL: Floating decorative lanterns
+    ├─ Structural + decorative; complementary not conflicting
+    └─ ASSESSMENT: ✅ COMPATIBLE (additive design)
+
+[ ] Vivec Docks.esp                       vs  [ ] Vivec Lighthouse.ESP
+    ├─ VD: Foreign Quarter / Canalworks (interior + exterior)
+    ├─ VL: Peninsula (geographically distant)
+    ├─ Ships from docks might sail to lighthouse (thematic fit!)
+    └─ ASSESSMENT: ✅ COMPATIBLE (different locations; thematic synergy)
+
+[ ] Vivec Lighthouse.ESP                  vs  [ ] Vivec Lighthouse Keeper - Questline.esp
+    ├─ VL: Builds the Lighthouse structure
+    ├─ VLKQ: Adds questline tied to Lighthouse + Keeper NPC
+    ├─ DEPENDENCY: VLKQ requires VL; cannot function independently
+    └─ ASSESSMENT: ✅ DESIGNED TO WORK TOGETHER (intentional pair)
+
+[ ] Vivec Lighthouse.ESP                  vs  [ ] Vivec Canal Lanterns.ESP
+    ├─ VL: Peninsula (~30 cells south, navigation aid)
+    ├─ VCL: Canal lanterns (central Vivec)
+    ├─ Distant locations; VL is landmark, VCL is ambience
+    └─ ASSESSMENT: ✅ COMPATIBLE (work together thematically)
+
+[ ] Vivec Canal Lanterns.ESP              vs  [ ] Vivec Cottage.esp
+    ├─ VCL: Canal decorations (central Vivec water)
+    ├─ VC: Island cottage (peripheral island)
+    ├─ Non-overlapping areas
+    └─ ASSESSMENT: ✅ COMPATIBLE (different locations)
+
+[ ] Vivec Cottage.esp                     vs  [ ] Vivec's Ash Mask
+    ├─ VC: Housing/location mod
+    ├─ VAM: Cosmetic item only (no ESP)
+    ├─ No cell overlap possible; VAM is purely mesh/texture
+    └─ ASSESSMENT: ✅ COMPATIBLE (no conflicts possible)
+
+[ ] Vivec's Memento.esp                   vs  [ ] All other Vivec mods
+    ├─ VM: Post-main-quest story narrative (minimal cell edits)
+    ├─ Other mods: Location/landmark mods (structural)
+    ├─ VM references Vivec but doesn't conflict with structures
+    └─ ASSESSMENT: ✅ COMPATIBLE (independent quest content)
+
+[ ] Vivec's Ash Mask                      vs  [ ] All other mods
+    ├─ VAM: No ESP file; purely cosmetic item (mesh + texture)
+    ├─ Impossible to conflict without ESP/ESM
+    └─ ASSESSMENT: ✅ 100% COMPATIBLE (no conflicts possible)
+
+================================================================================
+CRITICAL DEPENDENCY RELATIONSHIPS
+================================================================================
+
+MUST-HAVE PREREQUISITES:
+
+1. Vivec Lighthouse Keeper - Questline REQUIRES Vivec Lighthouse
+   ├─ If Vivec Lighthouse disabled: Questline will not function
+   ├─ Quest triggers tied to Aras Favel NPC (lighthouse keeper)
+   ├─ Interior quest objectives reference Lighthouse interior
+   ├─ ✅ CURRENT STATUS: Both mods in load order (verified)
+   └─ ACTION: Ensure Lighthouse loads BEFORE Questline
+
+VERSION CONFLICTS (Choose ONE):
+
+2. Library of Vivec Overhaul - MAIN vs TR PATCH (same ESP filename)
+   ├─ Library of Vivec Overhaul - Full.esp
+   ├─ Library of Vivec Overhaul - TR Patch.esp (replaces above)
+   ├─ Same filename creates installation conflict
+   ├─ ⚠️ UNCLEAR: Which version is currently active in load order?
+   ├─ TR Patch benefits: Updated TR Data assets; fewer exterior edits
+   ├─ Main version benefits: Complete overhaul + 3 distant dungeon cells
+   └─ ACTION: Choose ONE version; document preference
+
+EXTERNAL CONFLICTS (Not Vivec mods, but may interact):
+
+3. Baar Dau - Ministry of Truth (separate mod) + Bustling Vivec
+   ├─ Baar Dau: Floating meteorite exterior + interior overhaul
+   ├─ Bustling Vivec: Street vendors including Temple Canton
+   ├─ Conflict point: Baar Dau creates floating objects in cell (3,-13)
+   ├─ Issue: 5 'vvc_f_moonwindow_02' objects float above terrain
+   ├─ Workaround: Manual Construction Set fix (disable 5 objects)
+   └─ ACTION: If using Baar Dau, verify no floating objects after gameplay
+
+4. Japanese House (external mod) + Vivec Cottage
+   ├─ Both mods place structures on same island
+   ├─ ✅ CURRENT STATUS: Japanese House not in your load order
+   └─ Do not install Japanese House if using Vivec Cottage (mutual exclusivity)
+
+================================================================================
+MASTER FILE DEPENDENCIES
+================================================================================
+
+Which mods require which master files:
+
+                        | Morr | Trib | Blood | T_Data | OAAB_Data
+                        |------|------|-------|--------|----------
+Bustling Vivec          |  ✓   |  ?   |   ?   |   ?    |    ✓
+Library of Vivec Phul   |  ✓   |  ✓   |   ✓   |   ✓    |    ✓
+Vivec Canal Lanterns    |  ✓   |  ✓   |   ✓   |   ?    |    ?
+Vivec Cottage           |  ✓   |  ?   |   ?   |   ?    |    ?
+Vivec Docks             |  ✓   |  ✓   |   ✓   |   ✓    |    ?
+Vivec Lighthouse        |  ✓   |  ✓   |   ✓   |   ✓    |    ✓
+Vivec Lighthouse Keeper |  ✓   |  ✓   |   ✓   |   ✓    |    ✓
+Vivec's Ash Mask        |  ✓   |  ?   |   ?   |   ?    |    ?
+Vivec's Memento         |  ✓   |  ?   |   ?   |   ?    |    ?
+
+Legend: ✓ = Required | ? = Likely required but not explicitly documented
+
+CRITICAL MASTERS TO LOAD BEFORE ALL VIVEC MODS:
+├─ Morrowind.esm
+├─ Tribunal.esm (needed for all location mods)
+├─ Bloodmoon.esm (needed for all location mods)
+├─ Tamriel_Data.esm (needed: Vivec Docks, Vivec Lighthouse, Library Overhaul)
+└─ OAAB_Data.esm (needed: Bustling Vivec, Vivec Lighthouse, Library Overhaul)
+
+================================================================================
+CELL CONFLICT RESOLUTION PRIORITY
+================================================================================
+
+If conflicts WERE to occur, resolution priority:
+
+PRIORITY 1 (CRITICAL - Disable one):
+├─ Vivec Lighthouse Keeper - Questline + Vivec Lighthouse
+│  └─ If conflict: Keep Vivec Lighthouse (questline depends on it)
+
+PRIORITY 2 (HIGH - Verify compatibility):
+├─ Library of Vivec Overhaul + Bustling Vivec
+│  └─ If conflict: Load Library Overhaul LAST (full interior precedence)
+
+PRIORITY 3 (MEDIUM - Likely compatible):
+├─ Vivec Docks + Any other Foreign Quarter mod
+│  └─ If conflict: Load Vivec Docks AFTER other FQ mods
+
+PRIORITY 4 (LOW - Few dependencies):
+├─ Vivec Canal Lanterns + Other mods
+│  └─ Cosmetic only; load early with low precedence
+
+PRIORITY 5 (NONE - Independent):
+├─ Vivec Cottage (island location; independent)
+├─ Vivec's Memento (quest-only; no structural editing)
+└─ Vivec's Ash Mask (no ESP; no conflicts possible)
+
+================================================================================
+PERFORMANCE IMPACT ASSESSMENT
+================================================================================
+
+Estimated FPS/Cell Loading Impact per mod:
+
+MOD NAME                              | EST. IMPACT | REASON
+─────────────────────────────────────────────────────────────────────────
+Bustling Vivec                        |   LOW       | Street clutter/vendors
+Vivec Canal Lanterns                  |   LOW       | Floating objects only
+Vivec Cottage                         |   LOW       | Single island location
+Vivec Docks                           |   LOW-MEDIUM| Exterior buildings + NPC AI
+Vivec Lighthouse                      |   LOW       | Single structure + NPC
+Vivec Lighthouse Keeper - Questline   |   LOW       | Quest script calls only
+Vivec's Ash Mask                      |   NONE      | No ESP file
+Vivec's Memento                       |   LOW       | Quest triggers; minimal cells
+Library of Vivec Overhaul             |  MEDIUM     | 100+ books, many NPCs, animations
+Library of Vivec Overhaul - TR Patch  |  MEDIUM     | Same as above (updated assets)
+─────────────────────────────────────────────────────────────────────────────
+
+TOTAL COMBINED IMPACT: LOW-MEDIUM
+(Vivec city will be livelier but not framerate-destroying)
+
+RECOMMENDATIONS FOR LOW-END SYSTEMS:
+1. Disable Bustling Vivec (most ambient clutter)
+2. Use Vivec Canal Lanterns - MULTICOLORED sparingly (cosmetic)
+3. Keep Library Overhaul (important quest mod; performance OK)
+4. Keep location mods (Docks, Lighthouse, Cottage) - all optimized
+
+================================================================================
+QUICK TROUBLESHOOTING GUIDE
+================================================================================
+
+PROBLEM: Vivec Lighthouse Keeper questline doesn't start
+→ SOLUTION: Verify Vivec Lighthouse.ESP loads BEFORE questline ESP
+→ CHECK: Have you completed the main quest? (endgame-only questline)
+→ TEST: Talk to Aras Favel (lighthouse keeper NPC) at lighthouse exterior
+
+PROBLEM: Library of Vivec looks wrong / missing books
+→ SOLUTION: Ensure TR Patch used IF you want updated Tamriel_Data content
+→ CHECK: Are you using main version OR TR Patch version? (Not both!)
+→ TEST: Visit Library interior; check book count; verify NPC animatings
+
+PROBLEM: Vivec exterior cells feel empty / missing vendors
+→ SOLUTION: Verify Bustling Vivec.ESP enabled and loading correctly
+→ CHECK: Bustling Vivec appears in load order with + prefix (enabled)
+→ TEST: Walk Vivec streets; look for vendor NPCs and market stalls
+
+PROBLEM: Floating moonwindow objects in Vivec Temple Canton
+→ CAUSE: Interaction between Bustling Vivec + Baar Dau - Ministry of Truth
+→ SOLUTION: Not a conflict between Vivec mods; Baar Dau issue
+→ FIX: Load Bustling Vivec.ESP in CS; go to cell (3,-13); disable 5 objects
+
+PROBLEM: Vivec Cottage conflicts with other structure
+→ LIKELY: Japanese House mod installed (mutual exclusivity)
+→ SOLUTION: Disable Japanese House if using Vivec Cottage
+→ VERIFY: Check modlist.txt for "Japanese House" entry
+
+PROBLEM: Too many npcs in Vivec; framerate drops
+→ SOLUTION: Library of Vivec Overhaul adds many NPCs + audio files
+→ OPTION 1: Disable Bustling Vivec (least important)
+→ OPTION 2: Use Lite version of Library Overhaul (Library interior only)
+→ OPTION 3: Profile frame times at different Vivec locations
+
+================================================================================
+RECOMMENDATIONS & BEST PRACTICES
+================================================================================
+
+✅ DO:
+1. Keep all 10 Vivec mods installed (no hard conflicts)
+2. Verify Vivec Lighthouse Keeper loads AFTER Vivec Lighthouse
+3. Confirm which Library Overhaul version you're using (main vs TR Patch)
+4. Test in-game playthrough if making changes to load order
+5. Use recommended load order sequence (Tier 1-2-3-4 above)
+6. Document your preference: Main Library Overhaul vs TR Patch
+7. Monitor Vivec frame times after installation (performance baseline)
+
+⚠️ DO NOT:
+1. Disable Vivec Lighthouse while using Vivec Lighthouse Keeper (breaks questline)
+2. Double-install both Main + TR Patch versions (same ESP filename conflict)
+3. Disable Tamriel_Data or OAAB_Data without noting mod dependencies
+4. Load mods in arbitrary order (use dependency hierarchy)
+5. Use Japanese House + Vivec Cottage together (mutual exclusivity)
+6. Assume floating moonwindow objects are from Vivec mods (Baar Dau issue)
+
+🎯 OPTIMIZATION:
+1. If frame rate issues: Disable Bustling Vivec first (least essential)
+2. If wanting latest TR assets: Use TR Patch instead of main Library Overhaul
+3. If wanting complete experience: Use main Library Overhaul (dungeons + quests)
+4. If using Animated Morrowind: Library Overhaul pairs perfectly with it
+5. Test Vivec Docks + Vivec Lighthouse together (thematic synergy)
+
+================================================================================
+END OF QUICK REFERENCE
+================================================================================

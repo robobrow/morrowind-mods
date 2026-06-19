@@ -1,0 +1,411 @@
+===================================================================================
+SECTION 3: WORLDSPACE MASTERS & MAJOR EXPANSIONS
+COMPREHENSIVE RESEARCH REPORT - 5 PRIORITY MODS
+===================================================================================
+
+Generated: January 17, 2026
+Status: RESEARCH COMPLETE - Foundation for SECTION 3 ordering analysis
+
+---==[ MOD #1 ]==---
+NAME: Tamriel Rebuilt
+NEXUS ID: 42145
+INSTALL VERSION: 25.8.12.0 (Latest; August 12, 2025)
+RELEASE DATE: August 12, 2025
+
+PRIMARY ESM/ESP FILES:
+  - TR_Mainland.esm (MASTER - required)
+  - TR_Factions.esp (optional faction questline integration)
+  - Optional: TR_Firemoth_remover.esp (removes TR's Firemoth version if using vanilla)
+
+FILE STRUCTURE:
+  ✓ Contains full mod folder with assets
+  ✓ Bundled ESM + ESP + meshes/textures/scripts
+  ✓ No "NO MOD FOLDER" issues
+  ✓ Located: C:\Games\Morrowind mods\Mods\Tamriel Rebuilt
+
+CRITICAL REQUIREMENTS:
+  1. Morrowind v1.6820 (with Tribunal + Bloodmoon)
+  2. Tamriel_Data v12.0+ (REQUIRED - contains ALL assets)
+  3. Morrowind Code Patch (recommended for vanilla engine)
+  4. OPTIONAL but strongly recommended: UI Expansion (Map Expansion feature for MWSE)
+
+DEPENDENCIES & COMPATIBILITY:
+  - Uses Tamriel_Data as shared asset base with Project Cyrodiil and SHOTN
+  - Compatible with Project Cyrodiil (dynamic quests added as of v24.12)
+  - Compatible with Skyrim: Home of the Nords
+  - NOT compatible with: Morrowind Rebirth (conflicts on landscape edits, balance)
+  - Cross-province compatible: TR includes quest to Cyrodiil (if PC installed)
+
+MASTER LOAD ORDER DOCUMENTATION:
+  **FROM META.INI FAQ:**
+  Q: Is Tamriel Rebuilt compatible with Project Cyrodiil and SHOTN?
+  A: "Absolutely, starting with our common asset base (Tamriel_Data). 
+     All three province mods create seamless, fitting gameworld. 
+     TR 24.12+ includes quest directing from Morrowind to Kingdom of Anvil 
+     if Project Cyrodiil installed."
+  
+  **LOAD ORDER PLACEMENT:**
+  - TR_Mainland.esm: Must load AFTER Tamriel_Data.esm (dependency)
+  - TR_Factions.esp: Loads AFTER TR_Mainland.esm
+  - Placement: Must be BEFORE other mainland content mods built on TR
+  
+  **CRITICAL NOTE - Save Compatibility:**
+  Updating to new TR versions breaks saves. Install new version cleanly.
+  (Exception: bugfix updates maintain compatibility)
+
+DATA PACKS & CONTENT SPECIFICS:
+  - Adds 900+ quests and questlines
+  - Covers mainland Morrowind provinces (Antennora, Deshaan, Velothi Mountains, etc.)
+  - Fully playable landmass LARGER than original Vvardenfell + DLC combined
+  - New armor sets, weapons, books, spells, items
+  - Seamless worldspace with Vvardenfell (no terrain gap)
+
+KNOWN CONFLICTS:
+  1. Landscape conflicts with Morrowind Rebirth (unfixed)
+  2. Map display size limitation (until extended by MCP or UI Expansion)
+  3. Distance-from-0,0 jitter on vanilla engine (far west regions; OpenMW unaffected)
+
+NEXUS LINK & DOCUMENTATION:
+  https://www.nexusmods.com/morrowind/mods/42145
+  Website: https://www.tamriel-rebuilt.org/
+  FAQ: https://www.tamriel-rebuilt.org/about/frequently-asked-questions
+  Recommended mods: https://www.tamriel-rebuilt.org/recommended-mods
+
+---==[ MOD #2 ]==---
+NAME: Project Cyrodiil
+NEXUS ID: 44922
+INSTALL VERSION: f25.05a (Latest; May 14, 2025)
+RELEASE DATE: May 14, 2025 (First full release - previously pre-alpha "Stirk")
+
+PRIMARY ESM/ESP FILES:
+  - Cyr_Main.esm (MASTER - required)
+  - No separate ESP required for core functionality
+
+FILE STRUCTURE:
+  ✓ Contains full mod folder with assets
+  ✓ Bundled ESM + metadata + Docs folder
+  ✓ No "NO MOD FOLDER" issues
+  ✓ Located: C:\Games\Morrowind mods\Mods\Project Cyrodiil
+
+CRITICAL REQUIREMENTS:
+  1. Morrowind v1.6820 (with Tribunal + Bloodmoon)
+  2. Tamriel_Data v11.0+ (REQUIRED - shared with TR/SHOTN)
+  3. Morrowind Code Patch (recommended for vanilla engine)
+  4. OpenMW v0.49+ if using OpenMW (v0.48 and earlier will ERROR)
+  5. OPTIONAL: UI Expansion (Map Expansion feature for MWSE)
+
+DEPENDENCIES & COMPATIBILITY:
+  - Uses Tamriel_Data as shared asset base
+  - Part of "Project Tamriel" umbrella (Cyrodiil, Skyrim, High Rock, Hammerfell in dev)
+  - Compatible with Tamriel Rebuilt (dynamic cross-province quests)
+  - Compatible with Skyrim: Home of the Nords (dynamic cross-province quests)
+  - Shares developers with TR; aims for seamless integration
+  - NO known mod incompatibilities reported
+
+MASTER LOAD ORDER DOCUMENTATION:
+  **LOAD ORDER PLACEMENT:**
+  - Cyr_Main.esm: Must load AFTER Tamriel_Data.esm (dependency)
+  - Core functionality: No separate ESP needed (data in ESM)
+  - Placement: Must load AFTER Tamriel_Data, BEFORE content mods using Cyr_Main
+  
+  **CROSS-PROVINCE INTEGRATION:**
+  - If TR installed: Auto-enables quest from Firewatch to Anvil
+  - If SHOTN installed: Auto-enables quest from Dragonstar to Cyrodiil
+  - Travel options: Boat travel + Quest-based travel integrated
+  
+  **SAVE COMPATIBILITY:**
+  Strongly recommend new save for this first full release.
+  Previous Stirk alpha saves will break (landmass redesign).
+
+CONTENT SPECIFICS:
+  - Abecean Shores: First release region (Kingdom of Anvil)
+  - 160+ quests (faction questlines + miscellaneous)
+  - 100+ quests in initial release
+  - Massive Anvil city + underwater content (coral reefs, sea creatures)
+  - Faction questlines: Thieves Guild, Fighters Guild, Mages Guild, Imperial Legion, 
+    Itinerant Priests, Kingdom of Anvil
+  - Underwater exploration: dungeons, treasures, new creatures
+  - Future releases planned: Kingdom of Sutch, Colovian Highlands, Kvatch, inner Colovia
+
+KNOWN ISSUES:
+  1. Distance-from-0,0 jitter (far west Cyrodiil on vanilla; OpenMW unaffected)
+  2. Unfinished landmass edges show terrain drop-off (marks limit of content)
+  3. Map display too small by default (fix: UI Expansion Map Expansion feature)
+  4. Lua-dependent spells unavailable on pure vanilla/OpenMW (fallbacks provided)
+
+INCOMPATIBILITIES:
+  None reported. Worldspace located far SW of Vvardenfell (no overlap).
+
+NEXUS LINK & DOCUMENTATION:
+  https://www.nexusmods.com/morrowind/mods/44922
+  Readme: C:\Games\Morrowind mods\Mods\Project Cyrodiil\Docs\PC_Readme.txt
+
+---==[ MOD #3 ]==---
+NAME: Skyrim: Home of the Nords (SHOTN)
+NEXUS ID: 44921
+INSTALL VERSION: f25.05 (Latest; May 5, 2025)
+RELEASE DATE: May 5, 2025
+
+PRIMARY ESM/ESP FILES:
+  - Sky_Main.esm (MASTER - required)
+  - Sky_Main_Grass.esp (OPTIONAL - DO NOT enable in launcher; generate for MGE XE/OpenMW only)
+
+FILE STRUCTURE:
+  ✓ Contains full mod folder with assets + Docs
+  ✓ Bundled ESM + optional Grass ESP + metadata
+  ✓ No "NO MOD FOLDER" issues
+  ✓ Located: C:\Games\Morrowind mods\Mods\Skyrim Home Of The Nords
+
+CRITICAL REQUIREMENTS:
+  1. Morrowind v1.6820 (with Tribunal + Bloodmoon)
+  2. Tamriel_Data v12.0+ (NOTE: This is HIGHER than PC/TR; reflects latest version needed)
+  3. Morrowind Code Patch (recommended for vanilla engine)
+  4. OpenMW v0.49+ if using OpenMW (v0.48 will ERROR)
+  5. OPTIONAL: UI Expansion (Map Expansion feature for MWSE)
+
+DEPENDENCIES & COMPATIBILITY:
+  - Uses Tamriel_Data as shared asset base
+  - Part of "Project Tamriel" umbrella
+  - Compatible with Tamriel Rebuilt (cross-province boat travel + quests)
+  - Compatible with Project Cyrodiil (cross-province boat travel + quests)
+  - Shares developers with TR/PC; aims for seamless integration
+
+MASTER LOAD ORDER DOCUMENTATION:
+  **LOAD ORDER PLACEMENT:**
+  - Sky_Main.esm: Must load AFTER Tamriel_Data.esm (dependency)
+  - Sky_Main_Grass.esp: Generate grass only; DO NOT add to launcher load order
+  - Placement: Must load AFTER Tamriel_Data, BEFORE content mods using Sky_Main
+  
+  **CROSS-PROVINCE INTEGRATION:**
+  - If TR installed: Auto-enables quest from Firewatch
+  - If PC installed: Auto-enables quest from Anvil to Dragonstar
+  - Travel options: Boat travel from/to Dagon Fel (Vvardenfell) or Anvil (Cyrodiil)
+  
+  **SAVE COMPATIBILITY:**
+  Strongly recommend new save for major version updates.
+  Asset changes/deprecations between versions break saves.
+
+CONTENT SPECIFICS:
+  - Current Release: Dragonstar (Updated release, western Skyrim Reach)
+  - 100+ quests (Imperial Guild faction questlines, bounty hunting, misc)
+  - 290+ exterior cells (hand-crafted landscape)
+  - 330+ interior cells (Karthwasten, Dragonstar, camps, locations)
+  - Skyrim-appropriate assets: Reachman camps, Direnni ruins, ancient Nord fortresses
+  - New books, armor, clothing, weapons
+  - Future: Snowhawk, Falkreath regions
+
+KNOWN ISSUES:
+  1. Distance-from-0,0 jitter (far west Skyrim on vanilla; OpenMW unaffected)
+  2. Unfinished landmass edges show terrain drop-off (marks limit of content)
+  3. Map display too small by default (fix: UI Expansion Map Expansion feature)
+  4. Lua-dependent spells unavailable on pure vanilla/OpenMW (fallbacks provided)
+
+INCOMPATIBILITIES:
+  None reported. Worldspace located far west of Vvardenfell (no overlap).
+
+NEXUS LINK & DOCUMENTATION:
+  https://www.nexusmods.com/morrowind/mods/44921
+  Readme: C:\Games\Morrowind mods\Mods\Skyrim Home Of The Nords\Docs\SHOTN_Readme.txt
+  Changelog: C:\Games\Morrowind mods\Mods\Skyrim Home Of The Nords\Docs\SHOTN_Changelog.txt
+
+---==[ MOD #4 ]==---
+NAME: Solstheim - Tomb of the Snow Prince (TOTSP)
+NEXUS ID: 46810
+INSTALL VERSION: 2.3.0.0 (Latest; December 20, 2025)
+RELEASE DATE: December 20, 2025
+
+PRIMARY ESM/ESP FILES:
+  - Solstheim Tomb of The Snow Prince.esm (MASTER - required for core landmass)
+  - TOTSP TD Content Integration.esp (OPTIONAL - Tamriel Data level list integration)
+  - GITD_WL_RR_Interiors.esp (OPTIONAL - Glow in the Dahrk interior compatibility)
+  - Missing snow armor.esp (OPTIONAL - addon: Snow Bear/Wolf shields)
+  - TOTSP_Forceful_Travel_NPC_Override.ESP (OPTIONAL - travel NPC override)
+
+FILE STRUCTURE:
+  ✓ Contains full mod folder with assets (meshes, textures, sound, MWSE)
+  ✓ Includes Docs folder with detailed compatibility patches
+  ✓ Split packages: Core landmass + Graphical Replacer (separate)
+  ✓ No "NO MOD FOLDER" issues
+  ✓ Located: C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince
+
+CRITICAL REQUIREMENTS:
+  1. Tamriel_Data (REQUIRED - critical dependency)
+  2. Recommended: Stable installation baseline before adding TOTSP
+  3. Recommended: Use Wrye Mash for installation (package/sub-package selection)
+
+OPTIONAL GRAPHICAL PACKAGES (Not bundled in main install):
+  - Solstheim_Graphical_Replacer (separate download):
+    * 010 Solstheim HD Worldspace Graphical Replacer (requires Glow in the Dahrk)
+    * 011 Skyrim-Like Trees (optional texture overhaul)
+    * 012 Remiros' Groundcover for TOTSP (requires Remiros' Groundcover)
+    * 013 Grey Solstheim Rocks (alternative rock texture, Otis_Geo variant)
+
+DEPENDENCIES & COMPATIBILITY:
+  - Primary dependency: Tamriel_Data
+  - Glow in the Dahrk (if using GITD interior variant)
+  - Remiros' Groundcover (if generating groundcover)
+  - NO conflicts with other mods reported in documentation
+
+MASTER LOAD ORDER DOCUMENTATION:
+  **LOAD ORDER PLACEMENT:**
+  - Main ESM: Loads AFTER any Bloodmoon modifications
+  - Patch for Purists patch: Must load AFTER both TOTSP ESM and PfP
+  - Optional ESPs: Load strategically based on what other mods modify
+  
+  **MODULAR ARCHITECTURE:**
+  Sub-packages (use Wrye Mash to select):
+  - 000 Core: REQUIRED (contains landmass)
+  - 001 Core - Interiors With/Without Glow in the Dahrk: Choose one based on GitD use
+  - 010 Optional - Tamriel Data Integration: Adds animals/items to Solstheim leveled lists
+  - 100 Patch - Patch for Purists: Edits PfP changes to Solstheim
+  - 102 Patch - abot's Boats: Fixes scenic routes after Solstheim location change
+  - 199 Patch - Forceful Travel NPC Override: For Bloodmoon Rebalance compatibility
+  - 200-202 Addons: Snow Armor pieces, Wolf helmet, Hide-like pelts
+
+CONTENT SPECIFICS:
+  - Overhauls Bloodmoon DLC island to modern TES3 standards
+  - Graphical fidelity matches Tamriel Rebuilt + Project Tamriel mods
+  - Environmental design improvements
+  - Gameplay enhancements (balance, content expansion)
+  - Seamless integration with Bloodmoon vanilla content
+  - Asset overhaul: meshes, textures, interiors
+
+KNOWN ISSUES/NOTES:
+  1. Requires Glow in the Dahrk for interior variants (meshes GiTD-aware)
+  2. If using Graphical Replacer, ensure Remiros' Groundcover enabled for grass
+  3. Groundcover ESP must be enabled for MGE XE distant land, NOT in launcher
+  4. Vanilla Rock Retexture available (Otis_Geo 013 variant)
+
+COMPATIBILITY PATCHES:
+  - RandomPal and Various Authors: TOTSP patch compilation available
+  - https://www.nexusmods.com/morrowind/mods/48422
+
+CURRENT MODLIST PLACEMENT:
+  Last found at line 58: modlist_working.txt
+
+NEXUS LINK & DOCUMENTATION:
+  https://www.nexusmods.com/morrowind/mods/46810
+  Website/Mirror: https://ellnz.github.io/Tomb-of-The-Snow-Prince/
+  Changelog: https://ellnz.github.io/Tomb-of-The-Snow-Prince/CL_ToTSP
+  Readme embedded in Nexus page + mod archive
+
+---==[ MOD #5 ]==---
+NAME: Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)
+NEXUS ID: 56084
+INSTALL VERSION: 1.0.0.0 (Current; February 25, 2025)
+RELEASE DATE: February 25, 2025
+
+PRIMARY ESP FILE:
+  - FrostmothNPCFix.ESP (ONLY file; NO ESM)
+
+FILE STRUCTURE:
+  ✓ Minimal mod folder (ESP only)
+  ✓ Very small: meta.ini + FrostmothNPCFix.ESP
+  ✓ No assets bundled
+  ✓ No "NO MOD FOLDER" issues
+  ✓ Located: C:\Games\Morrowind mods\Mods\Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)
+
+CRITICAL REQUIREMENTS:
+  - Bloodmoon DLC (vanilla Fort Frostmoth modification mod)
+  - No other dependencies
+
+DEPENDENCIES & COMPATIBILITY:
+  - Modifies vanilla Bloodmoon Frostmoth NPCs
+  - Conflicts with: Any mod also editing Bloodmoon NPC travel markers/schedules
+  - Potentially conflicts with: Bloodmoon Rebalance (uses same NPCs)
+  - Use TOTSP_Forceful_Travel_NPC_Override.esp if using Bloodmoon Rebalance
+
+MASTER LOAD ORDER DOCUMENTATION:
+  **LOAD ORDER PLACEMENT:**
+  - Load order: Should load AFTER Bloodmoon core modifications
+  - If using Bloodmoon Rebalance: Must load BEFORE Bloodmoon Rebalance
+  - Alternative: Use TOTSP's Forceful Travel NPC Override instead if on TOTSP build
+  
+  **MODULAR NOTES:**
+  - No variant choices (single ESP)
+  - Small balance tweak only (guard AI + merchant inventory)
+  - Prep mod: Should load BEFORE Solstheim content expansions
+
+CONTENT SPECIFICS:
+  - Reduces guard wander radius: 2000 → 200 (stops stairwell blocking)
+  - Reduces guard wander duration: 24h → 5h (stops patrol interference)
+  - Adds hammer sales to Zeno Faustus inventory:
+    * Renewing stock: repair prongs, apprentice hammers, journeyman hammers
+    * Non-renewing: grandmaster hammer, master hammer
+  - Increases Zeno's gold: 1500 → 5500 (supports additional inventory)
+
+KNOWN ISSUES:
+  - Potential conflict if another mod also modifies Fort Frostmoth NPC schedules
+  - May conflict with mods heavily modifying Bloodmoon guard AI
+
+NEXUS LINK & DOCUMENTATION:
+  https://www.nexusmods.com/morrowind/mods/56084
+  VERY LIMITED documentation on Nexus page (brief description only)
+
+CURRENT MODLIST PLACEMENT:
+  Line 53: modlist_working.txt (labeled as "Frostmoth NPC Fixes")
+
+===================================================================================
+SUMMARY TABLE: 5 PRIORITY MODS
+===================================================================================
+
+MOD NAME                          | Nexus ID | Version  | ESM/ESP              | Tamriel_Data Req
+─────────────────────────────────────────────────────────────────────────────
+1. Tamriel Rebuilt                | 42145    | 25.8.12  | TR_Mainland.esm      | v12.0+ (REQUIRED)
+2. Project Cyrodiil               | 44922    | f25.05a  | Cyr_Main.esm         | v11.0+ (REQUIRED)
+3. Skyrim Home of the Nords       | 44921    | f25.05   | Sky_Main.esm         | v12.0+ (REQUIRED)
+4. Solstheim - Tomb of Snow Prince| 46810    | 2.3.0    | TOTSP.esm (+ 4 opt)  | REQUIRED
+5. Frostmoth NPC Fixes            | 56084    | 1.0.0    | FrostmothNPCFix.ESP  | None (vanilla mod)
+
+===================================================================================
+CRITICAL ORDERING INSIGHTS FOR SECTION 3
+===================================================================================
+
+✓ SHARED ASSET BASE: Mods #1-4 all depend on Tamriel_Data
+  → Tamriel_Data MUST be in SECTION 1 and load FIRST
+  → TR, PC, SHOTN, TOTSP ESMs follow in worldspace order
+
+✓ CROSS-PROVINCE INTEGRATION:
+  - All three main provinces (TR, PC, SHOTN) have dynamic cross-province quests
+  - They are designed to load together for seamless integration
+  - No hard conflict between TR/PC/SHOTN; all can coexist
+
+✓ LOAD ORDER (PLUGIN SIDE - Right panel):
+  ESM Load Order (alphabetically in .esm section):
+  1. Morrowind.esm (vanilla)
+  2. Tribunal.esm (vanilla DLC)
+  3. Bloodmoon.esm (vanilla DLC)
+  4. Tamriel_Data.esm (MUST be before all Project Tamriel mods)
+  5. TR_Mainland.esm
+  6. Cyr_Main.esm (Project Cyrodiil)
+  7. Sky_Main.esm (SHOTN)
+  8. Solstheim Tomb of The Snow Prince.esm (TOTSP; overwrites Bloodmoon)
+  
+  ESP Load Order (after ESMs):
+  - TR_Factions.esp (after TR_Mainland.esm)
+  - TOTSP_Forceful_Travel_NPC_Override.ESP (if using Bloodmoon Rebalance)
+  - FrostmothNPCFix.ESP (conflicts with BR; use TOTSP override instead)
+
+✓ OVERWRITE ORDER (LEFT PANEL - MO2):
+  - Tamriel_Data MUST be before mods that depend on it
+  - TOTSP likely should load AFTER Frostmoth NPC Fixes (TOTSP includes fixes)
+  - Region mods (Raven Rock mods, etc.) load AFTER worldspace definitions
+
+✓ SPECIAL NOTES:
+  - Frostmoth NPC Fixes: Minimal impact; consider if TOTSP included superior fixes
+  - TOTSP Forceful Travel NPC Override: Better choice if running Bloodmoon Rebalance
+  - Grass generation: Sky_Main_Grass.esp and groundcover ESP NOT in launcher
+
+===================================================================================
+NEXT STEPS FOR SECTION 3 ANALYSIS
+===================================================================================
+
+1. Verify Tamriel_Data placement in SECTION 1 (should be first dependency)
+2. Confirm TOTSP sub-packages selected (Wrye Mash vs manual setup)
+3. Check for patch compilation mods (RandomPal TOTSP patches)
+4. Analyze SOLSTHEIM REGION LOCATIONS block against Frostmoth NPC Fixes
+5. Review cross-province quest availability (dynamic script checks)
+6. Verify Bloodmoon Rebalance conflicts with Frostmoth NPC Fixes
+7. Examine TR/PC/SHOTN integrated travel quests
+
+===================================================================================

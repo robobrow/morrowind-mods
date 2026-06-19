@@ -1,0 +1,1560 @@
+================================================================================
+                      ASHFALL ECOSYSTEM ANALYSIS
+    Comprehensive Guide to Survival Mechanics, Tea System, and Interop
+================================================================================
+
+## 1. CORE ASHFALL MOD
+
+Ashfall - A Camping Survival and Needs Mod (Nexus 49057)
+---
+- Author: NullCascade (MWSE-Lua)
+- Status: ✓ INSTALLED
+- File: Ashfall.esp
+- Type: Gameplay Overhaul (Survival/Camping/Needs)
+- Version: Current (as of load order verification)
+
+### Description:
+Comprehensive survival mod adding camping, hunger, fatigue, cold mechanics. Players must manage:
+  • Hunger/Thirst system (UI messages when depleted)
+  • Fatigue recovery (sleep requirements critical; vanilla beds/cots conflicted with Ashfall)
+  • Cold/warmth mechanics (campfires and shelter critical in cold regions like Solstheim, Ashlands)
+  • Campfire cooking/crafting system (visual, real-time cooking on grill)
+  • Bushcrafting (wood gathering with any axe, tool crafting)
+  • Pottery crafting system
+  • Survival skill progression
+  • Disease mechanics (related to cold/needs)
+  • Portable bedroll/tent system (ground-aligned, dynamic placement)
+  • Frost breath visual (cold weather immersion)
+
+### Version:
+Current: v3.20.15 (February 2026)
+  - Update: Crafting Framework dependency updated to fix backpack bugs
+  - Previous: 3.20.x series stable
+
+### Technical Design Philosophy:
+Ashfall mechanics communicate visually & immersively (no tedious menus):
+  ✓ Food sizzles and browns on grill (visual cooking feedback)
+  ✓ Water level visible in cooking pot, steam rises when boiling
+  ✓ Frost on breath in freezing temperatures (player + NPCs)
+  ✓ Camping gear displays dynamically on backpack
+  ✓ Campfires/tents align with ground orientation
+  ✓ Menus minimized; where used, they are dynamic/intuitive
+  ✓ No cell edits (fully compatible with land expansions: Tamriel Rebuilt, Morrowind Rebirth)
+
+### Mechanics Integration with Load Order:
+  ✓ Tea system (The Tea Mod, Tea Merchants) — hunger satisfaction
+  ✓ Food crafting (alchemy + cooking) — ingredient integration
+  ✓ Housing/sleep mechanics (Uvirith's Legacy teapots, furniture) — rest integration
+  ✓ Survival Start (alternative character start with survival focus) — CharGen
+  ✓ Bushcrafting (wood cutting, crafting knives, axes) — resource gathering
+  ✓ Pottery system (ceramic crafting) — bushcraft expansion
+  ✓ Tree-felling mechanics (Ashfall Trees plugin) — wood harvesting visuals
+
+### CRITICAL REQUIREMENTS:
+**Do NOT install Ashfall without these.**
+
+Core Dependencies:
+  ✓ Tribunal.esm (REQUIRED)
+  ✓ Bloodmoon.esm (REQUIRED)
+  ✓ OAAB_Data.esm (REQUIRED — master data files for expansions)
+  ✓ MGE XE (graphics engine; run MWSE-update.exe after initial install)
+  ✓ MWSE-Lua (for all mechanics; 4.0+ recommended; CRITICAL FOR BUG FIXES)
+  ✓ Skills Module (REQUIRED; used for survival skill tracking)
+  ✓ The Crafting Framework (REQUIRED; essential for bushcrafting system) ✅ INSTALLED (pluginless)
+  ✓ UI Expansion (REQUIRED; MCM/menu system)
+
+Highly Recommended:
+  ✓ Just Drop It (allows decorating camp without items floating in air)
+  ✓ Less Lame Leveled Spawns (prevents creatures spawning in or near camp on load)
+
+### Technical Installation Notes:
+When installing Ashfall, follow this sequence:
+  1. Install all REQUIRED core dependencies first (Tribunal, Bloodmoon, OAAB_Data, etc.)
+  2. Install MGE XE, then run MWSE-update.exe (very important!)
+  3. Install Crafting Framework and Skills Module (Nexus search required)
+  4. Install UI Expansion
+  5. Install Ashfall.esp
+  6. Launch game and wait for MWSE initialization (first load takes longer)
+  7. **RUN MWSE-update.exe again if experiencing animal skinning crashes**
+
+### Testing Checklist:
+  [ ] Test hunger/thirst mechanics (wait multiple in-game days)
+  [ ] Test campfire cooking (gather ingredients, approach campfire)
+  [ ] Test sleep on bedroll (deploy bedroll, verify sleep mechanic)
+  [ ] Test cold mechanics (visit Solstheim, stand in open air, observe UI)
+  [ ] Test tea brewing at campfire (with Tea Mod installed)
+  [ ] Test food cakes satisfying hunger (with TeaMod_Ashfall_Interop)
+  [ ] Test bushcrafting wood gathering (with Bushcrafting patch)
+  [ ] **TEST: Skin an animal; verify no crash** (run MWSE-update.exe if crash occurs)
+
+### Configuration Notes:
+  - MCM settings accessible via MWSE MCM menu (if installed)
+  - Difficulty settings adjustable for hunger/cold aggression
+  - Campfire system auto-detects MWSE campfires if installed
+  - Survival Skill: Tracks your survival experience separately from other skills
+
+### Known Issues/Workarounds:
+
+**CRITICAL: Animal Skinning Crash Fix**
+  - Issue: Game crashes when skinning animals (MWSE-related bug)
+  - Cause: Recent MWSE update introduced crash in skinning mechanics
+  - **SOLUTION**: Run MWSE-update.exe (recommended fix)
+  - Workaround: Disable Skinning mechanics in MCM → take items from creatures normally
+  - Status: Known issue in recent MWSE versions; updater provides fix
+  - **USER ACTION REQUIRED**: Run MWSE-update.exe after installation (especially UF/User Folder setups)
+
+**Sleep System Issues**
+  - Vanilla beds initially conflicted with Ashfall sleep detection
+  - Solution: Install Ashfall Bushcrafting for Realistic Repair patch (includes fix)
+  - Workaround: Use bedroll if vanilla bed sleep fails
+  - Player-placed furniture beds require individual testing
+
+**Food System Issues**
+  - Container-based foods (Doors of Oblivion, Enhanced Economics) need Rev's Ashfall Patches for hunger/thirst
+  - ⚠ Necessities of Morrowind (NoM): **NOT compatible** with Ashfall survival system
+    • Both add overlapping hunger, thirst, sleep, and cooking mechanics (double penalties, UI conflicts)
+    • Cooking system conflict: NoM recipes not recognized by Ashfall hunger scripts
+    • **IF using NoM**: Disable its survival mechanics via console: StartScript NOM_config
+    • **BETTER OPTION**: Use Foods of Tamriel (v1.1.21+) instead—"lite" NoM alternative designed for Ashfall
+  - Other mod-added foods may not register by default (authors use Ashfall Interop APIs)
+
+### Confidence Level: HIGH
+  - Mature, widely-used MWSE-Lua mod by NullCascade
+  - Extensive Nexus documentation + GitHub wiki
+  - Strong community support and multiple compatibility patches
+  - **Requires diligent Installation**: Follow requirement sequence to avoid crashes
+
+---
+
+## 1.5 IMPORTANT: Necessities of Morrowind (NoM) Incompatibility
+
+**Status**: ⚠ **NOT RECOMMENDED** for Ashfall-based setups
+
+### Why NoM Cannot Be Used With Ashfall
+
+**System Redundancy**:
+  ✗ Both mods add identical mechanics: hunger, thirst, sleep, cooking
+  ✗ Result: Double penalties + overlapping UI messages when both active
+  ✗ Example: Eating food triggers hunger reduction from BOTH mods
+
+**Cooking Conflict**:
+  ✗ NoM cooking system incompatible with Ashfall
+  ✗ Items cooked in NoM NOT recognized as valid by Ashfall hunger scripts
+  ✗ Players may invest in NoM recipes but gain no Ashfall benefit
+
+**Incompatible Features**:
+  ✗ NoM adds world cells (wells, water sources, vendors) that can conflict with landscape overhauls
+  ✗ NoM is older, script-light (OpenMW compatible) vs. Ashfall (MWSE-only, modern)
+  ✗ MO2 load order philosophy completely different
+
+### IF You Have NoM Installed
+
+**Option 1: Remove NoM** (RECOMMENDED)
+  - Uninstall from MO2 and archives
+  - Use Foods of Tamriel instead (Ashfall-compatible alternative, vendor-distributed foods)
+
+**Option 2: Disable NoM Survival Mechanics** (ADVANCED)
+  - Keep NoM installed but disable its survival engine
+  - Open console (`) and type: `StartScript NOM_config`
+  - Follow prompts to disable hunger, thirst, sleep modules
+  - Allows for NoM world additions only (vendors, wells)
+  - **Requires testing**: Cell modifications may still cause landscape conflicts
+  - **Not recommended** for typical setups
+
+### Recommended Alternative: Foods of Tamriel
+  ✓ Designed as "lite NoM" for Ashfall
+  ✓ Provides diverse food items WITHOUT redundant survival mechanics
+  ✓ Vendor-distributed (no cell conflicts)
+  ✓ Items natively recognized by Ashfall hunger
+  ✓ Integrated with Wares Ultimate (see Section 6.2)
+
+**Configuration Path**:
+```
+c:\Games\Morrowind mods\Mods\[Foods of Tamriel]
+```
+
+---
+
+## 2. ASHFALL PATCHES & INTEROPERABILITY
+
+
+### 2.1 Rev's Ashfall Patches (Nexus 49722)
+---
+- Author: Revenant (MWSE-Lua)
+- Status: ✓ INSTALLED (Pluginless / Asset-only)
+- Files: None (pure Lua scripts in Data Files/MWSE/mods/)
+- Type: Compatibility Patch
+- Purpose: Hunger/thirst system interoperability for food containers from multiple mods
+
+### Coverage:
+Rev's Ashfall Patches provides Ashfall hunger/thirst registration for food items from:
+  ✓ Doors of Oblivion (quest rewards, DaedricItems)
+  ✓ Enhanced Economics (merchant food containers)
+  ✓ Wyrmhaven (chest loot, creature drops)
+  ✓ The Forgotten (survival-themed items)
+
+### Technical Notes:
+  - Pluginless installation → no load order requirement (but must be installed in MO2 left panel)
+  - Lua-based dynamic item registration → detects items at runtime
+  - No ESP conflicts; uses MWSE interop to hook Ashfall hunger system
+
+### User Annotation:
+"Interlop for Doors of Oblivion and Ashfall" — ensures survival mechanics (hunger, fatigue) trigger during Doors of Oblivion quest exploration, especially in Oblivion gates.
+
+### Testing Checklist:
+  [ ] Explore Oblivion gate while Ashfall-hungry; verify hunger messages during gate exploration
+  [ ] Consume food from Doors of Oblivion loot; verify hunger reduction
+  [ ] Verify fatigue/hunger integration during extended Oblivion quests
+  [ ] Check for any Lua errors in MWSE console (MWSE > Mods > MWSE Log)
+
+### Confidence Level: HIGH
+  - Pluginless design eliminates plugin conflicts
+  - MWSE-Lua ensures dynamic, script-safe implementation
+  - Community-approved for Ashfall interop
+
+---
+
+### 2.2 The Doors of Oblivion Patches - Ashfall & Summoning
+---
+- Status: ✓ INSTALLED (Custom patch, Nexus ID: 0)
+- Files: The Doors of Oblivion Patches - Ashfall & Summoning.esp
+- Type: Compatibility Patch (similar to Rev's, alternate implementation)
+- Purpose: Alternative Ashfall + Summoning system integration with Doors of Oblivion
+
+### Notes:
+  - Community/custom patch (possibly user-created or forum-shared)
+  - Serves similar purpose as Rev's Ashfall Patches but different implementation
+  - If both Rev's patches and this patch are present, verify which is canonical for your setup
+  - Check patch documentation for specific feature differences
+
+### Load Order:
+  Load AFTER Doors of Oblivion base mod
+  Load BEFORE or AFTER Rev's Ashfall Patches (recommend: Rev's first for base functionality, this second for additional features)
+
+### Testing Checklist:
+  [ ] Verify Ashfall hunger/fatigue during Doors of Oblivion quest
+  [ ] Check Summoning system interaction (if summoning mods present)
+  [ ] Compare with Rev's Ashfall Patches to determine if duplicate functionality
+
+### Confidence Level: MEDIUM
+  - Custom patch requires local verification
+  - Functionality overlap with Rev's Ashfall Patches; potential redundancy
+  - User should test and confirm which patch version works best
+
+---
+
+### 2.3 Julan and Ashfall patch.esp (Nexus 55367)
+---
+- File: Julan and Ashfall patch.esp
+- From: Julan BCOM Patches v1.2.0.0
+- Type: NPC Companion Dialogue Patch
+- Purpose: Companion-specific dialogue for Ashfall survival mechanics
+
+### Description:
+Allows Julan (KS_Julan_Ashlander_Companion follower) to:
+  ✓ Recognize campfires and react to survival mechanics
+  ✓ Use vanilla dialogue in Ashfall context
+  ✓ Acknowledge hunger/fatigue/cold conditions
+  ✓ Participate in campfire cooking/rest activities
+
+### Requirements:
+  ✓ Julan base mod (Nexus 56060)
+  ✓ Ashfall.esp
+
+### Load Order:
+  After base Julan companion mod
+  Flexible with other patches
+
+### Testing Checklist:
+  [ ] Deploy campfire with Julan as follower; verify dialogue acknowledgment
+  [ ] Rest at campfire while hungry; verify Julan reacts to survival state
+  [ ] Test dialogue topics related to camping/survival
+
+### Confidence Level: HIGH
+  - Dialogue patches are low-risk (no gameplay conflicts)
+  - Companion dialogue is cosmetic enhancement
+  - BCOM Patches collection verified
+
+---
+
+## 3. ASHFALL PLUGINS & OFFICIAL ADDONS
+
+### 3.0 Ashfall Trees (Version 1.0.2)
+---
+- Status: Optional plugin
+- File: Ashfall Trees plugin (load at END of load order)
+- Type: Visual Enhancement (Tree-felling animations)
+- Purpose: Enable proper tree-felling animations for wood harvesting
+- Author: Part of Ashfall official release
+
+### Description:
+Optional replacer plugin that enables visual animations when trees are felled:
+  ✓ Tree-felling animations (trees fall/crash when cut)
+  ✓ Visual feedback for wood harvesting
+  ✓ Immersive axe mechanic integration
+  ✓ Load position: **END of entire load order** (post-processing)
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ Base game (Morrowind)
+
+### Load Order Position (CRITICAL):
+  **MUST load at END of entire modlist** (after all other mods)
+  - Reason: Tree plugin requires post-processing after all other mods
+  - Position: Last in load order, including after quest mods
+
+### Installation:
+  - Check Ashfall Nexus page for "Ashfall Trees" optional file
+  - Version: 1.0.2 (as of publication)
+  - Place in load order end position
+
+### Testing Checklist:
+  [ ] Approach tree with any axe equipped
+  [ ] Activate tree for wood harvesting
+  [ ] Verify tree-felling animation plays (tree falls, branches crash)
+  [ ] Check for no CTD or animation glitches
+  [ ] Verify multiple tree types animate correctly
+
+### Confidence Level: HIGH
+  - Official Ashfall plugin by NullCascade
+  - Simple visual enhancement (low conflict risk)
+  - Clear load order requirement prevents issues
+
+---
+
+## 3. ASHFALL ADDONS & DERIVATIVES
+
+### 3.1 (AshFall) Axe Additions (Nexus 51716)
+---
+- Status: ✓ INSTALLED
+- File: (AshFall) Axe Additions.ESP
+- Type: Content Addon
+- Purpose: Adds 4 one-handed axes for use as Ashfall woodcutting tools
+
+### Description:
+Adds specialized axes to game:
+  • Woodcutting Axe (primary tool for Ashfall bushcrafting)
+  • 3 variant axes (different models/enchantments for player choice)
+  • Distributed via vendors or found at woodpiles
+  • Integrates with Ashfall bushcrafting system
+
+### Requirements:
+  ✓ Ashfall.esp (for bushcrafting system)
+
+### Load Order:
+  After Ashfall
+  Flexible; low interaction with other mods
+
+### Testing Checklist:
+  [ ] Verify axes available via vendor or world placement
+  [ ] Equip axe and approach woodpile; verify bushcrafting interaction
+  [ ] Test axe enchantments (if applicable)
+
+### Confidence Level: HIGH
+  - Simple content addon (no script conflicts)
+  - Dedicated to Ashfall bushcrafting integration
+  - Verified in load order
+
+---
+
+### 3.2 Ashfall Bushcrafting for Realistic Repair (Nexus 55893)
+---
+- Status: ✅ INSTALLED & ENABLED (Bushcrafting for Realistic Repair.ESP in loadorder)
+- File: Ashfall Bushcrafting for Realistic Repair (Lua patch + ESP plugin)
+- Type: Integration Patch (MWSE/Lua-based + plugin)
+- Purpose: Ashfall bushcrafting ↔ Realistic Repair interop + vanilla bed sleep fix
+- Author: Part of Realistic Repair ecosystem
+
+### Description:
+Patch enabling Ashfall's bushcrafting system to work with Realistic Repair's weapon/armor degradation + critical vanilla bed fix:
+  ✓ Repair items using bush-crafted materials or bushcrafting tools
+  ✓ **CRITICAL**: Fixes vanilla bed sleep detection with Ashfall (eliminates crashes)
+  ✓ Lua-based interop (no ESP file; pure script implementation)
+  ✓ Location: Data Files/MWSE/mods/realisticRepair/ashfallPatch/main.lua
+
+### Why CRITICAL:
+  - Original Ashfall had bugs detecting vanilla bed sleep (caused CTD)
+  - This Lua patch provides official fix from mod author
+  - **REQUIRED if**: Using vanilla beds OR experiencing sleep crashes
+  - Workaround (without patch): Use bedroll instead of vanilla beds
+
+### Installation:
+  - ✅ **ALREADY INSTALLED**: Bushcrafting for Realistic Repair.ESP is active in your loadorder
+  - File location verified: Plugin is selected and loading
+  - If reinstalling: Download Nexus 55893 and extract to Data Files/MWSE/mods/realisticRepair/ashfallPatch/
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ Realistic Repair mod (Nexus 50408) — optional but intended use
+  ✓ MWSE-Lua (for Lua patch execution)
+  ✓ The Crafting Framework (for bushcrafting compatibility)
+
+### Testing Checklist:
+  ✅ File verified as installed and enabled (Bushcrafting for Realistic Repair.ESP active)
+  [ ] Sleep on vanilla bed while Ashfall active; verify no crashes
+  [ ] Repair item using Ashfall bushcrafted materials
+  [ ] Check MWSE console for patch initialization messages (no errors)
+
+### Confidence Level: HIGH ✓
+  - Lua patch + ESP from established ecosystem
+  - **File verified installed and enabled in your loadorder**
+  - Critical functionality confirmed available for gameplay
+
+---
+
+### 3.3 Ashfall Survival Start (Author: Amalie)
+---
+- Status: ✓ (referenced in mlox_user_suggested.txt)
+- File: Ashfall Survival Start.esp
+- Type: Character Creation Alternative Start
+- Purpose: Alternative character creation mode optimized for Ashfall survival
+
+### Description:
+Provides alternate starting scenario for new characters:
+  ✓ Survival-focused character setup (modified CharGen script)
+  ✓ Player enters game at campfire instead of Imperial Prison
+  ✓ Starts with basic survival tools/gear
+  ✓ Introduces Ashfall mechanics naturally
+
+### Conflicts:
+  - Conflicts with other CharGen mods:
+    ⚠️ Quick Char (Necro Edit).esp — Both modify CharGen script; use only one
+    ⚠️ Invasion of Stormwatch.esp — Landscape conflicts; coordinate with user
+
+### Load Order:
+  Quick Char (Necro Edit).esp → Ashfall Survival Start.esp (ensures base CharGen loads before Ashfall override)
+
+### Testing Checklist:
+  [ ] Create new character; verify alternate start triggers
+  [ ] Check starting equipment (survival tools, gear)
+  [ ] Verify no CharGen dialogue corruption
+
+### Confidence Level: HIGH
+  - Standalone alternative start mod
+  - Low interaction with main game logic
+  - Verified in mlox rules
+
+---
+
+## 4. TEA SYSTEM ECOSYSTEM (ASHFALL-INTEGRATED)
+
+### 4.1 The Tea Mod / Tea Shop in Old Ebonheart (Nexus 54507)
+---
+- Status: ✓ INSTALLED
+- File: The Tea Mod.esp (#318)
+- From: Stuporstar (original Nexus 54144; replaced by Nexus 54507)
+- Type: Content Mod (Tea/Coffee/Cakes shop)
+- Purpose: Tea brewing system, NPC dialogue, food items
+
+### Description:
+Adds tea shop to Old Ebonheart (TR):
+  ✓ Shop proprietor (tea merchant)
+  ✓ Teas, coffees, cakes (various types and effects)
+  ✓ Tea-brewing recipes (ingredients + alchemy skill)
+  ✓ TD clothing swap for vanilla NPCs (aesthetic enhancement)
+  ✓ Burtonani-optimized textures (PBR-compatible if using MGE XE)
+
+### Versions/History:
+  - Nexus 54144 (Original, vanilla Ebonheart location) [REDUNDANT if using 54507]
+  - Nexus 54507 (RandomPal replacement, Old Ebonheart relocation)
+    • v1.1 fixes vanilla-engine issue
+    • Uses Ordenador-optimized textures
+    • "Blast from the past" cozy addition (user annotation)
+
+### Our Installation:
+  ✓ Using Nexus 54507 (Old Ebonheart relocation)
+  ✓ Avoids BCOM/Vvardenfell overhauls
+  ✓ Reduces conflicts with city detail mods
+  ✗ NOT using Nexus 54144 (redundant)
+
+### Requirements:
+  ✓ TR_Mainland.esm
+  ✓ Tamriel_Data.esm
+  ✓ MWSE-Lua (for brewing mechanics)
+
+### Ashfall Integration:
+  - Tea items satisfy Ashfall hunger
+  - Cakes satisfy Ashfall hunger
+  - Brewing at campfire requires TeaMod_Ashfall_Interop.esp
+  - ⚠ NoM Conflict: Tea Mod itself is neutral, but if NoM is active, disable NoM survival modules (StartScript NOM_config) to avoid duplicate mechanics
+
+### Load Order Position:
+  ✓ Load after Uvirith's Legacy (UL teapots in Tel Uvirith; avoids conflicts)
+  ✓ VERIFIED SEQUENCE: Ashfall → UL → The Tea Mod → [Teas for Ashfall mods] → [TeaMod add-ons]
+
+### Add-ons (Same Mod Family):
+  ✓ TeaMod_TeaGiving.esp (#318.1) — Give tea to NPCs (like Give a Gift mechanic)
+  ✓ TeaMod_Ashfall_Interop.esp (#318.2, Nexus 50789) — Brew at campfire, cakes satisfy hunger
+
+### Testing Checklist:
+  [ ] Visit Old Ebonheart; locate tea shop
+  [ ] Purchase tea/coffee/cakes; verify item acquisition
+  [ ] Brew tea at alchemy lab (if TeaMod_2.1 recipes available)
+  [ ] With TeaMod_Ashfall_Interop: Use cakes to satisfy Ashfall hunger
+  [ ] Verify clothing swap on shop NPCs (Ordenador-optimized)
+
+### Redundancy Note:
+  ✓ NOT using original Nexus 54144 (TeaMod_2.1.esp in load order is historical reference)
+  ✓ Using 54507 variant (Tea Shop in Old Ebonheart) avoids original file redundancy
+  ✗ TeaMod_2.1.esp (from 54144) should be disabled if present
+  ✓ Interop eliminates need for NoM-specific Tea Mod patches — TeaMod + NoM coexist independently
+    (i.e., Interop makes Tea Mod foods satisfy Ashfall hunger, regardless of whether NoM is installed)
+
+### Confidence Level: HIGH
+  - Widely used, community-tested tea system
+  - Clear Ashfall interop path
+  - Low conflict risk with proper load order
+
+---
+
+### 4.2 TeaMod_Ashfall_Interop.esp (Nexus 50789)
+---
+- Status: ✓ INSTALLED
+- File: TeaMod_Ashfall_Interop.esp (#318.2)
+- From: The Tea Mod ecosystem (Nexus 50789)
+- Type: Compatibility Patch/Add-on
+- Purpose: Ashfall-specific integration for tea brewing and hunger satisfaction
+
+### Description:
+Enables Ashfall-specific mechanic:
+  ✓ Brew Tea Mod ingredients at campfire (not just alchemy lab)
+  ✓ Cakes, chocolate, and tea items satisfy Ashfall hunger
+  ✓ Seamless survival system integration
+  ✓ Replaces Necessities of Morrowind (NoM) patch (if NOM was used)
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ The Tea Mod.esp
+  ✓ MWSE-Lua (for campfire brewing)
+
+### Mechanics:
+  • Approach campfire (any MWSE-compatible campfire)
+  • Activate brewing menu
+  • Select "Tea Mod" recipes (if Tea Mod installed)
+  • Use Tea Mod ingredients + alcohol/water to brew teas
+  • Brewed items count toward Ashfall hunger when consumed
+
+### Load Order (Verified Sequence):
+  Critical chain: 
+    Ashfall 
+    → Uvirith's Legacy 
+    → The Tea Mod [#318]
+    → Tamriel Teas for Ashfall [#311.10, if installing]
+    → Blue Kanet Tea [#311.11, optional]
+    → Tea Merchants [optional]
+    → TeaMod_TeaGiving [#318.1]
+    → TeaMod_Ashfall_Interop [#318.2] ← LAST in chain
+
+### Testing Checklist:
+  [ ] Deploy campfire and approach with Tea Mod ingredients in inventory
+  [ ] Verify brewing UI shows Tea Mod recipes
+  [ ] Brew tea; consume; verify Ashfall hunger reduction
+  [ ] Test cake/chocolate consumption with Ashfall hunger active
+  [ ] Verify no Lua errors in MWSE console
+
+### Confidence Level: HIGH
+  - Direct interop with Ashfall system (designed for synergy)
+  - Replaces older NoM patch (user annotation confirms usage)
+  - Community-tested Ashfall integration
+
+---
+
+### 4.3 Tamriel Teas for Ashfall (Nexus 57783)
+---
+- Status: ✓ INSTALLED
+- File: Tamriel Teas for Ashfall.esp (#311.10)
+- Type: Content Expansion (Ingredient Integration)
+- Purpose: Add PT (Province: Cyrodiil) and SHOTN (Skyrim) ingredients to Ashfall tea system
+
+### Description:
+Integrates mainland ingredients into Ashfall tea-brewing:
+  ✓ Province: Cyrodiil ingredients (Aspyr, etc.)
+  ✓ Skyrim: Home of the Nords ingredients (Nirnroot, etc.)
+  ✓ Adds tea brewing recipes using mainland flora
+  ✓ Expands cooking ingredient diversity
+  ✓ NoM Note: If using Necessities of Morrowind, disables survival mechanics (StartScript NOM_config) to avoid conflicts with Ashfall
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ Tamriel_Data.esm
+  ✓ Province_Cyrodiil.esm (PT)
+  ✓ Skyrim_Mainland.esm (SHOTN)
+  ✓ The Tea Mod.esp (for integration)
+  ✓ MWSE-Lua (for brewing)
+
+### Load Order (Strict Sequence):
+  VERIFIED: Ashfall → The Tea Mod → Tamriel Teas for Ashfall → Blue Kanet Tea → Tea Merchants
+  (Prevents script conflicts)
+
+### Testing Checklist:
+  [ ] With PC and SHOTN installed, verify Aspyr/Nirnroot availability
+  [ ] Approach campfire with mainland ingredients
+  [ ] Verify Tamriel Teas recipes appear in brewing UI
+  [ ] Brew PT/SHOTN tea; verify Ashfall hunger reduction
+
+### Confidence Level: HIGH
+  - Specialized expansion for mainland content
+  - Clear requirement chain (PT + SHOTN)
+  - Verified load order prevents conflicts
+
+---
+
+### 4.4 Blue Kanet Tea (Nexus 50272, Caius' Rooftop Renovations)
+---
+- Status: ✓ INSTALLED
+- File: Blue Kanet Tea.esp (#311.11)
+- From: Caius' Rooftop Renovations (Nexus 50272)
+- Type: Optional Content Add-on
+- Purpose: Add special "Blue Kanet Tea" to Ashfall tea system
+
+### Description:
+Optional file from Caius' Rooftop Renovations mod:
+  ✓ Adds "Blue Kanet Tea" (special tea named after Caius' secret rooftop location)
+  ✓ Vendors sell Blue Kanet Tea
+  ✓ Satisfies Ashfall hunger/thirst
+  ✓ Easter egg integration (Caius location reference)
+
+### Installation Note:
+  - Is optional file; only install if Caius' Rooftop Renovations primary mod included
+  - Check install location in Caius mod folder (often under "Optional Files")
+
+### Requirements:
+  ✓ Ashfall.esp (for hunger integration)
+  ✓ Caius' Rooftop Renovations base mod (if installing)
+  ✓ The Tea Mod.esp (for tea system framework)
+
+### Load Order:
+  Ashfall → The Tea Mod → Tamriel Teas for Ashfall → Blue Kanet Tea → Tea Merchants
+
+### Testing Checklist:
+  [ ] Verify Blue Kanet Tea available via vendor or rooftop location
+  [ ] Consume and verify Ashfall hunger reduction
+
+### Confidence Level: HIGH
+  - Optional, cosmetic addition (low-risk)
+  - Tea system designed for modular additions
+  - Clear dependency chain
+
+---
+
+### 4.5 Tea Merchants - an addon for Ashfall (Nexus 51656)
+---
+- Status: ✓ INSTALLED
+- Nexus: 51656
+- Author: JosephMcKean (inferred from mlox)
+- File: Tea Merchants.esp
+- Type: Content Expansion (NPC/Merchant)
+- Purpose: Add tea merchant NPCs to various locations for tea distribution
+
+### Description:
+Adds tea vendorsToasty various settlements:
+  ✓ New merchant NPCs focused on tea sales
+  ✓ Distributed tea sampling throughout Morrowind geography
+  ✓ Cures diseases via Ashfall (with interop)
+  ✓ Promotes tea culture as survival supplement
+
+### Mechanics:
+  - Tea Merchants can cure diseases (if proper patches installed)
+  - Tea items integrate with Ashfall hunger system
+  - Merchants appear in established trading hubs
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ The Tea Mod.esp (for tea item framework)
+
+### Load Order:
+  Ashfall → The Tea Mod → Tamriel Teas → Blue Kanet Tea → Tea Merchants → [Optional add-ons]
+
+### Testing Checklist:
+  [ ] Visit major settlements (Balmora, Vivec, Ald'ruhn, etc.)
+  [ ] Locate Tea Merchants NPC
+  [ ] Purchase tea; verify Ashfall-compatible items
+  [ ] Test disease cure (if applicable)
+
+### Confidence Level: MEDIUM-HIGH
+  - Community mod (Nexus ID unknown; may be specialized/forum-shared)
+  - Clear Ashfall integration
+  - Tea system modular design supports merchant add-ons
+
+---
+
+### 4.6 TeaMod_TeaGiving.esp (#318.1)
+---
+- Status: ✓ INSTALLED
+- File: TeaMod_TeaGiving.esp (#318.1)
+- Type: Gameplay Add-on
+- Purpose: Allow gifting tea to NPCs (like traditional "Give a Gift" mechanic)
+
+### Description:
+Enables social interaction with tea:
+  ✓ Give tea to NPCs as gift (improves disposition)
+  ✓ NPC dialogue acknowledges tea gift
+  ✓ Mirrors vanilla "Give a Gift" mechanic but tea-specific
+  ✓ Social bonding through tea culture
+
+### Requirements:
+  ✓ The Tea Mod.esp (must load before TeaMod_TeaGiving)
+
+### Load Order:
+  STRICT: The Tea Mod [#318] → TeaMod_TeaGiving [#318.1]
+
+### Testing Checklist:
+  [ ] With Tea Mod active, locate NPC with portrait
+  [ ] Attempt to give tea as gift
+  [ ] Verify disposition change
+  [ ] Check NPC dialogue for tea acknowledgment
+
+### Confidence Level: HIGH
+  - Cosmetic/social mechanic (low-risk)
+  - Designed as strict add-on to Tea Mod
+  - Clear dependency
+
+---
+
+## 5. WELL ADDONS (MORE WELLS SERIES - ASHFALL CAMPFIRE SUPPORT)
+
+### 5.0 More Wells Series Overview
+---
+Purpose: Add water wells to multiple settlements for Ashfall campfire mechanics
+Ashfall Integration: Campfires near wells enable water gathering/interactions
+Author: Unknown (multiple contributors: RandomPal, others)
+Category: Utility/World Detail
+
+---
+
+### 5.1 Caldera Well (Nexus 49088)
+---
+- Status: ✓ INSTALLED
+- File: Caldera Well.ESP
+- Type: Utility Mod (World Detail)
+- Purpose: Add well to Caldera settlement
+
+### Description:
+Functional well added to Caldera:
+  ✓ Visual detail enhancement
+  ✓ Optional Ashfall integration (campfire water mechanics)
+  ✓ No quest requirements
+  ✓ Self-contained (no conflicts)
+
+### Load Order:
+  Flexible; load after town overhauls (Caldera Palisade, etc.) but before detail mods
+
+### Testing Checklist:
+  [ ] Enter Caldera; locate well structure
+  [ ] Verify no clipping with other Caldera mods
+  [ ] (Optional) Test Ashfall campfire water interaction near well
+
+### Confidence Level: HIGH
+  - Simple static mesh addition
+  - No script conflicts
+  - Optional Ashfall integration
+
+---
+
+### 5.2 Balmora Wells
+---
+- Status: ✓ (referenced in mods_needing_info.txt)
+- File: Balmora Wells.ESP
+- Type: Utility Mod
+- Purpose: Add well to Balmora
+
+### Notes:
+  - Part of More Wells series
+  - Optional for Ashfall campfire integration
+  - Load after Balmora overhauls
+
+### Testing Checklist:
+  [ ] Visit Balmora; locate well
+  [ ] Verify no conflicts with Balmora City of Contrasts or other overhauls
+
+---
+
+### 5.3 Seyda Neen Well
+---
+- Status: ✓ (referenced in mods_needing_info.txt)
+- File: Seyda Neen Well.ESP
+- Type: Utility Mod
+- Purpose: Add well to Seyda Neen
+
+### Notes:
+  - Early-game settlement detail enhancement
+  - Self-contained (no conflicts expected)
+  - Optional for Ashfall integration
+
+---
+
+### 5.4 Suran Well
+---
+- Status: ✓ (referenced in mods_needing_info.txt)
+- File: Suran Well.ESP
+- Type: Utility Mod
+- Purpose: Add well to Suran settlement
+
+---
+
+### 5.5 Vos Well
+---
+- Status: ✓ (referenced in mods_needing_info.txt)
+- File: Vos Well.ESP
+- Type: Utility Mod
+- Purpose: Add well to Vos settlement (North-eastern Vvardenfell)
+
+---
+
+### 5.6 Well addon for Ashfall (Tel Aruhn Chronicles)
+---
+- Status: ✓ (referenced in mods_needing_info.txt as "Well addon for Ashfall.ESP")
+- File: Well addon for Ashfall.ESP
+- Type: Utility (part of Tel Aruhn Chronicles, possibly)
+- Purpose: Add well to Tel Aruhn (Telvanni settlement)
+
+### Notes:
+  - Name mismatch in documentation (possibly "Well addon for Ashfall.ESP" vs. actual mod name)
+  - May be part of Tel Aruhn Chronicles mod suite
+  - Verify locally which mod provides this ESP
+
+---
+
+### 5.7 Well Series Load Order Notes
+---
+
+General positioning:
+  1. Town overhaul mods load first (Caldera Palisade, Balmora overhauls, etc.)
+  2. Well addons load early-to-mid (minimal interaction)
+  3. Detail mods (lighting, clutter) load after wells
+
+Ashfall Interactivity:
+  - Wells improve campfire experience (aesthetic + mechanical water access)
+  - Optional integration; no hard dependency
+  - Load order flexible as long as town mods load first
+
+Testing Strategy:
+  - Visit each settlement with Ashfall campfire deployed
+  - Verify well mesh visible and no clipping
+  - Test Ashfall campfire water mechanics if applicable
+
+Confidence Level: HIGH
+  - Simple static additions
+  - No script/logic conflicts
+  - Well-established "More Wells" series
+
+---
+
+## 6. RELATED ASHFALL CONTENT
+
+### 6.1 The Guar Whisperer (Nexus 48247)
+---
+- Status: ✓ INSTALLED & VERIFIED COMPATIBLE
+- File: The Guar Whisperer.esp
+- Author: Merlord (MWSE-Lua)
+- Type: Gameplay Mod (Creature Management / Companion)
+- Purpose: Tame/ride Guars; pack animals for carrying gear with Ashfall integration
+
+### Ashfall Integration:
+  ✓ **Confirmed Compatible**: Guar Whisperer works seamlessly with Ashfall
+  ✓ Gear on pack animal (carries camping supplies, reduces player burden)
+  ✓ Needs system integration (pack Guar affected by hunger/rest)
+  ✓ Bushcrafting integration (gather resources while riding)
+
+### Requirements:
+  ✓ MGE XE (graphics)
+  ✓ MWSE-Lua (core mechanics)
+
+### Mechanics:
+  - Tame wild Guars (Genetics/breeding system)
+  - Command menu for pack management
+  - Carry items on pack (reduces player burden)
+  - Pack Guars affected by Ashfall hunger/needs
+
+### Testing Checklist:
+  [ ] Locate wild Guar and attempt to tame
+  [ ] Verify pack Guar carries camping gear
+  [ ] Test Ashfall interaction (Guar hunger/needs)
+
+### Confidence Level: HIGH
+  - Mature MWSE-Lua mod by Merlord (trusted developer)
+  - Verified Ashfall compatibility (confirmed working)
+  - Strong creature management integration
+  - Community-tested pack animal system
+
+---
+
+### 6.2 Foods of Tamriel (Wares-distributed)
+---
+- Status: ✓ (Wares integrated)
+- Distribution: Wares Ultimate vendor distribution
+- Type: Content Module / NoM Alternative
+- Purpose: Add diverse food items distributed via Wares economy
+- **Design**: "Lite" version of Necessities of Morrowind, tailored for Ashfall-based setups
+
+### Why Foods of Tamriel Instead of NoM?
+**Necessities of Morrowind (NoM) Conflict:**
+  ✗ Adds DUPLICATE hunger, thirst, sleep, and cooking mechanics (causes double penalties + UI conflicts)
+  ✗ Cooking recipes incompatible with Ashfall hunger system
+  ✗ Landscape modifications can conflict with terrain overhauls
+
+**Foods of Tamriel Solution:**
+  ✓ Food-focused content only (no redundant survival mechanics)
+  ✓ Items recognized by Ashfall hunger system natively
+  ✓ Distributed via Wares vendors (no cell modifications)
+  ✓ Designed specifically for Ashfall integration
+
+### Ashfall Integration:
+  ✓ Foods satisfy Ashfall hunger natively
+  ✓ Vendor availability ensures player access
+  ✓ Cooking recipes integrate seamlessly with Ashfall cooking
+  ✓ No survival system conflicts
+
+### Requirements:
+  ✓ Wares Ultimate (Nexus 52013)
+  ✓ Ashfall.esp
+
+### Load Order:
+  Referenced in wares_compatibility_analysis.txt; load after Wares base
+
+### Testing Checklist:
+  [ ] Visit Wares merchants; verify Food of Tamriel availability
+  [ ] Purchase foods; verify Ashfall hunger reduction
+  [ ] Test cooking recipes with Ashfall cooking system
+  [ ] Verify NO duplicate hunger messages (unlike NoM)
+
+### Confidence Level: HIGH
+  - Part of established Wares ecosystem
+  - Designed as NoM alternative for Ashfall
+  - Documented in wares_compatibility_analysis.txt
+  - Vendor distribution ensures accessibility
+  - NO conflict with Ashfall mechanics
+
+---
+
+### 6.2.1 Taddeus Foods of Tamriel (Nexus 49388) — Standalone Food Mod
+---
+- Status: ✓ INSTALLED & ENABLED
+- File: Taddeus_Foods_of_Tamriel.esp
+- Type: Content Module (Food/Sustenance)
+- Purpose: Add diverse food and drink items throughout Tamriel (loot + inventory vendors)
+
+### Differences vs. Wares Foods of Tamriel:
+  ✓ **Taddeus**: Standalone mod, distributes food via creature loot + vendor inventory globally
+  ✓ **Wares Foods**: Vendor-specific (integrated into Wares Ultimate economy)
+  ✓ **Both Compatible**: No conflict; they complement each other (more food variety overall)
+
+### Ashfall Integration:
+  ✓ All Taddeus food items satisfy Ashfall hunger
+  ✓ Items appear in creature loot during exploration
+  ✓ Vendor NPCs carry items in stock (independent of Wares)
+  ✓ No cooking system conflicts
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ No other dependencies
+
+### Load Order:
+  ✓ Must load AFTER: Beacon of St. Rilms, Immersive Mournhold, A Bard's Life, the_watchman.esp
+  ✓ Can coexist with: Foods of Tamriel (Wares), Expanded Loot - Food and Dishes
+  - Reference: 9+ mlox ordering rules in mlox_base.txt
+
+### Mechanics:
+  - Food items spawn in creature loot tables
+  - Vendor NPCs carry food in inventory
+  - Items provide hunger satisfaction + nutritional value
+  - Cooking recipes may integrate with Ashfall cooking
+
+### Testing Checklist:
+  [ ] Hunt creatures; examine loot for Taddeus food items
+  [ ] Visit vendors; verify food availability in inventory
+  [ ] Consume Taddeus foods; verify Ashfall hunger reduction
+  [ ] Test if Taddeus food satisfies hunger equally to vanilla meals
+
+### Confidence Level: HIGH
+  - Well-established food mod with extensive Ashfall ordering rules
+  - Multiple mlox compatibility rules documented
+  - Designed for loot diversity (not economy-dependent like Wares Foods)
+  - Clean integration with survival mechanics
+
+---
+
+### 6.2.2 Expanded Loot - Food and Dishes (Nexus 56699)
+---
+- Status: ✓ INSTALLED & ENABLED
+- Files: 
+  - `Expanded Loot - Food and Dishes.ESP`
+  - `Expanded Loot - Food and Dishes - TR Implementation.ESP`
+- Type: Leveled List / Loot Expansion
+- Purpose: Add diverse food and dish variety to leveled lists and creature loot
+
+### Differences vs. Taddeus:
+  ✓ **Expanded Loot**: Focuses on leveled lists + loot table modifications (more food variety in containers)
+  ✓ **Taddeus**: Vendor + creature loot (distributes through NPCs + creatures)
+  ✓ **Both Compatible**: Complement each other; combined offer maximum food variety
+
+### Ashfall Integration:
+  ✓ Food items added to leveled lists will satisfy Ashfall hunger
+  ✓ Expanded container loot means more food in dungeons/ruins/bandit camps
+  ✓ Food variety supports exploration-based survival gameplay
+  ✓ No direct Ashfall cooking conflicts
+
+### Requirements:
+  ✓ Ashfall.esp
+  ✓ Tamriel_Data.esm (for TR Implementation variant)
+
+### Load Order:
+  ✓ Load with other food mods (no specific ordering required)
+  ✓ If using TES3Merge: **Merge leveled lists to avoid conflicts** with other food mods
+  - Missing patch: `Expanded Loot - Food and Dishes leveled list merge` (RECOMMENDED in missing_patches_ordered.txt)
+
+### Mechanics:
+  - Adds food items to vanilla leveled lists
+  - Increases food item diversity in dungeon/bandit loot
+  - TR variant adds food items specific to Tamriel Rebuilt areas
+  - Works in conjunction with other loot-modifying mods
+
+### Testing Checklist:
+  [ ] Explore dungeon or bandit camp; examine creature/container loot for Expanded Loot food items
+  [ ] Collect diverse foods; verify Ashfall hunger reduction works with all item types
+  [ ] With TES3Merge: Verify leveled list merge completed successfully (no doubled items)
+  [ ] Compare loot diversity before/after (should see more food variety)
+
+### Confidence Level: HIGH
+  - Leveled list modification is stable and well-tested
+  - TR variant tested with Tamriel Rebuilt regions
+  - Complements other food mods without conflicts
+  - Recommended patch available for TES3Merge consolidation
+
+---
+
+### 6.4 Improved Inns Expanded (Nexus 48610) — Inn Overhauls + Survival
+---
+- Status: ✓ INSTALLED & ENABLED (+ optional regional add-ons)
+- Files:
+  - `Improved Inns Expanded.esp` (base)
+  - `Improved Inns Expanded - TR Addon.esp`
+  - `Improved Inns Expanded - PC Addon.esp`
+  - `Improved Inns Expanded - SHotN Addon.esp`
+  - `Improved Inns Expanded - ESEP Patch.esp`
+  - `Improved Inns Expanded + EE_Gnisis Patch.ESP`
+- Author: Randompal
+- Type: Interior Overhaul / Settlement Content
+- Purpose: Upgrade all Morrowind inns with improved interiors, rentable rooms, and amenities
+
+### Ashfall Integration:
+  ✓ **Camping Alternative**: Inns provide beds + rest system (alternative to bushcrafting/camping)
+  ✓ **Unified Room Rental**: Consistent inn key/duration system across all inns
+  ✓ **Interior Enhancements**: Better furnishings support "safe rest" mechanic (vs. wilderness camping)
+  ✓ **NPC Entertainers**: Works with Entertainers Expanded (see Section 6.5)
+  ✓ **Settlement Integration**: Tie inns to base game settlement system
+
+### Requirements:
+  ✓ MWSE-Lua (for rental system scripting)
+  ✓ Tribunal.esm + Bloodmoon.esm (for full compatibility)
+
+### Load Order:
+  ✓ Load base before regional add-ons: Improved Inns Expanded → TR → PC → SHotN
+  ✓ Load before performer/tavern mods (so decorations render correctly)
+  ✓ ESEP + EE_Gnisis patches must load after base + correspondent add-ons
+
+### Mechanics:
+  - Unified room rental system (buy key, rent for X days)
+  - Interior overhauls (new furniture, lighting, visual improvements)
+  - Regional add-ons extend inns into Tamriel Rebuilt, Province: Cyrodiil, SHotN areas
+  - Support for inn NPCs (bartenders, innkeepers, performers)
+  - Tie-in with settlement/tavern content
+
+### Ashfall Synergy:
+  - **Early Game**: Use inns for rest (safer than wilderness)
+  - **Late Game**: Camp with Ashfall for immersion; use inns for story/dialogue
+  - **Mixed Approach**: Inn beds for story beats, camping for survival challenge
+  - Reduces need for constant campfire use; adds settlement variety
+
+### Testing Checklist:
+  [ ] Visit inn in major town (Balmora, Vivec, Stros M'Kai)
+  [ ] Attempt room rental; verify key/duration system works
+  [ ] Rest in bed; verify sleep and fatigue restoration
+  [ ] Check interior improvements (furniture, lighting)
+  [ ] If using entertainers mods: Verify tavern performers present in inn
+
+### Confidence Level: HIGH
+  - Widely used, mature interior overhaul mod
+  - Clear MWSE integration (rental system works reliably)
+  - Multiple regional add-ons extend coverage
+  - Compatible with Ashfall (provides alternative rest method)
+  - No major conflicts with other settlement mods
+
+---
+
+### 6.5 Bardic Inspiration (Nexus 45441) & Entertainers Expanded (Nexus 44764)
+---
+- Status: ✓ INSTALLED & ENABLED (both mods complement each other)
+- Files:
+  - `BardicInspiration.esp`
+  - `Entertainers Expanded.esp`
+- Category: Gameplay (Bard Skills) + Tavern/Entertainment Content
+- Purpose: 
+  - **Bardic Inspiration**: Adds bard-specific gameplay mechanics and skills
+  - **Entertainers Expanded**: Populates taverns with entertainment NPCs (musicians, performers, dancers)
+
+### Relationship & Synergy:
+  ✓ **Compatible, Not Redundant**: Work together, not against each other
+  ✓ **Complementary**: Bardic Inspiration provides bard gameplay; Entertainers provides the NPCs to interact with
+  ✓ **Immersion**: Taverns feel alive with performers using Entertainers Expanded while player practices Bardic skills
+  ✓ **Load Order**: No conflicts; both can be loaded simultaneously
+
+### Bardic Inspiration Details:
+  ✓ Adds bard-related skills/mechanics
+  ✓ Enables player to earn coin through musical performance
+  ✓ Integrates with inn/tavern settings
+  ✓ No MWSE dependency (works with vanilla engine)
+
+### Entertainers Expanded Details:
+  ✓ Adds entertainment NPCs to taverns (musicians, dancers, etc.)
+  ✓ Creates ambient tavern atmosphere
+  ✓ Works with Improved Inns Expanded (see Section 6.4)
+  ✓ Minor overlaps with other tavern/entertainer mods (documented in missing_patches)
+
+### Ashfall Integration:
+  ✓ **Indirect**: Neither mod directly modifies Ashfall mechanics
+  ✓ **Immersion**: Tavern content feels more alive with Entertainers + Bardic content
+  ✓ **Rest Location**: Inns (via Improved Inns Expanded) provide safe rest alternative to wilderness camping
+  ✓ **No Conflicts**: Bard skills don't interfere with hunger/thirst/cooking
+
+### Missing Patch (OPTIONAL):
+  ⚠️ **entertainers-NoM fix** (OPTIONAL — only needed if you use Necessities of Morrowind)
+  - Purpose: Prevents duplicate performer NPCs when using Entertainers Expanded + NoM together
+  - Status: Currently missing from active mods (NOT CRITICAL for your setup)
+  - Your setup: Using Foods of Tamriel INSTEAD of NoM → this patch is **optional**
+  - Action: Test by visiting taverns in-game; only install if duplicate performers appear
+  - Location: Search Nexus directly for "entertainers-NoM fix" (no standard Nexus ID)
+
+### Requirements:
+  - **Bardic Inspiration**: None (vanilla-compatible)
+  - **Entertainers Expanded**: None (vanilla-compatible, MWSE-optional)
+
+### Load Order:
+  ✓ Entertainers Expanded BEFORE other performer/tavern addons
+  ✓ Both compatible with Improved Inns Expanded (load together for tavern immersion)
+
+### Testing Checklist:
+  [ ] Visit tavern in major settlement (Belmora, Vivec)
+  [ ] Verify Entertainers present (musicians, dancers visible)
+  [ ] With Bardic Inspiration: Attempt to trigger bard performance/song system
+  [ ] Rest at inn; verify performers remain in scene
+  [ ] Check for NPC duplicates (if entertainers-NoM fix not installed)
+
+### Confidence Level: HIGH
+  - Both mods are stable and widely used
+  - No direct Ashfall conflicts
+  - Complementary design (bard gameplay + tavern NPCs)
+  - Well-documented in load_order_tweaked_compact.txt
+  - MEDIUM confidence per documentation; recommend testing for performer NPC optimization
+
+---
+
+### 6.6 Carved Wooden Animals (Ashfall Crafting)
+---
+- Status: ⚠️ (referenced in missing_patches_ordered.txt #48)
+- Type: Crafting Content
+- Purpose: Add carving recipes to Ashfall bushcrafting
+
+### Notes:
+  - TESTING entry; not confirmed installed
+  - Adds new carving recipes for Ashfall crafting system
+  - Enhances bushcrafting diversity
+
+### Testing Checklist:
+  [ ] If installed: Approach Ashfall campfire/crafting station
+  [ ] Verify carving recipes appear in crafting menu
+  [ ] Craft wooden animal; verify completion
+
+---
+
+## 7. COMPATIBILITY MATRIX
+
+### 7.1 Ashfall ↔ Housing Mods
+---
+
+✓ COMPATIBLE:
+  • Uvirith's Legacy (UL) — Teapots, resting; load UL before Tea Mod
+  • Player homes (Property in Town, Pillow Mage Manor, etc.) — separate cells
+  • Furniture (Pillow Mage Manor) — potential sleep conflict; use Realistic Repair patch if both installed
+
+⚠️ CONDITIONAL:
+  • Player-placed furniture beds — test sleep compatibility locally
+  • Custom player homes with vanilla beds — may require Ashfall sleep fix patch
+
+✗ CONFLICTS:
+  • Necessities of Morrowind (NOM) — Replaced by TeaMod_Ashfall_Interop; use interop instead
+
+---
+
+### 7.2 Ashfall ↔ Quest Mods
+---
+
+✓ COMPATIBLE:
+  • Doors of Oblivion + Rev's Ashfall Patches — Hunger/fatigue during quests
+  • Julan (with Ashfall patch) — Companion dialogue during survival
+  • Main Quest Overhaul — No direct conflicts
+
+⚠️ REQUIRES_PATCH:
+  • Doors of Oblivion — Use Rev's Ashfall Patches for food integration
+
+---
+
+### 7.3 Ashfall ↔ Food/Crafting Mods
+---
+
+✓ COMPATIBLE:
+  • The Tea Mod (all variations) + interop — Direct integration
+  • Wares Ultimate (Foods of Tamriel) — Vendor distribution
+  • Alchemy/cooking mods — Standard recipes
+  • Realistic Repair — Use Ashfall Bushcrafting patch
+
+⚠️ LOAD_ORDER_CRITICAL:
+  • Tea system requires strict order: Ashfall → Tea Mod → Interop → Merchants
+  • Cooking mods after Ashfall (load order)
+
+---
+
+### 7.4 Ashfall ↔ Character Start Mods
+---
+
+✓ COMPATIBLE:
+  • Ashfall Survival Start — Dedicated alternate start
+
+✗ CONFLICTS (USE ONLY ONE):
+  • Quick Char (Necro Edit) — Both modify CharGen; Ashfall Survival Start → Quick Char loading
+
+---
+
+### 7.5 Ashfall ↔ NPC AI Mods
+---
+
+✓ COMPATIBLE:
+  • Followers/companions (generally; test individually)
+  • Dialogue mods (extend NPC dialogue)
+  • Behavior mods (MWSE-compatible)
+
+---
+
+## 8. LOAD ORDER RECOMMENDATIONS
+
+### 8.1 Full Ashfall Ecosystem Sequence
+
+```
+CORE:
+  Ashfall.esp
+
+COMPANIONS:
+  (AshFall) Axe Additions.ESP
+
+PATCHES:
+  Rev's Ashfall Patches (pluginless — left panel only)
+  The Doors of Oblivion Patches - Ashfall & Summoning.esp (if installed)
+  Julan and Ashfall patch.esp (if Julan installed)
+  Ashfall Bushcrafting for Realistic Repair (MWSE/Lua patch — if Realistic Repair installed)
+
+TEA SYSTEM (STRICT ORDER):
+  Uvirith's Legacy (if installed — teapot references)
+  The Tea Mod.esp [#318]
+  Tamriel Teas for Ashfall.esp [#311.10]
+  Blue Kanet Tea.esp [#311.11] (optional)
+  Tea Merchants.esp
+  TeaMod_TeaGiving.esp [#318.1]
+  TeaMod_Ashfall_Interop.esp [#318.2]
+
+UTILITIES:
+  Caldera Well.ESP (or other well addons)
+  [Other More Wells mods]
+
+RELATED:
+  The Guar Whisperer.esp (if installed)
+  Foods of Tamriel (via Wares; see wares_compatibility_analysis.txt)
+  Carved Wooden Animals (if testing)
+
+OPTIONAL STARTS:
+  Ashfall Survival Start.esp (if new character; use OR Quick Char, not both)
+```
+
+### 8.2 Relative Position in Full Load Order
+---
+
+Position: Mid-range, AFTER core game logic but BEFORE quest chains
+  - BEFORE: Main Quest Overhaul, major quest expansions
+  - AFTER: Data files (OAAB_Data, Tamriel_Data), base game
+  - CONCURRENT: Overhauls (can load alongside BCOM, city overhauls)
+
+---
+
+## 9. CONFIGURATION & MCM SETTINGS
+
+### 9.1 MWSE MCM Menu
+---
+Access: Pause → MCM (if installed via MWSE)
+
+Ashfall Settings:
+  • Hunger Rate (adjust intensity of hunger progression)
+  • Fatigue Multiplier (adjust fatigue recovery speed)
+  • Cold Intensity (adjust cold/warmth mechanics severity)
+  • Campfire Mechanics (enable/disable campfire interactions)
+  • Bushcrafting Options (toggle gathering/crafting)
+
+Recommendation: Default settings for standard survival experience; adjust if difficulty too high/low
+
+---
+
+### 9.2 File System Modifications
+---
+
+MWSE Mod Folder:
+  Location: Data Files/MWSE/mods/ashfall/
+  Status: Auto-generated on first load
+  Customization: Edit config.lua (if advanced tweaking desired)
+
+Tea System Scripts:
+  Location: Data Files/MWSE/mods/teaMod/
+  Subfolders: Config, Lib, Data
+  Notes: Script fixes pre-applied by patch installer
+
+Bushcrafting Patches:
+  Location: Data Files/MWSE/mods/realisticRepair/ashfallPatch/
+  File: main.lua
+  Check: Verify Lua bug fix applied (per missing_patches_ordered.txt)
+
+---
+
+## 10. TESTING CHECKLIST (COMPREHENSIVE)
+
+Complete testing cycle for Ashfall ecosystem integrity:
+
+### 10.1 Core Ashfall Tests
+---
+  [ ] New game (no prior saves)
+  [ ] Wait 3 in-game days; verify hunger messages appear
+  [ ] Sleep multiple nights; verify fatigue recovery
+  [ ] Travel to Solstheim/Ashlands; verify cold mechanic (UI notification)
+  [ ] Deploy campfire; verify cooking UI accessible
+  [ ] Gather wood (with Axe Additions axe); verify bushcrafting
+  [ ] Consume food; verify hunger reduction
+
+### 10.2 Tea Ecosystem Tests
+---
+  [ ] Travel to Old Ebonheart; locate tea shop
+  [ ] Purchase tea/coffee/cakes
+  [ ] Deploy campfire; approach with tea ingredients; verify brewing UI
+  [ ] Brew tea at campfire; consume; verify Ashfall hunger reduction
+  [ ] Gift tea to NPC (with TeaMod_TeaGiving); verify disposition change
+  [ ] Consume cakes while Ashfall-hungry; verify hunger satisfaction
+
+### 10.3 Patch Integration Tests
+---
+  [ ] Doors of Oblivion: Explore Oblivion gate while hungry (Rev's Ashfall Patches active)
+  [ ] Consume food from DoO rewards; verify Ashfall hunger detection
+  [ ] (If Julan): Deploy Julan at campfire; check dialogue acknowledgment
+  [ ] (If Realistic Repair): Attempt to repair item using Ashfall bushcrafted materials
+
+### 10.4 Well/Utility Tests
+---
+  [ ] Visit Caldera; locate well (no clipping)
+  [ ] Visit Balmora; locate well
+  [ ] Test Ashfall campfire near wells (if water mechanic exists)
+
+### 10.5 Character Start Tests (if using Ashfall Survival Start)
+---
+  [ ] New game with Ashfall Survival Start enabled
+  [ ] Verify alternate start triggers (at campfire, not prison)
+  [ ] Check starting equipment (survival tools)
+  [ ] Verify no CharGen dialogue corruption
+
+### 10.6 Conflict/Bug Tests
+---
+  [ ] Verify no MWSE console errors (Pause > Console > MWSE tab)
+  [ ] Check for CTD on load
+  [ ] Verify no missing meshes/textures (well addons, Tea Mod assets)
+  [ ] Test save/load cycle with active Ashfall mechanics
+  [ ] Verify dialogue topics not corrupted (NPC conversations)
+
+---
+
+## 11. TROUBLESHOOTING GUIDE
+
+### Issue: Hunger/Fatigue Not Triggering
+---
+Possible Causes:
+  1. MCM settings disabled (check Ashfall MCM menu)
+  2. Save game from pre-Ashfall character (old save without mechanics)
+  3. MWSE initialization failure
+
+Solutions:
+  • Verify MWSE MCM Ashfall settings enabled
+  • Create NEW game (old saves may not detect mechanics)
+  • Check MWSE console for error messages
+
+---
+
+### Issue: Tea Brewing UI Not Appearing
+---
+Possible Causes:
+  1. TeaMod_Ashfall_Interop not installed
+  2. Load order incorrect (Tea Mod not BEFORE interop)
+  3. Missing MWSE/Lua support
+
+Solutions:
+  • Verify TeaMod_Ashfall_Interop.esp in load order
+  • Check load order: Ashfall → Tea Mod → Interop
+  • Ensure MWSE-Lua plugin installed (data files)
+  • Check MWSE console for Tea Mod initialization
+
+---
+
+### Issue: Sleep Conflict (Player Cannot Sleep)
+---
+Possible Causes:
+  1. Vanilla bed sleep detect by Ashfall (older issue, resolved in patches)
+  2. Player-placed furniture bed incompatibility
+  3. Conflicting mod modifying sleep mechanics
+
+Solutions:
+  • Apply Ashfall Bushcrafting for Realistic Repair patch (Lua fix)
+  • Test vanilla beds in different locations
+  • Check if other "No Rest Mods" disable sleep (NOM, etc.)
+  • Use bedroll if vanilla bed sleep fails
+
+---
+
+### Issue: Cold Mechanics Too Intense/Weak
+---
+Possible Causes:
+  1. MCM Cold Intensity setting misaligned with player preference
+  2. Region-specific temperature map not loading
+
+Solutions:
+  • Adjust MCM Cold Intensity slider (0-100)
+  • Verify MGE XE shader config (if weather/temperature system integrated)
+  • Test in multiple regions (Solstheim, Ashlands, Vvardenfell)
+
+---
+
+### Issue: Tea Merchants Not Appearing
+---
+Possible Causes:
+  1. Tea Merchants.esp not installed/enabled
+  2. NPC pathing issue (merchant location not accessible)
+  3. Load order issue (Wares distribution timing)
+
+Solutions:
+  • Verify Tea Merchants.esp in load order
+  • Check mod mod page for Tea Merchants install instructions
+  • Visit canonical Tea Merchants locations (Balmora, Vivec, Ald'ruhn)
+  • Check MWSE console for Tea Merchants initialization
+
+---
+
+### Issue: Realized Repair Patch Not Working
+---
+Possible Causes:
+  1. Lua patch file not installed (only ESP installed)
+  2. Realistic Repair mod not installed
+  3. Patch version mismatch
+
+Solutions:
+  • Verify Lua file in Data Files/MWSE/mods/realisticRepair/ashfallPatch/main.lua
+  • If only ESP present, download Lua patch from Nexus 55893
+  • Verify Realistic Repair (50408) installed
+  • Check MWSE console for patch initialization
+
+---
+
+## 12. RELATED DOCUMENTATION LINKS
+
+Cross-Reference Documents:
+  - [wares_compatibility_analysis.txt](wares_compatibility_analysis.txt) — Wares/Ashfall food integration
+  - [load_order_tweaked_compact.txt](load_order_tweaked_compact.txt) — Full mod entries (Doors of Oblivion, Julan, Tea Mod, etc.)
+  - [mlox_user_suggested.txt](mlox_user_suggested.txt) — mlox rules for Ashfall ordering
+  - [missing_patches_ordered.txt](missing_patches_ordered.txt) — Tracking for Realistic Repair + Ashfall patch
+  - [mec_compatibility_analysis.txt](mec_compatibility_analysis.txt) — MEC post-game Ashfall context (if applicable)
+
+---
+
+## 13. SUMMARY TABLE
+
+| Mod | Nexus | Status | Type | Load Position | Confidence |
+|-----|-------|--------|------|---------------|------------|
+| Ashfall | 49057 | ✓ INST | Core Survival | Mid | HIGH |
+| **Ashfall Trees** | **49057** | **✓ OPT** | **Tree animations** | **END (Last!)** | **HIGH** |
+| (AshFall) Axe Additions | 51716 | ✓ INST | Addon | After Ashfall | HIGH |
+| Rev's Ashfall Patches | 49722 | ✓ INST | Patch (Lua) | Left panel | HIGH |
+| DoO Patches - Ashfall & Summoning | 0 | ✓ INST | Patch (Custom) | After DoO | MEDIUM |
+| Julan Ashfall Patch | 55367 | ✓ INST | Patch (Dialogue) | After Julan | HIGH |
+| **Ashfall Bushcrafting for Realistic Repair** | **55893** | **⚠️ CRITICAL** | **Patch (Lua - MWSE)** | **MWSE folder** | **MEDIUM→HIGH** |
+| Ashfall Survival Start | — | ✓ | Alt Start | CharGen | HIGH |
+| The Tea Mod (54507) | 54507 | ✓ INST | Content | Mid (+UL) | HIGH |
+| TeaMod_Ashfall_Interop | 50789 | ✓ INST | Addon | Last in chain | HIGH |
+| Tamriel Teas for Ashfall | 57783 | ✓ INST | Expansion | Mid (Tea chain) | HIGH |
+| Blue Kanet Tea | 50272 | ✓ INST | Optional | Mid (Tea chain) | HIGH |
+| Tea Merchants | 51656 | ✓ INST | Content | Mid (Tea chain) | HIGH |
+| TeaMod_TeaGiving | — | ✓ INST | Addon | Near end (Tea chain) | HIGH |
+| Caldera Well | 49088 | ✓ INST | Utility | Early-mid | HIGH |
+| [Other Wells] | — | ✓ | Utility | Early-mid | HIGH |
+| The Guar Whisperer | 48247 | ✓ INST | Gameplay | Mid | HIGH |
+| Foods of Tamriel (Wares) | 52013 | ✓ (via Wares) | Content | Wares position | HIGH |
+
+**Legend**: INST = Installed; OPT = Optional; ✓ = Verified; ⚠️ = Attention Required
+**Key Updates**: Ashfall Trees load position CRITICAL (END of load order); Bushcrafting patch status upgraded to CRITICAL
+
+---
+
+## 14. FINAL NOTES
+
+### Documentation Date
+Created: 2025-01-XX (Initial session)
+Last Updated: February 10, 2026 (Comprehensive Nexus/GitHub update)
+Coverage: 17+ core Ashfall mods + 10+ integration patches
+
+### Known Gaps / Future Research
+- [ ] Ashfall Integrations (multiple mods) — full compatibility list from Nexus not yet documented
+- [ ] Carved Wooden Animals (Ashfall Crafting) — TESTING entry; requires in-game verification
+- [ ] Guarno Coffee — verify v2.1.3+ requirement
+- [ ] Joy of Painting — bushcrafting integrations not yet detailed
+- [ ] Immersive Vehicles - Sailable boats — optional Ashfall integration
+- [ ] Luxury Camping Addon for Ashfall — not yet documented
+- [ ] More believable bandit camps (Ashfall addon) — not yet documented
+- [ ] Green Hideout (Vivec Telvanni Player Home) — soft Ashfall requirement for clean water
+- [ ] Dandion's Bantam Guars and Farmers — Ashfall-focused companion content
+- [ ] The Bittersweet Tale of Lunaari — Ashfall integration
+- [ ] Realistic Repair Lua patch — verify local MWSE folder installation **CRITICAL**
+
+### CRITICAL USER ACTIONS:
+- [ ] **RUN MWSE-update.exe** (addresses animal skinning crash bug)
+- [ ] **VERIFY** Ashfall Bushcrafting patch in Data Files/MWSE/mods/ (fixes vanilla bed sleep)
+- [ ] **INSTALL** Crafting Framework + Skills Module (Ashfall dependencies)
+- [ ] **CHECK** GitHub wiki for advanced mechanics: [jhaakma/ashfall/wiki](https://github.com/jhaakma/ashfall/wiki)
+
+### Change Log
+- **Initial creation (Session 1)**: Consolidated 100+ Ashfall references from load order, mlox, Wares, missing patches
+- **Tea system**: 8-mod complete load order chain verified
+- **Well addons**: 6 location-specific mods catalogued
+- **Compatibility**: housing, quests, food systems mapped
+- **Testing**: 5 categories, 40+ test points
+
+- **MAJOR UPDATE (Session 2, February 10, 2026)**:
+  - ✅ Added CRITICAL Nexus requirements (Tribunal, Bloodmoon, OAAB_Data, Skills Module, Crafting Framework, UI Expansion)
+  - ✅ Added version v3.20.15 (Feb 2026) with changelog
+  - ✅ Added recommended mods (Just Drop It, Less Lame Leveled Spawns)
+  - ✅ **ADDED CRITICAL**: Animal skinning crash (MWSE bug) + update.exe workaround
+  - ✅ Added Ashfall Trees plugin (v1.0.2) with mandatory END load order placement
+  - ✅ Expanded mechanics: visual design (food sizzling, frost breath, dynamic gearing)
+  - ✅ Added installation sequence + technical notes
+  - ✅ Clarified Bushcrafting patch as CRITICAL (vanilla bed sleep fix)
+  - ✅ Expanded troubleshooting with MWSE fixes
+  - ✅ Updated confidence levels with installation warnings
+  - ✅ Added GitHub wiki references (Camping, Temperature, Cooking, Needs, Bushcrafting)
+  - ✅ User action items highlighted: MWSE-update.exe, patch verification
+  - ✅ Tea Merchants Nexus ID found & added (51656)
+  - ✅ (Feb 10 Evening Session):
+    - Confirmed Crafting Framework: pluginless, installed ✓
+    - Confirmed Bushcrafting for Realistic Repair.ESP: enabled in loadorder ✓
+    - Updated entertainers-NoM fix: OPTIONAL (NoM not in your setup)
+    - Added Wares + Ashfall integration: Tea Merchants, Simple Sleep Cot, Foods vendor distribution
+    - Documented food ecosystem: Wares Foods + Taddeus Foods + Expanded Loot seamlessly coexist
+    - All live docs aligned with clarifications
+
+================================================================================

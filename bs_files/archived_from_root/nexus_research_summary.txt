@@ -1,0 +1,43 @@
+Nexus ID Research Summary - Remaining 16 CHECKED Entries
+==========================================================
+
+FOUND NEXUS IDs (14 entries):
+---------------------------
+1. LivelyBlackShalkCornerclub.esp → Nexus: 49840 ✓
+2. Animated Morrowind.esp → Nexus: 53391 ✓
+3. Blank Uniques.esp → Nexus: 52682 ✓
+4. Glowing Flames - TrueLightsAndDarkness Tweaks.ESP → Nexus: 46124 ✓
+5. TOTSP_Patch_for_Purists_5.0.6.esp → Nexus: 46810 (part of TOTSP) ✓
+6. Addadshashanammu (Vennin) - Daedric Shrine Overhaul Patch.esp → Nexus: 54679 ✓
+7. SM Dress Gown Set.esp → Nexus: 51666 ✓
+8. Morrowind Jean Shorts.esp → Nexus: 50605 ✓
+9. OIIA Cat (Ethel) Follower.esp → Nexus: 57469 ✓
+10. Dwemer_RPG.esp → Nexus: 55342 (MDM - Morrowind Developer Mods) ✓
+11. BCOM_SNDLS.esp → Nexus: 53765 (OAAB Seyda Neen - Damp Little Squat compatibility patch) ✓
+12. GITD_SNDLS.esp → Nexus: 53765 (OAAB Seyda Neen - Damp Little Squat compatibility patch) ✓
+13. Secret Recipes.esp → Nexus: 51162 ✓
+14. BM_S_Inn - (Vanilla Inns - Animated Morrowind).ESP → Nexus: 48422 (Various compatibility patches for TOTSP - Animated Morrowind addon) ✓
+
+NOT FOUND ON NEXUS (2 entries):
+---------------------------------
+1. TOTSP_abot_Boats_patch.esp
+   - Searched: "abot boats TOTSP", "Tomb of the Snow Prince boats patch"
+   - Found: Boats mod (42270), TOTSP (46810), but no specific compatibility patch
+   - Status: Not found - may be community patch or included in one of the mods
+   - Evidence: mlox_user.txt shows load order rule for TOTSP_abotBoats.esp
+   - Recommendation: Check if patch is actually needed for TOTSP 46810, may be leftover from Anthology version
+
+2. (Note: EMPTY) Removed redundant "The Ashlanders.ESP" (placeholder entry)
+   - Status: Placeholder entry, not a real mod
+
+RECOMMENDATIONS:
+---------------
+- Entry 1: Verify if TOTSP_abot_Boats_patch is actually needed for TOTSP 46810 (current version)
+- Entry 2: Should be removed as it's a placeholder
+
+NEXT STEPS:
+----------
+1. Test TOTSP_abot_Boats_patch - disable and check for conflicts with TOTSP 46810 + abot Boats
+2. Check abot's Boats mod page (42270) for TOTSP compatibility notes
+3. Check if patch is included in patch compilations (alvazir's various patches, etc.)
+4. Remove placeholder entry for "The Ashlanders.ESP"

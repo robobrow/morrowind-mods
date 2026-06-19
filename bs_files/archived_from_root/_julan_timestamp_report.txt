@@ -1,0 +1,25 @@
+﻿MAIN FILE
+FullName=C:\Games\Morrowind mods\Mods\KS_Julan_Ashlander_Companion_3.0_beta\KS_Julan_Ashlander Companion_3.0_beta.esp
+Length=4341162
+CreationTime=2026-02-24 12:37:16
+LastWriteTime=2000-10-13 20:00:00
+
+ORIGINAL BACKUP
+FullName=C:\Games\Morrowind mods\Mods\KS_Julan_Ashlander_Companion_3.0_beta\KS_Julan_Ashlander Companion_3.0_beta.esp.original
+Length=4342402
+CreationTime=2026-02-24 12:37:16
+LastWriteTime=2000-10-14 20:00:00
+
+PROFILE FILES (recent)
+loadorder.txt | 21227 | 2026-02-25 15:39:24
+modlist.txt | 25699 | 2026-02-25 15:36:58
+loadorder.txt.2026_02_25_13_13_35 | 21227 | 2026-02-25 13:09:53
+loadorder.txt.2026_02_25_11_20_05 | 21227 | 2026-02-25 11:19:49
+loadorder_working.txt | 21227 | 2026-02-25 11:19:49
+loadorder.txt.2026_02_25_11_18_19 | 21227 | 2026-02-25 11:14:06
+modlist.txt.2026_02_25_11_20_11 | 25658 | 2026-02-25 10:55:38
+modlist.txt.2026_02_25_02_56_28 | 25658 | 2026-02-25 01:01:39
+modlist.txt.2026_02_24_23_23_50 | 25047 | 2026-02-25 00:34:51
+modlist.txt.2026_02_25_00_40_03 | 25047 | 2026-02-25 00:34:51
+modlist.txt.2026_02_24_23_23_49 | 25658 | 2026-02-24 22:37:26
+loadorder.txt.2026_02_24_22_32_06 | 21217 | 2026-02-24 22:32:06

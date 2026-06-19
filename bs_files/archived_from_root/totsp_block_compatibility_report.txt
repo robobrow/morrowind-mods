@@ -1,0 +1,69 @@
+TOTSP BLOCK - COMPATIBILITY & LOAD ORDER
+========================================
+Generated: 2026-01-31
+Aligned with mlox_user_suggested SECTION 3, totsp_patch_testing_notes, missing_patches_ordered.
+
+================================================================================
+TOTSP STRUCTURE (46810) — Core, Patches, Addons
+================================================================================
+
+CORE:
+- 000 Core — requirement for all subsequential packages
+- 001 Core - Interiors With/Without Glow in the Dahrk — Raven Rock interiors (GITD_WL_RR_Interiors.esp)
+
+PATCHES (have ESPs):
+- 100 Patch - Patch for Purists — TOTSP_Patch_for_Purists_5.0.6.esp. Load immediately after .esm.
+- 102 Patch - abot's Boats — TOTSP_abot_Boats_patch.esp (if using abot's Boats)
+- 199 Patch - Forceful Travel NPC Override — TOTSP_Forceful_Travel_NPC_Override.ESP (if using Bloodmoon Rebalance or other travel NPC overrides)
+
+ADDONS (mesh/texture only — no ESPs in standard install):
+- 200 Addon - Missing Snow Armor Pieces — Snow Bear/Wolf shields, Wolf Shield retexture (Psysama)
+- 201 Addon - Fierce Wolf Helmet — Wolf-head helmet meshes (Alaisiagae, Psymoniser)
+- 202 Addon - Hide-Like Animal Pelts — Decorative hide models for pelts
+
+OPTIONAL:
+- 010 Optional - Tamriel Data Integration — TOTSP TD Content Integration.esp (two ESPs; level lists: moose, goats, squirrels, large spiders, fish)
+
+================================================================================
+USER DECISIONS (2026-01-31)
+================================================================================
+
+1. TOTSP PfP — Load immediately after Solstheim Tomb of The Snow Prince.esm (or very close). DONE.
+2. YAGD Bloodmoon / lake_fjalding_anti-suck — NOT used. No conflict concerns.
+3. Julan TOTSP — Use Katya's Julan_BCOM_TOTSP_patch.esp when using BCOM+TOTSP. Discard KS_Julan_Ashlander Companion_3.0_STOSP.esp (redundant; Katya patch merges TOTSP fixes).
+4. TOTSP addons 200, 201, 202 — Mesh-only (no ESPs). Left-pane overwrite priority only; no ESP order rules apply.
+5. Frostmoth NPC Fixes — FrostmothNPCFix.ESP. Installed.
+
+================================================================================
+LOAD ORDER (right pane) — TOTSP core ESPs
+================================================================================
+
+1. Solstheim Tomb of The Snow Prince.esm
+2. TOTSP_Patch_for_Purists_5.0.6.esp
+3. GITD_WL_RR_Interiors.esp (if using GitD)
+4. TOTSP TD Content Integration.esp (if using optional Tamriel Data Integration)
+5. TOTSP_abot_Boats_patch.esp (if using abot's Boats)
+6. TOTSP_Forceful_Travel_NPC_Override.ESP (if using Bloodmoon Rebalance / travel overrides)
+
+Missing snow armor.esp, Fierce wolf helmet.esp, Hide-like animal pelts.esp — only if your TOTSP install includes ESP variants (some installs use mesh-only addons).
+
+================================================================================
+LEFT PANE (install/overwrite order) — guideline
+================================================================================
+
+Early: Solstheim - Tomb of the Snow Prince → Upscaled TotSP Textures → Solstheim Graphical Replacer → TOTSP PfP → Windhelm (if used) → …
+Later: Thirsk Expanded TOTSP, White Wolf + STOTSP patch, Solstheim Mage Tower Lite, Iceholme Retreat, Frostmoth NPC Fixes, Solstheim Rumor Rewritten, PA and GitD patch, Landmarks for TOTSP, MW_Children (BCOM+TOTSP) → Snow Prince Armor Redux → Stone Halls of Solstheim_TotSP.
+
+================================================================================
+MLOX CONFLICTS (avoid or patch)
+================================================================================
+
+- YAGD Bloodmoon.esp — CONFLICT with TOTSP. We do not use.
+- lake_fjalding_anti-suck.esp — CONFLICT with TOTSP. We do not use.
+
+================================================================================
+MLOX CROSSCHECK (mlox_block_crosscheck_report.txt)
+================================================================================
+
+- mlox_user_suggested SECTION 3 has ORDER, NOTES, CONFLICTs. Addons 201/202 clarified as mesh-only.
+- Julan STOSP discard note: Use Katya Julan_BCOM_TOTSP_patch; discard KS_Julan_Ashlander Companion_3.0_STOSP.esp.

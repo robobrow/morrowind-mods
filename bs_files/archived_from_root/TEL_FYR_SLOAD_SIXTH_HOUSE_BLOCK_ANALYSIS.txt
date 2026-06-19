@@ -1,0 +1,176 @@
+# Tel Fyr / Sload / Sixth House Block — Dependency & Compatibility Analysis
+**Date**: 2026-03-10  
+**Scope**: Sload and Slavers Ruined Molag Mar Patch through OAAB - Foyada Mamaea (modlist lines 608-624)  
+**Purpose**: Document all dependencies, requirements, conflicts, and load order before reordering (incl. Spectator.nif fix)
+
+---
+
+## 1. BLOCK MODS (current left-panel order)
+
+| # | Mod | ESP(s) | Nexus ID |
+|---|-----|--------|----------|
+| 1 | Sload and Slavers Upscaled Textures | (assets) | 49074 |
+| 2 | Sload and Slavers Ruined Molag Mar Patch | Sload and Slavers.esp* | 53884 |
+| 3 | Sloadic Transports | Sloadic Transport.esp | 50546 |
+| 4 | Sloadic Dialogue | SloadicDialogue.esp | — |
+| 5 | Sloadic Transports Upscaled | (assets) | 50546 |
+| 6 | lgnpc_secret_masters_ | LGNPC_SecretMasters.esp, - Dialogue Script Fix | 49779 |
+| 7 | LGNPC - Patch | (patch ESPs) | 49779 |
+| 8 | Tel Fyr - A Village in Mourning - PHC | PHC Tel Fyr.esp | 43988 |
+| 9 | Shroomdoliers and a Fishrooman | Shroomdoliers and a Fishroomman.ESP | 54330 |
+| 10 | Tel Fyr Compatibility Patch | Tel Fyr Compatibility Patch.esp | 57939 |
+| 11 | Corprusarium - Sorrow Heart of Tel Fyr | Corprusarium - Sorrow Heart of Tel Fyr.ESP | — |
+| 12 | The Mananaut's Message | TheMananautsMessage.ESP | 52896 |
+| 13 | Sorrow Heart of Tel Fyr & Doors of Oblivion 1.4 patch | Sorrow Heart of Tel Fyr Doors of Oblivion 1.4 patch.ESP | — |
+| 14 | Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on | UL_3.5_TR_24.12_Add-on.esp | 55897 (Null's) |
+| 15 | Sorrow Heart of Tel Fyr & Uviriths Legacy 3.53 Patch | (Sorrow Heart UL patch) | — |
+| 16 | Beware the Sixth House (Sixth House Overhaul) | Beware the Sixth House.esp + Dagoth Ur Voice Addon | 46036 |
+| 17 | OAAB - Foyada Mamaea | OAAB - Foyada Mamaea.esp | 46424 |
+
+*Per source verification: Sload and Slavers.esp comes FROM the Ruined Molag Mar Patch mod folder when base is not installed separately.
+
+---
+
+## 2. DEPENDENCIES & REQUIREMENTS
+
+### 2.1 Sload block (1–5)
+
+| Mod | Requirements | Notes |
+|-----|--------------|-------|
+| **Sload and Slavers Upscaled Textures** | Sload and Slavers.esp | Texture overlay; needs base ESP |
+| **Sload and Slavers Ruined Molag Mar Patch** | **BOTH** Sload and Slavers.esp + Ruined Molag Mar.esp | CRITICAL: Patch requires both. Patch folder can provide Sload.esp if base mod not installed separately. |
+| **Sloadic Transports** | Morrowind, Tribunal, Bloodmoon | Independent transport system. Readme: "Anything that makes major changes to Molag Mar" = incompatibility. **Ruined Molag Mar makes major changes.** |
+| **Sloadic Dialogue** | Sloadic Transports | Dialogue addon; load after Transports |
+| **Sloadic Transports Upscaled** | Sloadic Transports.esp | Texture overlay; load last |
+
+**CRITICAL PATTERN** (from nexus_id_database):
+```
+[Sload base] → [Upscaled Textures] → [Ruined Molag Mar Patch] → [Sloadic Transports] → [Sloadic Dialogue] → [Sloadic Transports Upscaled]
+```
+
+**Sloadic Transports + Ruined Molag Mar**: Readme lists "Anything that makes major changes to Molag Mar" as incompatible. Ruined Molag Mar is a major redesign. Test for conflicts at Molag Mar strider port / flying airship.
+
+### 2.2 LGNPC block (6–7)
+
+| Mod | Requirements | Notes |
+|-----|--------------|-------|
+| **lgnpc_secret_masters_** | LGNPC Secret Masters base | Requires **Tel Morgana** (Nexus 47068 or similar). Tel Morgana loads elsewhere (~line 541). |
+| **LGNPC - Patch** | All active LGNPC base mods | Load AFTER all LGNPC base ESPs. Contains script-fix patches. |
+
+**Order**: LGNPC_SecretMasters.esp → LGNPC_SecretMasters - Dialogue Script Fix.esp (if used) → LGNPC - Patch ESPs.
+
+### 2.3 Tel Fyr block (8–10)
+
+| Mod | Requirements | Notes |
+|-----|--------------|-------|
+| **Tel Fyr - A Village in Mourning - PHC** | Tamriel_Data, OAAB_Data | Project Headcanon; village outside Tel Fyr tower |
+| **Shroomdoliers and a Fishrooman** | — | Visuals; Tel Fyr coastal region |
+| **Tel Fyr Compatibility Patch** | **ALL 4 REQUIRED**: Tel Fyr Village, Shroomdoliers, **Silt Striders in the Wild**, **Marbled Zafirbel Bay** | Resolves clipping/floating between the 4 mods. Must load AFTER all 4. |
+
+**Tel Fyr Compatibility Patch** (missing_patches_ordered.txt):
+- Base mods: Tel Fyr Village (43988), Shroomdoliers (54330), Silt Striders in the Wild (53537), Marbled Zafirbel Bay (53126)
+- All 4 must be installed. Silt Striders and Marbled Zafirbel Bay load elsewhere (lines ~220, ~512)
+
+### 2.4 Corprusarium / Sorrow Heart block (11–15)
+
+| Mod | Requirements | Notes |
+|-----|--------------|-------|
+| **Corprusarium - Sorrow Heart of Tel Fyr** | — | Same author as Baar Dau. **Provides GVAC\Spectator.nif** (overwrites Roaring Arena's). Known mesh/animation issues (corprus_stalker body parts, VA_sitting, Better Telvanni Crystal). |
+| **The Mananaut's Message** | OAAB_Data | Quest: Alberius outside Tel Fyr. Compatible with Tel Fyr Village. |
+| **Sorrow Heart DoO 1.4 patch** | Corprusarium + **The Doors of Oblivion 1.4.esp** | Requires Doors of Oblivion 1.4 |
+| **UL TR 24.12 Add-on** | Uvirith's Legacy_3.53.esp, TR_Mainland.esm | Null's Minor Patches; TR 24.12/TD 11.0 compatibility |
+| **Sorrow Heart UL 3.53 Patch** | Corprusarium + **Uvirith's Legacy_3.53.esp** | Patches Corprusarium for UL content |
+
+**UL chain**: Uvirith's Legacy loads early (Telvanni block). UL_3.5_TR_24.12_Add-on.esp loads after UL. Sorrow Heart UL patch must load after both Corprusarium and UL (and typically after UL TR addon if it touches same cells).
+
+**GVAC\Spectator.nif conflict**: Corprusarium and Baar Dau (same author) both provide Meshes\GVAC\Spectator.nif. This overwrites Roaring Arena's mesh and causes Vivec Arena spectator clap crash. **Fix**: Load Roaring Arena BELOW Corprusarium, OR hide GVAC\Spectator.nif in Corprusarium (and Baar Dau).
+
+### 2.5 Sixth House block (16–17)
+
+| Mod | Requirements | Notes |
+|-----|--------------|-------|
+| **Beware the Sixth House** | — | Framework; compatible with all Sixth House mods. **Warnings.txt**: `Unable to find script 'MrTSDagothUrCreature1'` on dagoth_ur_1 (Dagoth Ur Voice Addon.esp). Script may be from another mod or missing. |
+| **OAAB - Foyada Mamaea** | OAAB_Data, Tamriel_Data | Exterior landscape; Foyada Mamaea approach. Complementary with Mamaea Awakened (interior). |
+
+---
+
+## 3. LOAD ORDER RULES (right pane / ESP order)
+
+### 3.1 Sload block
+- Sload and Slavers.esp (from Patch) — if base not separate
+- Ruined Molag Mar.esp — must load before Molag Mar Light Addon (earlier in modlist)
+- Sloadic Transport.esp
+- SloadicDialogue.esp (if present)
+
+### 3.2 LGNPC
+- LGNPC_SecretMasters.esp → LGNPC_SecretMasters - Dialogue Script Fix.esp
+- LGNPC - Patch ESPs after all LGNPC bases
+
+### 3.3 Tel Fyr
+- PHC Tel Fyr.esp
+- Shroomdoliers and a Fishroomman.ESP
+- Tel Fyr Compatibility Patch.esp — **after** Silt Striders in the Wild, Marbled Zafirbel Bay (load earlier in modlist)
+
+### 3.4 Corprusarium chain
+- Corprusarium - Sorrow Heart of Tel Fyr.ESP
+- TheMananautsMessage.ESP
+- Sorrow Heart of Tel Fyr Doors of Oblivion 1.4 patch.ESP — after The Doors of Oblivion 1.4.esp
+- UL_3.5_TR_24.12_Add-on.esp — after Uvirith's Legacy_3.53.esp
+- Sorrow Heart of Tel Fyr & Uviriths Legacy 3.53 Patch — after Corprusarium + UL (+ UL TR addon if needed)
+
+### 3.5 Sixth House
+- Beware the Sixth House.esp
+- Beware the Sixth House - Dagoth Ur Voice Addon.esp (script error; may need fix or disable)
+- OAAB - Foyada Mamaea.esp
+
+---
+
+## 4. CONFLICTS & KNOWN ISSUES
+
+| Issue | Mod(s) | Detail |
+|-------|--------|--------|
+| **GVAC\Spectator.nif** | Corprusarium, Baar Dau | Overwrites Roaring Arena mesh → Vivec Arena clap crash. Fix: Roaring Arena below, or hide in Corprusarium/Baar Dau. |
+| **Sloadic + Ruined Molag Mar** | Sloadic Transports, Ruined Molag Mar | Readme: "major changes to Molag Mar" = incompatible. Both installed; verify strider port / airship. |
+| **MrTSDagothUrCreature1/2** | Beware the Sixth House - Dagoth Ur Voice Addon | Warnings.txt: script not found. May need Creatures Great House Dagoth patch or script fix. |
+| **Corprusarium meshes** | Corprusarium | Known: VA_sitting.nif (The Sitting Mod), tx_t_crystal_01.dds (Better Telvanni Crystal), corprus_stalker body parts, "no Animation class". Install deps if visiting Corprusarium Bowels. |
+| **Tel Fyr patch base mods** | Tel Fyr Compatibility Patch | Requires all 4: Tel Fyr Village, Shroomdoliers, Silt Striders in the Wild, Marbled Zafirbel Bay. Verify all present. |
+
+---
+
+## 5. RECOMMENDED LEFT-PANEL ORDER (for Spectator.nif fix)
+
+To fix the Roaring Arena crash, **Roaring Arena** (and its submods) must load **below** Corprusarium so Roaring Arena's Spectator.nif wins. Options:
+
+**Option A**: Move Roaring Arena block (~lines 379-381) to AFTER this block (e.g. after OAAB - Foyada Mamaea, before Kogoruhn Expanded).  
+- Pros: Roaring Arena's Spectator.nif wins; arena crash fixed.  
+- Cons: Roaring Arena no longer grouped with other Vivec/Arena mods.
+
+**Option B**: Move Corprusarium (and Baar Dau) ABOVE Roaring Arena in the modlist.  
+- Pros: Keeps block structure.  
+- Cons: Roaring Arena would then load after Corprusarium, so Option A achieves the same asset priority. Actually — if we move Corprusarium UP, then Roaring Arena (which loads after) wins. So we need Roaring Arena to load AFTER Corprusarium. Current order: Roaring Arena ~379, Corprusarium ~618. So Roaring Arena is already BEFORE Corprusarium. That means Corprusarium wins (lower in list = higher priority in MO2). To fix: move Roaring Arena BELOW Corprusarium, i.e. into or after this block.
+
+**Option C**: Hide `Meshes\GVAC\Spectator.nif` in Corprusarium and Baar Dau in MO2.  
+- Pros: No mod reorder; Roaring Arena's mesh wins.  
+- Cons: Corprusarium/Baar Dau may use Spectator in their own content (unclear).
+
+---
+
+## 6. EXTERNAL DEPENDENCIES (load elsewhere)
+
+These must exist and load in correct order relative to this block:
+- **Ruined Molag Mar** — before Molag Mar Light Addon, before Sload Patch
+- **Silt Striders in the Wild** — before Tel Fyr Compatibility Patch
+- **Marbled Zafirbel Bay** — before Tel Fyr Compatibility Patch
+- **The Doors of Oblivion 1.4.esp** — before Sorrow Heart DoO patch
+- **Uvirith's Legacy_3.53.esp** — before UL TR addon, before Sorrow Heart UL patch
+- **Tel Morgana** — before LGNPC Secret Masters
+
+---
+
+## 7. SUMMARY CHECKLIST
+
+- [ ] Verify all 4 Tel Fyr Compatibility Patch base mods installed (Tel Fyr Village, Shroomdoliers, Silt Striders, Marbled Zafirbel Bay)
+- [ ] Fix GVAC\Spectator.nif: Move Roaring Arena below Corprusarium, OR hide Spectator.nif in Corprusarium + Baar Dau
+- [ ] Test Sloadic Transports + Ruined Molag Mar at Molag Mar strider port
+- [ ] Consider Better Telvanni Crystal + The Sitting Mod if visiting Corprusarium Bowels
+- [ ] Investigate Beware the Sixth House Dagoth Ur Voice Addon script error (MrTSDagothUrCreature1/2)

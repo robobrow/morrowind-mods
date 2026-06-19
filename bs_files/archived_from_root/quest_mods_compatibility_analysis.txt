@@ -1,0 +1,159 @@
+================================================================================
+MORROWIND QUEST MODS COMPATIBILITY ANALYSIS
+Analyzed: 20 Quest Mods (with one duplicate removed)
+Date: February 6, 2026
+================================================================================
+
+RESEARCH STATUS: Actively gathering Nexus data with 220-330s intervals.
+
+================================================================================
+COMPLETED RESEARCH (Ready for Review)
+================================================================================
+
+1. SOTHA SIL TREASURE HUNT (Nexus 57567) v1.6.0.0
+   ├─ Location: Mournhold, Vvardenfell, Solstheim (multi-region)
+   ├─ Type: Exploration quest, treasure hunt
+   ├─ Quest Count: 22 locations to visit
+   ├─ Dependencies: None listed
+   ├─ Conflicts: NONE identified
+   ├─ Notes: Standalone quest, no NPC modifications. Visits remote locations.
+   ├─ Load Order: Can load AFTER Sotha Sil Treasure Hunt 2
+   └─ Compatibility: HIGH - Self-contained, no known conflicts within list
+
+2. SOTHA SIL TREASURE HUNT 2 (Nexus 57580) v1.6.0.0
+   ├─ Location: Balmora, Vvardenfell, Mournhold, Solstheim (multi-region)
+   ├─ Type: Exploration quest, treasure hunt (sequel)
+   ├─ Quest Count: 20 locations to visit
+   ├─ Dependencies: None listed
+   ├─ Conflicts: NONE identified
+   ├─ Notes: Independent from SSTH1 - different locations, can play in any order
+   ├─ Cross-Mod Relations: Works alongside SSTH1
+   ├─ Load Order: Can load BEFORE or AFTER Sotha Sil Treasure Hunt
+   └─ Compatibility: HIGH - Self-contained, independent quest lines
+
+3. THE SCENT OF SUSPICION (Nexus 55529) v1.4.0.0
+   ├─ Location: SURAN (primary location)
+   ├─ Type: Quest mod with choice-driven narrative
+   ├─ Quest Details: Theft investigation of "Essence of Suran" perfume
+   ├─ Dependencies: 
+   │  └─ REQUIRED: Tamriel_Data (44537)
+   │  └─ REQUIRED: OAAB Data (49042)
+   ├─ Recommendations:
+   │  ├─ The Hanging Gardens of Suran (53316)
+   │  └─ Botanical Haven - Suran Apothecary Redux (53332)
+   ├─ Conflicts with:
+   │  ├─ Beautiful Cities of Morrowind (49231) - TESTED AND COMPATIBLE
+   │  └─ Suran - The Pearl of the Ascadian Isles (48675) - TESTED AND COMPATIBLE
+   ├─ Notes: Highly modular design; quest content disabled when inactive.
+   │          New potion "Essence of Suran" (MWSE/OpenMW compatible)
+   │          Supports Skyrim Style Quest Notifications (SSQN) optional folder
+   │          Grass mods require Lawnmower (53034) for proper display
+   ├─ Load Order: After Tamriel_Data & OAAB Data
+   └─ Compatibility: HIGH - Built for compatibility, no conflicts in list
+
+4. THERANA VS TRERAYNA (Nexus 49332) v1.2.0.0
+   ├─ Location: TEL BRANORA (House Telvanni - interior/teleportation)
+   ├─ Type: Quest alternative/house quest
+   ├─ Quest Modification: Adds alternative solution to vanilla quest "A Bounty for Trerayna Dalen"
+   ├─ Dependencies: None listed
+   ├─ Conflicts with:
+   │  ├─ Rise of House Telvanni - POTENTIAL (if quest exists in mod)
+   │  │  └─ COMPATIBILITY: HIGH - Authors note this works well with major Telvanni mods
+   ├─ Quest Logic: Can kill Mistress Therana OR side with Trerayna Dalen
+   │  └─ If siding with Trerayna: requires player to be Archmagister
+   ├─ Notes: Clean, bug-free. Keeps vanilla option intact (purely additive).
+   │          If used with Rise of House Telvanni (Therana dies in quest),
+   │          ensures proper NPC replacement dynamics.
+   ├─ Load Order: BEFORE any Archmagistry-altering mods
+   └─ Compatibility: MEDIUM-HIGH - Clean but quest-specific
+
+================================================================================
+IN-PROGRESS RESEARCH (Fetching next batch)
+================================================================================
+
+NEXT BATCH TO FETCH (after 220-330s wait):
+- 5. The Scholar of Dagon Fel (56773)
+- 6. Dagon Fel - Mages Adventures (50885)
+- 7. The Garden of Dreams (57831)
+- 8. Legacy of the Blades (57935)
+
+Waiting for rate limit compliance before proceeding...
+
+================================================================================
+PENDING RESEARCH (To be fetched)
+================================================================================
+
+ 9. Magical Missions Recharged (53636)
+10. Olive the Enchanter (45641)
+11. Velkyr's Unpaid Internship (56580)
+12. A Cold Cell - A Quest Mod (52832)
+13. The Fires of Orc (44982)
+14. Maggots and Graverobbers (57509)
+15. Vivec's Memento (57086)
+16. Pilgrims in Peril (55639)
+17. Pilgrimage of Storm and War (55969)
+18. Broadsheets and Notice Boards Redone (50999)
+19. Yul Marshee and the Visage of Mzund (51936)
+
+Note: Item 20 was "Dagon Fel - Mages Adventures (50885)" - DUPLICATE of item 6
+
+================================================================================
+CROSS-MOD CONFLICT MATRIX (PRELIMINARY)
+================================================================================
+
+DEPENDENCIES NOT IN LIST:
+├─ Tamriel_Data (44537) - required by: The Scent of Suspicion
+├─ OAAB Data (49042) - required by: The Scent of Suspicion
+├─ MWSE optional (for potion sounds)
+├─ OpenMW lua optional (for potion sounds)
+├─ Skyrim Style Quest Notifications (MWSE/OpenMW versions) - optional
+└─ Lawnmower (53034) - if using grass mods with The Scent of Suspicion
+
+CONFIRMED SAFE PAIRINGS:
+├─ Sotha Sil Treasure Hunt + Sotha Sil Treasure Hunt 2 → COMPATIBLE
+├─ The Scent of Suspicion + Suran modlist → COMPATIBLE
+└─ Therana vs Trerayna + Rise of House Telvanni → COMPATIBLE
+
+GEOGRAPHIC SEPARATION (reduces conflicts):
+├─ Sotha Sil Treasure Hunt: Mournhold focus
+├─ Sotha Sil Treasure Hunt 2: Balmora focus
+├─ The Scent of Suspicion: SURAN exclusive
+└─ Therana vs Trerayna: TEL BRANORA exclusive
+
+================================================================================
+NOTES FOR NEXT STAGES
+================================================================================
+
+1. Dagon Fel mods (items 5-6) likely overlap - will check for conflicts
+2. Multiple "Pilgrimage" mods noted - may have load order implications
+3. Will track all NPC modifications carefully
+4. Will identify quest-stacking potential (quests affecting same areas)
+5. Will note any MWSE dependencies as encountered
+
+================================================================================
+QUICK REFERENCE: CURRENTLY DOCUMENTED
+================================================================================
+
+Location Coverage:
+- Suran: The Scent of Suspicion (exclusive)
+- Tel Branora: Therana vs Trerayna (exclusive)  
+- Mournhold: SSTH1, SSTH2 (shared)
+- Balmora: SSTH2 (primary start point)
+- Dagon Fel: PENDING (items 5-6)
+- Multiple: Pilgrimage mods (items 16-17) - PENDING
+- Multiple: Sotha Sil Treasure quests (items 1-2)
+
+Quest Type Distribution:
+- Exploration: 2 (Sotha Sil treasure hunts)
+- Investigation: 1 (Scent of Suspicion)
+- House quest variant: 1 (Therana vs Trerayna)
+- PENDING: 15 more
+
+Dependencies Status:
+- 3 mods checked: 1 with hard dependencies (Scent of Suspicion)
+- 19 more to check
+
+================================================================================
+STATUS: RESEARCH ONGOING - Report will be completed systematically
+Next update: After fetching Dagon Fel batch
+================================================================================

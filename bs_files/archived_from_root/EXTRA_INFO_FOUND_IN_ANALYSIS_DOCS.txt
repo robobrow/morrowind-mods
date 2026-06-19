@@ -1,0 +1,356 @@
+================================================================================
+EXTRA INFORMATION FOUND IN ANALYSIS DOCUMENTS (NOT IN LIVE DOCS)
+Updated: 2026-02-14
+================================================================================
+
+This document identifies information that exists in the Morrowind folder's analysis
+documents but is NOT captured in the primary live documentation system:
+- load_order_tweaked_compact.txt
+- nexus_id_database.txt
+- missing_patches_ordered.txt
+- mlox_user_suggested.txt
+- mods_needing_info.txt
+
+================================================================================
+1. QUEST MODS COMPATIBILITY DETAILS
+================================================================================
+Source: quest_mods_compatibility_analysis.txt
+
+DOCUMENTED IN ANALYSIS BUT MISSING FROM LIVE DOCS:
+
+1. Sotha Sil Treasure Hunt (57567) & Sotha Sil Treasure Hunt 2 (57580)
+   ✓ Analysis Doc Details: 22 & 20 location treasure hunts, multi-region, no dependencies
+   ✗ LIVE DOCS: Mentions in modlist but NO comprehensive entry
+   → RECOMMENDATION: Add entries to load_order_tweaked_compact.txt
+
+2. The Scent of Suspicion (55529)
+   ✓ Analysis Doc Details: 
+     - Suran-based theft investigation quest
+     - Choice-driven narrative
+     - REQUIRES: Tamriel_Data, OAAB Data
+     - RECOMMENDED: The Hanging Gardens of Suran, Botanical Haven - Suran Apothecary Redux
+     - COMPATIBLE WITH: BCOM, Suran - The Pearl
+     - New potion: "Essence of Suran" (MWSE/OpenMW compatible)
+     - Supports Skyrim Style Quest Notifications optional folder
+     - Work with Lawnmower (53034) for grass display
+   ✗ LIVE DOCS: No comprehensive entry
+   → RECOMMENDATION: Add full entry to load_order_tweaked_compact.txt
+
+3. Therana vs Trerayna (49332)
+   ✓ Analysis Doc Details:
+     - Tel Branora location quest
+     - Alternative to vanilla "Bounty for Trerayna Dalen" quest
+     - Can kill Mistress Therana OR side with Trerayna (requires Archmagister status)
+     - Works well with Rise of House Telvanni
+     - Load BEFORE Archmagistry-altering mods
+   ✗ LIVE DOCS: Not documented
+   → RECOMMENDATION: Add entry
+
+MISSING ANALYSIS DETAILS FOR THESE INSTALLED QUESTS:
+- (and 15 more pending Nexus research from quest_mods_compatibility_analysis.txt)
+
+================================================================================
+2. PLAYER HOMES CONFLICT ANALYSIS
+================================================================================
+Source: player_homes_compatibility_analysis.txt (557 lines)
+
+CRITICAL COMPATIBILITY ISSUES FOUND:
+
+1. Property in Town (57159) ⚠️ HIGH CONFLICT RISK
+   ✓ Analysis Doc Details:
+     - Adds 19 purchasable homes across all major settlements
+     - REQUIRED DEPENDENCY: Tamriel_Data.esm
+     - Homes in: Balmora (2), Suran, Vivec (5), Hla Oad, Seyda Neen, Ald-ruhn, Maar Gan, 
+       Sadrith Mora, Vos, Caldera (2), Pelagiad, Urshilaku Camp (yurt)
+     - Author states: "touches nearly every settlement" - patching for town overhauls LIKELY NEEDED
+   
+   ✗ LIVE DOCS: Property in Town NOT documented in load_order_tweaked_compact.txt
+   
+   ⚠️ CONFLICTS WITH:
+     a) Varo Manor (42924) BCOM v3.8 in Caldera
+        - Property in Town adds TWO Caldera homes (House + Hut)
+        - NEED: Patch or location verification
+     
+     b) Varo Manor 3.6 (original) south of Pelagiad  
+        - Property in Town adds Pelagiad house
+        - NEED: Patch or location verification
+     
+     c) The Banshee (51088) in Gnisis dock region
+        - Property in Town "touches nearly every settlement"
+        - NEED: Verification if Gnisis dock conflicts
+     
+     d) Pillow Mage Manor (46864) in Balmora
+        - Status: PENDING manual ESP edit (activate rename conflict with HOTV)
+        - Property in Town edits Balmora
+        - NEED: Conflict check with Property in Town
+
+2. Varo Manor - DOUBLE INSTALLATION DETECTED
+   ✓ Analysis Doc: You have BOTH BCOM v3.8 (Caldera) AND Original v3.6 (S. Pelagiad)
+   ✗ LIVE DOCS: This dual installation is NOT documented
+   → RECOMMENDATION: Verify if both versions are intentional or if one should be disabled
+
+================================================================================
+3. WARES SYSTEM INTEGRATION DETAILS
+================================================================================
+Source: wares_compatibility_analysis.txt (642 lines)
+
+DOCUMENTED IN ANALYSIS BUT MISSING FROM LIVE DOCS:
+
+WARES Ultimate Module Selection Strategy (NOT IN LOAD_ORDER_COMPACT):
+   ✓ Analysis provides detailed module selection logic for:
+     - Wares_Legacy.esp (legacy compatibility)
+     - Wares_npcs.ESP (NPC traders/vendors)
+     - Wares_traders.ESP (vanilla trader integration)
+     - Wares_containers.ESP (container/shop goods)
+     - Wares_vanilla_random_lists.ESP (leveled list integration)
+     - Wares_lists_TD.ESP (Tamriel_Data integration)
+     - Wares_lists_OAAB.ESP (OAAB_Data integration)
+     - Wares_PC_traders.esp, PC_containers.esp, PC_npcs.esp (Project Cyrodiil)
+     - Wares_SHOTN_traders.esp, SHOTN_containers.esp (Sheogorath's Orders)
+   
+   ✗ LIVE DOCS: No comprehensive explanation of which Wares modules to use/load order
+   → RECOMMENDATION: Add Wares module selection guide to load_order_tweaked_compact.txt
+
+WARES-AWARE CONTENT ADDON DOCUMENTATION:
+   ✓ Chalk for Wares (49767)
+     - Main file: Chalk for Wares.esp
+     - Glow file: Glow Chalk for Wares.esp
+     - Improves vanilla Chalk with Wares integration
+     - REQUIREMENT: Chalk30-Base.esp ONLY (NOT Chalk30-Glow.esp)
+     - LOAD ORDER: Chalk30-Base → Chalk for Wares → Glow Chalk for Wares
+   ✗ LIVE DOCS: Partial coverage in load_order_tweaked_compact.txt
+   → RECOMMENDATION: Add complete Chalk for Wares integration guide
+
+================================================================================
+4. VISUALS DECISION POINTS & ACTION ITEMS
+================================================================================
+Source: visuals_action_plan.txt (762 lines)
+
+UNRESOLVED DECISIONS (NOT IN LIVE DOCS):
+
+1. MAGIC ITEM GLOW SELECTION - PENDING DECISION
+   ✓ Options Documented:
+     a) Max Glow (stronger, vivid effects)
+     b) Subtle Magic Glow (subtler, non-obtrusive; 3 variants available)
+   ✓ Current Status: Both installed, choice pending
+   ✗ LIVE DOCS: No decision documented; no conflict flagged
+   → ACTION ITEM: User must choose one; disable the other; add mlox CONFLICT rule
+
+2. WINDOWS GLOW VARIANTS - DECISION PENDING  
+   ✓ Options: Windows Glow vs. Illuminated Windows (place-mod specific)
+   ✓ Status: Multiple variants installed for Suran, Caldera, Mournhold variants
+   ✗ LIVE DOCS: No unified strategy documented
+   → ACTION ITEM: Establish consistent Windows Glow selection
+
+3. CHALK GLOW PROVIDER SELECTION - DECISION PENDING
+   ✓ Options: Chalk30-Glow.esp vs. Glow Chalk for Wares.esp
+   ✓ Status: Both potentially installed
+   ✗ LIVE DOCS: No guidance on which to use
+   → ACTION ITEM: If using Wares, MUST use Glow Chalk for Wares (NOT Chalk30-Glow)
+
+4. GITD PATCH REQUIREMENTS - INCOMPLETE COVERAGE
+   ✓ Analysis identifies: GITD patches needed for Tamriel_Data/TR/White Suran
+   ✗ LIVE DOCS: mlox rules incomplete; missing_patches_ordered.txt suggests gaps
+   → ACTION ITEM: Scan mlox_base for all required GITD patch names; add to missing_patches_ordered.txt
+
+5. SPECIFIC VISUAL MODS WITH UNRESOLVED DETAILS:
+   a) Glow in the Dahrk — Normal/Specular/PBR Maps (Nexus 58029) ⚠️ MISSING FROM LIVE DOCS
+      - Not found in load_order_tweaked_compact.txt
+      - Requires choice: Standard Specular OR True PBR maps
+      - Requires shader config: Rafael's PBR core + SPECULAR_MAP_INTERPRETATION=1 (if specular variant)
+   
+   b) Cutting Room Floor — Corrected Interiors (Nexus 47307) ⚠️ MISSING FROM LIVE DOCS
+      - Fixes interior name / location mismatches with dialogue/voice
+      - REQUIRES: Bloodmoon.esm, Tribunal.esm, MCP recommended
+      - May conflict with other location/quest overhauls
+   
+   c) AATL — An Addendum to Tamrielic Lore (Nexus 50647) ⚠️ MISSING FROM LIVE DOCS
+      - Expands Tamrielic Lore artifact list
+      - Optional HD texture packs (2K/4K) available
+      - Ashfall & Glass Glowset patches available
+      - May conflict with other artifact/quest overhauls
+
+================================================================================
+5. SIXTH HOUSE & MORAG TONG CROSS-COMPATIBILITY ANALYSIS
+================================================================================
+Source: sixth_house_morag_tong_analysis.txt (177 lines)
+
+VERIFIED CROSS-COMPATIBILITY (NOT IN LOAD_ORDER_COMPACT):
+
+SIXTH HOUSE MODS (5 total) - ✅ ZERO CONFLICTS VERIFIED:
+1. Beware the Sixth House (46036) — Global framework
+2. Solthas Sixth House Amulet (52401) — Independent item
+3. Sixth House Pirates (51219) — Independent dungeon  
+4. Sixth House Smugglers (47602) — Independent questline (compatible with Joinable)
+5. Joinable Sixth House - So to Speak (49778) — Main quest faction alternative
+   ✓ Analysis verifies: ALL FIVE mods can coexist with ZERO conflicts
+   ✗ LIVE DOCS: No consolidated cross-compatibility verification
+
+SIXTH HOUSE QUEST EXPANSIONS (3 additional) - PARTIALLY DOCUMENTED:
+1. Morrowind Extended Cut (55615)
+   ✓ Analysis: Merged version with Web of Mephala + BCOM + DSO patches integrated
+   ✗ LIVE DOCS: Patch integration NOT documented
+   → RECOMMENDATION: Document patch integration in load_order_tweaked_compact.txt
+
+2. Mamaea Awakened (46096)
+   ✓ Analysis: Complete Mamaea dungeon overhaul with quest, armor, artifacts
+   ✗ LIVE DOCS: Entry present but interaction with MEC patch NOT mentioned
+   → RECOMMENDATION: Add MEC patch requirement note
+
+3. OAAB - Foyada Mamaea (46424)
+   ✓ Analysis: Exterior landscape complement to Mamaea Awakened
+   ✓ LIVE DOCS: May be documented
+   → RECOMMENDATION: Verify complete cross-reference
+
+MORAG TONG ANALYSIS - SEE: tong_analysis_and_compatibility.txt (separate detailed analysis)
+
+================================================================================
+6. TRAVELLING MERCHANTS INSTALLATION & COMPATIBILITY
+================================================================================
+Source: travelling_merchants_notes.txt
+
+DOCUMENTED GUIDANCE (NOT IN LIVE DOCS):
+
+Travelling Merchants v2.3:
+✓ Nexus: GhanBuriGhan/Cyrano
+✓ Requirements: Tribunal.esm, Bloodmoon.esm
+✓ Main File: Travelling Merchants.esp (line 64)
+✓ BCOM Patch: Travelling Merchants - BCOM Patch.esp (line 65 - load AFTER main)
+   → Patch sources: Nexus 55719 or 51194
+
+✓ Compatibility: Safe with BCOM (patch required); compatible with LGNPC Suran, White Suran 2
+✓ ⚠️ Known OpenMW Bug: v2.3 freezes at NPC "Dalnasa Rathan" near Suran (vanilla engine OK)
+✓ ⚠️ Potential Conflict: New Suran Extended (you don't have it) had conflicts with v2.2
+
+✗ LIVE DOCS: NO documentation entry exists
+→ RECOMMENDATION: Add entry to load_order_tweaked_compact.txt + mlox rules
+
+================================================================================
+7. UNDOCUMENTED MODS INVENTORY RESOLUTION
+================================================================================
+Source: undocumented_mods_inventory.txt (493 lines)
+
+RESEARCH COMPLETION STATUS:
+✓ P0 (Priority 0): ✅ 12 MODS ALL DOCUMENTED - Regional/expansion packs
+   - Ashfront series (2)
+   - Gray North series (2)
+   - Redaynia options (1)
+   - Vennin's Overhauls (7)
+   
+✓ P1 (Priority 1): ✅ AUDIO MODS ALL DOCUMENTED (4 mods)
+   - Character Sound Overhaul (49654)
+   - Enhanced Music Overhaul (55514)
+   - Sea of Sound (45737)
+   - AURA (49654) ⚠️ CONFLICT with Character Sound Overhaul
+
+✓ P2 (Priority 2): ✅ MOSTLY DOCUMENTED
+   - Status: P2 research mostly complete
+
+✓ P3 (Priority 3): ✅ COMPLETE - 11/12 MODS DOCUMENTED
+   - Remaining: MGE XE Shader Pack (custom/local build, low priority)
+
+CRITICAL NOTE: One mod UNCLEAR:
+   - TOTSP_abot_Boats_patch.esp
+   ✓ Analysis: May not be needed for TOTSP 46810 (current version)
+   ✗ mlox shows rule but patch may be legacy/optional
+   → RECOMMENDATION: Test with mod disabled; check if abot Boats (42270) has TOTSP support
+
+================================================================================
+8. REDAYNIA BLOCK LOCATION CHOICE
+================================================================================
+Source: redaynia_block_analysis.txt
+
+USER DECISION REQUIRED - NOT DOCUMENTED IN LIVE DOCS:
+
+Redaynia Regional Overhaul Options (MUTUALLY EXCLUSIVE):
+1. Ashfront Series (2 mods: Nexus 57944, 57947) — INSTALLED
+2. Gray North Series (2 mods: Nexus 49862, 55608) — INSTALLED
+3. Redaynia Restored (Nexus 47646) — INSTALLED
+
+⚠️ PROBLEM: You have ALL THREE options installed
+✓ Analysis provides: Decision matrix with pros/cons for each
+✗ LIVE DOCS: No decision guidance documented
+→ ACTION ITEM: User must choose ONE approach per location; disable others; add mlox CONFLICT rules
+
+================================================================================
+9. MEMENTO MORI & HOLAMAYAN MONASTERY DOCUMENTATION
+================================================================================
+Source: documentation_update_2026_02_06.txt, memento_mori_compatibility_analysis.txt
+
+STATUS: ✅ FULLY INTEGRATED (created 2026-02-06)
+
+Memento Mori (51940):
+✓ Red Mountain ossuaries & lore expansion
+✓ REQUIRES: BCOM patch (Memento Mori - BCOM Patch.ESP)
+✓ Rocky Red Mountain compatibility: MUST use Nexus 53398 variant
+✓ Extended Cut compatibility: Patch available (confirmed)
+✓ Cross-mods verified: Julan, Ghostfence CAGE, all Ashlands Block (18 total mods)
+✓ STATUS: Fully documented in all live docs
+
+Holamayan Monastery Replacer (RR Mod Series - Nexus 43524):
+✓ Tribunal quest compatible
+✓ Holidays Across Tamriel patch requirements documented
+✓ STATUS: Documentation created but may need life doc integration
+
+================================================================================
+10. DOCUMENTATION GAPS & INTEGRATION NEEDS
+================================================================================
+
+HIGHEST PRIORITY ADDITIONS NEEDED IN LIVE DOCS:
+
+1. ⚠️ CRITICAL: Property in Town (57159)
+   - Add comprehensive entry to load_order_tweaked_compact.txt
+   - Document all 19 home locations
+   - Flag potential conflicts with Varo Manor x2, Banshee, Pillow Mage
+   - Add mlox patches needed for town overhauls
+
+2. ⚠️ CRITICAL: Wares Module Selection Guide
+   - Document which Wares_*.esp files to use
+   - Explain Wares-aware addon integration (Chalk for Wares, etc.)
+   - Add load order rules to mlox_user_suggested.txt
+
+3. ⚠️ HIGH: Redaynia Location Decision
+   - Document user choice (Ashfront vs. Gray North vs. Restored)
+   - Add CONFLICT rule to mlox
+
+4. ⚠️ HIGH: Visuals Decisions (Magic Glow, Windows Glow, Chalk Glow)
+   - Document selection
+   - Add CONFLICT rules to mlox
+   - Add to load_order_tweaked_compact.txt
+
+5. MEDIUM: Quest Mods Compatibility Details
+   - Sotha Sil Treasure Hunts 1 & 2 (57567, 57580)
+   - The Scent of Suspicion (55529)
+   - Therana vs Trerayna (49332)
+   - (+15 more from pending analysis)
+
+6. MEDIUM: Travelling Merchants (v2.3) Documentation
+   - Add comprehensive entry
+   - Document BCOM patch requirement
+   - Add OpenMW bug warning
+
+7. MEDIUM: Visual Mods Missing from Live Docs
+   - Glow in the Dahrk — Normal/Specular/PBR Maps (58029)
+   - Cutting Room Floor (47307)
+   - AATL — An Addendum to Tamrielic Lore (50647)
+
+8. LOW: TOTSP Boats Patch Verification
+   - Test TOTSP_abot_Boats_patch.esp necessity
+   - Confirm if abot Boats 42270 has native TOTSP support
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Analysis Documents Scanned: 12 major files
+Extra Information Found: ~60+ documentation items not in live docs
+Critical Issues Identified: 2 (Property in Town, Redaynia choice)
+High Priority Gaps: 4 (Wares selection, Visuals decisions)
+Medium Priority Gaps: ~20 (Quest details, missing visual mods)
+Documentation Effort: ~5-10 entries recommended for live docs
+
+Status: Information audit COMPLETE
+Recommendations: Provided above for user prioritization
+Next Step: User can guide which gaps to fill first
+
+================================================================================

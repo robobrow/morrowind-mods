@@ -1,0 +1,1 @@
+$R->delete({f=>'script'});

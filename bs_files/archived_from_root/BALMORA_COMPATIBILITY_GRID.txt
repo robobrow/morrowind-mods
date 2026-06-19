@@ -1,0 +1,352 @@
+════════════════════════════════════════════════════════════════════════════════════
+BALMORA MODS - DETAILED COMPATIBILITY GRID
+════════════════════════════════════════════════════════════════════════════════════
+
+COMPATIBILITY MATRIX (✓ = Compatible | ✗ = Incompatible | ~ = With Workaround)
+
+MOD PAIRS:
+─────────────────────────────────────────────────────────────────────────────────────
+
+                          | OLOB | BGE | Grav | S.Wall | Bath | Boat | Apt | Exq | Gild | Dune | Bells
+────────────────────────────┼──────┼─────┼──────┼────────┼──────┼──────┼─────┼─────┼──────┼──────┼──────
+OLOB                        |  —   | ✓   | ✓    | ✓~*   | ✓    | ✓    | ✓   | ✓   | ✓    | ✓    | ✓~
+BGE                         | ✓    |  —  | ✓    | ✓      | ✓    | ✓    | ✓   | ✓   | ✓    | ✓    | ✓
+Balmora Gravemarket         | ✓    | ✓   |  —   | ✓      | ✓    | ✓    | ✓   | ✓   | ✓    | ✓    | ✓
+Balmora - South Wall TG     | ✓~   | ✓   | ✓    |  —     | ✓    | ✓    | ✓   | ✓   | ✓    | ✓    | ✓
+Bathhouse - Revisited       | ✓    | ✓   | ✓    | ✓      |  —   | ✓    | ✓   | ✓   | ✓    | ✓    | ✓
+Boat Service                | ✓    | ✓   | ✓    | ✓      | ✓    |  —   | ✓   | ✓   | ✓    | ✓    | ✓
+Moriel Apartment            | ✓    | ✓   | ✓    | ✓      | ✓    | ✓    |  —  | ✓   | ✓    | ✓    | ✓
+Exquisite Clothier          | ✓    | ✓   | ✓    | ✓      | ✓    | ✓    | ✓   |  —  | ✓    | ✓    | ✓
+Gildergreen of Balmora      | ✓    | ✓   | ✓    | ✓      | ✓    | ✓    | ✓   | ✓   |  —   | ✓    | ✓
+Dune Balmora                | ✓    | ✓   | ✓    | ✓      | ✓    | ✓    | ✓   | ✓   | ✓    |  —   | ✓
+Bell Towers - Balmora       | ✓~   | ✓   | ✓    | ✓      | ✓    | ✓    | ✓   | ✓   | ✓    | ✓    |  —
+────────────────────────────┴──────┴─────┴──────┴────────┴──────┴──────┴─────┴─────┴──────┴──────┴──────
+
+KEY:
+  ✓ = Fully compatible
+  ✗ = Incompatible (cannot use together)
+  ~ = Compatible with workaround
+  —= Self (N/A)
+
+DETAILED NOTES ON COMPATIBILITY:
+─────────────────────────────────────────────────────────────────────────────────────
+
+1. OLOB ↔ South Wall TG Hideout (~):
+   - OLOB has its own South Wall variant built-in
+   - Use OLOB's version INSTEAD of standalone South Wall mod
+   - Standalone South Wall will override OLOB's version if loaded after
+
+2. OLOB ↔ Bell Towers (~) :
+   - Both modify Balmora exterior (tower placement)
+   - Fully compatible, but choose one variant:
+     * Use Vanilla Bell Towers (no TR/OAAB deps)
+     * If using Lucevar's OLOB addon patches, compatibility maintained
+   - Load Bell Towers AFTER OLOB for proper placement
+
+3. BGE ↔ BCOM (✗) - BUT WORKAROUND AVAILABLE (~):
+   - BGE internally conflicts because BCOM includes older BGE version
+   - RESOLUTION: Run included .bat script to delete BCOM guild cells
+   - Alternative: Don't use BCOM; use OLOB instead (which is superior)
+
+4. South Wall ↔ Bards of Vvardenfell (~):
+   - Both touch courtesan/entertainment content
+   - LOAD SOUTH WALL BEFORE BARDS
+
+5. All other Balmora mods (✓):
+   - Fully compatible with each other
+   - Follow recommended load order sequence (see main matrix)
+
+CELL EDIT OVERLAP ANALYSIS:
+─────────────────────────────────────────────────────────────────────────────────────
+
+CELLS EDITED BY MULTIPLE MODS (Load Order Matters):
+────────────────────────────────────────────────────────────────────────────────────
+
+CELL: Balmora, Eight Plates
+  Primary Editor (LOAD FIRST):    OLOB
+  Secondary Editors:              (none - OLOB is definitive)
+  Load Order Impact:              HIGH (interior redesign)
+  Resolution:                     OLOB's version used (comprehensive redesign)
+
+CELL: Balmora, Guild of Fighters
+  Primary Editors:                OLOB, BGE
+  Load Order:                     OLOB → BGE (BGE should win for quests)
+  Load Order Impact:              HIGH (both heavily edit interior)
+  Resolution:                     Load BGE AFTER OLOB so BGE dialogue/quests override
+  Notes:                          BGE adds Marsh-Axe quest; must load after OLOB
+
+CELL: Balmora, Guild of Mages
+  Primary Editors:                OLOB, BGE
+  Load Order:                     OLOB → BGE (BGE should win)
+  Load Order Impact:              HIGH (both heavily edit interior)
+  Resolution:                     Load BGE AFTER OLOB for quest functionality
+  Notes:                          BGE adds guild dispute quest and library
+
+CELL: Balmora, Temple of Tribunal
+  Primary Editor:                 OLOB
+  Secondary Editor:               BGE (small reading room only)
+  Load Order Impact:              LOW (BGE change is minor)
+  Resolution:                     Either order works; BGE after OLOB recommended
+
+CELL: Balmora, South Wall Cornerclub
+  Primary Editors:                OLOB (built-in), Balmora - South Wall TG Hideout
+  Load Order:                     OLOB version (FIRST) → South Wall override if added after
+  Load Order Impact:              HIGH
+  Resolution:                     Use ONLY OLOB's version; don't add standalone mod
+
+CELL: Balmora, Lucky Lockup Inn
+  Primary Editor:                 OLOB (incorporates Livelier Lucky Lockup)
+  Secondary Editor:               (none active)
+  Load Order Impact:              LOW
+  Resolution:                     OLOB definitive; no conflicts
+
+CELL: Balmora, Hlaalu Council Manor (and interiors)
+  Primary Editor:                 OLOB (NEW)
+  Secondary Editors:              (none - OLOB only)
+  Load Order Impact:              HIGH (new/redesigned structure)
+  Resolution:                     OLOB definitive
+
+CELL: Balmora, Morag Tong headquarters
+  Primary Editor:                 OLOB (NEW interior)
+  Secondary Editors:              (none)
+  Load Order Impact:              HIGH
+  Resolution:                     OLOB definitive
+
+NEW CELLS ADDED (No overlap):
+────────────────────────────────────────────────────────────────────────────────────
+
+CELL: Balmora, Bathhouse
+  Created by:                     Balmora Bathhouse - Revisited
+  Conflicts:                      NONE (new cell, no overlap)
+  Load Order Requirement:         None (doesn't edit existing cells)
+
+CELL: Balmora, Gravemarket
+  Created by:                     Balmora Gravemarket
+  Conflicts:                      NONE (new cell)
+  Load Order Requirement:         None
+
+CELL: Balmora, Apartment For Rent
+  Created by:                     Moriel Balmora Apartment
+  Conflicts:                      NONE (new cell)
+  Load Order Requirement:         None
+
+────────────────────────────────────────────────────────────────────────────────────
+
+CELL EDIT SUMMARY TABLE:
+─────────────────────────────────────────────────────────────────────────────────────
+
+CELL NAME                              | TOTAL EDITORS | PRIMARY | OVERRIDE? | CONFLICT LEVEL
+─────────────────────────────────────────┼───────────────┼─────────┼───────────┼──────────────
+Balmora (exterior)                       | 3-4           | OLOB    | YES       | HIGH
+Balmora, Eight Plates                   | 1             | OLOB    | N/A       | LOW
+Balmora, Eight Plates - Upstairs        | 1             | OLOB    | N/A       | LOW
+Balmora, Guild of Fighters              | 2             | OLOB→BGE| YES       | HIGH
+Balmora, Guild of Mages                 | 2             | OLOB→BGE| YES       | HIGH
+Balmora, Temple of Tribunal             | 2             | OLOB    | Minor     | LOW
+Balmora, South Wall Cornerclub          | 2             | OLOB    | YES       | HIGH
+Balmora, Hlaalu Council Manor           | 1             | OLOB    | N/A       | N/A
+Balmora, Morag Tong headquarters        | 1             | OLOB    | N/A       | N/A
+Balmora, Lucky Lockup                   | 1             | OLOB    | N/A       | N/A
+Balmora, Council Club                   | 1             | OLOB    | N/A       | N/A
+Balmora Docks                           | 1             | OLOB    | N/A       | N/A
+────────────────────────────────────────┴───────────────┴─────────┴───────────┴──────────────
+[NEW CELLS - no overlap]:
+Balmora, Bathhouse                      | 1             | Bathhouse | N/A      | NONE
+Balmora, Gravemarket                    | 1             | Gravemarket | N/A    | NONE
+Balmora, Apartment For Rent             | 1             | Moriel    | N/A      | NONE
+─────────────────────────────────────────┴───────────────┴─────────┴───────────┴──────────────
+
+STRATEGIC LOAD ORDER RECOMMENDATIONS:
+─────────────────────────────────────────────────────────────────────────────────────
+
+SCENARIO A: Maximum Compatibility (Clean Setup)
+─────────────────────────────────────────────────
+
+For a user wanting NO conflicts and maximum mod compatibility:
+
+STEP 1: Data Packs
+  → OAAB_Data.esm
+  → Tamriel_Data.esm
+
+STEP 2: Core Balmora (_LOAD THIS FIRST AMONG BALMORA MODS_)
+  → Odai - Lifeblood of Balmora.esp (OLOB base)
+
+STEP 3: OLOB Addons
+  → OLOB addon variants (dialogue, water mill, merchants, etc.)
+
+STEP 4: Secondary Location Mods (AFTER OLOB)
+  → Balmora Guilds Expanded.ESP [✓ MUST LOAD AFTER OLOB]
+  → Balmora Gravemarket.ESP
+  → Balmora Bathhouse 1.03.esp
+  → GildergreenOfBalmora.esp
+  → Moriel_Balmora_Apartment.ESP
+
+STEP 5: Merchants & Minor Additions
+  → Joanna, better clothier in balmora.ESP
+  → Balmora Wells.ESP (if Ashfall)
+
+STEP 6: Aesthetics & Patches
+  → BalmoraHighTownBell.ESP (Vanilla variant - no TR/OAAB deps)
+  → Julan and Balmora Gravemarket.ESP (if Julan)
+
+RESULT: ~13 mods, zero conflicts, complete coverage
+────────────────────────────────────────────────────────────────────────────────────
+
+SCENARIO B: Adding Patches & Optional Mods
+─────────────────────────────────────────────
+
+For users wanting extras (quests, patches, optional variants):
+
+[Follow Scenario A, then add:]
+
+STEP 7: Optional Quest/Gameplay Mods
+  → A Cold Cell - A Quest Mod.esp (Balmora murder mystery)
+  → Taddeus_Foods_of_Tamriel - Balmora Waterworks Edit.esp (if using Waterworks)
+  → Realistic Repair - Add-on.esp (with compatibility testing)
+
+STEP 8: Plugin-less (Load-order Independent)
+  → Dune Balmora (texture pack - can go anywhere)
+
+RESULT: ~16 mods, near-zero conflicts, maximum content
+────────────────────────────────────────────────────────────────────────────────────
+
+SCENARIO C: Minimal Setup (Just OLOB)
+───────────────────────────────────────
+
+For users wanting maximum performance with solid Balmora coverage:
+
+STEP 1: Data Packs
+  → OAAB_Data.esm
+  → Tamriel_Data.esm
+
+STEP 2: Core only
+  → Odai - Lifeblood of Balmora.esp
+
+STEP 3: Maybe One Secondary
+  → Balmora Guilds Expanded.ESP (optional)
+
+RESULT: 3-4 mods, zero conflicts, significant impact
+────────────────────────────────────────────────────────────────────────────────────
+
+SCENARIO D: Rival Overhaul Comparison (NOT RECOMMENDED)
+──────────────────────────────────────────────────────────
+
+*(What NOT to do - included for reference)*
+
+If using BCOM instead of OLOB:
+  [INCOMPATIBLE CHAIN]
+  ✗ BCOM (Nexus 49231) conflicts with:
+    - BGE (older version included in BCOM, modified)
+      → SOLUTION: Run .bat script to delete guild cells from BCOM
+  ✗ BCOM replaces many OLOB mods' functionality
+      → SOLUTION: Either use BCOM OR use standalone mods + OLOB (better choice)
+
+Recommendation: Use OLOB standalone setup (superior to BCOM)
+────────────────────────────────────────────────────────────────────────────────────
+
+DEPENDENCY VERIFICATION CHECKLIST:
+─────────────────────────────────────────────────────────────────────────────────────
+
+Before finalizing load order, verify:
+
+TIER 0 DEPS (Required for ANY Balmora mod):
+  ✓ Morrowind (base game)
+  ✓ Tribunal (required by many mods, esp. Moriel Apartment)
+  ✓ Bloodmoon (optional, but recommended)
+
+TIER 1 DEPS (Core Balmora mod data):
+  ✓ OAAB_Data (required by OLOB, BGE, Gravemarket, Bell Towers BCOM variant)
+  ✓ Tamriel_Data (required by OLOB dialogue, BGE, Gravemarket)
+  ✓ Tamriel Rebuilt (required by Bell Towers BCOM variant only)
+
+TIER 2 DEPS (Optional enhancers):
+  ✓ Necessities of Morrowind (optional - Moriel Apartment oven only)
+  ✓ Ashfall (optional - Balmora Wells only)
+  ✓ Better Heads (optional - Joanna appearance only)
+  ✓ Patch for Purists (optional - OLOB PfP variant)
+
+VERIFICATION:
+  [ ] OAAB_Data.esm present in load order? (before OLOB)
+  [ ] Tamriel_Data.esm present in load order? (before OLOB)
+  [ ] Tribunal.esm active? (for Moriel Apartment + others)
+  [ ] Bloodmoon.esm active? (recommended)
+  [ ] OLOB before all secondary Balmora mods?
+  [ ] BGE after OLOB (if adding BGE)?
+  [ ] All required masters resolved? (check warnings in load order)
+
+════════════════════════════════════════════════════════════════════════════════════
+
+RECOMMENDED FINAL LOAD ORDER (Your Setup Optimization)
+═══════════════════════════════════════════════════════════════════════════════════
+
+Your Current Installation Analysis:
+────────────────────────────────────────────────────────────────────────────────────
+
+MODS CURRENTLY ACTIVE (from modlist.txt + loadorder.txt):
+  • Moriel Balmora Apartment (Line 206, Nexus 42836)
+  • Dune Balmora (Line 207, Nexus 54464)
+  • Balmora Bathhouse - Revisited (Line 209, Nexus 56720)
+  • Balmora - South Wall - A Thieves Guild Hideout (Line 211, Nexus 54849)
+  • Balmora Boat Service (Line 212, Nexus 55519)
+  • Gildergreen of Balmora (Line 213, Nexus 48680)
+  • Exquisite clothing merchant in Balmora... (Line 214, Nexus 50718)
+  • Balmora Guilds Expanded (Line 215, Nexus 46859)
+  • Balmora Gravemarket (Line 219, Nexus 51696)
+  • Odai - Lifeblood of Balmora (Line 221, Nexus 55454)
+  • Bell Towers of Vvardenfell - Balmora Bell Patch (Line 508, Nexus 52523)
+
+PLUGIN FILES DETECTED (loadorder.txt):
+  • Balmora Guilds Expanded.ESP (Line 117)
+  • Balmora Wells.ESP (Line 274)
+  • Odai - Lifeblood of Balmora.esp (Line 327)
+  • BalmoraGravemarket.ESP / Balmora Gravemarket.ESP (Lines 331-332)
+  • Joanna, better clothier in balmora.ESP (Line 336)
+  • GildergreenOfBalmora.esp (Line 337)
+  • Balmora Bathhouse 1.03.esp (Line 341)
+  • Moriel_Balmora_Apartment.ESP (Line 342)
+  • BalmoraHighTownBell.ESP (Line 344)
+  • Julan and Balmora Gravemarket.ESP (Line 698)
+
+CURRENT STATUS: ✓ GOOD - Most mods present; proper load order mostly observed
+
+OPTIMIZATION OPPORTUNITIES:
+────────────────────────────────────────────────────────────────────────────────────
+
+1. VERIFY LOAD ORDER (Plugin files):
+   Current order (from loadorder.txt):
+     ✓ Balmora Guilds Expanded.ESP (Line 117)
+     ✓ Balmora Wells.ESP (Line 274)
+     ✓ Odai - Lifeblood of Balmora.esp (Line 327) [SHOULD BE FIRST]
+     ✓ Balmora Gravemarket.ESP (Lines 331-332)
+     ✓ Joanna, better clothier in balmora.ESP (Line 336)
+     ✓ GildergreenOfBalmora.esp (Line 337)
+     ✓ Balmora Bathhouse 1.03.esp (Line 341)
+     ✓ Moriel_Balmora_Apartment.ESP (Line 342)
+     ✓ BalmoraHighTownBell.ESP (Line 344)
+     ✓ Julan and Balmora Gravemarket.ESP (Line 698)
+
+   ISSUE IDENTIFIED:
+   - OLOB (Line 327) should load BEFORE BGE (Line 117)
+   - CORRECT ORDER: OLOB → BGE → Others
+   - CURRENT: BGE appears BEFORE OLOB in some sections
+
+   RECOMMENDATION: Move Odai - Lifeblood of Balmora.esp to Line 117 (first among Balmora plugins)
+
+2. MISSING OLOB ADDONS:
+   Your setup has base OLOB but may lack addon variants
+   RECOMMENDATION: Download OLOB addons (Nexus 55536) for:
+     - Lucevar patches (bug fixes, 20+ compatibility patches)
+     - Dialogue addon (optional, landscape-aware dialogue)
+     - Water Mill addon (optional, mill/bridges restoration)
+     - Merchants addon (optional, merchant distribution)
+
+3. MISSING MODS (Not yet Installed):
+   • A Cold Cell - A Quest Mod (Nexus 52832) - Balmora murder mystery
+   • Realistic Repair - Add-on - Check for Balmora compatibility
+   • Taddeus_Foods_of_Tamriel - Balmora Waterworks Edit (patch variant only if using Waterworks)
+
+4. DUPLICATE ENTRIES:
+   Appears to be duplicate Gravemarket entries (Lines 331-332)
+   RECOMMENDATION: Keep only ONE: "Balmora Gravemarket.ESP"
+
+════════════════════════════════════════════════════════════════════════════════════

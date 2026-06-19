@@ -1,0 +1,492 @@
+UNDOCUMENTED MODS INVENTORY
+===========================
+Date: 2026-02-10 (Updated: P3 Nexus research COMPLETE - 11/12 mods documented via local meta/readmes)
+Status: ACTIVE - P3 Research Complete
+Install Base: 697 mods total
+
+This file tracks mods from the installed list that are either:
+1. Not documented in load_order_tweaked_compact.txt
+2. Missing from nexus_id_database.txt
+3. Have incomplete Nexus ID information
+4. Lack conflict/compatibility analysis
+
+Total gaps identified: 1 mod remaining (MGE XE Shader Pack - custom/local build, low priority)
+Research phases: P0 (✅ RESOLVED), P1 (✅ DOCUMENTED), P2 (✅ MOSTLY DOCUMENTED), P3 (✅ COMPLETE - 11/12 mods documented)
+
+================================================================================
+PRIORITY 0 - COMPLETE & RESOLVED ✅
+================================================================================
+
+All 12 P0 mods DOCUMENTED via local MO2 meta.ini extraction (Feb 6, 2026):
+
+ASHFRONT SERIES (2 mods) ✅
+- Ashfront - Sheogorad (Nexus 57944) — DOCUMENTED
+- Ashfront - Ruined Redaynia (Nexus 57947) — DOCUMENTED
+
+GRAY NORTH SERIES (2 mods) ✅
+- Gray North - Ruined Redaynia (Nexus 49862) — DOCUMENTED [DEPRECATED]
+- Gray North - Ruined Redaynia - Dungeon Only (Nexus 55608) — DOCUMENTED
+
+REDAYNIA RESOLVED (1 mod) ✅
+- Redaynia Restored (Nexus 47646) — DOCUMENTED [ALTERNATIVE PHILOSOPHY]
+
+VENNIN'S OVERHAULS SERIES (7 mods) ✅
+- Vennin's Addamasartus Overhaul (Nexus 52420) — DOCUMENTED
+- Vennin's Ulummusa Overhaul (Nexus 52699) — DOCUMENTED
+- Vennin's Shal Overhaul (Nexus 52719) — DOCUMENTED
+- Vennin's Pulk Overhaul (Nexus 52616) — DOCUMENTED
+- Vennin's Mannammu Overhaul (Nexus 58028) — DOCUMENTED
+- Vennin's Abernanit Overhaul (Nexus 52457) — DOCUMENTED
+- Vennin's Punabi Overhaul (Nexus 57134) — DOCUMENTED
+
+DOCUMENTATION REFERENCES:
+→ p0_nexus_ids_compiled.txt (full metadata + compatibility analysis)
+→ redaynia_block_analysis.txt (decision matrix + action plan)
+→ nexus_id_database.txt (lookup table entries added)
+
+ACTION REQUIRED:
+→ User must choose Redaynia implementation (Ashfront OR Alternative)
+→ Disable conflicting mods based on choice
+→ See redaynia_block_analysis.txt for detailed options
+
+================================================================================
+   Type: Dungeon overhaul
+   Status: NOT IN DOCS
+
+5. Vennin's Mannammu Overhaul
+   Nexus ID: [SEARCHING]
+   Type: Dungeon overhaul
+   Status: NOT IN DOCS
+
+6. Vennin's Abernanit Overhaul
+   Nexus ID: [SEARCHING]
+   Type: Dungeon overhaul
+   Status: NOT IN DOCS
+
+7. Vennin's Punabi Overhaul
+   Nexus ID: [SEARCHING]
+   Type: Dungeon overhaul
+   Status: NOT IN DOCS
+
+
+RELATED PATCHES
+---------------
+- Patch - Vennin's Addamasartus Overhaul and 1John418 Help a Khajiit reach the City of Good People
+  Status: In your install list; patch for compatibility between two mods
+  Nexus IDs needed: Both mods' IDs
+
+
+================================================================================
+PRIORITY 1 - AUDIO/MUSIC DOCUMENTATION ✅
+================================================================================
+
+AUDIO MODS (4 mods) — DOCUMENTED ✅
+----------------------------
+All P1 audio mods now documented via local metadata extraction from C:\Games\Morrowind mods\Mods
+See p1_audio_mods_research.txt for comprehensive research summary.
+
+1. Character Sound Overhaul (v2.3.0.0) ✅ IN DOCS
+   Nexus ID: 49654
+   Type: MWSE-based sound overhaul (Lua scripting)
+   Status: IN DOCS + load_order_tweaked_compact.txt
+   Confidence: HIGH (mature, widely used)
+   ⚠️ CRITICAL: Conflicts with AURA (49654) — Choose ONE, not both
+   Requirements: MGE XE (41102)
+   MCM: YES (customizable)
+   Coverage: 20+ mods supported
+   Installation: Mod manager or manual Data Files drop
+
+2. Enhanced Music Overhaul (d2025.6.13.0) ✅ IN DOCS
+   Nexus ID: 55514
+   Type: Direct music file replacement (mp3 enhancement)
+   Status: IN DOCS + load_order_tweaked_compact.txt
+   Confidence: MEDIUM-HIGH (simple replacement, effective)
+   ⚠️ BACKUP REQUIRED: Files directly replaced (irreversible without backup)
+   Requirements: None (direct file replacement)
+   Process: Normalization + compression + re-normalization
+   Installation: Drag/drop into Music folder (replaces originals)
+
+3. Sea of Sound (v0.2.0.0) ✅ IN DOCS
+   Nexus ID: 45737
+   Type: Ambient sound replacement (water, waterfalls, underwater)
+   Status: IN DOCS + load_order_tweaked_compact.txt
+   Confidence: MEDIUM (minor audio replacement, low conflict)
+   Requirements: None (sound-only)
+   Files replaced: undrwatr.wav, watr_wave.wav, watrfallSML.wav
+   Installation: Rename originals, drop Sound folder into Data Files
+
+4. Soule Sounds - TR Playlists (v1.2.0.0) ✅ IN DOCS [DUPLICATE - DISABLE]
+   Nexus ID: 53234
+   Type: MUSE config files + music framework
+   Status: IN DOCS (but see item 5 below)
+   Confidence: HIGH (but version conflict)
+   ⚠️ CRITICAL: DUPLICATE of v1.3 below — Keep v1.3, disable v1.2
+   Requirements: MWSE + MUSE (46200)
+   Load order: AFTER MUSE in install order
+   Action: DISABLE v1.2 (keep v1.3 instead)
+
+5. Soule Sounds for Morrowind - Playlists (v1.3.0.0) ✅ IN DOCS [KEEP THIS]
+   Nexus ID: 53234 (same mod, newer version)
+   Type: MUSE config files + music framework
+   Status: IN DOCS + load_order_tweaked_compact.txt
+   Confidence: HIGH (mature, comprehensive, stable)
+   Version: 1.3.0.0 (Jan 2025, newest)
+   ✅ KEEP THIS VERSION (v1.3 supersedes v1.2)
+   Requirements: MWSE + MUSE (46200)
+   Load order: AFTER MUSE in install order
+   Config coverage: 7 dungeon types, 9 town groups, 22 unique cells, 7 enemy types
+   TR mainland support: YES (with playlists)
+
+CRITICAL CONFLICTS:
+  ⚠️ CSO (49654) vs AURA (48255): Choose ONE (both NPC sound systems)
+  ⚠️ Soule Sounds v1.2 vs v1.3: DUPLICATE — Keep v1.3, disable v1.2
+
+REFERENCES:
+→ p1_audio_mods_research.txt — Comprehensive local documentation
+→ load_order_tweaked_compact.txt — Detailed entries with test checklists
+→ nexus_id_database.txt — Updated Nexus ID lookups
+
+DOCUMENTATION REFERENCE:
+→ shader_and_audio_block_instructions.txt — AUDIO MODS section (lines 364+)
+→ nexus_id_database.txt — Audio mods Nexus IDs
+→ mlox_user_suggested.txt — Audio conflict rules
+
+
+================================================================================
+PRIORITY 2 - SHADER/GRAPHICS DOCUMENTATION
+================================================================================
+
+SHADER MODS (12+ mods)
+----------------------
+
+1. Xerlut Shaders
+   Nexus ID: [SEARCHING] — NOTE: Different from XERO-lut (53235); different mod
+   Type: MGE XE shader compilation
+   Status: NOT IN DOCS
+   Action: FETCH & ANALYZE for conflicts/redundancy with other shaders
+   Fetch status: PENDING
+
+2. Apels GammaCorrection Shader Fixed
+   Nexus ID: 45265 ✅ [FOUND in shader_block_instructions.txt]
+   Type: Legacy shader (recompiled/fixed)
+   Status: Minimal entry in load_order_tweaked_compact.txt (line 633)
+   Action: Document load order, conflicts with other gamma shaders
+   Fetch status: COMPLETE (meta available)
+
+3. Morrowind Graphics Guide Shaders
+   Nexus ID: 46158 ✅ [FOUND]\n   Version: Complete shader suite
+   Type: Shader compilation/enhancement pack
+   Description: Complete shader suite with 5 key components: (1) Upgraded SSAO (increased strength + accurate sampling), (2) Reconfigured MGE sunshafts (volumetric lighting + sun glare), (3) Alternate bloom shader (clean highlights + sunshaft enhancement), (4) MGE HDR tweaked (stark contrasts without over/underexposure), (5) MGG Lighting (darker nights/interiors/weather). Made for Morrowind Graphics Guide but works with any install.
+   Installation: Extract to Morrowind folder; optional MGE XE settings: Quadratic 2.619, Linear 0, Constant 0.382
+   Status: NOW DOCUMENTED
+   Fetch status: COMPLETE (user-provided)
+
+4. STEP Shaders Compilation 1.2
+   Nexus ID: 45257 ✅ [FOUND in shader_block_instructions.txt]
+   Type: Official STEP shader pack (2018, legacy)
+   Status: NOT RECOMMENDED; conflicts with Ultra Bloom per shader_block_instructions.txt
+   Action: VERIFY if still installed; likely can be removed
+   Fetch status: COMPLETE (documented as deprecated)
+
+5. The Bauglette Palette for MGE XE
+   Nexus ID: 44316 ✅ [FOUND in shader_block_instructions.txt]
+   Type: Color palette shader
+   Status: RECOMMENDED; core shader in deployment guide
+   Fetch status: COMPLETE
+
+6. Ultra Bloom
+   Nexus ID: 57438 ✅ [FOUND in shader_block_instructions.txt]
+   Type: Bloom shader (modern)
+   Status: RECOMMENDED; core shader in deployment guide
+   Fetch status: COMPLETE
+
+7. XERO-lut (Light Interiors Only)
+   Nexus ID: 53235 ✅ [FOUND - from Publicola's Misc Mod Emporium]
+   Type: LUT post-processor shader (interior-only variant)
+   Source: Publicola's Misc Mod Emporium (umbrella mod page)
+   Description: Interior-only LUT shader by XeroFoxx (2020); Publicola version adds exterior-disable flag for fps optimization
+   Status: Already documented in shader_block_instructions.txt
+   Fetch status: COMPLETE
+   Action: Cross-reference Publicola's Misc Mod Emporium (53235) for details
+
+9. **Publicola's Misc Mod Emporium (53235)** ✅ [UMBRELLA MOD - COMPREHENSIVE]
+   Nexus ID: 53235
+   Type: Umbrella mod collection (mesh fixes, texture repacks, presets, patches, edits)
+   Author: Publicola
+   Status: DOCUMENTED
+   Contains: 20+ individual files including:
+   - Mesh Fixes: Better Robes TR, Dr_Data
+   - Texture Repacks: High-Quality Doors
+   - Weather/Lighting Presets: Creeping Blight, Weather Adjuster, XeroLut Shader
+   - Mod Edits: Cephalopod Pauldron Rework, Know Thy Ancestors fixes, OAAB Winged Twilight, etc.
+   - Compatibility Patches: BCOM patches, SGOTN edits, RoHT compatibility
+   Key Patches: Vality's Bitter Coast (BCOM + Legion), RoHT Tel Llarelah (SGOTN), OAAB Shipwrecks (SGOTN), Ancient Foes (SGOTN)
+   Fetch status: COMPLETE (user-provided)
+   Action: Reference as source for multiple nested components already documented separately
+
+8. Underwater Effects Vurt (Bluer Horizon)
+   Nexus ID: 31051 ✅ [FOUND in shader_block_instructions.txt]
+   Type: Water/underwater shader
+   Status: RECOMMENDED primary water shader
+   Fetch status: COMPLETE
+
+9-11. Water shader variants (Krokantor, Enhanced Water Shader for MGE XE, Improved Water Shader)
+   Status: Documented in shader_block_instructions.txt as alternatives/not recommended
+   Fetch status: Cross-reference shader_block_instructions.txt line ~54
+   Action: Review deployment guide for details
+
+12. MGE XE Shader Pack
+   Nexus ID: None (GitHub — Morrowind Sharp)
+   Source: GitHub LucasDelfino92/morrowindsharp
+   Type: Custom shader collection (GitHub-distributed)
+   Status: Documented in shader_block_instructions.txt
+   Installation: Extract, remove MWSE folder, install "00 Core" only via BAIN
+   Fetch status: COMPLETE (GitHub source)
+   Action: Reference shader_block_instructions.txt line ~118
+
+REFERENCE: shader_block_instructions.txt contains complete shader decision tree & deployment guide with all 8 shader mods documented
+
+REFERENCE: shader_block_instructions.txt (lines 1-100+) contains complete shader decision tree & deployment guide
+
+
+================================================================================
+PRIORITY 3 - REMAINING GAPS (1 mod - Custom shader pack)
+================================================================================
+
+ITEM/DECORATIVE MODS (9 mods - DOCUMENTED via meta.ini & local readmes)
+------------------------------------------------------
+
+1. Morrowind Trading Cards
+   Nexus ID: 43202 [DOCUMENTED]
+   Version: 1.5.2.0
+   Type: Collectible/Quest addon
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+2. Marbles of Morrowind
+   Nexus ID: 52811 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Collectible items
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+3. RF-Real Furniture
+   Nexus ID: 57632 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Furniture replacer/additions
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+4. Decorative Candles
+   Nexus ID: 52216 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Decorative
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+5. Vidi's Velvet Vesture
+   Nexus ID: 53017 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Clothing/Armor replacer
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+6. Luxurious Luminescence
+   Nexus ID: 52102 [DOCUMENTED]
+   Version: 0.44.0.0
+   Type: Lighting/decorative
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+7. Shinies
+   Nexus ID: 48903 [DOCUMENTED]
+   Version: 1.8.0.0
+   Type: Visual enhancement
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+8. Melchior's Magnificent Manuscripts
+   Nexus ID: 45626 [DOCUMENTED]
+   Version: 1.3.0.0
+   Type: Book/item replacer
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+9. Interesting Urns
+   Nexus ID: 56694 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Container/decorative replacer
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+DAGON FEL VARIANTS (2 mods - DOCUMENTED via meta.ini)
+-----------------------------------------------------
+
+1. Dagon Fel - Barber Shop
+   Nexus ID: 51270 [DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Location addition
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+2. Nordic Dagon Fel
+   Nexus ID: 49603 [DOCUMENTED]
+   Version: 1.3.0.0 (newest: 1.4.0.0)
+   Type: Location overhaul
+   Action: ✅ COMPLETE - Added to nexus_id_database.txt (2026-02-10)
+
+CUSTOM/UNDOCUMENTED ASSET MOD (1 mod)
+--------------------------------------
+
+1. MGE XE Shader Pack
+   Nexus ID: None (Custom/local build)
+   Type: Multi-shader compilation
+   Status: No Nexus documentation available
+   Action: LOW priority - has local metadata, investigate shader .fx conflicts if needed
+
+
+KHUUL VARIANTS (1 mod)
+----------------------
+
+1. Alternate Khuul
+   Nexus ID: [SEARCHING]
+   Type: Location overhaul (variant/alternative)
+   Status: NOT IN DOCS
+   Related: "Azura Star HD", "Cool Khuul Docks", "URH - Khuul" documented
+   Action: Clarify load order/conflicts with existing Khuul mods
+
+
+================================================================================
+PRIORITY 3 - PATCH/COMPATIBILITY GAPS
+================================================================================
+
+PATCH MODS (10+ mods - scattered docs)
+---------------------------------------
+
+1. Tel Fyr Compatibility Patch
+   Nexus ID: [FOUND: 57939]
+   Status: IN DOCS ✓ (load_order_tweaked.txt #378)
+   Type: Compatibility/Conflict Resolution Patch
+   Description: Fixes clipping/floating between 4 Tel Fyr detail mods
+   Base Mods Fixed: 
+     - Tel Fyr - A Village in Mourning (43988)
+     - Shroomdoliers and a Fishrooman (54330)
+     - Silt Striders in the Wild (53537)
+     - Marbled Zafirbel Bay (53126)
+   Requirements: Bloodmoon, Tribunal, all 4 base mods
+   Recommended: Telvanni Beacon Mushroom Caps (52248), Wild Silt Striders (49103)
+   Fetch status: COMPLETE
+
+2. LDM - Context Matters
+   Nexus ID: [FOUND: 48273]
+   Version: 1.7.0.0
+   Status: IN DOCS ✓ (load_order_tweaked_compact.txt - DIALOGUE/NPC section)
+   Type: Dialogue/NPC Enhancement (early load)
+   Description: Fixes jarring vanilla dialogue; context-sensitive responses by faith/class/race/faction/location/quest
+   Load Order: #111 (early, BEFORE Juniper Twin Lamps)
+   Features: 12+ topic categories (Abolitionists, Ashlanders, Balmora, Crassius Curio, Gnisis, Ebonheart, Khuul, my trade, Seyda Neen, Telvanni, Thieves, Vampires, Services, Dunmer dialogue, Disease descriptions)
+   Integrated Mods: LDM-Vampire Talk, LDM-Abolitionists, LDM-Ashlanders, A Cure for Vampirism, FMI-Misc, FMI-Disease Descriptions, FMI-Ingredient Locations
+   Recommended: 16 companion audio/dialogue mods documented
+   Fetch status: COMPLETE
+
+3. Holidays Across Tamriel - Morrowind Mainland
+   Nexus ID: [FOUND: 55249]
+   Version: 1.2.0.0
+   Status: IN DOCS ✓ (missing_patches_ordered.txt - COMPREHENSIVE)
+   Type: Expansion/Content mod (TR mainland HAT content)
+   Description: Community expansion adding holiday shrines/icons to TR mainland
+   Requirements: HAT Vvardenfell (43131) ✅, Tamriel_Data ✅, TR_Mainland ✅
+   Load Order: AFTER HAT - Vvardenfell variant
+   Known Issue: One icon merged in Old Ebonheart (TR change; workaround: console disable)
+   Fetch status: COMPLETE
+
+4. Holidays Across Tamriel - Vvardenfell (standard)
+   Nexus ID: [FOUND: 43131]
+   Version: 1.1.5 (Fixed UVs for Tamriel_Data)
+   Status: IN DOCS ✓ (missing_patches_ordered.txt - COMPREHENSIVE)
+   Type: Content/Religious/Holiday mod
+   Description: Adds religious objects + holiday celebrations to Dunmeri homes/temples (Daggerfall-inspired)
+   Requirements: Bloodmoon ✅, Tribunal ✅, Tamriel_Data ✅
+   File Selection: Choose ONE ESP (standard OR RR Holamayan variant, not both)
+   Compatibility: Dramatic Vivec (patch available); may floater with Library of Vivec Overhaul
+   Version History: v1.1.5 (UV fix), v1.1.0 (Imperial icons), v1.0.0 (original)
+   Fetch status: COMPLETE
+
+5. Uvirith's Legacy patch: Secret Lab QoL
+   Nexus ID: [SEARCHING]
+   Status: Listed as separate mod; may be part of larger mod
+
+6. TOTSP patch variants
+   Status: Multiple patches scattered in list; consolidate in docs
+
+7-10. Various location-specific patches
+   Status: Orphaned; need to match to main mods
+
+
+================================================================================
+PRIORITY 4 - NPC/POPULATION MODS
+================================================================================
+
+NPC MODS (8+ mods)
+------------------
+
+1. Astrology Shrines
+   Nexus ID: 51301 ✅ [ALREADY DOCUMENTED]
+   Version: 1.0.0.0
+   Type: Content/location addition (shrine buffs)
+   Status: DOCUMENTED in load_order_tweaked.txt (line 304)
+   Description: Three shrines (Steed, Apprentice, Warrior) with 15-minute buffs. Two variants: vanilla-friendly (20pt buffs) vs Cheat (50pt + items). By Billyfighter (Nexus 51301).
+   Location: Seyda Neen → Pelagiad (Steed/Speed), south of Suran (Apprentice/Magicka), north of Caldera (Warrior/Attack)
+   Fetch status: COMPLETE
+   Action: NO ACTION NEEDED - already in docs
+
+2. The Merchants of Sadrith Mora
+   Nexus ID: [SEARCHING]
+   Type: NPC additions
+   Status: NOT IN DOCS
+
+2. Astrology Shrines
+   Nexus ID: [SEARCHING]
+   Type: Quest/NPC additions
+   Status: NOT IN DOCS
+
+3. Improved Temple Experience
+   Nexus ID: [SEARCHING]
+   Type: Temple/NPC interaction improvement
+   Status: NOT IN DOCS
+
+4. Silt Striders in the Wild
+   Nexus ID: [FOUND: 53537]
+   Version: 1.1.0.0 Fixed
+   Status: IN DOCS ✓ (load_order_tweaked.txt #374)
+   Type: World/Location addition (wildlife creatures)
+   Description: Adds wild silt striders across Vvardenfell's periphery
+   Requirements: OAAB_Data ✅
+   Compatibility: Standalone; probably compatible with most mods (report clipping issues)
+   Fetch status: COMPLETE
+
+5-8. Other NPC/population mods (various)
+   Status: SCATTERED
+
+
+================================================================================
+RESEARCH METHODOLOGY
+================================================================================
+
+For each mod, we will:
+1. CHECK: Local mod archive (C:\Games\Morrowind mods\) for readme
+2. GOOGLE: Exact mod name + "nexusmods.com morrowind" if no local readme
+3. EXTRACT: Nexus ID, version, description, requirements, conflicts
+4. FETCH: Nexus page (following 220-330s pause rule between fetches)
+5. DOCUMENT: Add to appropriate live document
+6. SYNC: Update nexus_id_database.txt, load_order_tweaked_compact.txt, mlox_user_suggested.txt
+
+Fetch Rules (per user directives):
+- ONE MOD AT A TIME
+- 220-330 second random pause between ALL fetches (success or fail)
+- Max 3 fetch failures total
+- Get ALL info in one fetch pass per mod
+- Use readme + mod archive metadata first
+- Google for Nexus ID if needed
+
+================================================================================
+TRACKING
+================================================================================
+
+Fetches completed: 0
+Fetches failed: 0
+Mods documented: 0
+Last fetch: NONE
+Next target: [To be determined]
+
+================================================================================

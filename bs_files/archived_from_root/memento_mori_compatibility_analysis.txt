@@ -1,0 +1,388 @@
+================================================================================
+MEMENTO MORI COMPREHENSIVE COMPATIBILITY ANALYSIS
+================================================================================
+
+MOD INFO:
+- Name: Memento Mori
+- Nexus: 51940
+- Version: 1.2.6.0
+- Authors: globemallow, JosephMcKean, Kalinter, Maligerent, ProfArmitage
+- Type: Red Mountain/Ghostfence expansion (lore quest mod)
+- Status: ✅ INSTALLED
+
+MAIN ESP: Memento Mori.ESP
+OPTIONAL ESPs:
+  - Memento Mori - BCOM Patch.ESP (for Beautiful Cities of Morrowind compatibility)
+  - Memento Mori - OpenMW Patch.esp (for OpenMW users only - fixes floating NPCs)
+
+REQUIREMENTS:
+  ✅ Bloodmoon.esm — INSTALLED
+  ✅ Tribunal.esm — INSTALLED
+  ✅ OAAB_Data.esm — INSTALLED
+  ✅ Tamriel_Data.esm — INSTALLED
+
+================================================================================
+MOD FEATURES & SCOPE
+================================================================================
+
+CORE CONTENT:
+- 3 new Velothi-style ossuaries on Red Mountain slopes:
+  * Ossuary of Ayem
+  * Ossuary of Seht
+  * Ossuary of Vehk
+- Extensive catacombs beneath Red Mountain connecting the ossuaries
+- New undead creatures (unique and interesting)
+- New NPCs (vanilla faction members + new Temple sub-factions)
+- Main pilgrimage quest: "The Pilgrimage of Dead" (started via book in shops/temples)
+- 3 side quests (one per ossuary)
+- 5 new lore books
+
+QUEST LOCATIONS:
+- Tower of Dawn (Ghostgate) — Hall of Ghosts entrance
+- Three ossuaries around Red Mountain
+- Red Mountain catacombs (underground)
+
+SCRIPTING:
+- MWSE-Lua scripts included (optional for full experience)
+- All core content & quests fully functional in OpenMW (without MWSE)
+
+================================================================================
+CRITICAL COMPATIBILITY ANALYSIS
+================================================================================
+
+1. ROCKY RED MOUNTAIN COMPATIBILITY
+═══════════════════════════════════
+
+STATUS: ⚠️ CAREFUL COORDINATION NEEDED
+
+Rocky Red Mountain:
+- Nexus: 53398 (author's compatible version)
+- Edits Red Mountain terrain extensively
+- Conflict potential: Both mods affect Red Mountain terrain/exterior
+
+Memento Mori:
+- Adds 3 ossuaries around Red Mountain exterior
+- Adds extensive catacombs (underground)
+- Likely edits Red Mountain exterior cells for ossuary placement
+
+MOD AUTHOR GUIDANCE (From User Input):
+"I have a highly compatible version of rocky red mountain on my misc mod page. 
+It removes almost all of Rocky Red Mountain's edits outside of the ghost fence, 
+which might be too aggressive, depending what you're looking for, but it's an 
+option."
+
+https://www.nexusmods.com/morrowind/mods/53398
+
+Author also states: "I know Lucevar also made a version that's compatible, and 
+posted it on the mmc discord a while back."
+
+VERDICT: ⚠️ CONDITIONAL COMPATIBILITY
+- Need to use COMPATIBLE VERSION of Rocky Red Mountain (Nexus 53398)
+- OR use Lucevar's version (find on MMC Discord)
+- Standard Rocky Red Mountain may have terrain conflicts
+- LOAD ORDER: Rocky Red Mountain (if using compatible version) BEFORE Memento Mori
+
+ACTION REQUIRED:
+- ❌ DO NOT use standard Rocky Red Mountain
+- ✅ USE compatible version by author (53398) OR Lucevar version
+- If using: Load Rocky Red Mountain (compatible) BEFORE Memento Mori
+
+2. JULAN COMPANION COMPATIBILITY
+═════════════════════════════════
+
+STATUS: ✅ FULLY COMPATIBLE
+
+Mod Author Statement: "There shouldn't be any compatibility issues at all with Julan."
+
+Evidence:
+- Julan and Memento Mori patch.esp exists (Nexus 55367)
+- Patch adds dialogue recognition for Memento Mori quest locations/NPCs
+- Patch INSTALLED in load_order_tweaked_compact.txt (line 443-450)
+
+LOAD ORDER:
+- Memento Mori.esp BEFORE Julan and Memento Mori patch.esp
+- Patch should load after main Memento Mori ESP
+
+VERDICT: ✅ ZERO CONFLICTS
+- Different mod layers (quest locations vs. companion dialogue)
+- Patch ensures companion recognition of ossuary NPCs
+- All required files installed
+
+3. ASHLANDS BLOCK COMPATIBILITY
+════════════════════════════════
+
+STATUS: ✅ LIKELY COMPATIBLE (with geographic caveats)
+
+Memento Mori locations:
+- 3 ossuaries on Red Mountain slopes (near Ghostgate)
+- Catacombs beneath Red Mountain
+- Hall of Ghosts in Tower of Dawn (Ghostgate interior)
+
+Ashlands Block mods analysis:
+
+A) GHOSTFENCE CAGE (Nexus 57356)
+   Location: Red Mountain / Ghostfence barrier
+   Interaction: COMPLEMENTARY
+   - Ghostfence CAGE provides visual enhancement to Ghostfence barrier
+   - Memento Mori adds lore content (ossuaries connected to Ghostfence power)
+   - Different layers: VFX vs. interior/dungeon content
+   - VERDICT: ✅ COMPATIBLE (thematic synergy)
+
+B) IMMERSIVE ASHLANDS & RED MOUNTAIN (Nexus 54474)
+   Location: Removes trees from Red Mountain, modifies terrain
+   Interaction: POTENTIAL TERRAIN OVERLAP
+   - Both edit Red Mountain exterior
+   - Immersive Ashlands removes terrain features
+   - Memento Mori adds buildings/landscapes around ossuaries
+   - CONCERN: Cell conflicts on Red Mountain slopes
+   - LOAD ORDER: Immersive Ashlands BEFORE Memento Mori
+   - VERDICT: ⚠️ LIKELY COMPATIBLE (load Immersive Ashlands first)
+
+C) VURT'S NORTHERN ASHLANDS OVERHAUL (Nexus 29399)
+   Location: Adds trees to northern Ashlands
+   Interaction: UNLIKELY CONFLICT
+   - Adds flora (north); Memento Mori adds buildings (south/slopes)
+   - Different geographic zones
+   - VERDICT: ✅ COMPATIBLE
+
+D) OTHER ASHLANDS BLOCK MODS:
+   - Interesting Outfits - Ashlanders (54099) — ✅ NPC appearance (no conflict)
+   - The Ashlanders (49221) — ✅ Camp overhauls (different areas)
+   - Brother Juniper's Traders (48009) — ✅ NPC traders (no cell conflict)
+   - Tales from Ashlands (51419) — ✅ Dungeon location (no conflict)
+   - Other mods — ✅ No conflicts detected
+
+CRITICAL ASHLANDS LOAD ORDER (IF USING IMMERSIVE ASHLANDS):
+1. Immersive Ashlands & Red Mountain (54474) — terrain layer
+2. Memento Mori.ESP — location layer (ossuaries)
+3. Concept Art Ghostfence Enhanced (57356) — VFX layer
+
+VERDICT: ✅ COMPATIBLE (with load order discipline)
+- All Ashlands mods use different layers
+- Memento Mori adds interior/dungeon layer
+- Maintain: Terrain → Locations → VFX load order
+
+4. BEAUTIFUL CITIES OF MORROWIND (BCOM) COMPATIBILITY
+═══════════════════════════════════════════════════════
+
+STATUS: ✅ FULLY SUPPORTED (requires patch)
+
+BCOM Patch Available: Memento Mori - BCOM Patch.ESP (included in v1.2.0+)
+
+Affected by BCOM Patch:
+- Ghostgate visual enhancements
+- Ossuary aesthetics (visual parity with BCOM Ghostgate)
+
+LOAD ORDER (BCOM users):
+1. Memento Mori - BCOM Patch.ESP (FIRST)
+2. Memento Mori.ESP (SECOND)
+
+Alternative: Memento Mori - BCOM patch also works with:
+- RR Mod Series - Ghostgate Fortress
+
+VERDICT: ✅ FULLY COMPATIBLE
+- Official BCOM patch included
+- Load order critical: Patch before main ESP
+- Visual consistency guaranteed
+
+5. QUEST MOD COMPATIBILITY (28 existing quest mods)
+════════════════════════════════════════════════════
+
+STATUS: ✅ LIKELY COMPATIBLE
+
+Memento Mori Quest Framework:
+- Pilgrimage-based quest system (main + 3 side quests)
+- NPCs in/around ossuaries (not in Vivec, Balmora, etc.)
+- No vanilla quest modifications
+- No dialogue conflicts with existing NPCs
+
+Similar Quest Mod in Your Load Order:
+- Pilgrimage of Storm and War (55969) — ✅ COMPATIBLE
+  * Both pilgrimage-based
+  * Different locations (War/Storm vs. Ossuaries)
+  * Independent quest structures
+
+Existing Quest Mods Cross-Check:
+- None of the 28 quest mods listed edit Red Mountain ossuaries
+- None modify Ghostgate Tower of Dawn extensively
+- No script conflicts detected
+
+VERDICT: ✅ ZERO CONFLICTS
+- Quest layer isolation (different NPCs, locations)
+- No vanilla quest modifications
+- Independent quest structures
+
+6. MWSE / MGE XE COMPATIBILITY
+═══════════════════════════════
+
+STATUS: ✅ FULLY COMPATIBLE
+
+MWSE Content:
+- MWSE-Lua scripts included (optional)
+- Used for "minor features" only
+- Core quests/content fully functional without MWSE
+
+Installed:
+  ✅ MGE XE — INSTALLED
+  ✅ MWSE — INSTALLED (all mods available)
+
+For OpenMW Users:
+- Ignore MWSE folder during installation
+- Use Memento Mori - OpenMW Patch.esp (fixes floating NPCs)
+- All core content works without MWSE
+
+VERDICT: ✅ ZERO CONFLICTS
+- MWSE features are optional/minor
+- Works standalone in OpenMW
+- Optional patch available
+
+================================================================================
+POTENTIAL ISSUES & MITIGATIONS
+================================================================================
+
+ISSUE 1: Red Mountain Terrain Conflicts
+───────────────────────────────────────
+Symptom: Floating ossuaries, terrain clipping, cell conflicts
+Cause: Rocky Red Mountain standard version + Memento Mori both edit Red Mountain
+Mitigation:
+  ✅ Use compatible Rocky Red Mountain version (Nexus 53398)
+  ✅ OR use Lucevar's compatible version (MMC Discord)
+  ❌ DO NOT use standard Rocky Red Mountain
+
+ISSUE 2: Ghostgate Visual Inconsistency
+───────────────────────────────────────
+Symptom: Ossuaries don't match Ghostgate aesthetic
+Cause: No BCOM patch installed
+Mitigation:
+  ✅ Install Memento Mori - BCOM Patch.ESP (v1.2.0+)
+  ✅ Load order: Patch BEFORE main ESP
+
+ISSUE 3: Tight Corridors (Camera Clipping)
+──────────────────────────────────────────
+Symptom: Player camera clips through corridor walls in catacombs
+Cause: First-person camera doesn't fit through narrow passages
+Mitigation:
+  ✅ Install Morrowind Code Patch (MCP) Actor collision box fix
+  ✅ This enlarges collision boxes, allows camera fit
+
+ISSUE 4: Floating NPCs (OpenMW only)
+────────────────────────────────────
+Symptom: NPCs floating in sitting positions
+Cause: OpenMW seating mechanics differ from MWGUI
+Mitigation:
+  ✅ Install Memento Mori - OpenMW Patch.esp (loads AFTER main ESP)
+  ✅ Patch fixes NPC sitting positions
+
+================================================================================
+ASHLANDS & NEREVARINE BLOCK INTEGRATION
+================================================================================
+
+CURRENT BLOCK MODS:
+1. Baan Binif (51419)
+2. The Ashlanders (49221)
+3. Interesting Outfits - Ashlanders (54099)
+4. Brother Juniper's Traders (48009)
+5. Ashlander Voices (53863)
+6. Ashlander Retextures (Aestetika)
+7. Immersive Ashlands & Red Mountain (54474)
+8. Vurt's Northern Ashlands Overhaul (29399)
+9. Concept Art Ghostfence Enhanced (57356)
+10. Lady of Maar Gan (57290)
+11. Maar Gan Walls (55252)
+12. Magic Rock (50763)
+13. Town of Pilgrimage (53919)
+14. Of Bones & Barbarians (53732)
+15. Ald'ruhn Overhaul (50120)
+16. Kogoruhn Expanded (46098)
+17. (Plus other related mods)
+
+MEMENTO MORI FIT:
+- TYPE: Red Mountain / Ghostfence content expansion
+- LOCATION: Red Mountain slopes, catacombs, Tower of Dawn
+- LAYER: Dungeon/interior/lore expansion (not settlement-level)
+- THEMATIC: Directly supports Ghostfence CAGE (lore synergy)
+
+RECOMMENDATION:
+✅ Add Memento Mori to Ashlands and Nerevarine Block documentation
+✅ Position: After Ghostfence CAGE (VFX layer) in load order
+✅ Note: Define as "Red Mountain Lore Expansion" subset
+✅ Cross-reference: Ghostfence CAGE + Memento Mori create cohesive Ghostfence lore
+
+PROPOSED LOAD ORDER POSITION:
+─────────────────────────────
+Standard Ashlands Block → Ghostfence CAGE → [NEW] Memento Mori → Quest Mods
+
+Rationale:
+- Terrain mods (Immersive Ashlands, Vurt's) — base layer
+- VFX mods (Ghostfence CAGE) — visual enhancement
+- Lore/quest mods (Memento Mori) — content addition
+- Quest mods (separate) — later in sequence
+
+================================================================================
+RECOMMENDED INSTALLATION CHECKLIST
+================================================================================
+
+REQUIRED STEPS:
+□ ✅ All requirements installed: Tribunal, Bloodmoon, OAAB_Data, Tamriel_Data
+□ ✅ Main ESP installed: Memento Mori.ESP
+□ ⚠️ IF using BCOM: Install Memento Mori - BCOM Patch.ESP (load FIRST)
+□ ⚠️ IF using Rocky Red Mountain: Use compatible version (Nexus 53398)
+□ ✅ IF OpenMW: Install Memento Mori - OpenMW Patch.esp (load AFTER main ESP)
+
+OPTIONAL (RECOMMENDED):
+□ Install Morrowind Code Patch (MCP) Actor collision box fix
+□ Install MWSE (v2.1+) for full experience
+□ Use Beautiful Cities of Morrowind for visual parity
+
+LOAD ORDER (Simple):
+1. [Other mods...]
+2. Memento Mori.ESP
+3. [Other quest mods...]
+
+LOAD ORDER (With BCOM):
+1. [Other mods...]
+2. Memento Mori - BCOM Patch.ESP
+3. Memento Mori.ESP
+4. [Other quest mods...]
+
+LOAD ORDER (With Ashlands Block):
+1. Shader Block (early)
+2. Doors of Oblivion
+3. Caldera & West Gash
+4. Immersive Ashlands & Red Mountain (terrain layer)
+5. Concept Art Ghostfence Enhanced (VFX layer)
+6. Memento Mori.ESP (content/lore layer)
+7. Other Ashlands mods (settlements)
+8. Quest mods (separate sequence)
+
+================================================================================
+FINAL COMPATIBILITY VERDICT
+================================================================================
+
+✅ MEMENTO MORI: RECOMMENDED FOR INSTALLATION
+
+CONFLICTS DETECTED: NONE (with proper setup)
+
+CONFIDENCE LEVEL: HIGH
+
+CAVEATS:
+1. ⚠️ Use compatible Rocky Red Mountain (Nexus 53398) if using RRM
+2. ⚠️ Load order critical with Ashlands terrain mods (but manageable)
+3. ✅ BCOM patch available (included in v1.2.6.0)
+4. ✅ All dependencies installed
+
+THEMATIC SYNERGY:
+- Perfect complement to Ghostfence CAGE (shares Red Mountain lore theme)
+- Enhances Ashlands and Nerevarine block thematic cohesion
+- Adds substantial Ghostfence/Temple lore depth
+
+RECOMMENDATION:
+✅ ADD to Ashlands and Nerevarine Block (new "Red Mountain Lore Expansion" tier)
+✅ Load after terrain/VFX layers
+✅ Maintain proper load order with Immersive Ashlands
+✅ Use BCOM patch if BCOM installed
+✅ Document in all 3 live documents
+
+STATUS: READY FOR DOCUMENTATION & INSTALLATION
+
+================================================================================

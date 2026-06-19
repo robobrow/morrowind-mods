@@ -1,0 +1,439 @@
+================================================================================
+UESP MOD CONFLICT AUDIT — modlist_working.txt (FULL AUDIT COMPLETE)
+================================================================================
+Based on: https://en.uesp.net/wiki/Morrowind_Mod:Mod_Conflicts
+Audit Scope: All blocks in modlist_working.txt, checked against 7 UESP conflict types
+Generated: 2026-03-10 | Expanded: 2026-03-10
+Purpose: Identify and avoid cell-name, landscape, local-ref, pathgrid, and related conflicts
+Status: All Section 9 settlement blocks + Sections 2–8, 10, 12 fully audited
+
+================================================================================
+UESP CONFLICT TYPES (Reference)
+================================================================================
+
+1. EXTERIOR CELL NAMES — Two mods rename same exterior cell → last wins. Breaks dialogue/scripts.
+   Tool: TESTool merge cell changes; tes3cmd multipatch --cellnames
+
+2. INTERIOR CELL NAMES — Same interior cell name → contents merged. Overlapping objects.
+   Tool: Avoid generic names; manual patch if needed
+
+3. LANDSCAPE — Two mods change same landscape cell → last wins. Floating/buried objects, terrain tears.
+   Tool: merged_lands; avoid landscape edits in popular areas (Seyda Neen)
+
+4. LOCAL REFERENCES — Engine bug: non-persistent refs misassigned when same objectIndex in same cell.
+   Tool: Wrye Mash Renumber Refs (v0.60+); Repair All is temporary fix
+
+5. MASTER REFERENCES — Two mods edit same master ref; load order may behave unexpectedly.
+   Tool: TESTool remove non-changes; order mod-you-want-to-win loads FIRST (backward from usual)
+
+6. OBJECT NAMES — Same name for different objects → last wins.
+   Tool: Use unique prefixes per mod/project
+
+7. PATHGRID — Two mods change same pathgrid → last wins. NPCs walk through buildings.
+   Tool: Manual pathgrid patch; coordinate between mod authors
+
+================================================================================
+BLOCK-BY-BLOCK AUDIT
+================================================================================
+
+--- SECTION 9: VIVEC CITY ECOSYSTEM (PILOT - FULLY AUDITED) ---
+
+Mods: Vivec Docks, Bustling Vivec, BCOM Patches - Bustling Vivec, Concept Art Palace,
+      Vivec Canal Lanterns, Library of Vivec Overhaul, Vivec Lighthouse, Vivec Lighthouse Keeper,
+      Vivec Cottage, Vivec's Ash Mask, Lively Black Shalk Cornerclub, Skywind Concept Art Arena,
+      Lore Accurate Arena, Roaring Arena (base + Lore Accurate + Skywind + Fewer Spectators),
+      Imperial Employment Office, SNDLS patch, Camonna Tong Boat Service, Foreign Quarter Market Square,
+      The Waters of His Glory, Passage of Prayers, Baar Dau - Ministry of Truth, Meteorite Ministry,
+      Morag Tong Redux, Web of Mephala, Secrets of the Crystal City, PTR Tapestries, BoV, BoV_addon
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| KNOWN   | Vivec, Arena (4,-11): Bustling Vivec + Roaring Arena + Skywind all edit. Cell name reversions possible. Run tes3cmd multipatch --cellnames. Landmarks.esp also renames cells — load after landscape (done). |
+| Interior cell names| OK      | Arena Pit, Arena Waistworks shared by Skywind + Roaring patch; designed for combo. Library of Vivec, High Fane — separate cells. |
+| Landscape          | WATCH   | OLOB touches Odai/Seyda Neen; Vivec exterior minimal. Baar Dau + Bustling Vivec: floating moonwindows (ex_vivec_w_*) — documented. GiTD mesh parsing of Ex_Vivec_prisonmoon_01.NIF. |
+| Local references   | HIGH RISK| Vivec Arena (4,-11): ~370+ refs (Bustling ~270, Roaring ~98, Skywind ~5). Dense ref overlap = local ref conflict risk. Wrye Mash Renumber Refs recommended for Arena mods if missing doors/NPCs observed. |
+| Master references  | CHECK   | Bustling Vivec in-place room block replacement vs other Vivec mods. Run TESTool to remove non-changes if load order behaves oddly. |
+| Object names       | OK      | Roaring uses GVEA_* prefix; Bustling uses vvc_*. No known collisions. |
+| Pathgrid           | WATCH   | Arena canton pathgrid shared by multiple mods. NPCs may clip if pathgrid conflicts. Manual patch or load-order test. |
+
+Actions: 1) Run tes3cmd multipatch --cellnames. 2) If Vivec Arena issues: disable Bustling Vivec or use tes3cmd delete on arena refs (already done for 4,-11 per doc). 3) Wrye Mash Renumber Refs on Arena-related ESPs if local ref bugs appear.
+
+--- SECTION: BALMORA BLOCK (PILOT - FULLY AUDITED) ---
+
+Mods: Odai - Lifeblood of Balmora (OLOB), OLOB Patch Project - Luce Edition, OLOB Patch Project - Patch Collection,
+      OLOB Patches, Forgotten Wastes, Balmora Guilds Expanded, Balmora Gravemarket, Balmora Bathhouse - Revisited,
+      Believably better Caius Cosades home, Balmora Boat Service, Gildergreen of Balmora, Moriel Balmora Apartment,
+      Exquisite clothing merchant, Vvardenfell Ablutions Eight Plates, The Counting Plume, Vvardenfell Ablutions,
+      Bell Towers - Balmora Bell Patch, Dune Balmora, Caius home, Balmora Boat Service, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | OLOB is master; incorporates 20+ mods. Single source of truth for Balmora exterior. Landmarks may rename Odai/Balmora cells — load order correct (Landmarks after landscape). |
+| Interior cell names| OK      | OLOB redesigns Hlaalu Council Manor, Morag Tong, Eight Plates, Lucky Lockup, etc. No duplicate interior names from incorporated mods (they're built-in). |
+| Landscape          | MASTER  | OLOB does major landscape: Odai River, Balmora expansion, Caldera mountain. Caldera Mine Expanded must load AFTER OLOB (per doc). BCOM Rocky West Gash compatible. |
+| Local references   | MEDIUM  | Balmora popular cell (UESP: local ref conflicts common). OLOB + secondary mods (Gravemarket, Bathhouse, etc.) add refs. Run Wrye Mash Renumber Refs if missing doors/NPCs in Balmora. |
+| Master references  | OK      | OLOB internal consistency. Patches load after. No documented master-ref reversal. |
+| Object names       | OK      | OLOB uses incorporated asset namespaces. Secondary mods use distinct IDs. |
+| Pathgrid           | OK      | OLOB includes pathgrid fixes (Shulk Egg Mine). Patches layered. |
+
+Actions: 1) Verify Caldera Mine Expanded loads after OLOB. 2) Wrye Mash Renumber Refs if Balmora local ref issues.
+
+--- SECTION: SEYDA NEEN BLOCK (PILOT - FULLY AUDITED) ---
+
+Mods: Hlaalu Seyda Neen - Lighthouse Only Version, OAAB Seyda Neen - Damp Little Squat,
+      Compatibility Patches for OOAB Seyda Neen, Clayby's Cream Cheese, The Secret Trading Hub,
+      Seyda Neen Player Home 418, Swamp Stump Sanctuaries, Weird Science, Fives toes guild,
+      lgnpc_seyda_neen_, AFFresh (quests in Seyda Neen), Seyda Neen Well
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| WATCH   | UESP: "Don't modify landscape in popular areas (Seyda Neen)." SNDLS (OAAB Seyda Neen) overhauls lighthouse/river/strider. OLOB also touches "Seyda Neen dock area" per Balmora doc. Check for cell name clashes between SNDLS + OLOB if both edit same exterior. |
+| Interior cell names| OK      | SNDLS adds Dirty Anchor, Glass Parrot, attics. Seyda Neen House 418 separate. Generic names avoided. |
+| Landscape          | WATCH   | SNDLS overhauls exterior. OLOB doc: "Seyda Neen dock area (fisher relocation, dock expansion)." Potential overlap. merged_lands or load-order test. SNDLS = primary Seyda Neen; OLOB may only touch Odai approaches. |
+| Local references   | HIGH    | UESP: "Local ref conflicts usually seen in popular cells (Seyda Neen, Balmora)." Seyda Neen = starter town. Wrye Mash Renumber Refs recommended for SNDLS + House 418 + AFFresh ESPs. |
+| Master references  | CHECK   | AFFresh adds quest starters in multiple cells. LGNPC Seyda Neen loads after SNDLS (correct). Verify no ref reversal. |
+| Object names       | OK      | SNDLS, House 418, AFFresh use distinct IDs. |
+| Pathgrid           | CHECK   | SNDLS expands dock. Pathgrid for NPCs walking in overhauled area. Test NPC routes. |
+
+Actions: 1) Verify OLOB vs SNDLS exterior cell overlap (tes3cmd dump --type cell --match "Seyda Neen"). 2) Wrye Mash Renumber Refs on Seyda Neen mods. 3) Test in-game for missing doors/containers.
+
+--- SECTION 2: WORLDSPACES (TR, PC, SHOTN, Solstheim) ---
+
+Mods: Tamriel Rebuilt, Waters of Morrowind, Project Cyrodiil, SHOTN, Solstheim - Tomb of the Snow Prince,
+      Landscape Overhaul Lokken, Raven Rock, Frostmoth, TOTSP patches, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| CHECK   | TR, PC, SHOTN use separate worldspaces. Landmarks - for Bloodmoon/TOTSP/Vvardenfell: run TES3Merge; load after landscape. |
+| Interior cell names| OK      | TR/PC large cells with unique names. |
+| Landscape          | MASTER  | Vurt groundcover, Remiros, Graht, Cyr_Grass — load order critical. Landscape Overhaul Lokken + STOTSP patch. Use merged_lands for terrain merges if needed. |
+| Local references   | LOW     | Less dense than Vivec/Balmora. Monitor if issues. |
+| Master references  | OK      | TR_Mainland, Sky_Main, Cyr_Main as foundations. |
+| Object names       | OK      | TD namespaces. |
+| Pathgrid           | CHECK   | TR/PC have pathgrids. Large mods. |
+
+--- SECTION 3: FRAMEWORKS (Ashfall, Crafting, Economy) ---
+
+Mods: Ashfall, Crafting Framework, Wares, Traveling Merchants, Taddeus, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior/Interior  | LOW     | Framework mods; minimal cell edits. |
+| Landscape          | N/A     | No landscape. |
+| Local references   | LOW     | Distributed NPCs/containers. |
+| Object names       | CHECK   | Wares, Taddeus, Tea Merchants share leveled lists — TES3Merge required (per MERGE_RULES). |
+
+--- SECTION 9: SURAN ECOSYSTEM ---
+
+Mods: White Suran 2 - MD Edition, Suran Placement Fixes, Greymarch Dawn (w White Suran patch),
+      A Flowery Bench, Stylish Suran Bridge, Suran - Oran Manor Gardens, Suran - The Pearl,
+      Hanging Gardens, Botanical Haven, Atmospheric Delights, Temple Master, lgnpc_suran_
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | White Suran 2 base; Greymarch patch loads after. Temple Master_Bell Towers_WS2 Patch for White Suran + Bell Towers — correct variant. |
+| Interior cell names| OK      | Oran Manor complex (3 mods); Pearl, Hanging Gardens, Botanical Haven separate. Greymarch adds 40+ unique cells. |
+| Landscape          | OK      | White Suran retextures only; Suran Placement Fixes addresses clipping. No major landscape overlap. |
+| Local references   | MEDIUM  | Suran popular town. Temple Master, Oran Manor, Greymarch add content. Wrye Mash Renumber Refs if missing doors/NPCs. |
+| Master references  | OK      | Patch chain verified (Greymarch WS patch, Temple Master WS2 patch). |
+| Object names       | OK      | Distinct namespaces per mod. |
+| Pathgrid           | CHECK   | White Suran + Oran Manor exterior edits. Test NPC routes in Suran. |
+
+Actions: 1) Verify Greymarch White Suran patch loads after base. 2) Wrye Mash Renumber Refs if Suran ref issues.
+
+--- SECTION 9: CALDERA & WEST GASH ---
+
+Mods: Caldera Mine Expanded, OAAB Better Caldera Interiors, Heleran Tomb, Caldera (LuceLW),
+      Caldera Palisade, Caldera Mages Guild Expanded, Governors Manor Redone, BCOM Rocky West Gash,
+      Luminous Lanes, Luminous Lanes - BCOM - Caldera Mine patch, Caldera Priory, Sara Shenk,
+      Tamrielic Treasures Caldera, URH Khuul, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | BCOM Rocky West Gash master; Caldera Priory loads after BCOM (CRITICAL for cell naming script). LuceLW Caldera compatible with Palisade, Sara Shenk. |
+| Interior cell names| OK      | OAAB Better Caldera excludes Mages Guild/Ghorak Manor/Shenk/Gov Manor — dedicated mods fill those. No overlap. |
+| Landscape          | MASTER  | Caldera Mine Expanded MUST load AFTER OLOB (OLOB touches Caldera mountain). BCOM + Luminous Lanes patch bridges landscape. |
+| Local references   | MEDIUM  | Caldera dense; multiple interior overhauls. Caldera Legion Barracks — check clipping at North gate. Wrye Mash Renumber Refs if ref bugs. |
+| Master references  | OK      | Patches layered; Sara Shenk BCOM variant. |
+| Object names       | OK      | LuceLW compatibility ensures no ID clashes. |
+| Pathgrid           | OK      | BCOM includes pathgrid; Luminous Lanes patch coordinates. |
+
+Actions: 1) Verify Caldera Mine Expanded loads after OLOB. 2) Verify Caldera Priory loads after BCOM Rocky West Gash.
+
+--- SECTION 9: MOURNHOLD ---
+
+Mods: Immersive Mournhold, Tribunal Facelift, Almalexia's Chamber Overhaul, Of Bones and Barbarians,
+      Rat in the Pot, lgnpc_paxredoran_, lgnpc_aldruhn_, Ald'ruhn
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | Immersive Mournhold single overhaul. Tribunal Facelift compatible. Landmarks load after landscape. |
+| Interior cell names| OK      | Almalexia's Chamber separate cell. Tribunal Facelift merges sewer cells. No duplicate names. |
+| Landscape          | OK      | Mournhold exterior by Immersive Mournhold; Tribunal Facelift simplifies sewers. |
+| Local references   | MEDIUM  | Mournhold + Old Mournhold + Great Bazaar. Almalexia Chamber, Tribunal Facelift add refs. Renumber Refs if issues. |
+| Master references  | CHECK   | Tribunal Facelift: If TMQR used, load Almalexia Chamber > TMQR_Patch. Verify water fix patch loads LAST. |
+| Object names       | OK      | OAAB_Data, Tamriel_Data namespaces. |
+| Pathgrid           | OK      | Immersive Mournhold; no documented pathgrid conflicts. |
+
+Actions: 1) Water fix patch (if used) loads absolute last. 2) TMQR compatibility patch if Tribunal Main Quest Reforged used.
+
+--- SECTION 9: PELAGIAD & ASCADIAN ISLES ---
+
+Mods: OAAB Pelagiad Interior Overhaul, Provincial Bath Shoppe, Soggy Muffin, Ascadia Land of Pilgrimage,
+      Arano Plantation Windmill, Concept Arts plantations, Minor Plantations Redone, Suran Bridge from Ascadia
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | Ascadia foundation; Arano Windmill loads FIRST (mlox rule). OAAB Pelagiad vs BCOM: mutually exclusive — user has OAAB (no BCOM). |
+| Interior cell names| OK      | Provincial Bath Shoppe, Soggy Muffin separate. OAAB Pelagiad interiors. |
+| Landscape          | WATCH   | Concept Arts plantations — mlox: Windmill must load before to preserve landscape. Arano loads first ✓. |
+| Local references   | LOW     | Pelagiad less dense. Soggy Muffin must load AFTER BCOM (no BCOM). |
+| Master references  | OK      | Soggy Muffin requires OAAB_Data + Tamriel_Data. Provincial Bath patch chain. |
+| Object names       | OK      | Distinct. |
+| Pathgrid           | OK      | No documented conflicts. |
+
+Actions: 1) Arano Windmill before Concept Arts (verified). 2) Yul Marshee v1.2+ if used (BCOM relocation fix).
+
+--- SECTION 9: TELVANNI SETTLEMENTS (Sadrith Mora, Tel Mora, Tel Branora, Mora Uvirith) ---
+
+Mods: Rise of House Telvanni, ROHT, Sadrith Mora - Seat of Power, OAAB Market, Shipyards,
+      Tel Aruhn Chronicles, Tel Branora Expansion, OAAB Tel Mora, Tel Mawia, Tel Morgana,
+      Mora Uvirith Dark, Telvanni Magister Robes, Fortified Bal Isra, lgnpc_indarys_
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| CHECK   | OAAB Tel Mora, LGNPC_TelMora — LGNPC excluded from TES3Merge per natesse. Mora Uvirith Dark + Building up Uvirith's Legacy. |
+| Interior cell names| OK      | Tel Branora complex (Expansion + Domain of Mad Mistress + Tethered); patches layer. Tel Aruhn Chronicles separate. |
+| Landscape          | OK      | Shipyards patch SNDLS. Telvanni region mods zone complementary. |
+| Local references   | MEDIUM  | Sadrith Mora, Tel Mora, Tel Branora dense. Building up Uvirith's Legacy hybrid. Wrye Mash Renumber Refs if Telvanni ref bugs. |
+| Master references  | OK      | ROHT + UL chain. UL TR 24.12 Add-on loads after UL. |
+| Object names       | OK      | Distinct prefixes. |
+| Pathgrid           | OK      | No documented pathgrid conflicts. |
+
+Actions: 1) LGNPC_TelMora NOT in TES3Merge. 2) Building up Uvirith's Legacy vs BuUG standalone — choose one (user has BuUL).
+
+--- SECTION 9: ASHLANDS (Maar Gan, Redaynia, Gnisis, Ald Velothi) ---
+
+Mods: Immersive Ashlands and Red Mountain, Vurt's Northern Ashlands, Ald Ruhn Outskirts,
+      Maar Gan Walls, Lady of Maar Gan, Redaynia Restored, Gray North - Ruined Redaynia Dungeon Only,
+      Lightweight Concept Art Gnisis, Reclaim Gnisis, Of Eggs and Dwarves, The Fires of Orc,
+      Properly cluttered Ald Velothi, Brother Juniper's Ashlander Traders, Mamaea Awakened
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | Redaynia: Restored + Dungeon Only (tower only) — compatible. Ashfront incorporates Nordic Dagon Fel; do not use Nordic Dagon Fel standalone. |
+| Interior cell names| OK      | Redaynia Dungeon Only strips town; pairs with Redaynia Restored. Gnisis Eggmine, Bethamez separate. |
+| Landscape          | WATCH   | Vurt's Northern Ashlands + Immersive Ashlands — complementary zoning per docs. Vurt's Groundcover fix for Gnisis. |
+| Local references   | LOW     | Ashlands less dense than cities. Maar Gan, Redaynia tower, Gnisis. |
+| Master references  | OK      | Ashfront - Sheogorad incorporates Dagon Fel mods; Dagon Fel mods installed must not overlap. |
+| Object names       | OK      | Ashfront ecosystem. |
+| Pathgrid           | OK      | No documented conflicts. |
+
+Actions: 1) Do NOT use Nordic Dagon Fel, Dagon Fel Lighthouse, Sanctus Shrine with Ashfront. 2) Dagon Fel Mages Adventures: use EITHER standard OR Re-Cleaned, not both.
+
+--- SECTION 9: DAGON FEL, SHEOGORAD, AZURAS COAST ---
+
+Mods: Utseeva's Dagon Fel - Mages Guild, Dagon Fel Mages Adventures (Re-Cleaned), The Scholar of Dagon Fel,
+      Dagon Fel Barber Shop, Ashfront - Sheogorad, Sheogorad GOTN, Azuras Coast Redone,
+      Marbled Zafirbel Bay, Baram Ancestral Tomb
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| OK      | Ashfront incorporates Nordic Dagon Fel, Dagon Fel Lighthouse, Sanctus Shrine — user has standalone Dagon Fel mods (Mages, Scholar, Barber) which are interior/quest only. |
+| Interior cell names| OK      | Scholar, Mages Adventures, Barber Shop — different cells. Marbled Zafirbel Bay — Tel Fyr Compatibility Patch requires Silt Striders + Marbled Zafirbel Bay. |
+| Landscape          | WATCH   | Ashfront - Sheogorad regional overhaul. Sheogorad GOTN OAAB Roots Rock Alias Fix. Azuras Coast Redone, Marbled Zafirbel Bay. |
+| Local references   | LOW     | Dagon Fel small. |
+| Master references  | OK      | Ashfront master; Dagon Fel mods compatible. |
+| Object names       | OK      | Distinct. |
+| Pathgrid           | OK      | Tel Fyr Compatibility Patch resolves clipping with Marbled Zafirbel Bay, Silt Striders. |
+
+Actions: 1) Tel Fyr Compatibility Patch requires all 4: Tel Fyr Village, Shroomdoliers, Silt Striders, Marbled Zafirbel Bay.
+
+--- SECTION 9: MOLAG MAR, TEL FYR, SIXTH HOUSE ---
+
+Mods: Ruined Molag Mar, Molag Mar Light Addon, Sload and Slavers (Ruined Molag Mar Patch),
+      Sloadic Transports, Tel Fyr - A Village in Mourning, Shroomdoliers, Tel Fyr Compatibility Patch,
+      Corprusarium - Sorrow Heart, Mananaut's Message, Sorrow Heart UL patch, Beware the Sixth House,
+      OAAB - Foyada Mamaea
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| CHECK   | Ruined Molag Mar major redesign. Sloadic Transports readme: "major changes to Molag Mar" = incompatible. Test strider/airship at Molag Mar. |
+| Interior cell names| OK      | Corprusarium, Sorrow Heart, Tel Fyr Village — patches layer. Sorrow Heart DoO 1.4, UL 3.53 patches. |
+| Landscape          | OK      | OAAB Foyada Mamaea complementary with Mamaea Awakened. |
+| Local references   | MEDIUM  | Molag Mar, Tel Fyr village dense. Sload and Slavers patch provides Sload.esp. |
+| Master references  | WATCH   | GVAC\Spectator.nif: Corprusarium + Baar Dau overwrite Roaring Arena — Vivec Arena spectator crash. Fix: load Roaring Arena below, or hide Spectator.nif in Corprusarium/Baar Dau. |
+| Object names       | OK      | Sixth House, Sload namespaces. |
+| Pathgrid           | CHECK   | Ruined Molag Mar pathgrid. Sloadic Transports adds airship — test routes. |
+
+Actions: 1) Sloadic Transports + Ruined Molag Mar: test for conflicts. 2) Spectator.nif: Roaring Arena below Corprusarium or hide mesh.
+
+--- SECTION 4: QUESTS, COMPANIONS, TAVERNS & FOOD ---
+
+Mods: Kill Command, Companions, Imperial Dwemer Society, Cutting Room Floor, Clockwork City,
+      Astrologian's Guild, Join Dissident Priests, Ashfall patches, Wares, Traveling Merchants,
+      Twin Lamps, Improved Inns, Booze, Tea, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| LOW     | Quest mods add isolated cells. CRF touches Ald Redaynia — Gray North Dungeon Only compatible. |
+| Interior cell names| LOW     | Most add new cells. CRF restores cut content. |
+| Landscape          | N/A     | Framework/quest; minimal landscape. |
+| Local references   | LOW     | Distributed. Twin Lamps, AFFresh add NPCs in settlements — load after location mods (done). |
+| Master references  | CHECK   | Wares, Taddeus, Tea Merchants share leveled lists — TES3Merge required per MERGE_RULES. |
+| Object names       | CHECK   | TES3Merge for leveled lists. |
+| Pathgrid           | N/A     | Minimal. |
+
+--- SECTION 5: FLORA, FAUNA & ECOLOGY ---
+
+Mods: Blue Kanet, Epic Plants, Remiros Groundcover, Vurt's Groundcover, Graphic Herbalism,
+      Creature replacers, Silt Striders in the Wild, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| N/A     | Replacers; no cell name edits. |
+| Interior cell names| N/A     | Flora glow, Graphic Herbalism — mesh/texture. |
+| Landscape          | WATCH   | Remiros, Vurt, Graht — load order critical. Vurt's Groundcover fix for Gnisis. Section 2 landscape masters. |
+| Local references   | LOW     | Creature spawns distributed. |
+| Master references  | OK      | Replacers. |
+| Object names       | OK      | Replacers use vanilla IDs or unique. |
+| Pathgrid           | N/A     | None. |
+
+--- SECTION 6: UI, HUD & PLAYER UX ---
+
+Mods: Calendar, Better Dialogue Font, MWSE Scroll Icons, Left Gloves UI, Seph's HUD, Tooltips,
+      UI Expansion, Better Questlist, Smart Take, Quick Equip, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| All conflict types | LOW     | UI/HUD mods; pluginless or minimal worldspace impact. MWSE-based. |
+
+--- SECTION 7: GAMEPLAY SYSTEMS & UTILITIES ---
+
+Mods: MWSE Config, Abot tweaks, Map and Compass, Andromedas Fast Travel, Moving Minecarts,
+      Combat Enhanced, Stealth Improved, Expansions Integrated, RR Redux, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior/Interior  | LOW     | Mechanics; minimal cell edits. |
+| Landscape          | N/A     | None. |
+| Local references   | LOW     | Minecarts, travel — distributed. |
+| Object names       | OK      | Mechanics. |
+
+--- SECTION 7A: MINI-GAMES ---
+
+Mods: Casino Gambling, Chess, Game of Three Cups, Nine-holes
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| All conflict types | LOW     | 4 mods; minimal worldspace. |
+
+--- SECTION 8: ANIMATION & CORE MESH ---
+
+Mods: Animation Compilation, Simply Walking, ReAnimations, Modernized 1st Person, Sit Rest and Heal
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| All conflict types | LOW     | Animation; no cell/landscape edits. |
+
+--- SECTION 10: PLAYER HOMES & STRONGHOLDS ---
+
+Mods: Magical Mainland Homes, Talanian Estate, Lakeside Manor, Nerevar's Pocket Sanctuary,
+      Mudcrab Island, Pillow Mage Manor, Varo Manor (BCOM + 3.6), Building up Uvirith's Legacy,
+      The Archmagister's Abode, Tel Uvirith Extended, etc.
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| CHECK   | Property in Town (if used) — 19 homes in settlements. Potential overlap with Varo Manor BCOM (Caldera), Seyda Neen House 418, Pillow Mage Manor (Balmora). |
+| Interior cell names| OK      | Most homes use unique cells. Pillow Mage Manor vs RoHT: activator st_stool_r08 conflict — rename to st_stool_r08a. |
+| Landscape          | LOW     | Isolated homes; Mudcrab Island, Lakeside Manor. |
+| Local references   | MEDIUM  | Caldera: Varo Manor BCOM. Balmora: Pillow Mage Manor. Seyda Neen: House 418. Renumber Refs if Property in Town used. |
+| Master references  | OK      | UL chain; Archmagister's Abode pluginless. |
+| Object names       | CHECK   | Pillow Mage st_stool_r08 vs RoHT — manual rename. |
+| Pathgrid           | LOW     | Isolated. |
+
+Actions: 1) Pillow Mage Manor: rename st_stool_r08 if RoHT add-on used. 2) Property in Town: verify cell overlap with location mods.
+
+--- SECTION 12: VISUALS, BODY/GEAR, MESH/TEXTURE ---
+
+Mods: Better Clothes, Better Robes, Vurt's Armors, HD Heads, Project Atlas, Intelligent Textures,
+      mesh replacers, shaders
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| All conflict types | LOW     | Visual overwrites; mesh/texture. No cell/landscape/pathgrid. Left-panel overwrite order matters. |
+
+--- SECTION 13: LEGACY, LIGHTING, SHADERS, DAEDRIC, LOOT, AMBIENCE ---
+
+Mods: True Lights, Let There Be Darkness, Glow in the Dahrk, Wonders of Water, Xerlut Shaders,
+      MGE XE Shaders, SaintJ's replacers, Doors of Oblivion, Tribunal Temple Redux, Morrowind Extended Cut,
+      Shinies, Lucky Loot, Children of Morrowind, Landmarks, Vurt's trees/groundcover
+
+| Conflict Type      | Status  | Notes |
+|--------------------|---------|-------|
+| Exterior cell names| CHECK   | Landmarks — load after landscape; TR/TOTSP/Vvardenfell cell name merges. |
+| Interior cell names| LOW     | Doors of Oblivion, Tribunal Temple Redux add/merge cells. DoO 1.4 patch chain. |
+| Landscape          | WATCH   | Vurt's Leafy West Gash, Ascadian Isles Trees, Remiros trees — load order vs Section 5/9. Landmarks. |
+| Local references   | LOW     | DoO, Tribunal Temple, MEC — quest cells. |
+| Master references  | OK      | Patches layer. DoO Ashfall conflict resolver. |
+| Object names       | OK      | Loot/economy mods use leveled lists — TES3Merge if merged. |
+| Pathgrid           | N/A     | Visuals; no pathgrid. |
+
+================================================================================
+TOOL COMMANDS FOR VERIFICATION
+================================================================================
+
+TES3CMD (run from MO2 or Morrowind Data Files; requires Perl):
+  # Exterior cell name conflicts (multipatch creates fix):
+  tes3cmd multipatch --cellnames
+
+  # Fogbug fix (zero fog density in interiors):
+  tes3cmd multipatch --fogbug
+
+  # Lint plugins (cell-00, junk cells, fogbug):
+  tes3cmd lint --cell-00 --junk-cells --fogbug <plugin.esp>
+
+  # List cells a plugin edits:
+  tes3cmd dump --type cell --list <plugin.esp>
+
+  # Find plugins editing a specific cell:
+  tes3cmd dump --type cell --match "Vivec.*Arena" --list Bustling\ Vivec.ESP
+
+WRYE MASH:
+  - Renumber Refs: Fix local ref conflicts. Use on mods that add many refs to popular cells.
+  - Repair All: Temporary fix; Morrowind may break again. Run after each session if needed.
+
+TESTOOL:
+  - Merge cell changes for exterior cell name conflicts.
+  - Remove non-changes from plugins (master reference issues).
+
+MERGED_LANDS (DavidVonDerau):
+  - Merge landscape changes from multiple mods. Does not fix floating/buried objects.
+
+================================================================================
+AUDIT SUMMARY — ALL BLOCKS COVERED
+================================================================================
+
+Section 9 (Settlements): Vivec ✓ | Balmora ✓ | Seyda Neen ✓ | Suran ✓ | Caldera ✓ |
+  Mournhold ✓ | Pelagiad/Ascadian ✓ | Telvanni ✓ | Ashlands ✓ | Dagon Fel/Sheogorad ✓ |
+  Molag Mar/Tel Fyr/Sixth House ✓
+Sections 2–8, 10, 12, 13: Framework, Quest, Flora, UI, Gameplay, Animation, Player Homes,
+  Visuals, Legacy/Lighting/Daedric/Loot/Ambience ✓
+
+High-risk blocks: Vivec Arena (local refs), Seyda Neen (local refs)
+Watch blocks: Caldera Mine/OLOB order, Spectator.nif (Corprusarium/Baar Dau vs Roaring Arena),
+  Sloadic Transports vs Ruined Molag Mar, Soggy Muffin vs BCOM (no BCOM ✓)
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Run tes3cmd multipatch --cellnames (or full multipatch) to generate cell name patch.
+2. Run tes3cmd lint on top 20 cell-editing plugins.
+3. For Vivec Arena: If crashes persist, Wrye Mash Renumber Refs on Bustling Vivec + Roaring Arena ESPs.
+4. For Seyda Neen: Verify OLOB vs SNDLS cell overlap with tes3cmd dump.
+5. Spectator.nif: Ensure Roaring Arena loads below Corprusarium/Baar Dau, or hide GVAC\Spectator.nif in those mods.
+6. Sloadic Transports + Ruined Molag Mar: In-game test strider port / airship at Molag Mar.
+7. Pillow Mage Manor: If RoHT add-on used, rename activator st_stool_r08 → st_stool_r08a.
+
+================================================================================

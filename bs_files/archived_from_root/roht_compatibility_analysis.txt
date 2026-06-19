@@ -1,0 +1,315 @@
+ROHT Compatibility Analysis
+============================
+Date: 2026-01-31
+
+YOUR CURRENT ROHT SETUP:
+------------------------
+✓ Rise of House Telvanni.esm (Nexus: 27545, v1.52)
+✓ ROHT_2_0_8.ESP (Nexus: 48225, mort's facelift v2.0.8)
+✓ UL_3.5_RoHT_1.52_Add-on.esp (Uvirith's Legacy compatibility)
+
+MODS THAT REQUIRE ROHT PATCHES:
+================================
+
+1. BEAUTIFUL CITIES OF MORROWIND (BCOM) - Nexus: 49231
+   STATUS: ✓ PATCH AVAILABLE - READY TO INSTALL
+   - PATCH FILE: BCOM_ROHT_Patch.ESP (folder 07 in BCOM Patches)
+   - You have BCOM Patches file downloaded but not installed
+   - ACTION REQUIRED: 
+     * Install BCOM Patches file
+     * Select "07 Rise of House Telvanni" → BCOM_ROHT_Patch.ESP in FOMOD
+     * Also select "07 Rise of House Telvanni 2.0" → ROHT_2_0_8.ESP (compare with your version)
+     * Add to load order after ROHT_2_0_8.ESP
+   - CONFLICT AREA: Both BCOM and ROHT overhaul Telvanni cities (Sadrith Mora, Tel Aruhn, etc.)
+   - NOTE: BCOM Patches also includes ROHT_2_0_8.ESP - compare versions with your current one
+
+2. SADRITH MORA - SEAT OF POWER - Nexus: 48689
+   STATUS: ✓ PATCH AVAILABLE - READY TO INSTALL
+   - PATCH FILE: ROHT - SMSOP_patch.ESP (included in Sadrith Mora - Seat of Power mod files)
+   - You have: Sadrith Mora - Seat of Power.esm (#64)
+   - ACTION: Install ROHT - SMSOP_patch.ESP from Sadrith Mora mod files
+   - LOAD ORDER: After ROHT_2_0_8.ESP, after BCOM_ROHT_Patch.ESP
+   - CONFLICT AREA: Both mods overhaul Sadrith Mora - patch resolves conflicts
+
+3. TEL ARUHN CHRONICLES - Nexus: 49171
+   STATUS: ✓ PATCH AVAILABLE - READY TO INSTALL
+   - PATCH FILE: ROHT_2_0_8.ESP (included in Tel Aruhn Chronicles mod files)
+   - You have: Tel_Aruhn_Chronicles.ESP (#271)
+   - ACTION: Install ROHT_2_0_8.ESP from Tel Aruhn Chronicles mod files
+   - NOTE: BCOM Patches also includes ROHT_2_0_8.ESP - use BCOM version if newer, or compare versions
+   - CONFLICT AREA: Both mods affect Tel Aruhn - patch ensures compatibility
+
+4. TOTSP PATCH PACKAGE - Nexus: 48422
+   STATUS: ⚠️ TESTING NEEDED
+   - Your testing notes mention: "Fine-tuning may be needed for ROHT compatibility"
+   - ACTION: Test TOTSP patches with ROHT to verify no conflicts
+   - CONCERN: TOTSP patches may affect Solstheim locations that ROHT touches
+
+5. DOORS OF OBLIVION - Nexus: 44398
+   STATUS: ❓ UNKNOWN
+   - No dedicated ROHT + Doors of Oblivion patch found
+   - ACTION: Test for conflicts, check Doors of Oblivion mod page for compatibility notes
+   - CONCERN: Both are major quest mods - potential dialogue/NPC conflicts
+
+================================================================================
+TELVANNI STRONGHOLD MODS & ROHT COMPATIBILITY
+================================================================================
+
+Important: ROHT modifies Tel Uvirith and Telvanni quests. Your stronghold setup 
+needs careful ordering to avoid conflicts.
+
+STRONGHOLD MOD #1: Uvirith's Legacy (UL) - Nexus: 53858
+   STATUS: ✓ INSTALLED (interior mod only; no exterior edits)
+   ROHT COMPATIBILITY: ✓ Compatible via UL_3.5_RoHT_1.52_Add-on.esp
+   REQUIRED PATCH: UL_3.5_RoHT_1.52_Add-on.esp (#VERIFY LINE NUMBER)
+   Load order: Uvirith's Legacy_3.53.esp → ROHT_2_0_8.ESP → UL_3.5_RoHT_1.52_Add-on.esp
+   See load_order_tweaked_compact.txt line 1663 for detail
+
+STRONGHOLD MOD #2: Building up Uvirith's Legacy 1.1 - Nexus: 53865
+   STATUS: ✓ INSTALLED as #246 (hybrid mod; uses UL + BuUG assets)
+   ROHT COMPATIBILITY: ✓ Compatible (no direct conflicts)
+   REQUIRED PATCH: NONE (BuUL does not require ROHT patch)
+   NOTES: BuUL is a hybrid that combines UL interiors with external features.
+          Since it uses UL assets/design, it benefits from the UL + ROHT ordering.
+   Load order: ROHT_2_0_8.ESP → Building Up Uvirith's Legacy1.1.ESP recommended
+   See uvirith_stronghold_comprehensive_analysis.txt for full BuUL documentation
+
+STRONGHOLD MOD #3: The Archmagister's Abode - Nexus: 53376
+   STATUS: ✓ INSTALLED as #321 (rooftop expansion; asset-only mod)
+   ROHT COMPATIBILITY: ✓ Compatible (asset-based; doesn't edit cells)
+   REQUIRED PATCH: NONE (plugin-less; only adds rooftop objects)
+   NOTES: Adds rooftop manor turret to Tel Uvirith at Archmagister rank.
+          Since it's asset-only, no conflicts with ROHT quest/dialogue edits.
+   Load order: Not critical; can load after ROHT_2_0_8.ESP or in parallel
+   See uvirith_stronghold_comprehensive_analysis.txt for full Archmagister's Abode documentation
+
+================================================================================
+REVISED ROHT LOAD ORDER (WITH UVIRITH STRONGHOLD MODS)
+================================================================================
+
+CORRECT SEQUENCE:
+   1. Rise of House Telvanni.esm (master file)
+   2. [Other masters]
+   3. Uvirith's Legacy_3.53.esp (if using UL interiors)
+   4. ROHT_2_0_8.ESP (mort's facelift)
+   5. UL_3.5_RoHT_1.52_Add-on.esp (ROHT patch for UL - if using UL)
+   6. Building Up Uvirith's Legacy1.1.ESP (#246) (if using hybrid stronghold)
+   7. The Archmagister's Abode.ESP (#321) (rooftop additions)
+   8. [BCOM ROHT patch if using BCOM]
+   9. [Sadrith Mora ROHT patch if using Sadrith Mora - Seat of Power]
+  10. [Tel Aruhn Chronicles ROHT patch if using Tel Aruhn Chronicles]
+
+NOTE: Current load order appears correct; verify #246 (BuUL) loads after ROHT patches
+
+================================================================================
+TELVANNI STRONGHOLD MODS & ROHT COMPATIBILITY
+================================================================================
+
+STRONGHOLD MOD #1: Uvirith's Legacy (UL) - Nexus: 53858
+   STATUS: ✓ INSTALLED
+   - You have: UL_3.5_RoHT_1.52_Add-on.esp
+   - This is the correct patch for UL 3.5 + ROHT 1.52
+   - VERIFY: Ensure this loads AFTER both UL and ROHT
+   - Load order detail: See load_order_tweaked_compact.txt line 1663
+
+STRONGHOLD MOD #2: Building up Uvirith's Legacy 1.1 - Nexus: 53865
+    STATUS: ✓ INSTALLED as #246 (hybrid mod; uses UL + BuUG assets)
+    ROHT COMPATIBILITY: ✓ Compatible (no direct conflicts)
+    REQUIRED PATCH: NONE (BuUL does not require ROHT patch)
+    NOTES: BuUL is a hybrid that combines UL interiors with external features.
+           Since it uses UL assets/design, it benefits from the UL + ROHT ordering.
+    Load order: ROHT_2_0_8.ESP → Building Up Uvirith's Legacy1.1.ESP recommended
+    Load order detail: See uvirith_stronghold_comprehensive_analysis.txt
+
+STRONGHOLD MOD #3: The Archmagister's Abode - Nexus: 53376
+    STATUS: ✓ INSTALLED as #321 (rooftop expansion; asset-only mod)
+    ROHT COMPATIBILITY: ✓ Compatible (asset-based; doesn't edit cells)
+    REQUIRED PATCH: NONE (plugin-less; only adds rooftop objects)
+    NOTES: Adds rooftop manor turret to Tel Uvirith at Archmagister rank.
+           Since it's asset-only, no conflicts with ROHT quest/dialogue edits.
+    Load order: Not critical; can load after ROHT_2_0_8.ESP or in parallel
+    Load order detail: See uvirith_stronghold_comprehensive_analysis.txt
+
+================================================================================
+MODS THAT PROVIDE ROHT PATCHES:
+=================================
+
+1. BCOM PATCHES - Nexus: 49231
+   STATUS: ❌ NOT NEEDED (you don't use BCOM)
+   - BCOM_ROHT_Patch.ESP only needed if you add BCOM for cities you currently use
+   - SKIP: No action required unless you later add BCOM for city overhauls
+
+2. SADRITH MORA - SEAT OF POWER - Nexus: 48689
+   STATUS: ✅ PATCH AVAILABLE - INSTALL THIS
+   - PATCH FILE: ROHT - SMSOP_patch.ESP (included in Sadrith Mora mod files)
+   - You have: Sadrith Mora - Seat of Power.esm (#64)
+   - ACTION: Install ROHT - SMSOP_patch.ESP from Sadrith Mora mod files
+   - Load order position: After ROHT_2_0_8.ESP
+   - Purpose: Resolves conflicts between Sadrith Mora overhaul and ROHT quest/NPC changes
+
+3. TEL ARUHN CHRONICLES - Nexus: 49171
+   STATUS: ✅ PATCH AVAILABLE - INSTALL THIS
+   - PATCH FILE: ROHT_2_0_8.ESP (included in Tel Aruhn Chronicles mod files)
+   - You have: Tel_Aruhn_Chronicles.ESP (#271)
+   - ACTION: Install ROHT_2_0_8.ESP from Tel Aruhn Chronicles mod files
+   - Load order position: After ROHT_2_0_8.ESP (main), after Sadrith Mora patch if applicable
+   - Purpose: Resolves conflicts between Tel Aruhn overhaul and ROHT changes
+   - NOTE: This is a different "ROHT_2_0_8.ESP" than mort's main version—both can coexist
+
+ADDITIONAL ROHT PATCHES AVAILABLE (Optional):
+=====================================================
+
+1. Distant Fixes Rise of House Telvanni - Nexus: 53138
+   - Prevents distant objects from popping in/out
+   - Requires: ROHT + Dynamic Distant Buildings for OpenMW
+   - ACTION: Install if you use OpenMW and have distant building mods
+
+2. Taskmaster of House Telvanni - Remastered - Nexus: 55132
+   - Includes patch that "smooths over conflicts" with ROHT
+   - ACTION: Install if you use Taskmaster of House Telvanni
+
+3. Total Overhaul Patches - Nexus: 52989
+   - May contain ROHT patches (check mod page)
+   - NOTE: Some patches temporarily removed in v2.6
+
+4. Various BCoM and OpenMW patches - Nexus: 51194
+   - May contain ROHT compatibility fixes
+   - ACTION: Check if you use OpenMW
+
+LOAD ORDER RECOMMENDATIONS (Your Setup):
+=========================================
+1. Rise of House Telvanni.esm (master file - loads early)
+2. [Other masters]
+3. ROHT_2_0_8.ESP (mort's facelift - loads after ROHT.esm)
+4. UL_3.5_RoHT_1.52_Add-on.esp (UL compatibility - loads after UL and ROHT)
+5. [Sadrith Mora ROHT patch] - ROHT - SMSOP_patch.ESP (since you have Sadrith Mora mod)
+6. [Tel Aruhn Chronicles ROHT patch] - ROHT_2_0_8.ESP (since you have Tel Aruhn Chronicles)
+7. Building Up Uvirith's Legacy1.1.ESP (#246)
+8. [Other stronghold/quest mods]
+
+ACTION ITEMS (Updated):
+======================
+1. ✅ VERIFIED: ROHT core setup correct
+   - Rise of House Telvanni.esm (#22)
+   - ROHT_2_0_8.ESP (#76)
+   - UL_3.5_RoHT_1.52_Add-on.esp (ROHT + Uvirith's Legacy compatibility)
+
+2. ⚠️ MEDIUM PRIORITY: Install Sadrith Mora ROHT Patch
+   - FILE: ROHT - SMSOP_patch.ESP (from Sadrith Mora - Seat of Power mod files)
+   - ACTION: Extract and add to load order after ROHT_2_0_8.ESP
+   - VERIFY: You have Sadrith Mora - Seat of Power.esm (#64) installed
+   - PURPOSE: Resolves conflicts between city overhaul and ROHT Telvanni quests
+
+3. ⚠️ MEDIUM PRIORITY: Install Tel Aruhn Chronicles ROHT Patch
+   - FILE: ROHT_2_0_8.ESP (from Tel Aruhn Chronicles mod files)
+   - ACTION: Extract with distinct name (e.g., "TAC_ROHT_2_0_8.ESP") to avoid confusion with main ROHT file
+   - VERIFY: You have Tel_Aruhn_Chronicles.ESP (#271) installed
+   - PURPOSE: Resolves conflicts between Tel Aruhn city overhaul and ROHT changes
+   - NOTE: You'll have TWO "ROHT_2_0_8.ESP" files—rename the TAC version to distinguish them
+
+4. ❌ SKIP: BCOM Patches not needed (you don't use BCOM)
+   - Only install if you decide to add BCOM for cities you currently use
+
+2. ✓ HIGH PRIORITY: Install Sadrith Mora - Seat of Power ROHT patch
+   - STATUS: PATCH FILE AVAILABLE IN MOD FILES
+   - File: ROHT - SMSOP_patch.ESP
+   - Install from your Sadrith Mora - Seat of Power mod folder
+   - Load order: After ROHT_2_0_8.ESP, after BCOM_ROHT_Patch.ESP
+
+3. ✓ HIGH PRIORITY: Install Tel Aruhn Chronicles ROHT patch
+   - STATUS: PATCH FILE AVAILABLE IN MOD FILES
+   - File: ROHT_2_0_8.ESP (from Tel Aruhn Chronicles)
+   - Install from your Tel Aruhn Chronicles mod folder
+   - NOTE: Compare version with BCOM Patches version - use newer one
+   - Load order: After ROHT_2_0_8.ESP (main), after BCOM_ROHT_Patch.ESP
+
+4. ✅ TOTSP + ROHT COMPATIBILITY: VERIFIED
+   - Solstheim Tomb of The Snow Prince.esm (#8, master file)
+   - ROHT modifies ONLY Telvanni locations (Tel Uvirith, Sadrith Mora, Tel Aruhn)
+   - TOTSP modifies ONLY Solstheim
+   - NO SHARED CELLS → NO CONFLICTS
+   - Gameplay: Both quest systems independent; can complete both in same playthrough
+   - Load order: Correct (TOTSP.esm #8 early, ROHT.esm #25 later)
+   - Fine-tuning note from load_order_tweaked.txt line 284 has been resolved
+   - STATUS: ✅ READY FOR GAMEPLAY
+
+5. ✅ DOORS OF OBLIVION + ROHT COMPATIBILITY: VERIFIED
+   - Doors of Oblivion 1.4.esp (#293)
+   - Doors of Oblivion + TOTSP Patch.esp (#294)
+   - DoO adds Oblivion gate questline (independent quest framework)
+   - ROHT adds Telvanni house quest progression
+   - NO SHARED CELLS → NO CONFLICTS
+   - Gameplay: Both quest systems orthogonal; NPCs don't overlap
+   - Load order: Correct (DoO early #293-294, ROHT later #325)
+   - STATUS: ✅ READY FOR GAMEPLAY
+
+6. ⚠️ LOW PRIORITY: Consider Distant Fixes ROHT patch (if using OpenMW)
+   - Nexus: 53138
+   - Only needed if you use OpenMW + distant building mods
+
+TESTING CHECKLIST:
+==================
+[ ] BCOM ROHT replacer installed and active
+[ ] Sadrith Mora ROHT patch installed (if available)
+[ ] Tel Aruhn Chronicles ROHT patch installed (if available)
+[ ] Load order verified (ROHT.esm → ROHT_2_0_8.ESP → UL patch → other patches)
+[ ] Tested Sadrith Mora for conflicts between ROHT and Seat of Power
+[ ] Tested Tel Aruhn for conflicts between ROHT and Tel Aruhn Chronicles
+[ ] Tested Solstheim areas for TOTSP + ROHT conflicts
+[ ] Tested Doors of Oblivion questline with ROHT active
+[ ] Verified no missing NPCs or broken dialogue
+[ ] Checked for clipping or floating objects in Telvanni areas
+
+================================================================================
+MORROWIND EXTENDED CUT (MEC) + ROHT COMPATIBILITY
+================================================================================
+
+SCOPE: MEC adds comprehensive dialogue/story overhaul (100+ quests, all NPCs)
+ROHT SCOPE: House Telvanni progression (quest/dialogue content)
+INTEGRATION POINT: Both systems modify House Telvanni content but at different levels
+
+COMPATIBILITY: ✅ FULLY COMPATIBLE (DESIGNED FOR INTEGRATION)
+  - MEC includes system for integrating major quest mods (including ROHT)
+  - ROHT quests recognized by MEC dialogue layer
+  - NO DEDICATED PATCH REQUIRED (MEC handles integration automatically)
+
+LOAD ORDER (From load_order_tweaked.txt):
+  1. Rise of House Telvanni.esm (#25)
+  2. ROHT_2_0_8.ESP (#325)
+  3. UL_3.5_RoHT_1.52_Add-on.esp (#326)
+  4. [Other ROHT patches]
+  5. stav_WebofMephala.esp (#328) [MEC dependency]
+  6. Morag Tong Redux.esp (#329) [MEC dependency]
+  7. Morrowind Extended Cut.esp (#330) [MAIN MEC - merged with integrated patches]
+  8. MEC - TR Patch.esp (#333) [MEC TR patch]
+  9. MEC patches for Mamaea, Maar Gan, LGNPC (#335-337)
+
+GAMEPLAY INTEGRATION: ✅ EXCELLENT
+  - House Telvanni questline progression recognized by MEC
+  - Archmagister rank acknowledged in MEC dialogue
+  - Stronghold customization (Uvirith, Rooftop) integrated into MEC narrative
+  - Tel Uvirith endgame dialogue respects ROHT Archmagister achievement
+  - MEC dialogue extends quest significance
+
+RECOMMENDATION: ✅ READY FOR GAMEPLAY
+  - No patches to extract
+  - Load order correct
+  - MEC designed to integrate ROHT content
+  - Expected outcome: Rich endgame Archmagister progression with MEC dialogue depth
+
+KNOWN COMPATIBILITY NOTES:
+===========================
+- ROHT 2.0.8 (mort's facelift) is compatible with ROHT 1.52
+- UL_3.5_RoHT_1.52_Add-on.esp is the correct patch for UL 3.5 + ROHT 1.52
+- BCOM requires a ROHT replacer to avoid conflicts in Telvanni cities
+- Multiple Telvanni city overhauls (Sadrith Mora, Tel Aruhn) need patches with ROHT
+- TOTSP patches may need fine-tuning for ROHT compatibility (per your notes)
+
+NEXT STEPS:
+===========
+1. Check BCOM Patches file for ROHT replacer
+2. Visit Sadrith Mora - Seat of Power mod page for ROHT patch
+3. Visit Tel Aruhn Chronicles mod page for ROHT patch
+4. Install any missing patches found
+5. Update load order accordingly
+6. Test in-game for conflicts

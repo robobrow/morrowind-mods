@@ -1,0 +1,74 @@
+Record: CELL "isinfier plains region (-19, 27)" Flags:0x0000 ()
+  NAME: Name:
+  DATA: (Exterior) Coordinates: (-19, 27)  Flags:0x0002 (Has_Water)
+  RGNN: Region:Isinfier Plains Region
+ *FRMR: ObjIdx:3637  MastIdx:6
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.03
+  DODT: X:8475.95  Y:1128.78  Z:504.00  X_Angle:0.00  Y_Angle:0.00  Z_Angle:3.20
+  DNAM: Destination:Solstheim, Bloodskal Barrow
+  FLTV: Lock_Level:20
+  TNAM: Trap_Spell:poisonous touch
+  DATA: X:-151668.219  Y:216231.438  Z:2116.675  X_Angle:0.0000  Y_Angle:0.0000  Z_Angle:1.7000
+Record: CELL "hirstaang forest region (-19, 26)" Flags:0x0000 ()
+  NAME: Name:
+  DATA: (Exterior) Coordinates: (-19, 26)  Flags:0x0002 (Has_Water)
+  RGNN: Region:Hirstaang Forest Region
+ *FRMR: ObjIdx:3639  MastIdx:6
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.03
+  DODT: X:9236.14  Y:1041.53  Z:494.96  X_Angle:0.00  Y_Angle:0.00  Z_Angle:3.20
+  DNAM: Destination:Solstheim, Bloodskal Barrow
+  FLTV: Lock_Level:20
+  TNAM: Trap_Spell:poisonous touch
+  DATA: X:-151668.219  Y:216231.438  Z:2116.675  X_Angle:0.0000  Y_Angle:0.0000  Z_Angle:1.7000
+Record: CELL "hirstaang forest region (-26, 20)" Flags:0x0000 ()
+  NAME: Name:
+  DATA: (Exterior) Coordinates: (-26, 20)  Flags:0x0002 (Has_Water)
+  RGNN: Region:Hirstaang Forest Region
+  NAM0: Reference_Count:1
+ *FRMR: ObjIdx:23758  MastIdx:3
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.03
+  FLTV: Lock_Level:20
+  TNAM: Trap_Spell:poisonous touch
+  DELE: Deleted:4729956
+Record: CELL "solstheim, bloodskal barrow" Flags:0x0000 ()
+  NAME: Name:Solstheim, Bloodskal Barrow
+  DATA: (Interior) Fog_Density:0.50  Flags:0x0001 ()
+ *FRMR: ObjIdx:4412  MastIdx:6
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.27
+  DODT: X:-151853.95  Y:216221.38  Z:2113.54  X_Angle:0.00  Y_Angle:0.00  Z_Angle:4.68
+  DATA: X:9231.523  Y:1201.063  Z:494.960  X_Angle:0.0000  Y_Angle:0.0000  Z_Angle:0.0000
+ *FRMR: ObjIdx:6  MastIdx:0
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.20
+  DODT: X:2576.00  Y:3840.00  Z:304.71  X_Angle:0.00  Y_Angle:0.00  Z_Angle:0.00
+  DNAM: Destination:Solstheim, Bloodskal Workshop
+  DATA: X:8204.496  Y:-1256.736  Z:-736.000  X_Angle:0.0000  Y_Angle:0.0000  Z_Angle:0.0000
+ *FRMR: ObjIdx:7  MastIdx:0
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.27
+  DODT: X:4104.00  Y:1088.00  Z:376.00  X_Angle:0.00  Y_Angle:-0.00  Z_Angle:3.14
+  DNAM: Destination:Solstheim, Bloodskal Workshop
+  DATA: X:9743.308  Y:-3297.852  Z:-504.000  X_Angle:0.0000  Y_Angle:-0.0000  Z_Angle:3.1416
+  NAM0: Reference_Count:1349
+Record: CELL "solstheim, bloodskal workshop" Flags:0x0000 ()
+  NAME: Name:Solstheim, Bloodskal Workshop
+  DATA: (Interior) Fog_Density:0.50  Flags:0x0001 ()
+  WHGT: Water_Height:0.00
+  AMBI: Ambient:RGB=(18,18,18)  Sunlight:RGB=(30,54,55)  Fog:RGB=(18,18,18) Fog_Density:0.50
+ *FRMR: ObjIdx:3753  MastIdx:0
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.20
+  DODT: X:8204.50  Y:-1352.74  Z:-704.00  X_Angle:0.00  Y_Angle:-0.00  Z_Angle:3.14
+  DNAM: Destination:Solstheim, Bloodskal Barrow
+  DATA: X:2571.845  Y:3731.764  Z:392.000  X_Angle:0.0000  Y_Angle:-0.0000  Z_Angle:3.1416
+ *FRMR: ObjIdx:3754  MastIdx:0
+  NAME: Name:Ex_BM_tomb_door_02
+  XSCL: Scale:1.27
+  DODT: X:9743.31  Y:-3193.85  Z:-504.00  X_Angle:0.00  Y_Angle:0.00  Z_Angle:0.00
+  DNAM: Destination:Solstheim, Bloodskal Barrow
+  DATA: X:4096.000  Y:1176.000  Z:400.000  X_Angle:0.0000  Y_Angle:-0.0000  Z_Angle:0.0000
+  NAM0: Reference_Count:1239

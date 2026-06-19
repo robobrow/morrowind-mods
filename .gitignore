@@ -77,6 +77,21 @@
 /modlist_working.premerge.*
 /modlist_working.relabel_backup.*
 /modlist_working.vivec_fixes.*
+/readme_extracts*.json
+/fill_manifest.json
+/toe_scan_result.txt
+/_maho_dump.txt
+
+# Root analysis dumps (canonical copies in bs_files/archived_from_root/)
+/*_ANALYSIS.txt
+/*_COMPATIBILITY*.txt
+/*_ECOSYSTEM*.txt
+/*_DEEP_DIVE*.txt
+/*_COMPREHENSIVE*.txt
+/MERGE_RULES*.txt
+/load_order.txt
+/mo2_left_pane_priority_full.txt
+
 
 # --- Keep project tooling ---
 !/tools/

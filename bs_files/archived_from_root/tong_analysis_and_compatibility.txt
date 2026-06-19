@@ -1,0 +1,963 @@
+TONG MODS COMPATIBILITY ANALYSIS
+==================================
+Generated: 2026-01-31
+Purpose: Comprehensive analysis of Camonna Tong, Morag Tong, and related assassin/dark quest mods
+         Compatibility with Thieves Guild mods and Morrowind Extended Cut
+
+================================================================================
+SECTION 1: INSTALLED TONG-RELATED MODS
+================================================================================
+
+1. Camonna Tong Boat Service (Nexus: 51655)
+   - ESP Filename: Camonna Tong Boat Service.ESP (see load_order for current #)
+   - Status: ✅ INSTALLED
+   - Function: Adds boat service between Vivec Silt Strider and Dren Plantation
+   - Requirement: MUST join Camonna Tong first to use
+   - Compatible Mods Mentioned:
+     * "Camonna Tong" (mod name - needs verification)
+     * "Join the Camonna Tong" (Nexus: 44214 - NOT INSTALLED)
+     * "Errands for Orvas" (not on Nexus, needs self-finding - NOT INSTALLED)
+   - Conflicts: Mods that make aggressive changes to riverbanks outside Vivec Foreign Quarter 
+                or Dren Plantation docks
+   - Load Order: #324 (after Balmora Boat Service #323, before Archmagister's Abode #325)
+   - Notes: Basic no-frills mod, ESP cleaned. Works with Camonna Tong quest mods but 
+           requires you to actually join the faction first.
+   - Twin Lamps Connection: Dren Plantation is a major location in Twin Lamps quests 
+     (OAAB Brother Junipers Twin Lamps). Duke Vedam Dren is involved in Twin Lamps storylines. 
+     This boat service adds convenient transportation to Dren Plantation, which is useful 
+     for Twin Lamps quests.
+
+2. MORROWIND EXTENDED CUT - CAMONNA TONG CONTENT
+   - File: Morrowind Extended Cut.esp (#315)
+   - Status: ✅ INSTALLED
+   - Version: v1.03 Merged (Web of Mephala + BCOM + DSO version)
+   - Module: Crown Disputed Chapters (merged into main ESP)
+   - Camonna Tong Content: "Camonna Tong - The Puppet Master" questline
+     * Part of Crown Disputed Chapters module
+     * Allows you to vie for power and influence with the Camonna Tong
+     * Work under Orvas Dren, the Kingpin
+   - Compatibility Status: ⚠️ CRITICAL INCOMPATIBILITY
+     * MEC explicitly states: "The following are unlikely to be compatible:
+       - Any mods that make the Camonna Tong or Dark Brotherhood join-able."
+     * This means MEC's Camonna Tong content is STORY-BASED, not a joinable faction mod
+     * Installing joinable Camonna Tong mods would conflict with MEC's story
+   - Current Status: ✅ NO CONFLICT
+     * You do NOT have any joinable Camonna Tong mods installed
+     * Confirmed by mec_compatibility_analysis.txt (lines 167-170)
+   - Load Order: #312 (very low, after TR_Factions, after stav_WebofMephala.esp, above patches)
+
+3. WEB OF MEPHALA MORAG TONG HEADQUARTERS (Nexus: 55163)
+   - Status: ✅ INSTALLED (per user confirmation)
+   - ESP Filename: stav_WebofMephala.esp (#319) — MEC loads at #321
+   - Version: 1.1
+   - Author: GVLT
+   - Function: Visual overhaul of Hidden Area in Vivec Arena (Morag Tong headquarters)
+   - Features:
+     * Concept-art based armor for Morag Tong grunts
+     * New armor set for champion of Mephala
+     * New Mephala shrine design
+     * 2 new environment tilesets based on vanilla textures
+     * Secret (hard to find)
+     * New layout for Vivec, Arena Hidden Area (with help from RandomPal)
+     * New animations for original NPCs (some by GrumblingVomit)
+     * Unique music for first visit and voiced dialogue (by vonwolfe)
+     * Reward for Threads of Webspinner sidequest (bring 14 threads to Eno)
+   - Requirements: Base game (Tribunal, Bloodmoon)
+   - Compatibility: ✅ Compatible with MEC (patch installed)
+   - MEC Patch: ✅ INSTALLED - MEC - Web of Mephala Patch.esp (included in "Web of Mephala + BCOM + DSO" version)
+   - Conflicts: Mods that touch Vivec, Arena Hidden Area
+   - Load Order: #319 (BEFORE MEC) ✅ CORRECT
+   - MEC Patch Load Order: INTEGRATED into MEC version ✅
+   - Notes: ✅ INSTALLED and properly positioned in load order. Load order is correct: 
+           stav_WebofMephala.esp → MEC.esp → MEC - Web of Mephala Patch.esp
+
+4. Morag Tong Armor Revisited (Nexus: 51728)
+   - Status: ✅ INSTALLED (user's chosen armor mod; MEC provides Morag Tong Polished quest content)
+   - ESP Filename: Better Morag Tong Armor.ESP
+   - Author: [Based on NazoX9's original mod]
+   - Description: A reworked version of NazoX9's Morag Tong Armor mod. Adds a new, 
+     vanilla-friendly Morag Tong Armor set to the game.
+   
+   Features:
+   - Brand new icons
+   - Improved models
+   - Alternative cuirass model by Ruffin Vangarr
+   - Modified armor stats (better than vanilla)
+   - Balanced way of acquiring armor from Morag Tong vendors
+   - Vanilla-friendly changes to Morag Tong NPCs who wear the new armor
+   - Optional TR add-on that applies changes to all Morag Tong members in Tamriel Rebuilt
+   
+   Requirements:
+   - Tribunal, Bloodmoon
+   - Tamriel Rebuilt v. 23.10 (for TR add-on)
+   - Tamriel_Data v. 10.0 (for TR add-on)
+   
+   Compatibility:
+   - Compatible with anything that doesn't directly touch Morag Tong NPCs or guildhalls
+   - Compatible with Patch for Purists (all appropriate changes from PfP incorporated)
+   - Compatible with Tamriel Rebuilt (v. 23.10+)
+   - Compatible with OpenMW
+   - ⚠️ POTENTIAL CONFLICT: Web of Mephala also adds concept-art based armor for Morag 
+     Tong grunts. Both mods modify Morag Tong NPCs/armor. Load order matters - Web of 
+     Mephala should load first, then Morag Tong Armor Revisited should load after to 
+     override/replace the armor.
+   - Note: If you have the original NazoX9 mod installed, uninstall it before using 
+     this version.
+   
+   Load Order Recommendation:
+   - stav_WebofMephala.esp (#311) → Better Morag Tong Armor.ESP (if using both)
+   - This ensures Morag Tong Armor Revisited's improved armor models override Web of 
+     Mephala's concept-art armor
+   - Load Order: After stav_WebofMephala.esp (user uses this for armor; MEC provides Morag Tong Polished content)
+
+5. Morag Tong Redux (Nexus: 54308)
+   - ESP Filename: Morag Tong Redux.esp
+   - Status: ✅ INSTALLED
+   - ESP Filename: Morag Tong Redux.esp
+   - Author: Kildozery
+   - Version: 1.1.1
+   - Description: Lightweight vanilla-friendly revisit of Morag Tong questline. Adds 
+     additional rewards for many Morag Tong quests. Bonuses for completing writs 
+     undetected. Balances Grandmaster Writ rewards. Removes Main Quest dependency 
+     for Grandmaster Writs.
+   - Features:
+     * Adds additional rewards (items, armor, enchanted weapons)
+     * Bonuses for completing writs undetected
+     * Balanced Grandmaster Writ cash rewards
+     * Removes Main Quest dependency for Grandmaster Writs
+     * Does NOT add new quests or change quest stages
+     * Does NOT modify cells or add stronghold
+   - Requirements: Tribunal, Bloodmoon, Tamriel_Data
+   - Compatibility:
+     * ✅ Compatible with Morag Tong Polished (load Redux after) - MEC includes this
+     * ✅ Compatible with Web of Mephala (visual overhaul, not quest mod)
+     * ✅ Compatible with Morag Tong Armor Revisited (different focus - rewards vs armor)
+     * ⚠️ Load AFTER MEC (MEC includes Morag Tong Polished)
+     * Compatible with everything that doesn't change Morag Tong quest endings
+   - Load Order: Should load AFTER Morrowind Extended Cut.esp
+   - Note: See morag_tong_redux_mec_compatibility.txt for detailed MEC compatibility analysis
+
+6. MORAG TONG REFERENCES IN OTHER MODS
+   - AFFresh (Nexus: 53006): Mentions Shannat in Morag Tong guildhall as quest starter
+     * This is just a quest reference, not a Tong mod itself
+     * Compatible with MEC
+
+7. VFWE MORAG TONG POLISHED (NOT IN USE)
+   - Vanilla friendly wearables expansion (48818) includes morag tong polished.esp as addon
+   - User does NOT use this ESP: MEC already includes Morag Tong Polished content
+   - User uses Better Morag Tong Armor.ESP (Morag Tong Armor Revisited) for armor visuals instead
+
+================================================================================
+SECTION 2: THIEVES GUILD MODS (TONG ENEMIES)
+================================================================================
+
+Thieves Guild and Camonna Tong are ENEMIES in lore. Thieves Guild quests often involve
+confronting or eliminating Camonna Tong members.
+
+INSTALLED THIEVES GUILD MODS:
+
+1. SOUTH WALL - A THIEVES GUILD HIDEOUT (Nexus: 54849)
+   - File: South Wall_TG_Hideout.esp (see load_order for current #)
+   - Status: ✅ INSTALLED
+   - Function: Redesigns South Wall Cornerclub as TG hideout
+   - Features: Visual changes based on Thieves Guild quest progress
+   - Compatibility: ✅ Compatible with BCOM (load after), Bards of Vvardenfell
+   - Conflict Check: ⚠️ POTENTIAL LORE CONFLICT
+     * If you join Camonna Tong (via MEC content), having TG hideout mods is fine
+     * But if you're doing TG quests, you'll be fighting Camonna Tong
+     * This is INTENTIONAL LORE CONFLICT, not a technical incompatibility
+   - Load Order: #370
+
+2. RAT IN THE POT - OAABIFIED AND TR'D (Nexus: 57663)
+   - File: LB_RatPot.ESP (#373)
+   - Status: ✅ INSTALLED
+   - Function: High-density Ald'ruhn Thieves Guild/Inn redesign
+   - Notes: INCOMPATIBLE with other mods editing Rat in the Pot interior
+   - Conflict Check: ✅ No conflict with Tong mods (different location)
+
+3. EVEN SEEDIER EIGHT PLATES (Nexus: 49236)
+   - File: Even Seedier Eight Plates.esp (see load_order for current #)
+   - Status: ✅ INSTALLED
+   - Function: Eight Plates Balmora overhaul with TG quest
+   - Notes: BCOM incompatible
+   - Conflict Check: ✅ No conflict with Tong mods
+
+4. LARRIUS VARRO QUEST MODS
+   - Ring of Surroundings Overhaul (Nexus: 54293): Overhauls Larrius Varro quest reward
+   - Larrius varo diff story HD Icon.esp (#367): Visual/icon mod
+   - Notes: Larrius Varro is the TG questgiver who sends you to eliminate Camonna Tong
+   - Conflict Check: ⚠️ LORE CONFLICT
+     * If doing MEC Camonna Tong content, completing Larrius Varro's quest would be 
+       contradictory (you'd be eliminating the faction you're trying to join)
+     * This is INTENTIONAL - you must choose: TG or Camonna Tong, not both
+
+================================================================================
+SECTION 3: COMPATIBILITY MATRIX
+================================================================================
+
+CAMONNA TONG MODS:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ Mod                          │ Status      │ Compatible with MEC?        │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Camonna Tong Boat Service    │ ✅ INSTALLED │ ✅ YES (utility mod)       │
+│ MEC Camonna Tong Content     │ ✅ INSTALLED │ ✅ YES (part of MEC)        │
+│ Join the Camonna Tong        │ ❌ NOT INSTALLED │ ❌ NO (MEC incompatible) │
+│ Camonna Tong - Puppet Master │ ❌ NOT INSTALLED │ ❌ NO (MEC incompatible) │
+│ Errands for Orvas            │ ❌ NOT INSTALLED │ ⚠️ UNKNOWN (needs check) │
+└─────────────────────────────────────────────────────────────────────────┘
+
+MORAG TONG MODS:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ Mod                          │ Status      │ Compatible with MEC?        │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Web of Mephala MT HQ         │ ✅ INSTALLED │ ✅ YES (MEC patch installed)│
+│ MEC Morag Tong Content       │ ✅ INSTALLED │ ✅ YES (part of MEC)        │
+└─────────────────────────────────────────────────────────────────────────┘
+
+THIEVES GUILD MODS:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ Mod                          │ Status      │ Compatible with Tong mods? │
+├─────────────────────────────────────────────────────────────────────────┤
+│ South Wall TG Hideout        │ ✅ INSTALLED │ ✅ YES (lore conflict OK)  │
+│ Rat in the Pot               │ ✅ INSTALLED │ ✅ YES (different location)│
+│ Even Seedier Eight Plates    │ ✅ INSTALLED │ ✅ YES (no direct conflict) │
+│ Larrius Varro mods           │ ✅ INSTALLED │ ⚠️ LORE CONFLICT           │
+└─────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+SECTION 4: CRITICAL COMPATIBILITY NOTES
+================================================================================
+
+1. MORROWIND EXTENDED CUT INCOMPATIBILITY
+   ⚠️ MEC explicitly states incompatibility with:
+   - "Any mods that make the Camonna Tong or Dark Brotherhood join-able"
+   
+   ✅ CURRENT STATUS: SAFE
+   - You do NOT have any joinable Camonna Tong mods installed
+   - MEC's Camonna Tong content is STORY-BASED (questline), not a joinable faction
+   - Your setup is compatible
+
+2. CAMONNA TONG BOAT SERVICE REQUIREMENT
+   ⚠️ This mod REQUIRES joining Camonna Tong first
+   - Mentions working with "Join the Camonna Tong" and "Errands for Orvas"
+   - These mods are NOT installed
+   - QUESTION: How do you join Camonna Tong to use the boat service?
+     * Option A: Use MEC's Camonna Tong content (story-based, may not make you 
+                a full faction member)
+     * Option B: Install a joinable Camonna Tong mod (would conflict with MEC)
+     * Option C: The boat service might work with MEC's content (needs testing)
+
+3. THIEVES GUILD vs CAMONNA TONG LORE CONFLICT
+   ⚠️ These factions are ENEMIES
+   - Thieves Guild quests involve eliminating Camonna Tong members
+   - Larrius Varro's quest specifically targets Camonna Tong
+   - If doing MEC Camonna Tong content, completing TG quests would be contradictory
+   - This is INTENTIONAL LORE CONFLICT - you must choose one path
+   - Technical compatibility: ✅ Both mods can be installed, but story-wise incompatible
+
+4. WEB OF MEPHALA STATUS
+   - ✅ INSTALLED (per user confirmation)
+   - ✅ MEC patch installed (MEC - Web of Mephala Patch.esp included in your MEC version)
+   - ✅ ESP filename: stav_WebofMephala.esp (#311)
+   - ✅ Load order verified: stav_WebofMephala.esp → MEC.esp → MEC - Web of Mephala Patch.esp
+   - ✅ Correctly positioned BEFORE MEC
+
+================================================================================
+SECTION 5: RECOMMENDATIONS & PATCHES
+================================================================================
+
+CURRENT SETUP ASSESSMENT:
+✅ GOOD - No joinable Camonna Tong mods conflicting with MEC
+✅ GOOD - Camonna Tong Boat Service installed (utility mod, should be compatible)
+⚠️ UNCLEAR - How to join Camonna Tong to use boat service (MEC content may not 
+             make you a full faction member)
+✅ GOOD - Thieves Guild mods installed (lore conflict is intentional, not technical)
+
+RECOMMENDATIONS:
+
+1. CAMONNA TONG BOAT SERVICE USAGE
+   - Test if MEC's Camonna Tong content allows you to use the boat service
+   - If not, you have two options:
+     a) Accept that boat service won't work (keep MEC compatibility)
+     b) Install joinable Camonna Tong mod (loses MEC Camonna Tong content)
+   - RECOMMENDED: Option A (keep MEC, accept boat service limitation)
+
+2. WEB OF MEPHALA INSTALLATION
+   - You have the MEC patch already (included in your version)
+   - Safe to install if you want Morag Tong headquarters overhaul
+   - Load order: Web of Mephala → MEC - Web of Mephala Patch → MEC
+
+3. THIEVES GUILD vs CAMONNA TONG
+   - Decide which faction you want to support in your playthrough
+   - If Camonna Tong (via MEC): Avoid completing Larrius Varro's elimination quest
+   - If Thieves Guild: Complete TG quests, skip MEC Camonna Tong content
+   - Both mods can coexist technically, but story-wise choose one path
+
+4. MISSING MODS MENTIONED BY BOAT SERVICE
+   - "Join the Camonna Tong" (Nexus: 44214) - NOT INSTALLED (good, MEC incompatible)
+   - "Errands for Orvas" (not on Nexus) - NOT INSTALLED (unknown compatibility)
+   - These are referenced by boat service but not required for it to function
+   - Boat service just needs you to be a Camonna Tong member (however that's achieved)
+
+PATCHES AVAILABLE:
+- MEC - Web of Mephala Patch.esp: ✅ Already included in your MEC version (integrated)
+- Living Quarters Morag Tong + BCOM + Web of Mephala Patch: Available in Katya's Patches (Nexus: 56060)
+- No other patches needed for current setup
+
+RECOMMENDED MODS TO ENHANCE TONG EXPERIENCE (MEC-COMPATIBLE):
+- Living Quarters Morag Tong: Adds living quarters to Morag Tong headquarters (visual enhancement)
+- VB_VvardenfellBrotherhood (MEC version): MEC-compatible alternative to Morag Tong Polished
+- Katya's Patches (Nexus: 56060): Contains Living Quarters Morag Tong patch + many other patches
+See tong_mods_recommendations_mec.txt for full details
+
+================================================================================
+SECTION 6: LOAD ORDER RECOMMENDATIONS
+================================================================================
+
+Current Load Order (Tong-related):
+- stav_WebofMephala.esp (#319)
+- Morag Tong Redux.esp (#320)
+- Morrowind Extended Cut.esp (#321)
+- MEC Patches (integrated + Mamaea, Maar Gan, LGNPC No Lore, Twin Lamps)
+- Camonna Tong Boat Service.ESP
+- South Wall_TG_Hideout.esp
+
+Recommended Order:
+✅ Current order is CORRECT
+- stav_WebofMephala.esp loads BEFORE MEC ✅
+- Morag Tong Redux loads after Web of Mephala, before MEC ✅
+- MEC loads very low as required ✅
+
+================================================================================
+SECTION 7: TESTING CHECKLIST
+================================================================================
+
+1. CAMONNA TONG BOAT SERVICE TEST
+   [ ] Start new character or use existing
+   [ ] Complete MEC Camonna Tong content (Crown Disputed Chapters)
+   [ ] Try to use boat service between Vivec and Dren Plantation
+   [ ] Verify if faction membership is recognized
+   [ ] Document results
+
+2. THIEVES GUILD vs CAMONNA TONG TEST
+   [ ] If doing Camonna Tong path: Verify TG mods don't break
+   [ ] If doing TG path: Verify MEC Camonna Tong content doesn't interfere
+   [ ] Test Larrius Varro quest completion with MEC Camonna Tong content
+   [ ] Document any story contradictions
+
+3. WEB OF MEPHALA TEST (if installing)
+   [ ] Install Web of Mephala Morag Tong Headquarters
+   [ ] Verify MEC patch loads correctly
+   [ ] Test Morag Tong headquarters access
+   [ ] Verify no conflicts with MEC Morag Tong content
+
+================================================================================
+SECTION 8: KNOWN ISSUES & BUGS
+================================================================================
+
+1. CAMONNA TONG BOAT SERVICE
+   - Issue: Requires joining Camonna Tong, but unclear if MEC content provides 
+            full faction membership
+   - Status: ⚠️ NEEDS TESTING
+   - Workaround: May need to use console or install joinable mod (conflicts with MEC)
+
+2. MEC CAMONNA TONG CONTENT
+   - Issue: Story-based, not joinable faction mod
+   - Status: ✅ WORKING AS INTENDED
+   - Note: This is by design - MEC doesn't make factions joinable, adds story content
+
+3. THIEVES GUILD LORE CONFLICT
+   - Issue: TG and Camonna Tong are enemies, but both mods installed
+   - Status: ⚠️ INTENTIONAL LORE CONFLICT
+   - Resolution: Choose one faction path per playthrough
+
+================================================================================
+SECTION 9: OTHER TONG-RELATED MODS (NOT INSTALLED)
+================================================================================
+
+These mods are referenced in mlox rules or mod descriptions but are NOT installed:
+
+1. STRIKE AT THE CAMONNA TONG (Nexus: 46865)
+   - Status: ❌ NOT INSTALLED
+   - Function: Thieves Guild quest mod - hunt down and eliminate Camonna Tong
+   - Compatibility: Would conflict with MEC Camonna Tong content (opposite goals)
+   - Notes: After completing Larrius Varro's "bloodbath" quest, you can eliminate Tong
+   - Recommendation: Do NOT install if using MEC Camonna Tong content
+
+2. ULTRA VIOLENT CAMONNA TONG (Nexus: 51744)
+   - Status: ❌ NOT INSTALLED
+   - Function: Makes Camonna Tong more violent/aggressive
+   - Compatibility: Unknown with MEC
+   - Conflicts: Incompatible with "Nasty Camonna Tong" (per mlox rules)
+   - Recommendation: Not needed, may conflict with MEC
+
+3. NASTY CAMONNA TONG (Nexus: unknown)
+   - Status: ❌ NOT INSTALLED
+   - Function: Dialogue/behavior overhaul for Camonna Tong
+   - Compatibility: Unknown with MEC
+   - Conflicts: Incompatible with "Ultra Violent Camonna Tong"
+   - Recommendation: Not needed, may conflict with MEC
+
+4. JOIN THE CAMONNA TONG (Nexus: 44214)
+   - Status: ❌ NOT INSTALLED
+   - Function: Makes Camonna Tong joinable faction with 40+ quests
+   - Compatibility: ❌ INCOMPATIBLE with MEC (MEC explicitly states this)
+   - Recommendation: Do NOT install (conflicts with MEC)
+
+5. CAMONNA TONG - PUPPET MASTER (Nexus: 50740)
+   - Status: ❌ NOT INSTALLED
+   - Function: Questline working under Orvas Dren
+   - Compatibility: ❌ INCOMPATIBLE with MEC (MEC has its own "Puppet Master" content)
+   - Note: MEC's "Crown Disputed Chapters" includes "Camonna Tong - The Puppet Master"
+   - Recommendation: Do NOT install (MEC already includes this content)
+
+6. ERRANDS FOR ORVAS
+   - Status: ❌ NOT INSTALLED (not on Nexus, needs self-finding)
+   - Function: Unknown (referenced by Camonna Tong Boat Service)
+   - Compatibility: ⚠️ UNKNOWN
+   - Recommendation: Research before installing (may conflict with MEC)
+
+================================================================================
+SECTION 10: SUMMARY
+================================================================================
+
+✅ COMPATIBLE SETUP:
+- Morrowind Extended Cut (includes Camonna Tong story content) - ✅ INSTALLED
+- Web of Mephala Morag Tong Headquarters - ✅ INSTALLED (stav_WebofMephala.esp #311)
+- MEC - Web of Mephala Patch - ✅ INSTALLED (#313) - CONFIRMED BY USER
+- Camonna Tong Boat Service (utility mod) - ✅ INSTALLED (Camonna Tong Boat Service.ESP #324)
+- Thieves Guild mods (South Wall, Rat in the Pot, Even Seedier Eight Plates) - ✅ INSTALLED
+- No joinable Camonna Tong mods (good for MEC compatibility) - ✅ CONFIRMED
+
+✅ VERIFIED LOAD ORDER:
+- stav_WebofMephala.esp (#311) → Morrowind Extended Cut.esp (#312) → MEC - Web of Mephala Patch.esp (#313)
+- This is the CORRECT order - Web of Mephala loads before MEC, patch loads after MEC
+
+⚠️ UNCLEAR AREAS:
+- How to join Camonna Tong to use boat service (MEC content may not provide 
+  full faction membership)
+- Whether "Errands for Orvas" mod exists and is compatible
+
+❌ INCOMPATIBLE (NOT INSTALLED - GOOD):
+- Join the Camonna Tong (44214) - would conflict with MEC
+- Camonna Tong - Puppet Master (50740) - would conflict with MEC
+
+✅ INSTALLED:
+- Web of Mephala Morag Tong Headquarters (55163) - ✅ INSTALLED (stav_WebofMephala.esp #311), MEC patch ✅ INSTALLED (#313)
+
+RECOMMENDATION: Your current setup is COMPATIBLE. The main question is whether 
+MEC's Camonna Tong content allows you to use the boat service. Test this in-game 
+or check MEC documentation for faction membership details.
+TONG MODS & RECOMMENDATIONS FOR MORROWIND EXTENDED CUT
+======================================================
+Generated: 2026-01-31
+Purpose: Find Tong-related mods, patches, and enhancements that work with MEC
+         (Since you can't join Tong factions with MEC, finding alternatives)
+
+================================================================================
+SECTION 1: MEC-COMPATIBLE TONG MODS (ALREADY INSTALLED)
+================================================================================
+
+✅ INSTALLED & WORKING:
+
+1. WEB OF MEPHALA MORAG TONG HEADQUARTERS (Nexus: 55163)
+   - File: stav_WebofMephala.esp (#311)
+   - Status: ✅ INSTALLED
+   - Function: Visual overhaul of Morag Tong headquarters in Vivec Arena
+   - Features: Concept-art armor, new Mephala shrine, tilesets, secret, animations, music
+   - MEC Patch: ✅ INTEGRATED into your MEC.esp (Web of Mephala + BCOM + DSO version)
+   - Compatibility: ✅ FULLY COMPATIBLE with MEC
+   - Notes: This is the ONLY Morag Tong visual overhaul that works with MEC
+
+2. CAMONNA TONG BOAT SERVICE (Nexus: 51655)
+   - File: Camona Tong Boat Service.esp (#324)
+   - Status: ✅ INSTALLED
+   - Function: Boat service between Vivec and Dren Plantation (requires Tong membership)
+   - Compatibility: ✅ Compatible with MEC (utility mod, not joinable faction mod)
+   - Issue: ⚠️ Requires joining Camonna Tong - unclear if MEC content provides membership
+   - Recommendation: Test if MEC's Camonna Tong questline allows boat service usage
+
+================================================================================
+SECTION 2: MEC-COMPATIBLE TONG ENHANCEMENT MODS (NOT INSTALLED - RECOMMENDED)
+================================================================================
+
+✅ RECOMMENDED MODS THAT WORK WITH MEC:
+
+1. LIVING QUARTERS MORAG TONG
+   - Status: ❌ NOT INSTALLED
+   - Function: Adds living quarters for Morag Tong members
+   - REQUIREMENT: ⚠️ REQUIRES BASE MOD "Faction Living Quarters"
+     * Base mod uses: Living Quarters.esp
+     * "Living Quarters Morag Tong" is an ADDON/EXTENSION to the base mod
+     * You must install "Faction Living Quarters" first, then add the Morag Tong addon
+   - Compatibility: ✅ COMPATIBLE with MEC (visual/location mod, not joinable faction)
+   - Patch Available: Katya's Patches (Nexus: 56060) includes:
+     * "Living Quarters Morag Tong + BCOM + Web of Mephala" patch
+   - Notes: 
+     * Works with Web of Mephala (which you have installed)
+     * Patch ensures compatibility with BCOM and Web of Mephala
+     * This is a VISUAL/LOCATION mod, not a joinable faction mod
+     * Safe to install with MEC
+   - Recommendation: ⚠️ REQUIRES BASE MOD - Install "Faction Living Quarters" first, 
+                      then add Living Quarters Morag Tong addon
+
+2. VB_VVARDENFELL BROTHERHOOD / THE WAR FOR THE VVARDENFELL BROTHERHOOD
+   - Status: ✅ INCLUDED IN MEC (DO NOT DOWNLOAD SEPARATELY)
+   - Nexus ID: 47314 (original standalone mod: "The War for the Vvardenfell Brotherhood")
+   - Version: Integrated into MEC as part of Crown Disputed Chapters
+   - Author: Caeris
+   - Function: Dark Brotherhood content on Vvardenfell (also encompasses Cult of Mehrunes Dagon)
+   - Features (from original mod):
+     * 30 new quests
+     * 50+ new NPCs
+     * Multiple endings
+     * 30,000+ words of new dialogue
+     * Can begin via latest rumors in Gnisis/Ald Velothi OR by following Morag Tong questline
+     * Populated Mehrunes Dagon shrines
+   - Compatibility: ✅ ALREADY INCLUDED IN YOUR MEC INSTALLATION
+     * MEC includes this mod's content as part of Crown Disputed Chapters
+     * The standalone version (47314) makes Dark Brotherhood joinable - but MEC has integrated it
+     * **NOTE**: This is SEPARATE from Morag Tong Polished - both are included in MEC
+   - Recommendation: ✅ NO ACTION NEEDED - Already part of MEC, don't download separately
+   - What it does: Dark Brotherhood content integrated into MEC (likely story-based, not joinable)
+
+3. MORAG TONG EQUIPMENT DIVERSITY
+   - Status: ❌ NOT INSTALLED
+   - Function: Adds equipment diversity for Morag Tong members
+   - Compatibility: ✅ Likely compatible (equipment mod, not faction mod)
+   - Notes: Equipment/visual mods are generally safe with MEC
+   - Recommendation: ⚠️ PROBABLY SAFE - but verify it doesn't add joinable content
+
+4. KATYA'S PATCHES (Nexus: 56060)
+   - Status: ❌ NOT INSTALLED
+   - Function: Compilation of compatibility patches
+   - Includes: "Living Quarters Morag Tong + BCOM + Web of Mephala" patch
+   - Other patches: Julan+TOTSP, Tales of Tel Branora, Luminous Lanes, etc.
+   - Recommendation: ✅ RECOMMENDED - Contains the Living Quarters Morag Tong patch
+                      you need if you install that mod
+
+================================================================================
+SECTION 3: INCOMPATIBLE TONG MODS (DO NOT INSTALL WITH MEC)
+================================================================================
+
+❌ INCOMPATIBLE MODS (MEC EXPLICITLY STATES INCOMPATIBILITY):
+
+1. MORAG TONG POLISHED
+   - Status: ✅ INCLUDED IN MEC (DO NOT DOWNLOAD SEPARATELY)
+   - Nexus ID: 47041 (original standalone mod)
+   - Version: Integrated into MEC as part of Crown Document Analysis
+   - Function: Major Morag Tong overhaul with equipment inspired by concept art, restored cut content, and better organized quests
+   - Compatibility: ✅ ALREADY INCLUDED IN YOUR MEC INSTALLATION
+     * MEC includes Morag Tong Polished as part of Crown Document Analysis
+     * **NOTE**: This is SEPARATE from VB_VvardenfellBrotherhood - both are included in MEC
+     * MEC Note: "Any mods that drastically overhaul... Morag Tong (with exception 
+                to Web of Mephala Morag Tong Headquarters)" - this refers to OTHER drastic overhauls, not the original Morag Tong Polished which MEC incorporates
+   - Recommendation: ✅ NO ACTION NEEDED - Already part of MEC, don't download separately
+
+2. JOIN THE CAMONNA TONG (Nexus: 44214)
+   - Status: ❌ NOT INSTALLED (GOOD!)
+   - Function: Makes Camonna Tong joinable faction with 40+ quests
+   - Compatibility: ❌ INCOMPATIBLE with MEC
+   - MEC Note: "Any mods that make the Camonna Tong or Dark Brotherhood join-able"
+   - Recommendation: ❌ DO NOT INSTALL
+
+3. CAMONNA TONG - PUPPET MASTER (Nexus: 50740)
+   - Status: ❌ NOT INSTALLED (GOOD!)
+   - Function: Questline working under Orvas Dren
+   - Compatibility: ❌ INCOMPATIBLE with MEC
+   - Reason: MEC already includes "Camonna Tong - The Puppet Master" content
+   - Recommendation: ❌ DO NOT INSTALL (MEC already has this content)
+
+================================================================================
+SECTION 4: TONG-RELATED VISUAL/EQUIPMENT MODS (PROBABLY SAFE)
+================================================================================
+
+⚠️ MODS THAT MIGHT BE SAFE (NEED VERIFICATION):
+
+1. MORAG TONG ARMOR REVISITED
+   - Status: ❌ NOT INSTALLED
+   - Function: Armor replacer for Morag Tong
+   - Compatibility: ⚠️ PROBABLY SAFE (visual/equipment mod)
+   - Recommendation: ⚠️ LIKELY SAFE - but verify it doesn't add joinable content
+
+2. CAMONNA TONG CHITIN ARMOR
+   - Status: ❌ NOT INSTALLED
+   - Function: Adds chitin armor for Camonna Tong
+   - Compatibility: ⚠️ PROBABLY SAFE (equipment mod)
+   - Recommendation: ⚠️ LIKELY SAFE - equipment mods are usually fine
+
+3. HEIN'S MORAG TONG ARMOR
+   - Status: ❌ NOT INSTALLED
+   - Compatibility: ⚠️ NOTE - Already included in Morag Tong Polished
+   - Recommendation: ⚠️ NOT NEEDED if using VB_VvardenfellBrotherhood
+
+================================================================================
+SECTION 5: PATCHES AVAILABLE
+================================================================================
+
+✅ PATCHES THAT WORK WITH MEC:
+
+1. MEC - WEB OF MEPHALA PATCH
+   - Status: ✅ INSTALLED (integrated into your MEC.esp)
+   - Function: Ensures Web of Mephala works with MEC dialogue/content
+   - Location: Baked into Morrowind Extended Cut.esp (Web of Mephala + BCOM + DSO version)
+
+2. LIVING QUARTERS MORAG TONG + BCOM + WEB OF MEPHALA PATCH
+   - Status: ❌ NOT INSTALLED
+   - Location: Included in Katya's Patches (Nexus: 56060)
+   - Function: Ensures Living Quarters Morag Tong works with BCOM and Web of Mephala
+   - Required if: You install Living Quarters Morag Tong mod
+
+3. CORRUPTED CRIME - MORAG TONG POLISHED PATCH
+   - Status: ❌ NOT INSTALLED (not needed - you don't have Morag Tong Polished)
+   - Function: Patch for Morag Tong Polished
+   - Notes: Only needed if using Morag Tong Polished (which you shouldn't with MEC)
+
+================================================================================
+SECTION 6: RECOMMENDATIONS SUMMARY
+================================================================================
+
+✅ SAFE TO INSTALL (ENHANCES TONG EXPERIENCE WITHOUT JOINABLE CONTENT):
+
+1. FACTION LIVING QUARTERS (BASE MOD) + LIVING QUARTERS MORAG TONG (ADDON)
+   - Base mod: "Faction Living Quarters" (uses Living Quarters.esp)
+   - Addon: "Living Quarters Morag Tong" (adds Morag Tong-specific quarters)
+   - Function: Adds living quarters to ALL 7 guilds and 3 Great Houses in Vvardenfell
+   - Works with Web of Mephala (which you have)
+   - Requires: 
+     * First install base "Faction Living Quarters" mod
+     * Then add "Living Quarters Morag Tong" addon
+     * Then install Katya's Patches for BCOM + Web of Mephala compatibility
+   - ⚠️ COMPATIBILITY CONCERNS WITH YOUR GUILD OVERHAULS:
+     * Balmora Guilds Expanded (modifies Balmora Mages/Fighters guilds) - POTENTIAL CONFLICT
+     * Caldera Mages Guild Expanded (modifies Caldera Mages Guild) - POTENTIAL CONFLICT
+     * Ethereal Magic in Gnisis (modifies Gnisis Mages Guild) - POTENTIAL CONFLICT
+     * Fortified Bal Isra (modifies Redoran stronghold) - POTENTIAL CONFLICT
+     * Rise of House Telvanni / Uvirith's Legacy (modify Telvanni) - POTENTIAL CONFLICT
+   - Recommendation: ⚠️ PROCEED WITH CAUTION
+     * This mod adds quarters to ALL guilds/houses, but you have many guild overhauls
+     * May conflict with mods that modify the same guild/house interiors
+     * Test carefully or consider skipping if conflicts are too problematic
+     * The Morag Tong addon specifically might be safer (only affects Morag Tong)
+
+2. VB_VVARDENFELL BROTHERHOOD (MEC VERSION)
+   - MEC-compatible alternative to Morag Tong Polished
+   - Specifically designed for MEC + TR users
+   - Recommendation: ✅ INSTALL - This is the recommended Morag Tong mod for MEC users
+
+3. KATYA'S PATCHES (Nexus: 56060)
+   - Contains Living Quarters Morag Tong patch
+   - Also has many other useful patches
+   - Recommendation: ✅ INSTALL - Needed for Living Quarters Morag Tong patch
+
+⚠️ TEST FIRST (EQUIPMENT/VISUAL MODS):
+
+1. MORAG TONG EQUIPMENT DIVERSITY
+   - Equipment mod, likely safe
+   - Recommendation: ⚠️ TEST - Probably safe but verify no joinable content
+
+2. MORAG TONG ARMOR REVISITED
+   - Visual/armor replacer
+   - Recommendation: ⚠️ TEST - Likely safe but verify
+
+3. CAMONNA TONG CHITIN ARMOR
+   - Equipment mod
+   - Recommendation: ⚠️ TEST - Likely safe but verify
+
+❌ DO NOT INSTALL (ALREADY INCLUDED IN MEC):
+
+1. Morag Tong Polished (standalone, Nexus 47041) - ✅ ALREADY INCLUDED IN MEC
+   - Do NOT download separately - MEC includes this as part of Crown Document Analysis
+   - Installing the standalone version would conflict with MEC's integrated version
+
+2. The War for the Vvardenfell Brotherhood (standalone, Nexus 47314) - ✅ ALREADY INCLUDED IN MEC
+   - Do NOT download separately - MEC includes this as part of Crown Disputed Chapters
+   - Installing the standalone version would conflict with MEC's integrated version
+
+3. Join the Camonna Tong - Incompatible with MEC (MEC includes story-based Camonna Tong content)
+4. Camonna Tong - Puppet Master (standalone) - ✅ ALREADY INCLUDED IN MEC
+   - MEC includes this as part of Crown Disputed Chapters
+
+================================================================================
+SECTION 7: INSTALLATION PRIORITY
+================================================================================
+
+HIGH PRIORITY (RECOMMENDED):
+1. Katya's Patches - Contains Living Quarters Morag Tong patch
+
+⚠️ REQUIRES BASE MOD + COMPATIBILITY CONCERNS:
+1. Faction Living Quarters (base mod with Living Quarters.esp) - REQUIRED FIRST
+   - ⚠️ WARNING: Adds quarters to ALL 7 guilds + 3 Great Houses
+   - May conflict with your guild overhauls:
+     * Balmora Guilds Expanded
+     * Caldera Mages Guild Expanded
+     * Ethereal Magic in Gnisis
+     * Fortified Bal Isra (Redoran)
+     * Rise of House Telvanni / Uvirith's Legacy
+2. Living Quarters Morag Tong (addon) - Enhances Morag Tong headquarters
+   - Must install base "Faction Living Quarters" mod first
+   - Then add the Morag Tong addon
+   - Then install Katya's Patches for BCOM + Web of Mephala compatibility
+   - ⚠️ RECOMMENDATION: Consider skipping if conflicts with guild overhauls are problematic
+     The Morag Tong addon alone might be worth it, but base mod affects many locations you've overhauled
+
+✅ ALREADY INCLUDED IN MEC (NO ACTION NEEDED):
+1. Morag Tong Polished - ✅ INCLUDED IN MEC (Crown Document Analysis)
+   - MEC includes this mod's content (integrated)
+   - Do NOT download the standalone version (47041) - it's already in MEC
+
+2. The War for the Vvardenfell Brotherhood - ✅ INCLUDED IN MEC (Crown Disputed Chapters)
+   - MEC includes this mod's content (integrated)
+   - Do NOT download the standalone version (47314) - it's already in MEC
+   - **NOTE**: This is SEPARATE from Morag Tong Polished - both are included
+
+MEDIUM PRIORITY (TEST FIRST):
+1. Morag Tong Equipment Diversity - Equipment mod
+2. Morag Tong Armor Revisited - Visual replacer
+3. Camonna Tong Chitin Armor - Equipment mod
+
+LOW PRIORITY (NOT NEEDED):
+- Morag Tong Polished (incompatible - use VB_VvardenfellBrotherhood instead)
+- Join the Camonna Tong (incompatible)
+- Camonna Tong - Puppet Master (MEC already has this)
+
+================================================================================
+SECTION 8: NOTES ON MEC'S TONG CONTENT
+================================================================================
+
+MEC INCLUDES (per official description):
+**Crown Document Analysis:**
+- Free the Slaves
+- RP House Hlaalu
+- Greetings for No Lore
+- **Morag Tong Polished** ✅
+- Religions Elaborated (Crown Edition)
+
+**Crown Disputed Chapters:**
+- God of Worms - Succession
+- **The War for the Vvardenfell Brotherhood** ✅
+- Camonna Tong - The Puppet Master
+
+**Crown Nerevarine Account:**
+- The Rise of the Tribe Unmourned (Crown Edition)
+- After the Blight (Crown Edition)
+- Thirty-six
+- Main Quest Revised
+- The Crown Act (10%)
+- Fate of Morrowind (20%)
+
+**IMPORTANT**: Morag Tong Polished and The War for the Vvardenfell Brotherhood are BOTH included in MEC, but as SEPARATE mods. They are NOT the same thing, and one does NOT replace the other.
+
+MEC DOES NOT ALLOW:
+- Joinable Camonna Tong mods (but includes story-based Camonna Tong content)
+- Joinable Dark Brotherhood mods (but includes Vvardenfell Brotherhood content - integrated)
+- **OTHER** drastic Morag Tong overhauls (except Web of Mephala) - but the original Morag Tong Polished IS included
+
+YOUR CURRENT SETUP:
+- ✅ Web of Mephala (visual overhaul) - INSTALLED
+- ✅ MEC Web of Mephala patch - INSTALLED (integrated)
+- ✅ Camonna Tong Boat Service - INSTALLED (utility mod)
+- ✅ MEC Camonna Tong content - INSTALLED (story-based)
+- ✅ MEC Vvardenfell Brotherhood content - INSTALLED (integrated in MEC)
+
+WHAT YOU CAN ADD:
+- ✅ Visual enhancements (Living Quarters Morag Tong)
+- ✅ MEC-compatible alternatives (VB_VvardenfellBrotherhood)
+- ✅ Equipment/armor mods (test first)
+- ❌ Joinable faction mods (incompatible)
+
+================================================================================
+END OF RECOMMENDATIONS
+================================================================================
+Morag Tong Redux (Nexus 54308) - MEC Compatibility Analysis
+===========================================================
+Date: 2026-01-31
+Nexus ID: 54308
+Author: Kildozery
+Version: 1.1.1
+
+MOD INFORMATION:
+---------------
+- Mod: Morag Tong Redux
+- Type: Quest rewards enhancement (lightweight)
+- Function: Adds additional rewards for Morag Tong quests, balances Grandmaster Writ rewards
+- Does NOT: Add new quests, change quest stages, modify cells, add stronghold
+
+================================================================================
+MEC INTEGRATION CLARIFICATION
+================================================================================
+
+✅ **MEC INCLUDES MORAG TONG POLISHED** (per official Nexus description):
+- **Crown Document Analysis** includes:
+  * Free the Slaves
+  * RP House Hlaalu
+  * Greetings for No Lore
+  * **Morag Tong Polished** ✅
+  * Religions Elaborated (Crown Edition)
+
+- **Crown Disputed Chapters** includes:
+  * God of Worms - Succession
+  * **The War for the Vvardenfell Brotherhood** ✅
+  * Camonna Tong - The Puppet Master
+
+- **IMPORTANT**: Morag Tong Polished and The War for the Vvardenfell Brotherhood are BOTH included in MEC, but as SEPARATE mods. They are NOT the same thing, and one does NOT replace the other.
+
+================================================================================
+COMPATIBILITY ANALYSIS WITH MEC
+================================================================================
+
+✅ **LIKELY COMPATIBLE WITH MEC**
+
+**REASONING**:
+1. **Morag Tong Redux is compatible with Morag Tong Polished**
+   - Mod description explicitly states: "Compatible with Morag Tong Polished (load Redux after)"
+   - Since MEC incorporates Morag Tong Polished, Redux should work with MEC's integrated version
+
+2. **What Morag Tong Redux does**:
+   - Adds additional rewards for quests (bonuses for completing undetected)
+   - Balances Grandmaster Writ cash rewards
+   - Removes Main Quest dependency for Grandmaster Writs
+   - **Does NOT change quest stages or add new quests**
+   - **Does NOT modify cells or add locations**
+
+3. **What Morag Tong Redux does NOT do**:
+   - ❌ Add new quests
+   - ❌ Change existing quest stages (other than rewards)
+   - ❌ Make changes to interior or exterior cells
+   - ❌ Add a faction stronghold
+   - ❌ Modify quest endings
+
+4. **MEC Compatibility Factors**:
+   - ✅ Redux only modifies rewards, not quest structure
+   - ✅ Redux doesn't add joinable content (MEC's incompatibility concern)
+   - ✅ Redux doesn't drastically overhaul quests (MEC's incompatibility concern)
+   - ✅ Redux is compatible with "everything else that doesn't change Morag Tong quest endings"
+   - ⚠️ MEC may have modified quest endings - need to verify this doesn't conflict
+
+================================================================================
+LOAD ORDER RECOMMENDATIONS
+================================================================================
+
+**RECOMMENDED LOAD ORDER**:
+```
+[Other mods]
+Morrowind Extended Cut.esp
+Morag Tong Redux.esp (load AFTER MEC)
+[Other mods]
+```
+
+**LOAD ORDER LOGIC**:
+- Morag Tong Redux should load AFTER MEC
+- This ensures Redux's reward changes override MEC's integrated Morag Tong Polished rewards
+- Redux is designed to work with Morag Tong Polished when loaded after it
+
+================================================================================
+POTENTIAL CONFLICTS
+================================================================================
+
+⚠️ **POTENTIAL ISSUES TO WATCH FOR**:
+
+1. **Quest Ending Modifications**:
+   - Redux states: "Compatible with everything else that doesn't change Morag Tong quest endings"
+   - MEC may modify quest endings as part of its story overhaul
+   - ⚠️ **NEEDS TESTING**: Verify MEC doesn't change Morag Tong quest endings in ways that conflict
+
+2. **Reward Conflicts**:
+   - MEC's integrated Morag Tong Polished may have its own reward system
+   - Redux modifies rewards - may need to ensure Redux loads after MEC
+   - ✅ **SOLUTION**: Load Redux after MEC (as recommended)
+
+3. **Grandmaster Writ Changes**:
+   - Redux removes Main Quest dependency for Grandmaster Writs
+   - MEC may have its own Main Quest modifications
+   - ⚠️ **NEEDS TESTING**: Verify this doesn't conflict with MEC's Main Quest changes
+
+================================================================================
+COMPATIBILITY VERDICT
+================================================================================
+
+✅ **LIKELY COMPATIBLE - RECOMMENDED TO TEST**
+
+**REASONS FOR OPTIMISM**:
+- ✅ Redux is explicitly compatible with Morag Tong Polished
+- ✅ MEC incorporates Morag Tong Polished
+- ✅ Redux only modifies rewards, not quest structure
+- ✅ Redux doesn't add joinable content (MEC's main incompatibility concern)
+- ✅ Redux doesn't drastically overhaul quests
+
+**CONCERNS**:
+- ⚠️ MEC may modify quest endings (Redux's compatibility requirement)
+- ⚠️ MEC's Main Quest changes may conflict with Redux's Grandmaster Writ changes
+- ⚠️ Need to verify MEC's integrated Morag Tong Polished version matches standalone
+
+**RECOMMENDATION**:
+1. ✅ Install Morag Tong Redux
+2. ✅ Load it AFTER Morrowind Extended Cut.esp
+3. ⚠️ Test Morag Tong quests to verify:
+   - Rewards work correctly
+   - Grandmaster Writs function properly
+   - No quest ending conflicts
+   - No script errors
+
+================================================================================
+INSTALLATION INSTRUCTIONS
+================================================================================
+
+**IF INSTALLING**:
+
+1. **Requirements**:
+   - ✅ Tribunal (you have it)
+   - ✅ Bloodmoon (you have it)
+   - ✅ Tamriel_Data (you have it)
+   - ✅ Morrowind Extended Cut (you have it)
+
+2. **Load Order**:
+   ```
+   Morrowind Extended Cut.esp
+   [Other MEC patches]
+   Morag Tong Redux.esp  ← Load AFTER MEC
+   ```
+
+3. **Testing Checklist**:
+   - [ ] Start new character or use existing Morag Tong member
+   - [ ] Complete a few regular writs
+   - [ ] Verify bonus rewards appear when completing undetected
+   - [ ] Test Grandmaster Writs (if rank allows)
+   - [ ] Verify no script errors in console
+   - [ ] Check that quest endings work correctly
+
+================================================================================
+RELATED MODS
+================================================================================
+
+**ALSO COMPATIBLE WITH** (per mod description):
+- ✅ Morag Tong Writs (Nexus 52759)
+- ✅ Vegtabills Threads of the Webspinner (Nexus 43893)
+- ✅ Morag Tong Equipment Diversity (equipment integrated, NPC not)
+- ✅ Any retexture mods
+- ✅ Mods that change Morag Tong locations
+
+**YOUR SETUP**:
+- ✅ Web of Mephala Morag Tong Headquarters (Nexus 55163) - INSTALLED
+- ✅ MEC - Web of Mephala Patch - INSTALLED
+- ✅ Morag Tong Redux would be compatible with Web of Mephala (visual overhaul, not quest mod)
+
+================================================================================
+BOTTOM LINE
+================================================================================
+
+✅ **SAFE TO TRY - LIKELY COMPATIBLE**
+
+Morag Tong Redux should work with MEC because:
+1. It's compatible with Morag Tong Polished (which MEC includes)
+2. It only modifies rewards, not quest structure
+3. It doesn't add joinable content (MEC's incompatibility concern)
+4. It's designed to work with other mods that don't change quest endings
+
+**RECOMMENDED ACTION**:
+- ✅ Install Morag Tong Redux
+- ✅ Load it AFTER Morrowind Extended Cut.esp
+- ⚠️ Test thoroughly, especially Grandmaster Writs and quest endings
+- ⚠️ If conflicts arise, may need to disable or create a patch
+
+**VERDICT**: Likely compatible, but needs testing to confirm no quest ending conflicts.

@@ -1,0 +1,63 @@
+DARKFRI'S VARIOUS LITTLE MODS AND PATCHES — REFERENCE
+=====================================================
+Source: User-pasted description. Nexus ID TBD (search for "Darkfri" or compilation name on Nexus/Discord/MOMW).
+
+A compilation of small tweaks, fixes and patches that can be useful to others.
+
+================================================================================
+COMPONENTS (summary)
+================================================================================
+
+1. Cait's Critters Unleashed Revamped
+   - Upscaled textures (256px → 1k), fixed meshes, improved UV
+   - ESP replacer: remove all landscapes/clutters edits (compat with other mods)
+   - ESP replacer: "vanilla friendly" — critters only in imperial places (Dagon Fel, Pelagiad, Caldera, Seyda Neen, Wolverine Hall)
+   - Original required: https://www.nexusmods.com/morrowind/mods/43588 — overwrite with Darkfri's assets, then choose one of the two ESPs
+
+2. Solstheim - Tomb of the Snow Prince Patches
+   - RR Mod Series Better Ships and Boats (ESP replacer; original mod required)
+   - Cait's Squirrels: remove white version on Solstheim (TOTSP has own squirrels). Original: http://mw.modhistory.com/download-87-7198
+   - Cait's Penguins (assets included; original hard to find)
+   - Mills of Morrowind (based on Abot's; original https://www.nexusmods.com/morrowind/mods/42939). Timber trees per area; vanilla textures, proper UV and collision
+
+3. Traveling merchant's bag improved
+   - New UV, repeatable upscaled texture, icon with transparency, smoothed brace
+   - Original: http://mw.modhistory.com/download-37-15577 ; optional fix: https://www.nexusmods.com/morrowind/mods/47529
+
+4. Septim Gold and Dwemer Dumacs Patches
+   - Replace vanilla gold meshes in some mod assets with Septim Gold and Dwemer Dumacs meshes
+   - Original: https://www.nexusmods.com/morrowind/mods/1634
+   - Covered: Animated Morrowind, Hold It, Holidays Across Tamriel - Vvardenfell, Passage of Prayers - High Fane Corridor Overhaul
+
+5. Pluginless Beast bodies
+   - Pluginless version of beast bodies for Argonians and Khajiit
+
+6. Mackom's Khajiit Whiskers
+   - Add stencil properties to Mackom's Khajiit heads so whiskers are visible from behind (original required)
+
+7. RR Holamayan Monastery and Mines and Caverns Patch
+   - ESP replacer for RR Holamayan; fixes landscape issue with Mines & Caverns by jsp25
+
+8. Kalamestari replacers merged
+   - Merged plugins for all Kalamestari replacers — 5 weapons, 4 armors. Author: https://www.nexusmods.com/morrowind/users/889608 ; originals required
+
+9. Silt Strider Overlapping fix
+   - Moves Silt Striders in Suran and Ald'ruhn to avoid dock overlapping when using Silt Strider By Nwahs and Mushrooms Team
+
+10. Smoothed pipe restored
+    - Restores vanilla-friendly look to RR - Better Meshes Pipe (see screenshot)
+
+11. TR and PT distant land warnings fix  ← USER HAS THIS
+    - Removes the harmless warnings that appear when generating distant land with TR and PT (Tamriel Rebuilt, Province Cyrodiil / Project Tamriel)
+    - No ESP; MGE XE distant land generation only. Install so it's used when running MGE XE distant land wizard.
+
+12. Waterfowl of Morrowind - Great Scathes
+    - Removes ducks from sulfur lakes. Original: https://mw.modhistory.com/download-26-443
+    - Includes upscaled textures (x2), usable with or without the patch
+
+================================================================================
+USER'S INSTALL
+================================================================================
+
+- TR and PT Distant Land Warnings Fix (component 11) — installed; appears in modlist as "+TR and PT Distant Land Warnings Fix".
+- Other components: install per need; see above for originals and requirements.

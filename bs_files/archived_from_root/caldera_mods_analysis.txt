@@ -1,0 +1,222 @@
+CALDERA & WEST GASH MODS ANALYSIS
+==================================
+Generated: 2026-01-31
+
+CALDERA-RELATED MODS FOUND IN LOAD ORDER:
+==========================================
+
+1. DD_Caldera_Expansion.esp (#115)
+   - Nexus: 52840 (Caldera Mine Expanded - Simplified and bug-free)
+   - Type: Mine Overhaul (SCENIC ONLY)
+   - Status: ✅ GOOD - This IS the Simplified version
+   - Note: ESP filename for the Simplified mod. Scenic-only, removes buggy quests/scripts
+   - STATUS: ✅ RESOLVED - Entry #177 was removed (ESP doesn't exist)
+
+2. OAAB Better Caldera Interiors.ESP (#133)
+   - Nexus: 53229
+   - Type: Interior Overhaul
+   - Status: ✅ GOOD
+   - Notes: Modernizes 18 Caldera interiors, excludes Mages Guild/Ghorak Manor/Shenk's Shovel/Gov Manor
+   - Compatibility: Compatible with dedicated mods for excluded cells
+
+3. Heleran_Replacer_Quest_418_v1_3.esp (#134)
+   - Type: Interior/Quest
+   - Status: ✅ GOOD
+   - Order: Correctly loads AFTER OAAB Better Caldera Interiors (#133)
+   - Notes: Overhauls Heleran Tomb and Nedhelas' House
+
+4. Caldera.esp (#135)
+   - Nexus: 50314 (base) + 47224 (LuceLW Compatibility Edition)
+   - Type: City Detailing
+   - Status: ✅ GOOD - Using LuceLW Compatibility Edition
+   - Notes: ESP-replacer only; requires assets from original mod
+   - Compatibility: LuceLW version ensures compatibility with Palisade, Sara Shenk, Gov Manor Redone
+
+5. Caldera Palisade.esp (#136)
+   - Nexus: 54249
+   - Type: City Overhaul
+   - Status: ✅ GOOD
+   - Order: Correctly loads AFTER Caldera.esp (#135)
+   - Notes: Adds wooden palisades, replaces stone towers
+   - Compatibility: Compatible with BCOM, complements Nouvelle Medieval Imperial Retexture
+
+6. Tamrielic Treasures_Caldera Shop.ESP (#137)
+   - Nexus: 53487
+   - Type: Content/Shop
+   - Status: ✅ GOOD
+   - Compatibility: Verified compatible with BCOM, Rocky West Gash, Caldera Priory
+
+7. Caldera Legion Barracks.esp (#138)
+   - Type: Building Addition
+   - Status: ✅ GOOD
+   - Notes: Adds guard barracks and player bed
+   - Potential Issue: Note mentions checking for clipping with Detailing Caldera crates outside North gate
+
+8. Caldera Mages Guild Expanded.ESP (#139)
+   - Nexus: 45750
+   - Type: Guild Overhaul
+   - Status: ✅ GOOD
+   - Notes: Adds library, private quarters, kitchen, 4 NPCs, quest
+   - Compatibility: Compatible with Mage Robes, Magical Missions
+
+9. CalderaGovernorsManor.ESP (#140)
+   - Nexus: 53220
+   - Type: Building Overhaul
+   - Status: ✅ GOOD
+   - Compatibility: Compatible with BCOM and LuceLW Detailing Caldera
+   - Incompatible: Morrowind Crafting / The Lost Rooms
+
+10. Varo Manor.esp (#141)
+    - Type: Player Home (BCOM Version)
+    - Status: ✅ GOOD
+    - Notes: Adds manor in Caldera (different from Varo Manor 3.6.esp which is south of Pelagiad)
+    - Quest: Level 10+, speak to NPCs about "latest rumors"
+
+11. Caldera Well.ESP (#176)
+    - Nexus: 49088
+    - Type: Utility
+    - Status: ✅ GOOD
+    - Notes: Part of "More Wells" series for Ashfall
+
+12. [REMOVED] Caldera Mine Expanded - Simplified and bug-free.esp
+    - Status: ❌ REMOVED - This ESP doesn't exist
+    - Note: The correct ESP is DD_Caldera_Expansion.esp (#115) which is the Simplified version
+
+13. Luminous Lanes West Gash - BCOM - Caldera Mine.esp (#212)
+    - Nexus: 56060 (Katya's Patches)
+    - Type: PATCH
+    - Status: ✅ GOOD - REQUIRED PATCH
+    - Notes: Bridges Luminous Lanes with BCOM, Rocky West Gash, and Caldera Mine Expanded
+    - Order: Correctly loads after Luminous lanes (#211) and Rocky West Gash (#210)
+
+14. Caldera Priory.esp (#213)
+    - Nexus: 52898
+    - Type: Quest/Dungeon
+    - Status: ✅ GOOD
+    - Order: Correctly loads AFTER BCOM Rocky West Gash (#210) - CRITICAL for cell naming script
+    - Notes: Diablo-inspired horror dungeon, 17 cells, 10 quests, level 20+ recommended
+
+15. Mysterious_Affair_Sara_Shenk - BCOM.esp (#238)
+    - Nexus: 52968
+    - Type: Quest
+    - Status: ✅ GOOD - Using BCOM version
+    - Notes: Whodunnit quest, compatible with Caldera overhauls
+    - Compatibility: LuceLW Detailing Caldera ESP includes compatibility edits for this mod
+
+WEST GASH MODS:
+===============
+
+1. BCOM Rocky West Gash.esp (#210)
+   - Nexus: 50565
+   - Type: Landscape Overhaul
+   - Status: ✅ GOOD
+   - Notes: Maximum Compatibility version, NO land edits (navmesh/vertex only)
+   - Order: Must load BEFORE Caldera Priory (#213) for cell naming script
+
+2. Luminous lanes of the West Gash.esp (#211)
+   - Nexus: 53517
+   - Type: World/Decoration
+   - Status: ✅ GOOD
+   - Notes: Adds lanterns and landmarks to roads
+   - Order: Correctly loads before patch (#212)
+
+3. Luminous Lanes West Gash - BCOM - Caldera Mine.esp (#212)
+   - See above under Caldera mods
+
+POTENTIAL ISSUES & RECOMMENDATIONS:
+====================================
+
+✅ CLARIFIED: DD_Caldera_Expansion.esp is the ESP filename for Simplified version
+   - DD_Caldera_Expansion.esp (#115) - This IS the Simplified version (Nexus 52840)
+   - Note updated to reflect correct mod information
+   - QUESTION: Do you also have "Caldera Mine Expanded - Simplified and bug-free.esp" (#177) active?
+     If so, verify if this is a duplicate or if the mod provides both ESPs
+
+✅ LOAD ORDER VERIFICATION:
+   - Caldera.esp (#135) → Caldera Palisade.esp (#136) ✓ CORRECT
+   - OAAB Better Caldera Interiors (#133) → Heleran_Replacer (#134) ✓ CORRECT
+   - Rocky West Gash (#210) → Luminous Lanes (#211) → Patch (#212) → Caldera Priory (#213) ✓ CORRECT
+
+✅ PATCHES VERIFIED:
+   - LuceLW Compatibility Edition for Caldera.esp ✓ INSTALLED
+   - Katya's Patch for Luminous Lanes + Rocky West Gash + Caldera Mine ✓ INSTALLED
+   - BCOM version of Sara Shenk ✓ INSTALLED
+   - BCOM version of Varo Manor ✓ INSTALLED
+
+✅ COMPATIBILITY NOTES:
+   - All Caldera mods using BCOM-compatible versions ✓
+   - LuceLW Detailing Caldera ensures compatibility with:
+     * Caldera Palisade ✓
+     * Sara Shenk ✓
+     * Governors Manor Redone ✓
+   - Tamrielic Treasures shop verified compatible with:
+     * BCOM ✓
+     * Rocky West Gash ✓
+     * Caldera Priory ✓
+
+MISSING PATCHES CHECK:
+======================
+
+Based on mod pages reviewed:
+
+1. ✅ Caldera.esp - LuceLW Compatibility Edition (47224) - INSTALLED
+2. ✅ Luminous Lanes patch - Katya's Patch (56060) - INSTALLED
+3. ✅ Caldera Priory - BCOM Rocky West Gash patch - INCLUDED with mod
+4. ✅ Sara Shenk - BCOM version - INSTALLED
+5. ✅ Varo Manor - BCOM version - INSTALLED
+
+NO MISSING PATCHES DETECTED
+
+KNOWN CONFLICTS CHECK:
+======================
+
+1. ✅ Governors Manor Redone - Incompatible with Morrowind Crafting/The Lost Rooms
+   - STATUS: You don't appear to have these mods, so no conflict
+
+2. ✅ OAAB Better Caldera Interiors - Excludes cells that have dedicated mods
+   - STATUS: All excluded cells (Mages Guild, Gov Manor, Shenk's Shovel) have dedicated mods installed ✓
+
+3. ✅ Caldera Legion Barracks - Potential clipping with Detailing Caldera crates
+   - STATUS: Note in load order mentions this - verify in-game
+
+4. ✅ DD_Caldera_Expansion vs Caldera Mine Expanded - Simplified
+   - STATUS: CLARIFIED - DD_Caldera_Expansion.esp IS the Simplified version
+   - QUESTION: Verify if "Caldera Mine Expanded - Simplified and bug-free.esp" (#177) is duplicate
+
+RECOMMENDATIONS:
+================
+
+1. ✅ CLARIFIED: DD_Caldera_Expansion.esp (#115) is the Simplified version
+   - Note has been updated to reflect correct mod information
+   - STATUS: ✅ RESOLVED - Entry #177 was removed (ESP doesn't exist)
+
+2. ✅ VERIFY IN-GAME:
+   - Check Caldera Legion Barracks for clipping with Detailing Caldera crates outside North gate
+   - Check for rock-clipping near barracks entrance if using Rocky West Gash
+   - Verify no floating objects in Caldera exterior
+   - Test Sara Shenk quest to ensure compatibility
+
+3. ✅ LOAD ORDER: Current order appears optimal
+   - All critical dependencies are respected
+   - Patches load after their base mods
+   - Caldera Priory loads after Rocky West Gash (critical for script)
+
+4. ✅ ASSETS VERIFICATION:
+   - Ensure you have installed:
+     * Original Detailing Caldera assets (50314) - REQUIRED for Caldera.esp
+     * LuceLW Compatibility Edition ESP (47224) - Already noted in load order
+
+SUMMARY:
+========
+
+✅ STRENGTHS:
+- All Caldera mods using compatible versions (BCOM/LuceLW)
+- Load order is correct
+- All required patches are installed
+- Using recommended "Simplified" version of Caldera Mine Expanded
+
+⚠️ AREAS TO VERIFY:
+- DD_Caldera_Expansion.esp may be redundant/conflicting
+- In-game verification of clipping issues mentioned in notes
+
+🎯 OVERALL STATUS: EXCELLENT - Your Caldera setup is well-organized and properly patched!

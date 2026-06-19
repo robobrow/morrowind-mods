@@ -1,0 +1,356 @@
+================================================================================
+                       PELAGIAD MOD SUMMARY TABLES
+                    Final Reference and Visual Mapping
+================================================================================
+
+
+================================================================================
+EXECUTIVE SUMMARY TABLE: ALL PELAGIAD MODS
+================================================================================
+
+┌─────┬──────────────────────────────────┬──────────┬─────────┬──────────────┐
+│ ID  │ MOD NAME                         │ NEXUS ID │ VERSION │ CATEGORY     │
+├─────┼──────────────────────────────────┼──────────┼─────────┼──────────────┤
+│  1  │ OAAB Pelagiad Interior Overhaul  │  53154   │ 1.1.0   │ Interior O.  │
+│  2  │ Tales & Tallows - Pelagiad Night │  57716   │ 1.0.0   │ Event/Quest  │
+│  3  │ Yul Marshee & Visage of Mzund    │  51936   │ 1.4.0   │ Major Quest  │
+│  4  │ The Soggy Muffin                 │  56717   │ 2.3.0   │ Quest/Loc    │
+│  5  │ Prov. Bath Shoppe-Perfumes       │  55012   │ 1.0.0   │ Interior/Q   │
+│  6  │ Roadmarkers by ddfields          │  52895   │ 1.0     │ Navigation  │
+│  7  │ People of Pelagiad               │  47520   │ ?       │ Dialogue     │
+│  8  │ Magical Missions Recharged       │  38773   │ 2.42    │ Quest        │
+│  9  │ Ashlander Voices                 │   ?      │ ?       │ Dialogue/Q   │
+│ 10  │ True Lights and Darkness         │   ?      │ ?       │ Lighting     │
+│ 11  │ PTR Tapestries & EEC Assets      │   ?      │ ?       │ Decoration   │
+│ 12  │ Cutting Room Floor               │   ?      │ ?       │ Bugfix       │
+│ 13  │ Nine-holes                       │   ?      │ ?       │ Mini-game    │
+│ 14  │ Traveling Merchants v23          │   ?      │ 2.30    │ NPCs         │
+│ 15  │ AFFresh                          │   ?      │ ?       │ Quests       │
+│ 16  │ Saturalia Postcards              │   ?      │ ?       │ Quest/Event  │
+│ 17  │ Astrology Shrines                │   ?      │ ?       │ Buff/Lore    │
+│ 18  │ Entertainers Expanded            │   ?      │ ?       │ Activity     │
+│ 19  │ LDM - Context Matters            │   ?      │ ?       │ Dialogue     │
+│ 20  │ Ashlander Lanterns Retexture     │   ?      │ ?       │ Texture      │
+│ 21  │ OAAB Brother Juniper Twin Lamps  │   ?      │ ?       │ Quest/Addon  │
+│ 22  │ Arano Plantation Windmill        │   ?      │ ?       │ Location     │
+│ 23  │ BCOM Rocky West Gash             │   ?      │ ?       │ Regional     │
+│ 24  │ Magicka Expanded                 │   ?      │ ?       │ Spells       │
+└─────┴──────────────────────────────────┴──────────┴─────────┴──────────────┘
+
+TOTAL PELAGIAD-RELATED MODS IDENTIFIED: 24
+
+
+================================================================================
+MOD SCOPE CLASSIFICATION
+================================================================================
+
+TIER 1 - CORE/PRIMARY (DIRECTLY PELAGIAD):
+  • OAAB Pelagiad Interior Overhaul (affects 11+ interiors)
+  • Yul Marshee & Visage of Mzund (adds new house + quest)
+  • The Soggy Muffin (new location adjacent)
+  • Provincial Bath Shoppe - Of Perfumes (expansion/replacement)
+  
+TIER 2 - SECONDARY (SIGNIFICANT PELAGIAD CONTENT):
+  • Magical Missions Recharged (Pelagiad branch quest)
+  • Tales & Tallows - Pelagiad's Night (event mod)
+  • People of Pelagiad (dialogue depth)
+  • Ashlander Voices (Yakum in Tavern)
+  
+TIER 3 - TERTIARY (PELAGIAD TOUCHES):
+  • Cutting Room Floor (fort keys, NPC tweaks)
+  • Traveling Merchants v23 (routes through)
+  • Roadmarkers by ddfields (visual markers)
+  • AFFresh (low-level content)
+  • Saturalia Postcards (search area includes)
+  
+TIER 4 - COSMETIC/REGIONAL (INDIRECT/OPTIONAL):
+  • True Lights and Darkness (lighting variants)
+  • PTR Tapestries & EEC Assets (decoration)
+  • Entertainers Expanded (tavern listing)
+  • Nine-holes (dartboards)
+  • LDM - Context Matters (dialogue framework)
+  • Astrology Shrines (nearby shrine)
+  • BCOM Rocky West Gash (regional landscape)
+  • Magicka Expanded (teleport spell)
+  • Arano Plantation Windmill (related content)
+  • OAAB Brother Juniper Twin Lamps (adjacent location)
+  • Ashlander Lanterns Retexture (aesthetic)
+
+
+================================================================================
+LOAD ORDER CONFLICT MATRIX
+================================================================================
+
+                    │ OAAB Int│ Yul M │ Soggy│ Bath │ Cutting│ BCOM  │
+───────────────────┼────────┼───────┼─────┼──────┼────────┼───────┤
+OAAB Int. Overhaul │    -   │  ✓    │  ✓  │  ✓   │   ✓    │  ✗✗  │
+Yul Marshee        │   ✓    │  -    │  ✓  │  ✓   │   ✓    │  ✓*  │
+Soggy Muffin       │   ✓    │  ✓    │  -  │  ✓   │   ✓    │  ◆   │
+Bath Shop Patch    │   ✓    │  ✓    │  ✓  │  -   │   ✓    │  ✓   │
+Cutting Room Floor │   ✓    │  ✓    │  ✓  │  ✓   │   -    │  ✓   │
+BCOM               │  ✗✗   │  ✓*  │  ◆  │  ✓   │   ✓    │  -   │
+
+Legend:
+  ✓   = Compatible
+  ✓*  = Compatible with conditions (Yul v1.2+, sorted correctly)
+  ◆   = Load order dependent (Soggy AFTER BCOM)
+  ✗✗  = Mutually exclusive (choose one)
+  -   = Same mod
+
+
+================================================================================
+DEPENDENCY CHAIN DIAGRAM
+================================================================================
+
+                    CORE GAME
+                        │
+                        ├── Morrowind.esm
+                        ├── Tribunal.esm
+                        └── Bloodmoon.esm
+                              │
+                              ▼
+                        DATA PACKAGES
+                              │
+                       ┌──────┴──────┐
+                       │             │
+                  Tamriel_Data   OAAB_Data
+                       │             │
+                       └──────┬──────┘
+                              │
+            ┌─────────────────┼─────────────────┐
+            │                 │                 │
+            ▼                 ▼                 ▼
+      [Interior          [Quest            [Content
+       Overhauls]         Mods]             Addons]
+            │                 │                 │
+    ┌───────┼───────┐   ┌──────┼──────┐   ┌────┼────┐
+    │       │       │   │      │      │   │    │    │
+  OAAB-P  Prov.   PTR  YulM Soggy  MM-R AFFr Astr Travel
+   Int.   Bath    Tap  Marsh Muffin Recharge Fresh holo Merch
+   │       │      │    │      │      │     │    │    │
+   └───────┼──────┴────┴──────┘      │     │    │    │
+           │          COMPATIBLE     │     │    │    │
+           └─────────────────────────┴────┴────┴───┘
+
+
+================================================================================
+GEOGRAPHIC LOCATION MAP (NARRATIVE)
+================================================================================
+
+VVARDENFELL REGION MAP - PELAGIAD FOCUS:
+
+                          ┌─────────────────────────┐
+                          │   MOONMOTH LEGION FORT  │
+                          │  (north of Pelagiad)    │
+                          └────────────┬────────────┘
+                                       │
+                                   (20-30 mins)
+                                       │
+                          ┌────────────▼────────────┐
+                          │      PELAGIAD          │
+                          │ (Gateway Settlement)    │
+                          │  -Halfway Tavern       │
+                          │  -Fort Pelagiad        │
+                          │  -Provincial Bath Shop │
+                          │  -11+ interior cells   │
+                          └────────────┬────────────┘
+                                       │
+                      (Merchant routes │ Merchant routes
+                  via Traveling Merch) │ via Traveling Merch
+                                       │
+                      ┌────────────────┼────────────────┐
+                      │                │                │
+                  SEYDA NEEN       PELAGIAD      MOONMOTH
+                    (SE)          (CENTER)          (N)
+                   2km             origin           30km
+                      │                │                │
+                      ▼                ▼                ▼
+          [Intro area]      [Quest hub]    [Military post]
+          
+            ASCADIAN ISLES (South) - THE SOGGY MUFFIN
+                   (Overlooking Pelagiad)
+                          │
+                    Coastal location
+                    Quest NPCs arrive
+
+
+CELL COORDINATES:
+  Seyda Neen:       0, -9
+  Pelagiad:         0, -8
+  Moonmoth Fort:    0, -5
+  West Gash Region: Various (-1 to -3, -1 to 1)
+
+
+================================================================================
+INSTALLATION PRIORITY SCORECARD
+================================================================================
+
+Scoring: Rate importance to your Pelagiad experience (1-10)
+
+MUST-HAVE (Score 9-10):
+  ☐ OAAB Pelagiad Interior Overhaul    [Essential for living world feel]
+  ☐ Cutting Room Floor                 [Fundamental fixes]
+
+HIGHLY RECOMMENDED (Score 7-8):
+  ☐ Yul Marshee & Visage of Mzund      [Major content pillar]
+  ☐ Magical Missions Recharged         [Narrative cohesion]
+  ☐ People of Pelagiad                 [World building]
+
+RECOMMENDED (Score 6-7):
+  ☐ The Soggy Muffin                   [Quest variety]
+  ☐ Provincial Bath Shoppe - Perfumes  [Content expansion]
+  ☐ Roadmarkers by ddfields            [Quality of life]
+
+OPTIONAL (Score 4-5):
+  ☐ Traveling Merchants v23            [Immersion]
+  ☐ Ashlander Voices                   [Lore depth]
+  ☐ LDM - Context Matters              [Dialogue consistency]
+  ☐ Tales & Tallows - Pelagiad Night   [Seasonal fun]
+
+COSMETIC (Score 1-3):
+  ☐ Nine-holes                         [Tavern activity]
+  ☐ True Lights & Darkness             [Lighting tweaks]
+  ☐ Entertainers Expanded              [Tavern presence]
+  ☐ Astrology Shrines                  [Roadside buff]
+
+
+================================================================================
+TOTAL CONTENT HOURS BY MOD
+================================================================================
+
+Analysis of gameplay hours Pelagiad mods can add:
+
+Yul Marshee & Visage of Mzund:        15-25 hours
+  (+ airship endgame content)
+  
+The Soggy Muffin:                     10-18 hours
+  (quest replayability; multiple outcomes)
+  
+Magical Missions Recharged:           8-12 hours
+  (partial - Pelagiad branch only)
+  
+Provincial Bath Shoppe - Perfumes:    3-5 hours
+  (7 quest line)
+  
+AFFresh (in region):                  5-8 hours
+  (low-level variety)
+  
+People of Pelagiad:                   Dialogue immersion
+  (integrated with other content)
+  
+Ashlander Voices:                     1-2 hours
+  (optional language learning)
+  
+Tales & Tallows:                      1-3 hours seasonal
+  (Halloween event)
+  
+Traveling Merchants:                  World building (passive)
+  
+All other mods:                       Passive/aesthetic
+
+TOTAL ESTIMATED NOVEL CONTENT:        45-75 hours
+  (Pelagiad-focused gameplay with all mods)
+
+
+================================================================================
+MULTIPLAYER COMPATIBILITY (IF APPLICABLE TO YOUR SETUP)
+================================================================================
+
+These mods are for SINGLE-PLAYER only. No multiplayer version exists.
+
+If using OpenMW with friends:
+  ⚠ Most mods compatible
+  ⚠ Known issue: Ashlander Voices language quest broken in OpenMW
+  ⚠ Known issue: Yul Marshee airship not supported in OpenMW
+  ⚠ Other mods function normally
+
+
+================================================================================
+SAVE GAME COMPATIBILITY NOTES
+================================================================================
+
+Adding to EXISTING save:
+  SAFE: Roadmarkers, Cutting Room Floor, People of Pelagiad, 
+        dialogue mods (mid-game)
+  RISKY: Quest mods (need fresh character for full experience)
+  UNSAFE: Major overhauls after quest completions
+
+Removing from save:
+  ✓ Generally OK if no active quests in mod
+  ✗ Risky if quest items in inventory
+  ✗ Unsafe if NPC dependencies not met
+
+Best practice: Start NEW character when adding quest mods
+
+Yul Marshee specific:
+  • Can add to existing save but quest broken if already visited Pelagiad
+  • Best: Install before any Pelagiad visits
+  • If adding late: Console command to reset Pelagiad cell
+
+
+================================================================================
+VISUAL CHANGE IMPACT BY LOCATION
+================================================================================
+
+PELAGIAD SETTLEMENT - APPEARANCE BEFORE/AFTER:
+
+EXTERIOR:
+  Before: Vanilla stone buildings, plain terrain, generic roads
+  After:  Added chimneys, roadmarkers, dynamic merchants, terrain variety
+  
+HALFWAY TAVERN (Primary Hub):
+  Before: Basic vanilla interior, plain furniture
+  After:  Decorated, livelier aesthetic, games/entertainers, quests/NPCs
+  
+FORT PELAGIAD:
+  Before: Military standard issue, plain aesthetic
+  After:  Tactical/imperial tapestries, enhanced atmosphere
+  
+PROVINCIAL BATH SHOPPE:
+  Before: Simple shop OR not installed originally
+  After:  Luxurious spa+boutique, functioning bath house
+  
+RESIDENTIAL AREAS:
+  Before: Identical generic homes
+  After:  Distinct personalities (wealthy merchant ≠ poor farmer look)
+  
+SOUTH OF SETTLEMENT (NEW):
+  Before: Empty countryside
+  After:  THE SOGGY MUFFIN cafe + NPC cluster
+  
+YULE'S HOUSE:
+  Before: Not present / conflicting location (v1.0-1.1)
+  After:  Quest giver's home, accessible interior
+
+
+================================================================================
+RECOMMENDED VISUAL/THEMATIC COMPANION MODS
+================================================================================
+
+These are NOT Pelagiad-specific but recommended for cohesion:
+
+AESTHETIC ENHANCEMENT:
+  - Intelligent Textures (uniform texture quality)
+  - Better Clothes Complete (NPC visual consistency)
+  - GraphicHerbalism (gathering activity)
+  - Glow in the Dahrk (atmospheric lighting)
+
+LORE/LORE-FRIENDLY:
+  - Tamriel Rebuilt (expands world beyond Vvardenfell boundary)
+  - Project Atlas (mesh optimization + quality)
+  - Solstheim - Tomb of the Snow Prince (if expanding north)
+
+IMMERSION ENHANCEMENT:
+  - Ashfall (hunger/survival mechanics)
+  - Vvardenfell Ablutions (bathing system - synergizes with Bath Shop)
+  - Guards Diversity (guard variation)
+  - Better Dialogue Font (text readability)
+
+AVOID (Will conflict with Pelagiad mods):
+  - BCOM Rocky West Gash (conflicts with standalone interiors)
+  - Beautiful Cities of Morrowind primary (use either/or with OAAB PIO)
+
+
+================================================================================
+END SUMMARY TABLES
+================================================================================

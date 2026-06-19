@@ -1,0 +1,201 @@
+LGNPC Compatibility & Conflicts Summary
+======================================
+Date: 2026-01-31
+Source: Comprehensive search across all documents
+
+OVERVIEW
+--------
+This document summarizes all LGNPC compatibility and conflict information found across your mod documentation, load order, and compatibility analysis files.
+
+CURRENT LGNPC STATUS
+---------------------
+✅ NO LGNPC MODS INSTALLED - This is good for avoiding conflicts
+- LGNPC Pax Redoran: NOT INSTALLED (avoids conflict with House Redoran Redux)
+- LGNPC Indarys Manor: NOT INSTALLED (but would be compatible with Fortified Bal Isra)
+- Other LGNPC mods: NOT INSTALLED
+
+COMPATIBILITY FINDINGS BY MOD
+------------------------------
+
+1. HOUSE REDORAN REDUX (Nexus: 53964) - INSTALLED
+   Status: ❌ INCOMPATIBLE with LGNPC Pax Redoran
+   Details:
+   - Author explicitly states: "100% not compatible with LGNPC Pax Redoran"
+   - House Redoran Redux modifies quest rewards only
+   - LGNPC Pax Redoran modifies quest stages AND dialogue
+   - Cannot use both together
+   - ✅ SAFE: LGNPC Pax Redoran is NOT installed, so no conflict exists
+   Reference: house_redoran_redux_compatibility.txt, load_order_tweaked.txt line 730
+
+2. FORTIFIED BAL ISRA (Nexus: 55052) - INSTALLED
+   Status: ✅ COMPATIBLE with LGNPC mods
+   Details:
+   - Changes cell names and moves NPCs to different cells
+   - May cause issues with dialogue mods that filter by CELL NAME
+   - ✅ LGNPC mods filter by NPC ID (not cell name), so should work fine
+   - Author confirms: "I believe LGNPC usually filters by NPC id, so I don't think there should be issues"
+   - LGNPC Indarys Manor v1.60 would be compatible (adds dialogue for 17 NPCs at stronghold)
+   Reference: fortified_bal_isra_compatibility.txt, load_order_tweaked.txt line 695
+
+3. AFFRESH (Nexus: 53006) - INSTALLED
+   Status: ✅ COMPATIBLE with LGNPC Seyda Neen
+   Details:
+   - Author states: "compatible" with LGNPC Seyda Neen (old version)
+   - References and builds on LGNPC dialogue in a few cases
+   - If using newer LGNPC Seyda Neen versions, test for dialogue conflicts
+   Reference: affresh_compatibility_analysis.txt, load_order_tweaked.txt line 392
+
+4. BEAUTIFUL CITIES OF MORROWIND (BCOM)
+   Status: ✅ COMPATIBLE with LGNPC Pax Redoran
+   Details:
+   - Line 290 in load_order_tweaked.txt notes: "Compatible with LGNPC Pax Redoran"
+   - This is a compatibility note for BCOM, not an installation
+   - BCOM can work alongside LGNPC mods
+   Reference: load_order_tweaked.txt line 290
+
+5. RISE OF HOUSE TELVANNI (ROHT)
+   Status: ✅ COMPATIBLE with LGNPC Tel Uvirith
+   Details:
+   - ROHT readme states: "Compatible with LGNPC Tel Uvirith v1.20"
+   - ROHT doesn't alter Tel Uvirith interior
+   - Compatible with most Tel Uvirith interior mods
+   Reference: readme_extracts.json, load_order_tweaked_compact.txt
+
+6. UVIRITH'S LEGACY
+   Status: ✅ COMPATIBLE with LGNPC Tel Uvirith
+   Details:
+   - LGNPC Tel Uvirith has versions compatible with Uvirith Inside and Uvirith's Legacy
+   - Both mods can work together
+   Reference: mlox documentation, readme_extracts.json
+
+KNOWN LGNPC CONFLICTS (From mlox Documentation)
+------------------------------------------------
+
+❌ VAMPIRE EMBRACE (by Cortex)
+   Status: CONFLICTS with most LGNPC mods
+   Details:
+   - Shares a dialogue filter with many LGNPC mods
+   - Could result in broken quests and unexpected outcomes
+   - Some players report using them together without problems
+   - May be a matter of not recognizing conflicts or not encountering trigger situations
+   Affected LGNPC mods:
+   - LGNPC_Aldruhn_suppl.esp
+   - LGNPC_HlaOad.esp
+   - LGNPC_IndarysManor*.esp
+   - LGNPC_Khuul*.esp
+   - LGNPC_MaarGan.esp
+   - LGNPC_PaxRedoran*.esp
+   - LGNPC_Pelagiad.esp
+   - LGNPC_SecretMasters*.esp
+   - LGNPC_SeydaNeen.esp
+   - LGNPC_TelUvirith.esp
+   - LGNPC_VivecFQ.esp
+   - LGNPC_VivecRedoran*.esp
+   - Less_Generic_Nerevarine.esp
+   - Less_Generic_Tribunal.esp
+   Reference: mlox/mlox_base.txt lines 19118-19136
+
+❌ ADVANCED NPCs (ANPC by qqqbbb)
+   Status: CONFLICTS with most LGNPC mods
+   Details:
+   - Unreconciled conflict - both mods alter greeting distance for NPCs
+   - Used as dialogue filter - potentially breaks functionality of one mod or the other
+   - Issue only with 'full' versions of LGNPC mods
+   - LGNPC Dialogue-Only versions do NOT alter NPC greet distance (safe to use)
+   Affected LGNPC mods: All full versions
+   Reference: mlox/mlox_base.txt lines 19138-19161
+
+⚠️ LESS GENERIC MODS (by Ostar)
+   Status: POTENTIAL CONFLICTS
+   Details:
+   - Less Generic Nerevarine, Tribunal, Bloodmoon are NOT LGNPC mods
+   - Less Generic Nerevarine most likely to conflict with LGNPC mods
+   - Only LGNPC Pax Redoran and LGNPC Tel Uvirith have mlox Order rules for compatibility
+   - Should load after all LGNPC mods
+   Reference: mlox/mlox_base.txt lines 27982-27987
+
+LGNPC MERGED VERSIONS CONFLICTS
+--------------------------------
+- LGNPC_Merged_OM.esp and LGNPC_Merged_Lt.esp conflict with individual location mods
+- Cannot use merged versions with individual location ESPs for same locations
+- Merged versions include: Hla Oad, Khuul, Maar Gan, Pelagiad, Seyda Neen, Vivec Foreign Quarter, Vivec Redoran
+Reference: mlox/mlox_base.txt lines 19164-19180
+
+LGNPC LOAD ORDER GUIDELINES
+----------------------------
+From mlox and LGNPC team recommendations:
+
+1. Less Lore.esp (if using) → Load FIRST
+2. LGNPC_NoLore.esp → Must load FIRST among LGNPC mods
+3. Generic dialogue mods (e.g., Django's mods) → Load BEFORE LGNPC mods
+4. Individual LGNPC location mods → Load in any order (except NoLore first)
+5. Special mods load order:
+   - LGNPC_TelUvirith.esp
+   - LGNPC_SecretMasters_v?.esp
+   - LGNPC_IndarysManor_v?.esp
+   - LGNPC_VivecRedoran.esp
+   - LGNPC_PaxRedoran_v?.esp
+   - LGNPC_SoulSicknessPatch_v?.esp (must load after PAX Redoran)
+6. Quest mods → Load AFTER all LGNPC mods
+
+COMPATIBILITY WITH YOUR INSTALLED MODS
+--------------------------------------
+
+✅ COMPATIBLE (No Conflicts):
+- Fortified Bal Isra - LGNPC filters by NPC ID, compatible despite cell name changes
+- AFFresh - Compatible with LGNPC Seyda Neen (old version)
+- House Redoran Redux - Compatible with all LGNPC mods EXCEPT Pax Redoran
+- BCOM - Compatible with LGNPC Pax Redoran
+- Rise of House Telvanni - Compatible with LGNPC Tel Uvirith
+- Uvirith's Legacy - Compatible with LGNPC Tel Uvirith
+
+❌ INCOMPATIBLE:
+- House Redoran Redux + LGNPC Pax Redoran - Cannot use both (but Pax Redoran NOT installed)
+
+⚠️ POTENTIAL CONFLICTS (If Installing LGNPC):
+- Vampire Embrace - Conflicts with most LGNPC mods (check if installed)
+- Advanced NPCs (ANPC) - Conflicts with full LGNPC versions (use Dialogue-Only versions)
+- Less Generic mods - May conflict, load after LGNPC mods
+
+RECOMMENDATIONS
+---------------
+
+IF YOU WANT TO INSTALL LGNPC MODS:
+
+1. **Safe to Install:**
+   - LGNPC Indarys Manor v1.60 - Compatible with Fortified Bal Isra
+   - LGNPC Seyda Neen - Compatible with AFFresh (old version)
+   - LGNPC Tel Uvirith - Compatible with ROHT and Uvirith's Legacy
+   - Other location mods - Should be compatible with your location overhauls
+
+2. **DO NOT Install:**
+   - LGNPC Pax Redoran - Conflicts with House Redoran Redux (which you have installed)
+
+3. **Use Dialogue-Only Versions:**
+   - If you have Advanced NPCs (ANPC) installed, use LGNPC Dialogue-Only versions
+   - Dialogue-Only versions don't alter NPC greet distance
+
+4. **Load Order:**
+   - Load LGNPC mods after generic dialogue mods
+   - Load LGNPC mods before quest mods
+   - LGNPC_NoLore must load first
+
+5. **Testing:**
+   - Test dialogue mods after installation
+   - Verify NPCs have correct dialogue
+   - Check for broken quests or dialogue filters
+
+CURRENT INSTALLATION STATUS
+---------------------------
+✅ NO LGNPC MODS INSTALLED
+- This avoids all known conflicts
+- House Redoran Redux is safe to use
+- Fortified Bal Isra is ready for LGNPC Indarys Manor if desired
+- AFFresh is ready for LGNPC Seyda Neen if desired
+
+FUTURE CONSIDERATIONS
+---------------------
+- If installing LGNPC mods, start with Dialogue-Only versions to avoid ANPC conflicts
+- LGNPC Indarys Manor would enhance Fortified Bal Isra experience
+- LGNPC Seyda Neen would complement AFFresh
+- Avoid LGNPC Pax Redoran due to House Redoran Redux conflict

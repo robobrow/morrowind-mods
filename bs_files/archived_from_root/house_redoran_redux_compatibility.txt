@@ -1,0 +1,156 @@
+House Redoran Redux Compatibility Analysis
+==========================================
+Nexus ID: 53964
+Version: 1.2
+Date: 2026-01-31
+
+OVERVIEW
+--------
+House Redoran Redux is a lightweight mod that adds new rewards to House Redoran quests that previously lacked rewards, and improves some existing rewards. It does NOT modify quest stages, quest endings, or the Redoran stronghold.
+
+WHAT THE MOD DOES
+------------------
+- Adds new rewards for quests that had none before
+- Improves some existing vanilla rewards
+- Provides additional Redoran armor sets tied to quest rewards (Tamriel_Data)
+- Fixes a couple of bugs (e.g., Redoran Banner Shield model bug)
+- All rewards are lore-friendly and appropriate for House Redoran
+
+WHAT THE MOD DOES NOT DO
+------------------------
+- Does NOT add new quests
+- Does NOT change existing quest stages (except rewards)
+- Does NOT modify quest endings
+- Does NOT change the Redoran stronghold
+- Does NOT modify interior/exterior cells
+
+COMPATIBILITY STATUS WITH YOUR MODS
+-----------------------------------
+
+✓ LGNPC Pax Redoran Status:
+- NOT INSTALLED - No LGNPC Pax Redoran ESP found in your load order
+- Line 290 mentions "Compatible with LGNPC Pax Redoran" but this is just a compatibility note for another mod (BCOM), not an installation
+- ✅ SAFE TO INSTALL - No conflict with LGNPC Pax Redoran
+
+✓ LIKELY COMPATIBLE (No Conflicts Expected):
+- Ald'ruhn Overhaul (Detailed Ald'ruhn v1.2.2, Nexus: 50120) - Line 260
+  * Only modifies Ald'ruhn city layout/visuals
+  * Does NOT modify Redoran quests or endings
+  * Should be compatible
+
+- Bal Isra and Indarys Manor Overhaul (Nexus: 54497) - Line 695
+  * Replaces Redoran manor design
+  * Does NOT modify quests
+  * Should be compatible
+
+- Maar Gan - Town of Pilgrimage (Nexus: 53919) - Line 693
+  * Adds Redoran huts and shrine
+  * Does NOT modify Redoran faction quests
+  * Should be compatible
+
+- Maar Gan Walls - The Bulwark of St. Roris (Nexus: 55252) - Line 904
+  * Adds defensive walls and barracks
+  * Visual/location changes only
+  * Should be compatible
+
+- Caldera Mine Expanded - Line 275
+  * Adds Great House quests (including Redoran)
+  * These are SIDE quests, not main Redoran faction quests
+  * Should be compatible (Redux only modifies main faction quest rewards)
+
+- Of Bones and Barbarians - An Ald Ruhn Blacksmith (Nexus: 53732) - Line 271
+  * Adds shop and quest
+  * Independent quest, not Redoran faction quest
+  * Should be compatible
+
+- Rat in the Pot - OAABified and TR'd (Nexus: 57663) - Line 898
+  * Redesigns Ald'ruhn inn
+  * Location change only
+  * Should be compatible
+
+- RR - Better Redoran Architecture - Listed in modlist.txt
+  * Texture/mesh replacer
+  * Compatible per author (any Redoran texture mods)
+
+- Yet Another Guard Diversity - Redoran - Line 280
+  * Changes guard appearances
+  * Does NOT modify quests
+  * Should be compatible
+
+⚠ POTENTIAL CONFLICTS (Requires Testing):
+- None identified - The mod only modifies quest rewards, not quest stages or endings
+
+LOAD ORDER RECOMMENDATIONS
+---------------------------
+1. Load House Redoran Redux AFTER location/visual overhauls (Ald'ruhn, Bal Isra, Maar Gan)
+2. Load House Redoran Redux AFTER Caldera Mine Expanded (if it adds Redoran side quests)
+3. Load House Redoran Redux AFTER any Redoran texture/mesh replacers
+4. Recommended placement: Near other faction Redux mods (Tribunal Temple Redux, etc.)
+
+REQUIREMENTS CHECK
+------------------
+✓ Bloodmoon - INSTALLED
+✓ Tribunal - INSTALLED  
+✓ Tamriel_Data - INSTALLED
+
+INSTALLATION NOTES
+------------------
+- Can be installed mid-playthrough (though recommended before joining House Redoran)
+- Compatible with OpenMW
+- Uses Tamriel_Data assets for new armor sets
+
+TESTING CHECKLIST
+-----------------
+[ ] Verify new quest rewards appear for quests that previously had none
+[ ] Test Ald'ruhn Overhaul compatibility (city layout unchanged)
+[ ] Verify Bal Isra Manor Overhaul compatibility
+[ ] Check that Redoran quest stages/endings are unchanged
+[ ] Verify Tamriel_Data armor sets appear correctly
+[ ] Test Caldera Mine Expanded compatibility (side quests should work)
+
+KNOWN COMPATIBILITY CONFIRMATIONS
+----------------------------------
+✓ Any Redoran texture mods - Compatible
+✓ Any mods that change Redoran locations - Compatible
+✓ OpenMW - Compatible
+✓ Anything that doesn't change House Redoran quest endings - Compatible
+
+INCOMPATIBILITY NOTE
+--------------------
+❌ LGNPC Pax Redoran - EXPLICITLY INCOMPATIBLE per mod author
+- Author states: "I've now had a look at Pax Redoran on the CS and this mod is 100% not compatible with it."
+- However, LGNPC Pax Redoran is NOT installed in your setup
+- ✅ No conflict exists
+
+LOAD ORDER WORKAROUND QUESTION
+-------------------------------
+User Question: "I am wondering if loading redux after pax redoran would get some of the interesting quests and get the pax redoran redux stuff, overwriting pax redoran where it needs to"
+
+Answer: This is TECHNICALLY POSSIBLE but NOT RECOMMENDED:
+
+PROS of loading Redux after Pax Redoran:
+- Redux's reward changes would overwrite Pax Redoran's reward changes
+- You might get Redux's improved rewards
+
+CONS of loading Redux after Pax Redoran:
+- Pax Redoran modifies quest STAGES and DIALOGUE, not just rewards
+- Redux only modifies rewards, not quest stages
+- This could create INCONSISTENCIES:
+  * Pax Redoran might change quest flow/dialogue
+  * Redux might change rewards for quests that Pax Redoran modified differently
+  * Quest stages might not match the rewards being given
+- Author explicitly states "100% not compatible" - this suggests deeper conflicts than just rewards
+
+RECOMMENDATION:
+- Since LGNPC Pax Redoran is NOT installed, you don't need to worry about this
+- If you were to install Pax Redoran later, you would need to CHOOSE ONE OR THE OTHER
+- Loading Redux after Pax Redoran would be EXPERIMENTAL and could cause quest bugs
+- Better to use one or the other, not both
+
+CONCLUSION
+----------
+✅ FULLY COMPATIBLE - No conflicts identified. House Redoran Redux only modifies quest rewards and does not touch quest stages, endings, or cells. Your installed mods (Ald'ruhn Overhaul, Bal Isra Manor, etc.) do not modify Redoran quest endings, so there should be no conflicts.
+
+RECOMMENDED ACTION
+------------------
+✅ SAFE TO INSTALL - This mod should work perfectly with your current setup. LGNPC Pax Redoran is not installed, so the only explicit incompatibility does not apply to you.

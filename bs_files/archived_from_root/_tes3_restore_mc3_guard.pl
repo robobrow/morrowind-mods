@@ -1,0 +1,1 @@
+$R->set({f=>'script'}, 'T_ScNpc_Mw_Guard');

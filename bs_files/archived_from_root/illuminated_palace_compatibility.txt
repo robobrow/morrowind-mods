@@ -1,0 +1,178 @@
+Illuminated Palace of Vivec (Nexus 44585) Compatibility Analysis
+================================================================
+Date: 2026-01-31
+
+MOD INFORMATION:
+---------------
+- Mod: Illuminated Palace of Vivec
+- Nexus ID: 44585
+- Author: vojteek
+- Version: 1.0.0
+- Type: Visual/Atmospheric mod
+- Function: Adds candles and flowers to Vivec's Palace steps and shrines
+
+================================================================================
+COMPATIBILITY STATUS
+================================================================================
+
+✅ **COMPATIBLE - SAFE TO INSTALL**
+
+**CONFLICT CHECK**:
+- ✅ **Holidays Across Tamriel - Vvardenfell** is INSTALLED in your modlist
+- Illuminated Palace of Vivec is **INCOMPATIBLE** with Holidays Across Tamriel
+- ⚠️ **CONFLICT EXISTS** - Both mods add objects to the same locations in Vivec Palace
+- Cannot use both mods together
+
+**YOUR INSTALLATION STATUS**:
+- Holidays Across Tamriel - Vvardenfell: INSTALLED
+- Illuminated Palace of Vivec: NOT INSTALLED
+
+================================================================================
+COMPATIBLE MODS IN YOUR SETUP
+================================================================================
+
+✅ **COMPATIBLE**:
+- Concept art palace.esp (line 152) - ✅ Compatible (GiTD patch is directly integrated; compatible with Library of Vivec Overhaul)
+- Passage of Prayers - Full.ESP (line 151) - ✅ Compatible
+- Animated Morrowind - ✅ Listed as compatible
+
+❌ **NOT INSTALLED** (but would be compatible):
+- Dramatic Vivec - Not installed (would be compatible)
+- Vivec Expansion - Not installed (would be compatible)
+- Morrowind Rebirth - Not installed (would be compatible)
+
+================================================================================
+RECOMMENDATION
+================================================================================
+
+**OPTION 1: USE HOLIDAYS ACROSS TAMRIEL** (RECOMMENDED - ALREADY INSTALLED)
+- You already have Holidays Across Tamriel installed
+- It provides similar functionality (candles/offerings at Vivec Palace)
+- It's scripted and adds items during holidays (more dynamic)
+- **DO NOT install Illuminated Palace of Vivec** - they conflict
+
+**OPTION 2: USE ILLUMINATED PALACE OF VIVEC** (IF YOU PREFER PERMANENT EFFECT)
+- Remove Holidays Across Tamriel if you want to switch
+- Install Illuminated Palace of Vivec
+- Provides permanent candles/flowers (not scripted/holiday-based)
+- Simpler, no scripts
+- ⚠️ WARNING: Performance issues reported (see Performance Notes section)
+
+**OPTION 3: USE NEITHER**
+- Keep current setup
+- No conflicts
+
+================================================================================
+LOAD ORDER (IF INSTALLING)
+================================================================================
+
+If you choose to install Illuminated Palace of Vivec (after removing Holidays 
+Across Tamriel):
+
+```
+[Other mods]
+Passage of Prayers - Full.ESP
+Concept art palace.esp
+Illuminated Palace of Vivec.esp (or No Flowers version)
+```
+
+**VERSION CHOICE**:
+- **Illuminated Palace of Vivec.esp**: Candles + flowers + petals
+- **Illuminated Palace of Vivec - No Flowers.esp**: Candles only (better 
+  performance, cleaner look)
+
+**RECOMMENDATION**: Use "No Flowers" version for better performance and cleaner 
+appearance, unless you specifically want the flowers.
+
+================================================================================
+PERFORMANCE NOTES
+================================================================================
+
+⚠️ **SIGNIFICANT PERFORMANCE ISSUES REPORTED**:
+- User reports: "FPS killer" - "I'm using a 2060 super with a Ryzen 5 3600 and it 
+  KILLS my framerate" (comment from Nexus, 2020-06-20)
+- Author notes: May cause slight frame drop on low-end computers
+- Author notes they hadn't opportunity to test on budget rig
+- **RECOMMENDATION**: Avoid this mod if performance is a concern, especially on 
+  modern systems with many light sources
+
+**MGE/MGSO USERS**:
+- If using MGE/MGSO, candles may be too bright - fix by removing 
+  "Light_Com_Candle_07.nif" from meshes\l folder
+
+================================================================================
+WHY THEY CONFLICT - TECHNICAL EXPLANATION
+================================================================================
+
+**THE CONFLICT**:
+
+Both mods add objects to the **exact same locations** in Vivec:
+
+1. **Illuminated Palace of Vivec**:
+   - Adds **permanent** candles near shrines
+   - Adds **permanent** candles at Palace steps
+   - Adds flowers and petals near shrines
+   - These objects are always present (not scripted)
+
+2. **Holidays Across Tamriel**:
+   - Uses **scripts** to add candles, icons, statues, and offerings
+   - Adds these objects to Vivec Palace steps and shrines **during holidays**
+   - The mod description specifically mentions: "During one of the holidays, we 
+     have the opportunity to see Vivec's Palace's steps lit with some candles 
+     and offerings near the shrines"
+
+**THE PROBLEM**:
+
+1. **Duplicate Objects**: Both mods place candles in the same spots, resulting 
+   in duplicate/overlapping candles
+
+2. **Cell Conflicts**: Both mods edit the same cells (Palace steps, shrine areas), 
+   which can cause:
+   - Objects clipping through each other
+   - Visual clutter (too many candles)
+   - Performance issues (too many light sources)
+
+3. **Design Intent**: The author of Illuminated Palace explicitly states it was 
+   created "for people who don't use Holidays Across Tamriel for some reason, but 
+   still would like to see illuminated Palace in Vivec with candles everyday and 
+   every night" - meaning they're **meant to be alternatives**, not used together
+
+4. **Same Purpose**: Both serve the same function (adding candles/offerings to 
+   Vivec Palace), just with different approaches:
+   - Holidays Across Tamriel: Dynamic, scripted, appears during holidays
+   - Illuminated Palace: Static, permanent, always visible
+
+**BOTTOM LINE**: 
+They conflict because they both modify the same cells and place objects in the 
+same locations. Using both would result in duplicate candles, visual clutter, 
+and potential performance issues. They're designed as alternatives to each 
+other, not complementary mods.
+
+================================================================================
+CONCLUSION
+================================================================================
+
+**VERDICT**: ⚠️ **NOT RECOMMENDED DUE TO PERFORMANCE ISSUES**
+
+Holidays Across Tamriel is installed, so Illuminated Palace of Vivec cannot be 
+installed without removing it first. Additionally, user reports indicate severe 
+performance problems with Illuminated Palace even on high-end systems.
+
+**RECOMMENDED ACTION**:
+1. ✅ **Keep Holidays Across Tamriel** (better performance, scripted/holiday-based)
+2. ❌ **Do NOT install Illuminated Palace of Vivec** (performance issues reported)
+3. If you want permanent candles, consider a lighter alternative
+
+**BOTTOM LINE**: 
+⚠️ **NOT RECOMMENDED DUE TO PERFORMANCE ISSUES**
+
+Holidays Across Tamriel is installed, creating a conflict with Illuminated Palace 
+of Vivec. Additionally, user reports indicate severe performance problems with 
+Illuminated Palace even on high-end systems (RTX 2060 Super + Ryzen 5 3600). The 
+mod is described as an "FPS killer" by users.
+
+**RECOMMENDATION**: 
+- Keep Holidays Across Tamriel (better performance, scripted/holiday-based)
+- Do NOT install Illuminated Palace of Vivec (performance issues reported)
+- If you want permanent candles, consider a lighter alternative or manually 
+  place a few candles yourself

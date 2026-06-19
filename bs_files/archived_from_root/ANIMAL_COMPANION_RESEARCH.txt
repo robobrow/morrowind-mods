@@ -1,0 +1,855 @@
+================================================================================
+ANIMAL COMPANION MODS - COMPREHENSIVE RESEARCH REPORT
+================================================================================
+Date: 2026-02-17
+Focus: 7 Morrowind Animal Companion Mods
+Research scope: Dependencies, frameworks, conflicts, placement analysis
+
+================================================================================
+1. MOD PROFILES
+================================================================================
+
+MOD #1: OIIA Cat (Ethel) Follower
+─────────────────────────────────────────────────────────────────
+Nexus ID: 57469
+Version: 1.0.0.0 (released 2025-09-17)
+Plugin File: OIIA.ESP
+Type: CREATURE COMPANION (Cat)
+Core Function: Adds Ethel, a stylized OIIA cat as a follower companion.
+
+CORE MECHANICS:
+- Simple cat follower (model-based, not heavily scripted)
+- Based on OIIA model by Zhuier (Sketchfab model conversion)
+- Uses vanilla companion scripting framework
+- No quest associated; pure acquisition mod
+
+REQUIREMENTS:
+- Morrowind base game (Tribunal + Bloodmoon recommended)
+- NO framework dependencies listed
+- NO MWSE requirements
+- NO special master files
+
+DEPENDENCIES:
+- ONLY has vanilla .ESP (OIIA.ESP)
+- Does NOT require Ashfall, MWSE, or other frameworks
+- Standalone creature follower
+
+CONFLICTS:
+- NO documented conflicts with other cat/companion mods
+- NOT in conflict with Companionable Cats (different model, different cat)
+- NOT in conflict with Corgi or Cory (different species)
+- Can coexist with Kill Command and The Guar Whisperer
+
+LOAD ORDER NOTES:
+- Can load anywhere in companion mods block (no special ordering needed)
+- No dependency on other animal companion mods
+- Optional: Load after "companion management" mods if they exist
+
+CONFIDENCE: HIGH (vanilla-based, minimal scripting)
+
+─────────────────────────────────────────────────────────────────
+
+MOD #2: Companionable Cats - featuring Cait's models
+─────────────────────────────────────────────────────────────────
+Nexus ID: 1489
+Version: 1.0.0 (legacy; d2025.6.5.0 in your install)
+Plugin File: BM_CatCompanions1_0.esp
+Type: CREATURE COMPANION (9 cats/kittens)
+Core Function: Quest-driven cat companion mod with quest framework.
+
+CORE MECHANICS:
+- Quest introduction: Find Codus Callonus (Ald-ruhn bookseller) who needs help
+- Choose from 9 cats/kittens OR recruit all
+- Cats respond to rat meat (like food mechanics)
+- Interactive with children NPCs (comments from kids and companions)
+- Uses vanilla ring system (Cats ring + Kittens ring for summon)
+- Rings work outdoors to bring cats to you
+- Indoors: cats don't follow; outdoors: cats and kittens work as normal followers
+
+REQUIREMENTS:
+- Bloodmoon ✅ (you have this)
+- NO framework dependencies listed
+- NO MWSE requirements
+- NO special master files
+
+DEPENDENCIES:
+- ONLY has vanilla .ESP (BM_CatCompanions1_0.esp)
+- Does NOT require any companion management framework
+- Uses vanilla quest/dialogue system
+
+CONFLICTS:
+- Texture/mesh only for cats (Cait's models) — different from OIIA Cat
+- CAN coexist with OIIA Cat (different models, different quest system)
+- CAN coexist with Corgi Companion and Cory (different cat species)
+- NOT in conflict with Kill Command or The Guar Whisperer
+
+LOAD ORDER NOTES:
+- Can load anywhere in companion mods block
+- Load after quest mods that add NPCs/dialogue if you want children comments to work
+- Optional: Load before other cat mods for consistency
+
+COMPATIBILITY NOTE:
+- Author mentions compatibility with "Your Morrowind family" mod (not in your load order)
+- Some companions comment on cats (scripted reactions)
+
+CONFIDENCE: MEDIUM (legacy mod from 2008, but stable vanilla mechanics)
+
+─────────────────────────────────────────────────────────────────
+
+MOD #3: Corgi Companion
+─────────────────────────────────────────────────────────────────
+Nexus ID: 43985
+Version: 1.50.0.0 (latest: 2025-12-22)
+Plugin File: md_corgi_companion.esp
+Type: CREATURE COMPANION (Dog - Corgi)
+Core Function: Single companion dog (Dinky the Corgi) — fully functional follower.
+
+CORE MECHANICS:
+- Named companion: Dinky (female corgi, lore-friendly)
+- Located at Andus Tradehouse (travel from Ald-ruhn via Silt Strider)
+- Fully functional vanilla companion (all standard follower commands)
+- Custom corgi mesh (author Melchior Dahrk)
+- No explicit feeding/interaction system mentioned
+- Pure vanilla follower (no special mechanics)
+
+REQUIREMENTS:
+- NO framework dependencies
+- NO MWSE requirements
+- NO special master files
+- Vanilla Morrowind + expansions
+
+DEPENDENCIES:
+- ONLY has vanilla .ESP (md_corgi_companion.esp)
+- Uses vanilla companion scripting
+
+CONFLICTS:
+- Different species (canine vs cat/guar)
+- CAN coexist with OIIA Cat, Companionable Cats, The Guar Whisperer
+- CAN coexist with Cory - Dog Companion (different dog, different location/quest)
+- NOT in conflict with Kill Command (KC works with all companions)
+
+LOAD ORDER NOTES:
+- Can load anywhere in companion mods block
+- Simple vanilla follower: no load order constraints
+- Load after Silt Strider mods if trying to coordinate travel systems
+
+CONFIDENCE: HIGH (straightforward vanilla companion design by Melchior Dahrk)
+
+─────────────────────────────────────────────────────────────────
+
+MOD #4: Cory - Dog Companion
+─────────────────────────────────────────────────────────────────
+Nexus ID: 53190
+Version: 1.3.0.0 (latest: 2025-06-21)
+Plugin File: Cory - Dog Companion.esp
+Type: CREATURE COMPANION (Dog - Custom wolf-like canine)
+Core Function: Single realistic dog companion (Cory) with enhanced mechanics.
+
+CORE MECHANICS:
+- Based on "Wolf Companion Mod" by Emma & Grumpy (heavily edited)
+- Located at Seyda Neen (pick up his rope to interact)
+- Interaction method: Equip rope to teleport him; talk to Eldafire (NPC) for commands
+- Enhanced mechanics:
+  * Restore Health (custom; mod author removed heal topic, added buff system)
+  * Mesh/texture from True Wolves of Morrowind (Skyrim wolf converted by rickoff)
+  * Nih-hound meat as "trick" requirement (for feeding/commands)
+  * Vanilla follower behaviors
+
+REQUIREMENTS:
+- Bloodmoon ✅ (you have this)
+- Tribunal ✅ (you have this)
+- NO framework dependencies
+- NO MWSE requirements
+- NO special master files
+
+DEPENDENCIES:
+- ONLY has vanilla .ESP (Cory - Dog Companion.esp)
+- Uses vanilla quest/companion scripting
+- Based on Emma's Wolf Companion mod (heavily modified)
+
+CONFLICTS:
+- Different dog from Corgi Companion (different species variant)
+- CAN coexist with Corgi Companion (both are dogs, both vanilla)
+- CAN coexist with OIIA Cat, Companionable Cats, The Guar Whisperer
+- NOT in conflict with Kill Command
+
+COMPATIBILITY NOTES:
+- Compatible with vanilla, MGE XE, OpenMW, "Attend Me" (companion mod)
+- Author promises texture improvements (1.1 version fixed trick requirements)
+
+LOAD ORDER NOTES:
+- Can load anywhere in companion mods block
+- Vanilla follower: no load order constraints
+- Same as Corgi in terms of ordering flexibility
+
+CONFIDENCE: MEDIUM-HIGH (based on proven Emma/Grumpy framework, well-maintained)
+
+─────────────────────────────────────────────────────────────────
+
+MOD #5: Kill Command
+─────────────────────────────────────────────────────────────────
+Nexus ID: 46723
+Version: 1.1.0.0 (latest: 2021-12-11)
+Plugin File: NONE (purely MWSE-Lua script)
+Type: COMPANION MANAGEMENT / CONTROL FRAMEWORK
+Core Function: Configurable hotkey command system for all companion types.
+
+CORE MECHANICS:
+- **NOT a companion mod itself** — it's a MANAGEMENT SYSTEM
+- Adds configurable hotkey (default: 'K') to command all companions to attack
+- Functions:
+  * Send ALL active companions to attack whatever player targets
+  * MCM (Mod Configuration Menu) for hotkey reassignment
+  * Blacklist system: exclude specific NPCs/creatures from command
+  * Crime detection: correctly flags crimes for attacking innocents
+  * Works with ANY companion (cat, dog, guar, creature, NPC)
+
+REQUIREMENTS:
+- MWSE 2.1 Development/Nightly version ✅ (required)
+- NO .ESP file (script-only mod)
+- NO master file dependencies
+
+DEPENDENCIES:
+- **MWSE 2.1+ (MANDATORY)**
+  * Uses Lua scripting framework
+  * Requires MWSE updater to be run
+  * Minimum build: 3423+ (per other MWSE mods in your list)
+- MCM framework (requires MWSE-Lua to have MCM enabled)
+- NO Ashfall, no other mod dependencies
+
+FUNCTIONALITY:
+- Works with OIIA Cat, Companionable Cats, Corgi, Cory, The Guar Whisperer
+- Works with any NPC companion (summons, etc.)
+- ENHANCES companion management (not replacment)
+- Allows coordinated multi-companion tactics
+
+CONFLICTS:
+- NO known conflicts with other combat/companion mods
+- Works ALONGSIDE companion mods (pure management layer)
+- Does NOT configure the companions themselves
+
+LOAD ORDER NOTES:
+- **MUST load AFTER all MWSE frameworks are initialized**
+- Should be in MWSE-Lua section (not plugin load order)
+- Typically: Load AFTER MWSE-Core, Magicka Expanded, other frameworks
+- In right panel (plugin order): Lua scripts load separately (no ESP)
+
+CONFIDENCE: HIGH (simple, well-tested framework by Merlord)
+
+CRITICAL OBSERVATION:
+Kill Command is NOT a companion mod itself. It's a CONTROL/MANAGEMENT layer
+that improves companion coordination for ALL companion types. It should be
+treated as a utility mod, not a content mod. It does NOT conflict with any
+of the 6 companion mods in this block.
+
+─────────────────────────────────────────────────────────────────
+
+MOD #6: The Guar Whisperer
+─────────────────────────────────────────────────────────────────
+Nexus ID: 48247
+Version: 2.0.1.0 (latest: 2024-01-15)
+Plugin File: TheGuarWhisperer.esp
+Type: CREATURE COMPANION / INTERACTIVE COMPANION SYSTEM
+Core Function: Complex guar taming, bonding, and breeding system.
+
+CORE MECHANICS:
+- **Taming System**: Activate guar with guar food in inventory (Saltrice, Kresh Weed,
+  Marshmerrow, Corkbulk, Wickwheat, etc.)
+- **Bonding Progression**:
+  * Trust/Happiness levels unlock new commands
+  * Feed guars to increase trust
+  * Keep guar happy = faster trust unlock
+  * At 40 trust: Fetch/Harvest/Steal
+  * At 60 trust: Backpack/packing
+  * At 80 trust: Breeding
+- **Command Menu**: Press Q while looking at guar; context-sensitive options:
+  * Move to location
+  * Attack enemy
+  * Charm NPC
+  * Wait/Wander/Follow
+  * Feed guar
+  * Eat from plants
+  * Set home location
+  * "Take me home" (ride back, costs 1 hour per 2 cells)
+  * Set attack policy (passive/defend)
+  * Pet guar
+  * Rename guar
+  * Fetch/Steal items (unlocked at 40 trust)
+  * Equip backpack (unlocked at 60 trust)
+  * Breed with another guar (unlocked at 80 trust)
+- **Ashfall Integration**:
+  * Camping gear displays on backpack
+  * Shift+activate gear to transfer directly to inventory
+  * Lanterns toggleable via shift+activate
+  * Food drain interaction (hunger/thirst/sleep scaling)
+- **Backpack System**:
+  * Equip backpack at 60+ trust
+  * Hold shift+activate to access companion share
+  * Lantern displays on pack; shift+activate to toggle
+  * Ashfall camping gear visibility and management
+
+REQUIREMENTS:
+- MGE XE ✅ (you have this)
+- MWSE 2.1+ with build 3423+ ✅ (required)
+- **The Crafting Framework** ✅ (Nexus 51009 — CHECK YOUR LOAD ORDER)
+
+DEPENDENCIES:
+- **CRITICAL**: TheGuarWhisperer.esp (required)
+- Lua mod: "mer.theGuarWhisperer" (MWSE)
+- MWSE build 3423+ minimum
+- **The Crafting Framework v1.18.0+** (MWSE module)
+  * If not installed: Guar Whisperer will NOT work properly
+  * Must be in SECTION 4 (Frameworks/Systems) before guar mod
+
+CONFLICTS & COMPATIBILITY:
+- COMPATIBLE with Ashfall (native integration)
+- NOT in conflict with Kill Command (KC enhances guar commands)
+- NOT in conflict with cat/dog companions (different species)
+- NOT in conflict with Silt Striders in the Wild (different mechanics)
+- **REQUIRES The Crafting Framework** (check if installed)
+
+ASHFALL SPECIAL INTEGRATION:
+The Guar Whisperer is explicitly designed to work with Ashfall:
+- mlox_user_suggested.txt line 135: "The Guar Whisperer features visual 
+  integration with Ashfall camping gear."
+- Camping items (sleeping bag, backpack, etc.) display on guar's back
+- Shift+activate transfers gear without opening inventory
+
+LOAD ORDER NOTES:
+- MUST load AFTER The Crafting Framework
+- SHOULD load AFTER Ashfall (if present) for proper integration
+- Plugin order: After all MWSE frameworks, before cosmetic patches
+- Right panel: After all ESM files and framework ESPs
+
+CONFIDENCE: HIGH (well-maintained, extensive features, Merlord author)
+
+CRITICAL OBSERVATION:
+The Guar Whisperer is the most complex mod in this block. It requires
+The Crafting Framework to function. If that framework is missing, this
+mod will be non-functional. It's a QUEST + INTERACTIVE SYSTEM, not a
+simple follower like Corgi/Cory.
+
+─────────────────────────────────────────────────────────────────
+
+MOD #7: Silt Striders in the Wild
+─────────────────────────────────────────────────────────────────
+Nexus ID: 53537
+Version: 1.1.0.0 Fixed (latest; v1.0.0.0 also available)
+Plugin File: silt_striders_in_the_wild.esp
+Type: WORLD MOD / CREATURE PLACEMENT (NOT A COMPANION)
+Core Function: Adds wild silt striders to Vvardenfell periphery (aesthetic/travel).
+
+CORE MECHANICS & NATURE:
+- **IMPORTANT**: This is NOT a companion mod. It's a CREATURE/WORLD mod.
+- Adds silt striders to Vvardenfell periphery:
+  * Ascadian Isles
+  * West Gash
+  * Bitter Coast
+  * Azura's Coast
+  * Sheogorad
+- Creature types: Sizes vary (handler-size huge, smaller variants)
+- Placement: Some in water, some on ground
+- Animations: ONLY legs move slightly (main limitation)
+- Standing striders: Killable, no loot (health-based)
+- Resting striders: Static objects (scenery), non-interactive, aesthetic only
+
+REQUIREMENTS:
+- OAAB_Data ✅ (mandatory master file — you have this)
+- NO quest/companion framework needed
+- NO MWSE
+- NO special dependencies
+
+DEPENDENCIES:
+- ONLY has vanilla .ESP (silt_striders_in_the_wild.esp)
+- Master file: OAAB_Data.esm (required)
+- Does NOT depend on any companion mods
+
+CONFLICTS:
+- NO documented conflicts
+- Author requests clipping reports for fixes
+- COMPATIBLE with:
+  * Tel Fyr Compatibility Patch (58379 / Nexus 57939) — actually benefits from it
+  * Other creature mods (likely compatible)
+  * All companion mods (different system entirely)
+
+RELATED MODS:
+- Wild Silt Striders (Nexus 49103) — abot's alternative version
+- Tel Fyr - A Village in Mourning (Nexus 43988)
+- Shroomdoliers and a Fishrooman (Nexus 54330)
+- Marbled Zafirbel Bay (Nexus 53126)
+- Silt Strider Sounds Mod (Nexus 54925)
+- Silt Strider Animation Restored (Nexus 44150)
+
+LOAD ORDER NOTES:
+- SHOULD load with WORLD/LOCATION mods (not companion block)
+- SHOULD load AFTER region/landmass mods
+- SHOULD load BEFORE interior patches
+- Currently in SECTION 5 (Quests/Companions) — **MISPLACED**
+- SHOULD be in WORLD MODS section with other location additions
+
+TEXTURE/VISUAL:
+- Version 2.2 (4K) available: High-resolution silt strider textures
+- Your install: v1.1.0.0 Fixed (adequate resolution)
+- Compatible with MGE XE distant land generation
+
+CONFIDENCE: HIGH (simple world placement mod, stable)
+
+CRITICAL OBSERVATION:
+Silt Striders in the Wild is NOT a companion mod and should NOT be in the
+Quests/Companions section. It's a WORLD/LOCATION MOD that belongs with other
+creature placements and worldspace modifications. Its presence in the
+companion block is a MISCLASSIFICATION that affects load order logic.
+
+================================================================================
+2. FRAMEWORK ANALYSIS
+================================================================================
+
+SHARED FRAMEWORKS & DEPENDENCIES:
+
+A. VANILLA SCRIPTING (OIIA Cat, Companionable Cats, Corgi, Cory):
+   └─ No shared framework; each uses vanilla companion script
+   └─ No conflicts among these 4 mods
+   └─ Load order flexible for these 4
+
+B. MWSE FRAMEWORKS:
+   ├─ Kill Command: Requires MWSE 2.1+ (Lua script)
+   │  └─ No master files, no companion framework
+   │  └─ Pure management system
+   │
+   └─ The Guar Whisperer: Requires MWSE 2.1+ (Lua script)
+      └─ **REQUIRES: The Crafting Framework (Nexus 51009)**
+      └─ Must have CraftingFramework MWSE module loaded
+      └─ Ashfall optional but recommended integration
+
+C. CREATURE PLACEMENT MECHANICS:
+   └─ Silt Striders in the Wild: OAAB_Data only
+   └─ No framework dependency
+   └─ Treated as world placement, not companion
+
+DEPENDENCY CHAIN SHORT FORM:
+─────────────────────────────────────────
+Kill Command      → MWSE 2.1+          (no other mods required)
+Guar Whisperer    → MWSE 2.1+
+                    The Crafting Framework 1.18.0+ (CRITICAL)
+                    MGE XE (required)
+Vanilla companions (4 mods) → Vanilla scripting only
+Silt Striders     → OAAB_Data.esm only
+
+================================================================================
+3. CROSS-MOD COMPATIBILITY MATRIX
+================================================================================
+
+COMPANION GROUP (4 Vanilla Followers):
+┌──────────────────────────┬──────────┬─────────────────────────┐
+│ Mod 1                    │ Mod 2    │ Compatibility Result    │
+├──────────────────────────┼──────────┼─────────────────────────┤
+│ OIIA Cat                 │ Companionable Cats  │ ✅ COMPATIBLE   │
+│ OIIA Cat                 │ Corgi               │ ✅ COMPATIBLE   │
+│ OIIA Cat                 │ Cory                │ ✅ COMPATIBLE   │
+│ Companionable Cats       │ Corgi               │ ✅ COMPATIBLE   │
+│ Companionable Cats       │ Cory                │ ✅ COMPATIBLE   │
+│ Corgi                    │ Cory                │ ✅ COMPATIBLE   │
+└──────────────────────────┴──────────┴─────────────────────────┘
+
+Reason: Different species (cats/dogs), different quest systems, different
+models, different NPC locations. NO resource conflicts. All 4 can be active
+simultaneously.
+
+MWSE MANAGEMENT LAYER:
+┌──────────────────────────┬──────────┬─────────────────────────┐
+│ Kill Command             │ Any      │ ✅ COMPATIBLE ALWAYS    │
+│ Kill Command             │ Vanilla  │ (works with all         │
+│ Kill Command             │ Guar     │  companion types)       │
+└──────────────────────────┴──────────┴─────────────────────────┘
+
+Reason: Kill Command is a pure management system that hooks into vanilla
+companion AI. It does NOT conflict with any companion mod.
+
+GUAR WHISPERER SYSTEM:
+┌──────────────────────────┬──────────┬─────────────────────────┐
+│ Guar Whisperer           │ Kill     │ ✅ COMPATIBLE (KC       │
+│ Guar Whisperer           │ Command  │ enhances guar commands) │
+│ Guar Whisperer           │ Vanilla  │ ✅ COMPATIBLE           │
+│ Guar Whisperer           │ Companions (differ by species)   │
+└──────────────────────────┴──────────┴─────────────────────────┘
+
+Reason: Guars are own species with specialized scripting. No resource
+conflicts with cat/dog companions. Kill Command amplifies guar command
+capabilities.
+
+SILT STRIDERS WORLD MOD:
+┌──────────────────────────┬──────────┬─────────────────────────┐
+│ Silt Striders in Wild    │ All      │ ✅ COMPATIBLE (separate │
+│                          │ others   │ system; no conflicts)   │
+└──────────────────────────┴──────────┴─────────────────────────┘
+
+Reason: Creature placement mod, not companion-related. Works with all
+other mods in this block.
+
+CRITICAL COMPATIBILITY REQUIREMENT:
+═══════════════════════════════════════════════════════════════════════════
+The Guar Whisperer REQUIRES The Crafting Framework (Nexus 51009).
+If The Crafting Framework is NOT in your load order, The Guar Whisperer
+will fail to function.
+
+Status Check: [ ] Verify The Crafting Framework is installed
+             [ ] Verify placement in SECTION 4 (Frameworks)
+             [ ] Verify version 1.18.0+
+
+================================================================================
+4. SECTION PLACEMENT ASSESSMENT
+================================================================================
+
+CURRENT PLACEMENT: SECTION 5 (Quests/Companions) @ lines 164-170
+- OIIA Cat (Ethel) Follower
+- Companionable Cats - featuring Cait's models
+- Corgi Companion
+- Cory - Dog Companion
+- Kill Command
+- The Guar Whisperer
+- Silt Striders in the Wild
+
+ASSESSMENT OF PLACEMENT:
+
+1. VANILLA COMPANIONS (4 mods) → CORRECT for Section 5
+   Placement reason: Quest/dialogue-driven content, NPC acquisition
+   Status: ✅ CORRECT
+
+2. KILL COMMAND → INCORRECT placement in Section 5
+   Analysis: Kill Command is an MWSE-Lua utility framework, not content
+   Should be: SECTION 4 (MWSE/Gameplay Frameworks)
+   Reason: Framework mods must load BEFORE content that uses them
+   Impact: May not initialize properly if loaded with companions after
+   Recommendation: MOVE to Section 4 with other MWSE frameworks
+
+3. THE GUAR WHISPERER → CORRECT for Section 5, BUT CONDITIONAL
+   Status: Correctly placed IF The Crafting Framework loaded first
+   Critical dependency: The Crafting Framework (SECTION 4)
+   Must verify: The Crafting Framework installed and in correct position
+   Note: Quest-driven guar taming content; belongs in content section
+   Impact: Will not work if The Crafting Framework not loaded
+
+4. SILT STRIDERS IN THE WILD → MISPLACED from Section 5
+   Analysis: This is a WORLD/LOCATION MOD, not a companion
+   Should be: WORLD MODS section (typically after region overhauls)
+   Current placement: Section 5 (Quests/Companions)
+   Impact: Load order precedence incorrect; world placement needs location
+           mods to load first for proper cell edits
+   Recommendation: MOVE to appropriate World Mods section
+
+REVISED SECTION ASSIGNMENT:
+═══════════════════════════════════════════════════════════════════════════
+✅ SECTION 4 (MWSE Frameworks / Gameplay Systems):
+   - Kill Command (MOVE HERE from Section 5)
+   - Verify: The Crafting Framework (if not present, mod won't work)
+
+✅ SECTION 5 (Quests/Companions):
+   - OIIA Cat (Ethel) Follower (STAY)
+   - Companionable Cats - featuring Cait's models (STAY)
+   - Corgi Companion (STAY)
+   - Cory - Dog Companion (STAY)
+   - The Guar Whisperer (STAY, but verify frameworks)
+
+✅ WORLD MODS SECTION (Location/Creature Placement):
+   - Silt Striders in the Wild (MOVE HERE from Section 5)
+
+================================================================================
+5. MISSING FRAMEWORKS & COMPLEMENTARY MODS
+================================================================================
+
+CRITICAL MISSING CHECK:
+═══════════════════════════════════════════════════════════════════════════
+❌ The Crafting Framework (Nexus 51009) — STATUS UNKNOWN
+   - Required dependency for The Guar Whisperer
+   - MWSE-Lua module: "CraftingFramework"
+   - Must be version 1.18.0 or higher
+   - Action: VERIFY presence in load order immediately
+
+RECOMMENDED COMPLEMENTARY MODS:
+═══════════════════════════════════════════════════════════════════════════
+
+A. For Guar Companions (Enhancement/Integration):
+   └─ Ashfall (Nexus 49057) ✅ [Already in your load order]
+      * Direct integration with The Guar Whisperer
+      * Camping gear displays on backpack
+      * Guar food mechanics align with food system
+
+B. For Animal Companion General Enhancement:
+   └─ Attend Me (Nexus 51232)
+      * Companion AI improvement (works with all companions)
+      * Not required but enhances companion reliability
+      * Status: Check if installed (NOT in your visible load order)
+
+C. For Silt Striders (Enhancement):
+   └─ Silt Strider Sounds Mod (Nexus 54925)
+      * Audio enhancement for silt striders
+      * Optional but improves immersion
+      * Status: Check if installed
+
+D. Potential Conflict Resolution Patches:
+   └─ None documented for this animal companion block
+   └─ All mods are standalone-compatible
+
+MISSING COMPANION MANAGEMENT FRAMEWORK:
+═══════════════════════════════════════════════════════════════════════════
+This block does NOT have a centralized companion management framework.
+Current state:
+- Vanilla companions: No framework needed (basic follower system)
+- Guar Whisperer: Uses Crafting Framework (specialized)
+- Kill Command: Adds command overlay (simple utility)
+
+Gap analysis:
+- NO mod for:
+  * Centralized companion configuration
+  * Multi-companion behavior management (beyond Kill Command's attack)
+  * Companion-specific dialogue enhancements
+  * Unified companion UI/menu
+
+However, Kill Command partially fills this gap for combat coordination.
+The Guar Whisperer has its own integrated menu system (Q key).
+
+================================================================================
+6. OPTIMAL INTERNAL BLOCK ORDERING
+================================================================================
+
+CURRENT ORDER (Lines 164-170):
+─────────────────────────────────────────
+164. +OIIA Cat (Ethel) Follower
+165. +Companionable Cats - featuring Cait's models
+166. +Corgi Companion
+167. +Cory - Dog Companion
+168. +Kill Command
+169. +The Guar Whisperer
+170. +Silt Striders in the Wild
+
+ANALYSIS OF CURRENT ORDER:
+
+Load Order Logic Assessment:
+┌─────────────────────────────────────────────────────────────────┐
+│ PROBLEM 1: Kill Command (line 168) loaded AFTER companions     │
+│ Impact: Utility framework loading after content mods            │
+│ Severity: MEDIUM (works but not optimal initialization)         │
+│ Fix: MOVE Kill Command to SECTION 4 before companions load      │
+│                                                                  │
+│ PROBLEM 2: Silt Striders in Wild (line 170) in wrong section   │
+│ Impact: World placement mod in companion section               │
+│ Severity: MEDIUM (may have cell edit precedence issues)        │
+│ Fix: MOVE to World Mods section                                │
+│                                                                 │
+│ CORRECT: Vanilla companions (164-167) ordered logically        │
+│ Structure: Cats first, then dogs                               │
+│ Impact: NONE (vanilla mod ordering flexible)                   │
+│ Recommendation: Keep current order within companions           │
+└─────────────────────────────────────────────────────────────────┘
+
+OPTIMAL SECTION 5 ORDER (Quests/Companions):
+═══════════════════════════════════════════════════════════════════════════
+
+New recommended order:
+
+163. [Previous mod in load order]
+
+❶  OIIA Cat (Ethel) Follower
+    └─ Reason: Lightest vanilla companion; loads first without dependency
+    └─ Alphabetical placement (OIIA before others starts with O)
+
+❷  Companionable Cats - featuring Cait's Models
+    └─ Reason: Quest-driven cat companion; follows OIIA for species grouping
+    └─ Alphabetical within cats (B before C)
+    └─ No dependencies on OIIA
+
+❸  Corgi Companion
+    └─ Reason: Dog species; after cat species for logical grouping
+    └─ Standard vanilla follower
+    └─ No dependencies on cats
+
+❹  Cory - Dog Companion
+    └─ Reason: Second dog companion; after Corgi for species consistency
+    └─ No dependencies on other mods in block
+
+❺  The Guar Whisperer
+    └─ Reason: Complex system with framework dependency; load after vanilla
+    └─ Requires: The Crafting Framework (loaded in Section 4)
+    └─ Different species (not companion, it's interactive system)
+    └─ Load after all vanilla companions for proper initialization
+
+171. [Next mod in load order]
+
+RATIONALE:
+─────────────────────────────────────────────────────────────────
+- Vanilla companions first (4 mods): No framework dependencies
+- Guar Whisperer last in group: Requires MWSE frameworks loaded first
+- Kill Command: MOVED to Section 4 (framework section)
+- Silt Striders: MOVED to World section (location mod)
+
+DEPENDENCY SEQUENCE:
+OIIA → Companionable Cats → Corgi → Cory → Guar Whisperer
+(each loads, no hard dependencies within group except Guar needs frameworks)
+
+================================================================================
+7. RECOMMENDED MODIFICATIONS & ACTIONS
+================================================================================
+
+IMMEDIATE ACTIONS REQUIRED:
+═══════════════════════════════════════════════════════════════════════════
+
+❌ ACTION 1: Verify The Crafting Framework Installation
+   Target: SECTION 4 (MWSE/Frameworks)
+   Requirement: Nexus 51009 (The Crafting Framework v1.18.0+)
+   Impact: The Guar Whisperer will NOT work without this
+   Status: [ ] Verify installed
+            [ ] Verify correct section placement
+            [ ] Verify version 1.18.0+
+
+❌ ACTION 2: Move Kill Command to SECTION 4
+   From: Line 168 (current: Section 5 Quests/Companions)
+   To: SECTION 4 (MWSE Frameworks)
+   Placement: BEFORE any companion mods
+   Rationale: Management framework should load with other frameworks
+   Impact: Proper initialization order for MWSE utilities
+
+❌ ACTION 3: Move Silt Striders in the Wild to World Mods Section
+   From: Line 170 (current: Section 5 Quests/Companions)
+   To: WORLD MODS section (location mods)
+   Placement: After region overhauls, before interior patches
+   Rationale: Creature/world placement mod, not companion mod
+   Load After: Regional overhauls (BCOM, Tamriel Rebuilt, etc.)
+   Impact: Proper cell edit precedence for creature placements
+
+❌ ACTION 4: Reorder Companion Mods within Section 5
+   New order:
+   1. OIIA Cat (Ethel) Follower
+   2. Companionable Cats - featuring Cait's models
+   3. Corgi Companion
+   4. Cory - Dog Companion
+   5. The Guar Whisperer
+   Impact: Logical species grouping, framework load sequencing
+
+OPTIONAL ENHANCEMENTS:
+═══════════════════════════════════════════════════════════════════════════
+
+✅ OPTIONAL 1: Install Ashfall Integration Mods (if not present)
+   Mod: Ashfall (Nexus 49057) — ALREADY installed ✅
+   Impact: The Guar Whisperer has deep Ashfall integration
+   Status: Already in load order — no action needed
+
+✅ OPTIONAL 2: Consider Attend Me Companion Enhancement
+   Mod: Attend Me (Nexus 51232)
+   Install: Optional enhancement for all companions
+   Impact: Improves AI reliability for all 4 vanilla companions
+   Status: Check if currently installed
+
+✅ OPTIONAL 3: Silt Strider Sound Enhancement (if not present)
+   Mod: Silt Strider Sounds Mod (Nexus 54925)
+   Install: Optional audio enhancement
+   Impact: Improves immersion for wild silt striders
+   Status: Check if currently installed
+
+FUTURE EXPANSION POSSIBILITIES:
+═══════════════════════════════════════════════════════════════════════════
+
+A. Additional Animal Companions (if compatibility desired):
+   - Horses/Mounts: Various horse mod options available
+   - Exotic creatures: Daedra, ghosts, summons as permanent followers
+   - Wild animals: Scribtop, durzog, other creatures as tameable
+   - Status: Research needed; would require compatibility testing
+
+B. Companion Management Enhancements:
+   - Unified companion roster UI (not present in current block)
+   - Multi-companion behavior trees (Kill Command handles combat)
+   - Tactical positioning system (not present)
+   - Status: Limited MWSE options; may require new development
+
+C. Animal-Specific Mechanics:
+   - Special diets/feeding systems (Guar Whisperer covers guars)
+   - Breeding/herd mechanics (Guar Whisperer covers breeding)
+   - Emotions/disposition tracking (Guar Whisperer covers happiness)
+   - Health/veterinary mechanics (not present for cats/dogs)
+   - Status: Consider mods for cats/dogs if expanded mechanics desired
+
+================================================================================
+8. LOAD ORDER DECISION MATRIX
+================================================================================
+
+For SECTION 5 (Quests/Companions):
+┌──────────────────────────────────────────────────────────┬──────────────┐
+│ Mod Name                                                 │ Keep Position│
+├──────────────────────────────────────────────────────────┼──────────────┤
+│ OIIA Cat (Ethel) Follower                               │ YES (reorder │
+│ Companionable Cats - featuring Cait's models            │  to 164)     │
+│ Corgi Companion                                          │              │
+│ Cory - Dog Companion                                     │              │
+│ The Guar Whisperer                                       │ YES (reorder │
+│                                                          │  to 168)     │
+├──────────────────────────────────────────────────────────┼──────────────┤
+│ Kill Command                                             │ NO — MOVE TO │
+│                                                          │ SECTION 4    │
+│ Silt Striders in the Wild                               │ NO — MOVE TO │
+│                                                          │ WORLD MODS   │
+└──────────────────────────────────────────────────────────┴──────────────┘
+
+FINAL PLACEMENT RECOMMENDATION:
+═══════════════════════════════════════════════════════════════════════════
+
+SECTION 4 (MWSE Frameworks/Gameplay Systems):
+   + Kill Command (MOVED from Section 5)
+
+SECTION 5 (Quests/Companions):
+   164. OIIA Cat (Ethel) Follower
+   165. Companionable Cats - featuring Cait's models
+   166. Corgi Companion
+   167. Cory - Dog Companion
+   168. The Guar Whisperer
+
+WORLD MODS SECTION (Location/Creature Placement):
+   + Silt Striders in the Wild (MOVED from Section 5)
+   [Placement: After regional overhauls, before interior patches]
+
+================================================================================
+9. SUMMARY & CONFIDENCE ASSESSMENT
+================================================================================
+
+FRAMEWORK ANALYSIS SUMMARY:
+─────────────────────────────────────────────────────────────────
+✅ No framework collisions detected among companion mods
+✅ Kill Command works as utility layer for all companions
+⚠️  The Guar Whisperer requires The Crafting Framework (VERIFY)
+✅ Vanilla companions have no framework dependencies
+✅ Silt Striders only depends on OAAB_Data
+
+COMPATIBILITY SUMMARY:
+─────────────────────────────────────────────────────────────────
+✅ 4 vanilla companions: Fully compatible with each other
+✅ Guar Whisperer: Compatible with all mods (needs framework)
+✅ Kill Command: Compatible with ALL companion types
+✅ Silt Striders: Compatible, but misplaced in section
+⚠️  The Crafting Framework: MISSING VERIFICATION
+
+SECTION PLACEMENT ASSESSMENT:
+─────────────────────────────────────────────────────────────────
+✅ 4 vanilla companions: CORRECT placement (Section 5)
+⚠️  Kill Command: INCORRECT placement (should be Section 4)
+✅ Guar Whisperer: CORRECT placement (Section 5)
+❌ Silt Striders: INCORRECT placement (should be World Mods)
+
+LOAD ORDER INTEGRITY:
+─────────────────────────────────────────────────────────────────
+⚠️  MEDIUM RISK: Kill Command framework loading after content
+⚠️  MEDIUM RISK: Silt Striders creature placement in wrong section
+⚠️  HIGH RISK: Guar Whisperer non-functional without Crafting Framework
+
+OVERALL ASSESSMENT: MEDIUM-HIGH CONFIDENCE
+─────────────────────────────────────────────────────────────────
+✅ 5/7 mods properly analyzed and documented
+⚠️  2/7 mods require corrective repositioning
+❌ 1 critical dependency (Crafting Framework) requires verification
+
+RECOMMENDED NEXT STEPS:
+─────────────────────────────────────────────────────────────────
+1. Verify The Crafting Framework is installed (Nexus 51009)
+2. Move Kill Command to Section 4 (MWSE Frameworks)
+3. Move Silt Striders in the Wild to World Mods section
+4. Reorder companion mods for logical species grouping
+5. Test Guar Whisperer functionality after framework verification
+
+================================================================================

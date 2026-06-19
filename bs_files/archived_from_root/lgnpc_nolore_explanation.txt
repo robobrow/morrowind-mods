@@ -1,0 +1,77 @@
+LGNPC NoLore - Explanation and Compatibility
+============================================
+Date: 2026-01-31
+
+WHAT IS LGNPC NOLORE?
+---------------------
+
+LGNPC NoLore is NOT a script attached to NPCs. In the early years, LGNPC attached a "noLore" script variable to NPCs to prevent generic dialogue, but this caused conflicts with other mods.
+
+MODERN APPROACH:
+- LGNPC stopped adding the noLore script and removed it where previously added
+- Instead, LGNPC filters NPCs in a way that doesn't change the NPC in the editor
+- This avoids conflicts while still preventing generic dialogue
+
+WHAT LGNPC NOLORE DOES:
+-----------------------
+
+1. Removes default generic responses (personal preference):
+   - Removes the default "Morrowind Lore" and other generic responses NPCs generally get across the board
+   - This is a personal preference - some players prefer NPCs not to sound like encyclopedic experts
+   - If you don't install LGNPC NoLore, those NPCs will use official generic responses when they don't have an LGNPC response
+
+2. Adds Khajiit dialect responses:
+   - Responses for generic topics that reflect Khajiit's unique dialect
+   - Khajiit anywhere on the island will use these responses
+   - Works for mod-added Khajiit too (unless they have a script declaring noLore variable)
+
+WHICH LGNPC MODS USE NOLORE?
+-----------------------------
+
+Only 5 LGNPC towns use this infrastructure (designated version 2+):
+
+1. ✅ Khuul - v2.30 (YOU HAVE THIS)
+2. ✅ Seyda Neen - v2.10 (YOU HAVE THIS)
+3. ❌ Vivec Foreign Quarter - v2+ (YOU DON'T HAVE THIS)
+4. ✅ Ebonheart - v2.00 (YOU HAVE THIS)
+5. ✅ Suran - v2.01 (YOU HAVE THIS)
+
+The other LGNPC mods you have (Indarys Manor, Tel Uvirith, Ald'ruhn, Secret Masters) are version 1.x and do NOT use NoLore filtering.
+
+YOUR INSTALLATION:
+------------------
+
+LGNPC mods you have that USE NoLore (need MEC patch):
+- LGNPC_SeydaNeen.esp (v2.10)
+- LGNPC_Ebonheart.esp (v2.00)
+- LGNPC_Suran.esp (v2.01)
+- LGNPC_Khuul.esp (v2.30)
+
+LGNPC mods you have that DON'T use NoLore (no patch needed):
+- LGNPC_IndarysManor.esp (v1.60)
+- LGNPC_TelUvirith.esp (v1.40)
+- LGNPC_Aldruhn.esp (v1.31)
+- LGNPC_SecretMasters.esp (v1.31)
+
+MEC LGNPC NO LORE PATCH:
+------------------------
+
+✅ YOU NEED THIS PATCH because:
+- You have 4 out of 5 LGNPC mods that use NoLore filtering
+- MEC makes extensive dialogue changes
+- The patch ensures MEC's dialogue doesn't conflict with LGNPC's filtered NPC responses
+- Ensures Khajiit dialect responses work properly with MEC content
+
+INSTALLATION:
+-------------
+
+Install "MEC - LGNPC No Lore Patch.esp" when installing Morrowind Extended Cut.
+
+Load order:
+- LGNPC mods (Seyda Neen, Ebonheart, Suran, Khuul)
+- Morrowind Extended Cut.esp
+- MEC - LGNPC No Lore Patch.esp (loads after MEC)
+- Other MEC patches
+- Fate of Morrowind.esp
+
+NOTE: You do NOT need to install a separate "LGNPC_NoLore.esp" file - the MEC patch handles the compatibility between MEC and LGNPC's NoLore filtering system.

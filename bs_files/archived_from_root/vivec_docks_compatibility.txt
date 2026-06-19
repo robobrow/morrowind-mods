@@ -1,0 +1,220 @@
+Vivec Docks (Nexus 47917) Compatibility Analysis
+===============================================
+Date: 2026-01-31
+Version: 1.01
+Author: Hraefngar
+Last Updated: 08 June 2024
+
+MOD INFORMATION:
+---------------
+- Mod: Vivec Docks
+- Nexus ID: 47917
+- Version: 1.01
+- Author: Hraefngar
+- Type: Location mod
+- Function: Adds docks with buildings and NPCs to Vivec Foreign Quarter Canton
+
+================================================================================
+WHAT THIS MOD DOES
+================================================================================
+
+**CORE FUNCTIONALITY**:
+- Adds new docks to Vivec Foreign Quarter Canton
+- Adds a couple of buildings
+- Adds a few NPCs
+- Accessible via door in Canalworks
+- Performance friendly design
+- Lore-friendly
+
+**DESIGN PHILOSOPHY**:
+- Author tried to keep everything believable, balanced, and performance friendly
+- Addresses the question: "Why does the large and bustling coastal city of Vivec 
+  have no harbor or docks?"
+
+================================================================================
+REQUIREMENTS
+================================================================================
+
+**DLC REQUIRED**:
+- ✅ Tribunal
+- ✅ Bloodmoon
+
+**MODS REQUIRED**:
+- ✅ **Tamriel_Data** (required)
+  - You have: Tamriel_Data.esm installed ✅
+
+**YOUR STATUS**:
+- ✅ All requirements met
+
+================================================================================
+COMPATIBILITY ANALYSIS
+================================================================================
+
+✅ **COMPATIBLE WITH YOUR SETUP**:
+
+1. **Bustling Vivec.ESP** (line 126) - ✅ COMPATIBLE
+   - User confirmed: "BCOM's Bustling Vivec is compatible with Concept Art Palace"
+   - Bustling Vivec adds vendors/clutter to Vivec
+   - Should work fine with Vivec Docks (different areas)
+   - Load order: Bustling Vivec → Concept Art Palace (as per mlox rules)
+
+2. **Concept art palace.esp** (line 152) - ✅ COMPATIBLE
+   - User confirmed: "BCOM's Bustling Vivec is compatible with Concept Art Palace"
+   - **GiTD patch is directly integrated** - no separate GiTD patch needed
+   - **Compatible with Library of Vivec Overhaul** (line 132)
+   - Concept Art Palace modifies Palace interior
+   - Vivec Docks modifies Foreign Quarter Canalworks/exterior
+   - Different areas - no conflict
+   - Load order: Bustling Vivec → Concept Art Palace (as per mlox rules)
+
+3. **Passage of Prayers - Full.ESP** (line 151) - ✅ COMPATIBLE
+   - Modifies High Fane corridor
+   - Vivec Docks modifies Foreign Quarter Canalworks
+   - Different areas - no conflict
+   - Load order: Passage of Prayers → Holidays Across Tamriel (as per mlox rules)
+
+4. **Holidays Across Tamriel** - ✅ COMPATIBLE
+   - Adds objects to homes/temples
+   - Vivec Docks adds docks to Foreign Quarter
+   - Different areas - no conflict
+
+**GONDOLIERS COMPATIBILITY**:
+- ✅ **Compatible with Gondoliers mod** (user report: "most people say it's OK 
+  even with gondoliers mod")
+- Gondoliers adds boat travel between cantons
+- Vivec Docks adds docks to Foreign Quarter
+- Should work together fine
+
+⚠️ **POTENTIAL CONFLICTS**:
+
+1. **Mods modifying Foreign Quarter Canalworks** - ⚠️ CONFLICT RISK
+   - Vivec Docks modifies Foreign Quarter Canalworks area
+   - Any mod that modifies the same area will conflict
+   - Author states: "This mod will be incompatible with any mods that modify 
+     the same areas around Vivec's Foreign Quarter"
+
+2. **Mods modifying Foreign Quarter exterior** - ⚠️ CONFLICT RISK
+   - Adds exterior docks attached to Foreign Quarter Canton
+   - Mods that modify Foreign Quarter exterior may conflict
+
+**YOUR INSTALLED MODS - CHECK**:
+- ✅ Bustling Vivec.ESP (line 126) - Compatible (adds vendors/clutter, not Canalworks)
+- ✅ Concept art palace.esp (line 152) - Compatible (Palace interior, not Canalworks)
+  - User confirmed: "BCOM's Bustling Vivec is compatible with Concept Art Palace"
+- ✅ Passage of Prayers - Full.ESP (line 151) - Compatible (High Fane, not Canalworks)
+- ✅ Holidays Across Tamriel - Compatible (homes/temples, not Canalworks)
+
+**POTENTIAL CONFLICT CHECK**:
+- ⚠️ Camona Tong Boat Service (line 824) - Mentions conflicts with mods making aggressive 
+  changes to riverbanks outside Vivec Foreign Quarter
+- Vivec Docks modifies Foreign Quarter area - may need testing
+- However, Camona Tong Boat Service is for riverbanks near Silt Strider, not Canalworks
+- Likely compatible, but test to be sure
+
+================================================================================
+LOAD ORDER RECOMMENDATIONS
+================================================================================
+
+**RECOMMENDED LOAD ORDER**:
+
+```
+[Other mods]
+Bustling Vivec.ESP
+Concept art palace.esp
+Passage of Prayers - Full.ESP
+Holidays Across Tamriel - Vvardenfell.esp
+Vivec Docks.esp (or whatever the ESP filename is)
+[Other mods]
+```
+
+**LOAD ORDER NOTES**:
+- Load Vivec Docks after mods that modify Vivec interiors (to avoid conflicts)
+- Load before mods that might modify Foreign Quarter exterior
+- If using Gondoliers, load Gondoliers after Vivec Docks (or test order)
+
+================================================================================
+INSTALLATION NOTES
+================================================================================
+
+**ACCESS**:
+- Docks are accessible via door in Canalworks
+- Located in Foreign Quarter Canton area
+- Adds exterior docks attached to Foreign Quarter
+
+**PERFORMANCE**:
+- Author notes: "Performance friendly"
+- Should be fine for most systems
+
+================================================================================
+COMPATIBILITY WITH YOUR MODLIST
+================================================================================
+
+**INSTALLED MODS - COMPATIBLE**:
+- ✅ Bustling Vivec.ESP
+- ✅ Concept art palace.esp
+- ✅ Passage of Prayers - Full.ESP
+- ✅ Holidays Across Tamriel (when enabled)
+- ✅ Tamriel_Data (required)
+
+**NOT INSTALLED - NO CONFLICTS**:
+- ✅ Gondoliers mod (user reports compatibility, but you may not have it)
+- ✅ Redesigned Vivec (would conflict, but you don't have it)
+
+**POTENTIAL ISSUES**:
+- ⚠️ Check for any mods modifying Foreign Quarter Canalworks
+- ⚠️ Check for any mods modifying Foreign Quarter exterior
+- Test in-game to verify no conflicts
+
+================================================================================
+RECOMMENDATION
+================================================================================
+
+✅ **SAFE TO INSTALL**
+
+**VERDICT**: 
+- ✅ All requirements met (Tribunal, Bloodmoon, Tamriel_Data)
+- ✅ Compatible with your installed Vivec mods
+- ✅ User reports compatibility with Gondoliers mod
+- ⚠️ Watch for conflicts with mods modifying Foreign Quarter Canalworks
+
+**RECOMMENDED ACTION**:
+1. ✅ Install Vivec Docks
+2. ✅ Load after your other Vivec mods
+3. ✅ Test access via Canalworks door
+4. ✅ Check for any conflicts with Foreign Quarter modifications
+5. ✅ If using Gondoliers, test compatibility
+
+**LOAD ORDER**:
+```
+Bustling Vivec.ESP (line 126)
+Concept art palace.esp (line 152) - Load after Bustling Vivec
+Passage of Prayers - Full.ESP (line 151)
+Holidays Across Tamriel - Vvardenfell.esp (when enabled) - Load after Passage of Prayers
+Vivec Docks.esp (NEW - install after other Vivec mods)
+```
+
+**LOAD ORDER RULES**:
+- Bustling Vivec → Concept Art Palace (mlox rule)
+- Passage of Prayers → Holidays Across Tamriel (mlox rule)
+- Load Vivec Docks after other Vivec mods to avoid conflicts
+
+**BOTTOM LINE**: 
+Safe to install. Compatible with your setup. User reports compatibility with 
+Gondoliers mod. Only potential issue is conflicts with mods modifying Foreign 
+Quarter Canalworks - check your modlist for any such mods.
+
+================================================================================
+ADDITIONAL NOTES
+================================================================================
+
+**BUSTLING VIVEC + CONCEPT ART PALACE COMPATIBILITY**:
+- ✅ User confirmed: "BCOM's Bustling Vivec is compatible with Concept Art Palace"
+- ✅ Both mods installed in your load order (lines 126 and 152)
+- ✅ This is good to know for your setup
+- ✅ Both mods work together fine
+- ✅ Load order: Bustling Vivec.ESP → Concept art palace.esp (as per mlox rules)
+
+**GONDOLIERS COMPATIBILITY**:
+- User reports: "most people say it's OK even with gondoliers mod"
+- This suggests good compatibility
+- Test if you have Gondoliers installed

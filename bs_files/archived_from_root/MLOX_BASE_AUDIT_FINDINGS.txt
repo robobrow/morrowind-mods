@@ -1,0 +1,192 @@
+# MLOX_BASE.TXT AUDIT - POTENTIAL ISSUES FOR LEFT PANEL LOGIC
+# ===========================================================
+# Date: 2025-02-11
+# Task: Review mlox_base.txt for glaring errors that could apply to left panel (asset priority) logic
+
+## KEY FINDINGS
+## ============
+
+### FINDING 1: CRITICAL - Core Data Packs Undocumented in mlox_base.txt
+**Severity**: HIGH (applies to LEFT and RIGHT panel consequences)
+
+**Mods with NO mlox rules documented:**
+- SOV_Data.esm — 0 matches in mlox_base.txt
+- Seph's Library.esm — 0 matches in mlox_base.txt  
+- An Addendum to Tamrielic Lore (main file) — Only Pax Hlaalu "Addendum" found (not AATL)
+
+**Mods with MINIMAL/NO rules:**
+- OAAB_Data.esm — Only 3 matches total (Rem_GL OAAB patches, OAAB_Grazelands)
+  - No [Requires], [Order], or [Conflict] rules for OAAB_Data itself
+  - No documentation of what depends ON OAAB_Data
+  - No load order guidance
+
+**Implication for LEFT panel**:
+If these data packs have no plugin load order rules (RIGHT panel), it could mean:
+1. Mod authors didn't document requirements → potential missing asset dependencies
+2. These packs might load in arbitrary order in mlox recommendations
+3. Mods depending on these data assets might not have guaranteed asset priority
+
+**Action**: Check nexus_id_database.txt and load_order_tweaked_compact.txt for what DEPENDS ON these data packs.
+
+---
+
+### FINDING 2: Expansion Delay Has NO Documentation
+**Severity**: MEDIUM
+
+**Current state in mlox_base.txt (line 9599)**:
+- Expansion Delay.esp is listed in a section
+- BUT: NO [Order], [Requires], [Conflict], or [Note] rules
+- NO guidance on when it should load relative to other mods
+- NO documentation of its purpose or function
+
+**Contrast with message.txt**:
+- Randompal's message.txt (priority 0079): Expansion Delay loads AFTER expansions (at bugfix stage)
+- mlox_base.txt: Provides no load order information for it
+
+**Implication**:
+LEFT panel can't validate if Expansion Delay's assets should override or be overridden by other mods.
+
+**Current modlist status**:
+✓ SECTION 2B (user's restructuring) places it correctly: After core data, after expansion masters, before content
+
+---
+
+### FINDING 3: Project Cyrodiil Requires Documented, But...
+**Severity**: LOW (but interesting)
+
+**Line 30111**: PC_Stirk_v<VER>.ESP requires Tamriel_Data.esm
+✓ This is correct AND documented
+
+**BUT**: Is there an [Order] rule specifying Project Cyrodiil should load AFTER Tamriel_Data on the plugin side?
+- Checked: PC appears in [Order] rules but mostly for its own patches/addons
+- No explicit [Order] rule: Tamriel_Data.esm → Project Cyrodiil
+
+**This is NOT necessarily wrong**, but:
+- Plugin load order doesn't guarantee asset load order (LEFT panel)
+- User's modlist has Project Cyrodiil in SECTION 4 (after Tamriel_Data in SECTION 2)
+✓ This is correct structurally
+
+---
+
+### FINDING 4: Tribunal/Bloodmoon ESMs Have Minimal Rules
+**Severity**: MEDIUM (potential oversight)
+
+**Current state**:
+- Tribunal.esm and Bloodmoon.esm are in [NearStart] section 
+- [Order] rule: Morrowind.esm → Tribunal.esm → Bloodmoon.esm (lines 93-95)
+- BUT: NO explicit rules for what should load AFTER them before main content
+
+**Implication**:
+LEFT panel can't guarantee that Tribunal/Bloodmoon content loads before content mods.
+- Asset packs that patch Tribunal could theoretically load before Tribunal's assets (if mlox isn't followed)
+
+**Current modlist status**:
+✓ User has Tribunal/Bloodmoon in SECTION 2 (core data)
+✓ Followed by SECTION 2B (balance patches)
+✓ This is correct
+
+---
+
+### FINDING 5: No Explicit Ordering Between Tamriel Rebuilt and Core Data
+**Severity**: MEDIUM
+
+**Current state**:
+- Tamriel Rebuilt.esm is documented in mlox (many patches reference it)
+- BUT: No [Order] rule like: Tamriel_Data.esm → Tamriel Rebuilt.esm
+- No [Requires] rule: Tamriel Rebuilt requires Tamriel_Data
+
+**Search result**: 
+- Tamriel_Data.esm mentioned 20+ times in dependency notes
+- Tamriel Rebuilt.esm NOT explicitly required in any [Requires] block
+
+**Implication**:
+mlox could theoretically sort Tamriel Rebuilt BEFORE Tamriel_Data (clearly wrong).
+
+**Current modlist status**:
+✓ User has Tamriel_Data in SECTION 2
+✓ Tamriel Rebuilt in SECTION 3 (after data)
+✓ This is correct as structured
+
+---
+
+## SPECIFIC LINE CHECKS
+## ===================
+
+**Line 93-95** [Order]: Morrowind.esm / Tribunal.esm / Bloodmoon.esm
+- ✓ Correct: Must load in this order (game engine requirement)
+- ✓ Applies to both RIGHT panel (plugin) and LEFT panel (asset priority)
+
+**Line 9599** Expansion Delay.esp
+- ⚠ **Issue**: Listed with NO rules, unclear when it should load
+- ⚠ **Implication**: LEFT panel can't validate asset priority
+
+**Line 30104-30111** Province Cyrodiil + Tamriel_Data
+- ✓ Correct: [Requires] rule documented
+- ✓ However: No explicit [Order] rule (mlox doesn't force ordering of plugins, just checks dependencies)
+
+**Line 6618** Bloodmoon Landscape Overhaul [Order]
+- ✓ Correct: Documents: Bloodmoon.esm → Bloodmoon Landscape Overhaul.esm → BT_Whitewolf_2_0.esm
+
+---
+
+## LEFT PANEL LOGIC CHECK
+## ======================
+
+**Can LEFT panel asset priority be validated from mlox_base.txt?**
+
+| Check | Result | Issue? |
+|-------|--------|--------|
+| Core data (Tribunal, Bloodmoon) must load first? | ✓ Documented in [NearStart] | No |
+| OAAB_Data requirements? | ✗ Not documented | **YES** |
+| SOV_Data requirements? | ✗ Not documented | **YES** |
+| Seph's Library requirements? | ✗ Not documented | **YES** |
+| Expansion Delay load position? | ✗ Only listed, no rules | **YES** |
+| Tamriel_Data REQUIRED before TR? | ✗ No [Requires] rule | **POSSIBLY** |
+| TR mods load AFTER Tamriel_Data? | ✗ No explicit [Order] | **POSSIBLY** |
+
+---
+
+## GLARINGLY OBVIOUS WRONG THING
+## =============================
+
+### **The Biggest Issue**: mlox_base.txt Does NOT Document Modern Data Pack Requirements
+
+**Problem**:
+- mlox_base.txt (41,752 lines) is massive and detailed
+- Yet SOV_Data (used by countless content mods) = 0 references
+- Yet Seph's Library (used by many patches) = 0 references
+- Yet OAAB_Data (used by many content mods) = 3 small references
+- Yet An Addendum to Tamrielic Lore (critical data pack) = 0 references for the main file
+
+**What this means**:
+1. **mlox_base.txt is outdated** for modern Morrowind modding
+2. **User's hand-structured modlist (via CHOICE 2) is MORE accurate than mlox_base.txt** for data pack ordering
+3. **LEFT panel logic MUST override mlox recommendations** because mlox doesn't document these critical dependencies
+
+**For User's modlist**:
+✓ SECTION 2 (user's core data section) correctly includes:
+  - Tribunal, Bloodmoon (documented in mlox ✓)
+  - OAAB_Data, OAAB_Data HD (NOT in mlox but critical ✓)
+  - Tamriel_Data (mentioned in mlox dependencies ✓)
+  - An Addendum to Tamrielic Lore Data (NOT in mlox but critical ✓)
+  - SOV_Data (NOT in mlox but critical ✓)
+  - Seph's Library (NOT in mlox but being used ✓)
+
+User's structure is actually **BETTER** than mlox-only guidance!
+
+---
+
+## RECOMMENDATION
+## ===============
+
+**For LEFT panel validation**:
+1. **Trust user's existing SECTION 2** (core data) - it captures non-mlox-documented macks
+2. **Validate asset dependencies pragmatically** - not all mods document mlox requirements
+3. **Monitor logs during gameplay** for "[Unable to find X]" errors = missing data dependency
+4. **Don't expect mlox_base.txt to be authoritative**for modern data packs like SOV_Data, Seph's Library
+
+**Next steps**:
+- Cross-reference SECTION 2 against load_order_tweaked_compact.txt
+- Check if any SECTION 3+ (expansion/content) mods have undocumented data pack dependencies
+- Look for "[Unable to find X]" class errors in any gameplay logs
+

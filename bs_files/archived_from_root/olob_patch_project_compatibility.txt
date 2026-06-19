@@ -1,0 +1,74 @@
+OLOB PATCH PROJECT (Lucevar) - COMPATIBILITY WITH LUCEVAR'S EDIT
+=================================================================
+Nexus: 55536 https://www.nexusmods.com/morrowind/mods/55536
+Requires: Odai - Lifeblood of Balmora (55454) - assets from original + either Lucevar's ESP or Tapetenklaus's.
+Aligned with: nexus_fetch_results/55454.txt, nexus_fetch_results/55536.txt, balmora_block_compatibility_report.txt (IDEAL BALMORA BUILD).
+
+USER CHOICE: Lucevar's personal edit of OLOB (replaces Tapetenklaus's OLOB .esp)
+- Most patches/addons in 55536 work with BOTH original OLOB and Lucevar's edit.
+- Lucevar's changes: bridge edits (road to Caldera), removed water mill; pathgrid fixes; Findulain's apartment renamed "Abandoned Apartment" (starter home); clutter/ownership/dialogue tweaks; landscape behind Andrades Tradehouse; etc. Full list in nexus_fetch_results/55536.txt.
+
+FOYADA MAMAEA (OLOB lists as incompatible):
+- User report: "Put Foyada BEFORE OLOB, then it works fine."
+- If you use OAAB - Foyada Mamaea: load it BEFORE OLOB in load order.
+- You currently have Foyada Mamaea disabled in modlist.
+
+
+PATCHES IN 55536 — COMPATIBILITY WITH YOUR MODS
+==============================================
+
+You have the base mod → Install 55536 patch (use Lucevar's OLOB edit + patch):
+
+| Patch in 55536              | Your mod (base)              | You have? | Action |
+|-----------------------------|------------------------------|-----------|--------|
+| Ashfall                     | Ashfall                      | YES       | Install: OLOB well interop |
+| Even Seedier Eight Plates   | Even Seedier Eight Plates    | YES       | Install: ports NPCs/dialogue/quests into OLOB |
+| Balmora Gravemarket         | BalmoraGravemarket.ESP       | YES       | Install: moves market to alley in front of high town |
+| Blue Kanet                  | Blue Kanet Organic Integration| YES      | Install: Blue Kanet with OLOB's bat already run |
+| Bountiful Blue Kanet        | Bountiful_Blue_Kanet.ESP     | YES       | Install: same (bat already run); v2.0 has + Ascadia patch |
+| Tea Merchants               | Tea Merchants.esp            | YES       | Install: moves clutter outside Shulk Egg Mine |
+| Children of Morrowind       | Children of Morrowind.esp    | YES       | Install: add-on, moves NPC in Eight Plates |
+| Immersive Morrowind         | Immersive Morrowind.ESP      | YES       | Install: moves Findulain + clutter (no floating) |
+
+You may have or add later:
+
+| Patch in 55536              | Base mod                     | You have? | Note |
+|-----------------------------|------------------------------|-----------|------|
+| Forgotten Wastes            | Forgotten Wastes             | ?         | Moves NPC in Eight Plates; alt for Ald-ruhn Architecture Variety |
+| Leeches Always Bite Twice   | Leeches Always Bite Twice    | ?         | Moves statics/NPCs + proof-reading fixes |
+| St Meris Rest               | St Meris' Rest (Markond)     | ?         | Lucevar's version in alley (High Town / Dorisa Darvel); layout changes |
+| Adanumuran Reclaimed        | Adanumuran Reclaimed         | ?         | Guard + painting fixes in OLOB |
+| Ashlander Traders Remastered| Ashlander Traders Remastered | ?         | Moves traders by gate (not crushed by OLOB tradehouse) |
+| Balmora Temple Quests       | Balmora Temple Questline     | ?         | Tiny NPC moves (high town, Ald Skar Inn) |
+| Dura gra-Bol and Grab-All   | Dura gra-Bol's House Reclaimed| ?        | Door position fix |
+| Mid Mushroom Overhaul       | Mid Mushroom Overhaul        | ?         | Bat run + shroom move for Apothecary's Demise |
+| Holidays Across Tamriel     | Holidays Across Tamriel      | ?         | Many changes; readme in 55536 |
+| Even More Illuminated Order | Illuminated Order fixes      | ?         | Darnimus, Demnevanni Manor, alley with Gravemarket/St Meris |
+| Imperial Cult Expansion     | Imperial Cult Expansion      | ?         | Eight Plates NPC + Pelagiad/Ebonheart/Moonmoth; Lucevar edition base |
+| Join the Dissident Priests  | Join the Dissident Priests   | ?         | NPC in Eight Plates |
+| Know Thy Ancestors          | Know Thy Ancestors           | ?         | Sign for tomb outside Balmora |
+| Moonlight on the Odai River | Moonlight on the Odai River  | ?         | Proof-reading + rumour filter fix |
+| Water Life                  | Water Life                   | ?         | Sextant in Dralasa Nithryon's shop |
+| Unique Signs and Banners    | Unique Signs and Banners     | ?         | Eight Plates, South Wall, Lucky Lockup banners |
+
+ADDONS (55536)
+- Balmora Merchants Addon — same as OLOB's but moved to plaza near north gate.
+- Balmora Egg Merchant Addon — two extra food vendors in Labor Town.
+
+OTHER 55536 FILES (from changelog v1.0 / v2.0)
+- Bountiful Blue Kanet + Ascadia Land of Pilgrimage patch
+- Imperial Bank patch
+- Path to Balmora patch (floating banner fix)
+- Wishmaster Clavicus Vile Questline v1.2 patch
+- Realistic Repair Addon patch
+- Iron Crown patch (v2.0)
+
+LOAD ORDER
+- OLOB (55454) assets required. Use Lucevar's .esp from 55536 instead of Tapetenklaus's if you want Lucevar's edit.
+- Then: OLOB → any OLOB addon or patch (55536 patches go after OLOB).
+- If using Foyada Mamaea: load Foyada Mamaea BEFORE OLOB.
+
+SUMMARY: COMPATIBLE WITH LUCEVAR'S EDIT
+- Per Lucevar: "Most of the patches/addons above should work with both the original and my edit of OLOB."
+- Your confirmed mods that have 55536 patches: Ashfall, Even Seedier Eight Plates, Balmora Gravemarket, Blue Kanet, Bountiful Blue Kanet, Tea Merchants, Children of Morrowind, Immersive Morrowind, Realistic Repair Addon. Install the corresponding 55536 patches when using OLOB.
+- Full install checklist, disable list, and load order: see balmora_block_compatibility_report.txt "IDEAL BALMORA BUILD" section.

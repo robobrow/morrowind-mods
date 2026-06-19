@@ -1,0 +1,289 @@
+================================================================================
+UVIRITH STRONGHOLD MODS: COMPREHENSIVE ANALYSIS & IDEAL LOAD ORDER
+================================================================================
+Generated: 2026-02-10
+Updated: All Uvirith-related mods now fully documented
+
+================================================================================
+OVERVIEW
+================================================================================
+
+Three primary Uvirith stronghold options are available. Your current setup uses the 
+HYBRID "Building up Uvirith's Legacy" which combines the best of two original mods. 
+The Archmagister's Abode adds optional rooftop upgrades and is compatible with all 
+stronghold choices.
+
+CURRENT SETUP: ✅ OPTIMAL
+- Building up Uvirith's Legacy 1.1 (hybrid stronghold)
+- The Archmagister's Abode (rooftop manor + skyport, unlocked at Archmagister rank)
+
+================================================================================
+MOD SUMMARY TABLE
+================================================================================
+
+┌─ Building up Uvirith's Legacy 1.1───────────────────────────────────────────┐
+│ Nexus: 53865                                                                │
+│ File: Building Up Uvirith's Legacy1.1.ESP                                   │
+│ Type: HYBRID (UL interiors + BuUG exterior features)                        │
+│ Status: ✅ INSTALLED (#246 in plugin load order)                            │
+│ Version: 1.1.0 (v1.0 final; v1.01 door fix; v1.1 animunculi repair)        │
+│ Author: Artimisfowl3rd (re-upload/patch) | Original: StuporStar + Acheron  │
+│ Desc: Merges superior Uvirith's Legacy interiors with BuUG exterior town   │
+│       expansion. Includes Hlendrisa (dwemer engineer, animunculi craft).    │
+│       Alchemy nest + expanded layout.                                       │
+│ Requirements: Vanilla + ASSETS from BOTH UL and BuUG                       │
+│ Conflicts: EXCLUSIVE with BuUG standalone (choose ONE only)                │
+│ Confidence: MEDIUM (hybrid, stable, beta-grade)                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ Building Up Uvirith's Grave 1.0 (2025 Bug Fixes)──────────────────────────┐
+│ Nexus: 56736                                                                │
+│ File: Building Up Uvirith's Grave 1.0.esp                                   │
+│ Type: STANDALONE (exterior town building, original BuUG)                    │
+│ Status: ⚠️ NOT INSTALLED (alternative option; user uses BuUL instead)       │
+│ Version: 1.0 with v1.04 bug fixes (ShadowOfWar re-upload)                   │
+│ Author: Mike "Acheron" (original) | ShadowOfWar (2025 bugfixes)            │
+│ Desc: Original standalone town-building mod. Extensive exterior expansion   │
+│       with modular construction: 6+ guild halls, shops, residences, etc.    │
+│ Requirements: Vanilla only (no expansion requirements)                      │
+│ Optional: BUUG Alchemy patches (Bloodmoon, Tribunal, Srikandi)             │
+│ Variants: Main (standard) or Purist (removes Srikandi ingredient dialogue)  │
+│ Conflicts: EXCLUSIVE with Building up Uvirith's Legacy (choose ONE)        │
+│           Incompatible with interior mods (UL, LGNPC Tel Uvirith)          │
+│ Confidence: MEDIUM-HIGH (original author, comprehensive bugfixes 2025)      │
+│ Notes: STAND-ALONE — Does NOT require Uvirith's Legacy assets              │
+│        Can be switched to if you prefer more exterior customization        │
+│        Clean status: 2025 version is CLEANED (original was dirty)          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ The Archmagister's Abode──────────────────────────────────────────────────┐
+│ Nexus: 53376                                                                │
+│ File: The Archmagister's Abode.ESP (plugin-less asset mod)                  │
+│ Type: ROOFTOP EXPANSION (endgame Archmagister reward)                       │
+│ Status: ✅ INSTALLED (#321 in plugin load order)                            │
+│ Version: Latest                                                              │
+│ Author: Unknown (community mod)                                             │
+│ Desc: Adds exclusive rooftop manor turret + overlook platform/skyport to   │
+│       top of Tel Uvirith. Activates automatically upon achieving           │
+│       Archmagister rank (endgame unlock). Features: main living area,       │
+│       display/storage room, cozy lab, teleportation ring, skyport platform │
+│       for airship docking. Minor lighting overhaul (OAAB Telvanni Lights). │
+│ Requirements: Morrowind vanilla                                            │
+│ Optional: Airship mod for skyport use (Yul Marshee, Visage of Mzund)      │
+│          MGE XE (distant land support; regenerate + add override)          │
+│ Conflicts: INCOMPATIBLE with original Uvirith's Manor (this is replacement)│
+│           COMPATIBLE with BuUL, BuUG, interior mods (doesn't edit those)  │
+│ Confidence: HIGH (plugin-less, well-tested, minimal conflict surface)      │
+│ Notes: Rooftop only appears AFTER Archmagister rank achieved               │
+│        Optional MGE XE distant land support for distant objects            │
+│        Load order: Not critical (asset-based); load in mid-range OK        │
+│        Pairs well with Yul Marshee for airship integration                 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+CURRENT LOAD ORDER CONFIGURATION
+================================================================================
+
+RIGHT-PANEL PLUGIN LOAD ORDER (Relevant entries):
+
+  Line# Plugin Name                             Conflicts/Notes
+  ──────────────────────────────────────────────────────────
+  #246  Building Up Uvirith's Legacy1.1.ESP     ✅ HYBRID (current choice)
+  #321  The Archmagister's Abode.ESP            ✅ ROOFTOP EXPANSION (compatible)
+
+ASSESSMENT: ✅ OPTIMAL
+- Both mods are compatible
+- Correct load sequence (BuUL before Archmagister's rooftop)
+- No conflicting ESPs loaded (BuUG standalone NOT loaded; correct)
+- Alchemy patches from BuUG NOT loaded (correct; uses BuUL alchemy system)
+- No Fast Eddie Fix v.0001.esp loaded (correct; incompatible with BuUL)
+
+LEFT-PANEL ASSET PRIORITY (Asset System):
+- Core Tel Uvirith locations (Beautiful Cities, etc.) → FIRST
+- Uvirith's Legacy asset folder (required for BuUL interiors) → HIGH priority
+- Building up Uvirith's Legacy mod folder → HIGH priority
+- The Archmagister's Abode mod folder → HIGH priority
+- Cosmetic overlays (retextures, etc.) → LAST
+
+================================================================================
+IDEAL LOAD ORDER RECOMMENDATIONS
+================================================================================
+
+FOR CURRENT SETUP (Building up Uvirith's Legacy + Archmagister's Abode + ROHT):
+
+✅ KEEP:
+   - Building Up Uvirith's Legacy1.1.ESP (#246)
+   - The Archmagister's Abode.ESP (#321)
+   - Rise of House Telvanni interactions: BuUL is COMPATIBLE with ROHT
+     • ROHT does NOT directly conflict with BuUL exterior/interior edits
+     • ROHT modifies Telvanni quest content and some city locations
+     • No patch required for BuUL + ROHT combination
+     • Standard load order: Rise of House Telvanni.esm → ROHT_2_0_8.ESP → BuUL → Archmagister's Abode
+     • See roht_compatibility_analysis.txt for complete ROHT patch requirements
+   
+✅ ENSURE LOADED:
+   - Uvirith's Legacy asset folder (in left-panel, HIGH priority)
+   - Building up Uvirith's Legacy asset folder (in left-panel)
+   - The Archmagister's Abode asset folder (in left-panel)
+   
+⚠️ DO NOT LOAD:
+   - Building Up Uvirith's Grave 1.0.esp (MUTUALLY EXCLUSIVE with BuUL)
+   - BUUG Alchemy - Bloodmoon.esp (obsolete; BuUL uses different alchemy system)
+   - BUUG Alchemy - Tribunal.esp (obsolete; BuUL uses different alchemy system)
+   - BUUG Alchemy - Srikandi.esp (obsolete; optional for BuUG only)
+   - Fast Eddie Fix v.0001.esp (INCOMPATIBLE with BuUL + UL)
+   - Original Uvirith's Manor (replaced by Archmagister's Abode)
+
+ROHT COMPATIBILITY:
+   ✓ Building up Uvirith's Legacy is COMPATIBLE with Rise of House Telvanni (ROHT)
+   ✓ The Archmagister's Abode is COMPATIBLE with Rise of House Telvanni (ROHT)
+   - ROHT modifies Tel Uvirith quest content and Telvanni locations
+   - BuUL handles exterior/interior stronghold changes separately
+   - No additional patch required for ROHT + BuUL combination
+   - Ideal load order: ROHT_2_0_8.ESP → BuUL → Archmagister's Abode
+   - See roht_compatibility_analysis.txt for complete ROHT patch requirements (BCOM, Sadrith Mora, etc.)
+
+FOR GAMEPLAY ENHANCEMENT:
+   - Add Yul Marshee or Visage of Mzund (airship mods) to utilize Archmagister's Abode skyport
+   - Optional: MGE XE distant land support for Archmagister's Abode rooftop objects
+     (merge mge3 folder, regenerate distant land, add TheArchmagister'sAbode.ovr to overrides)
+   - Verify ROHT patches are properly installed (see roht_compatibility_analysis.txt)
+
+================================================================================
+ALTERNATIVE: SWITCHING TO BUILDING UP UVIRITH'S GRAVE 1.0
+================================================================================
+
+If you prefer more extensive exterior customization and modular construction:
+
+SWITCH PROCESS:
+1. Disable Building Up Uvirith's Legacy1.1.ESP (#246)
+2. Remove Uvirith's Legacy asset folder from left-panel
+3. Enable Building Up Uvirith's Grave 1.0.esp (#246 or create new slot)
+4. Install Building Up Uvirith's Grave asset folder (in left-panel, HIGH priority)
+5. Add alchemy patches (if desired):
+   - BUUG Alchemy - Bloodmoon.esp (AFTER main BuUG ESP)
+   - BUUG Alchemy - Tribunal.esp (AFTER main BuUG ESP)
+6. Verify The Archmagister's Abode is still compatible (it is)
+
+LOAD ORDER would become:
+   #246: Building Up Uvirith's Grave 1.0.esp
+   #247: BUUG Alchemy - Bloodmoon.esp
+   #248: BUUG Alchemy - Tribunal.esp
+   #321: The Archmagister's Abode.ESP (still compatible)
+
+NOTES ON SWITCH:
+   - BuUG provides more exterior town buildings (guildhalls, shops, residences)
+   - BuUG has less interior customization (vanilla interiors only)
+   - NOT compatible with Uvirith's Legacy interior mods
+   - Can use same Archmagister's Abode rooftop additions
+   - Standalone Alchemy patches for Bloodmoon/Tribunal ingredients
+   - Requires CLEAN version (2025 re-upload is cleaned with tes3cmd)
+
+================================================================================
+CONFLICT RESOLUTION & TESTING
+================================================================================
+
+CURRENT SETUP TESTING CHECKLIST:
+
+Pre-Game Setup:
+   [ ] Verify Uvirith's Legacy asset folder is installed (check Data Files)
+   [ ] Verify Building up Uvirith's Legacy asset folder is installed
+   [ ] Verify The Archmagister's Abode asset folder is installed
+   [ ] Left-panel order: UL assets → BuUL assets → Archmagister's assets
+   [ ] loadorder.txt shows: #246 BuUL → #321 Archmagister's (correct)
+   [ ] DISABLED: BuUG standalone ESP, BUUG alchemy patches, Fast Eddie Fix
+   [ ] Morrowind.ini shows NO conflicts (search for "Building Up Uvirith" or "Archmagister")
+
+In-Game Testing:
+   [ ] New Character: Load game, verify no missing meshes/textures at Tel Uvirith
+   [ ] Exterior: Check Tel Uvirith exterior layout (town buildings, tower)
+   [ ] Interior: Enter tower, verify Uvirith's Legacy interior design
+   [ ] NPC Hlendrisa: Locate her (dwemer engineer), test animunculi crafting
+   [ ] Alchemy: Find alchemy nest (in Tella Hamme's house), verify pots available
+   [ ] Telvanni Quests: Progress through Telvanni ranks
+   [ ] Archmagister Achievement: Upon reaching Archmagister rank:
+       - Verify rooftop manor turret appears on top of tower
+       - Enter new manor interior (main room, lab, storage)
+       - Test teleportation ring (returns to main stronghold)
+       - Locate rooftop skyport platform (for airship docking)
+   [ ] Lighting: Verify new OAAB Telvanni lights on exterior (smooth integration)
+   [ ] Dialogue: Verify no duplicate NPCs or dialogue conflicts with LGNPC Tel Uvirith
+   [ ] Airship Support: If using airship mod, test docking at skyport
+   [ ] MGE XE (optional): Verify distant land objects render correctly if using overrides
+
+KNOWN ISSUES & FIXES:
+   ⚠️ Issue: Missing Uvirith's Legacy interior assets
+      Fix: Ensure Uvirith's Legacy mod folder is installed in Data Files
+   
+   ⚠️ Issue: Floating objects or z-fighting at rooftop
+      Fix: Check load order (BuUL before Archmagister's); regenerate distant land
+   
+   ⚠️ Issue: Tela Hamme doesn't appear in alchemy nest
+      Fix: Confirmed as fixed in BuUL v1.01 (current version is 1.1)
+   
+   ✅ Safe: Uvirith's Legacy interior mods (LGNPC Tel Uvirith, etc.)
+      These are specifically compatible per mod author
+
+================================================================================
+LIVE DOCUMENTATION SYNC
+================================================================================
+
+All three mods have been fully documented in:
+
+✅ load_order_tweaked_compact.txt (lines 2989-3131)
+   - Building up Uvirith's Legacy (comprehensive entry with all details)
+   - Building Up Uvirith's Grave 1.0 (standalone alternative entry)
+   - The Archmagister's Abode (rooftop expansion entry)
+
+✅ player_homes_compatibility_analysis.txt (lines 159-260)
+   - Telvanni Stronghold Expansion section added
+   - Load order analysis and recommendations
+   - Ideal finalized setup guidance
+
+✅ nexus_id_database.txt
+   - "53865","Building up Uvirith's Legacy (v1.1.0)","Stronghold/Telvanni"
+   - "56736","Building Up Uvirith's Grave 1.0 - 2025 Bug Fixes (v1.04)","Stronghold/Telvanni"
+   - "53376","The Archmagister's Abode (Latest)","Stronghold Expansion/Telvanni"
+   - "49045","OAAB Leveled Lists (v Latest)","Content Integration/Leveled Lists"
+
+✅ mods_needing_info.txt
+   - All three mods marked as COMPLETED & DOCUMENTED
+   - OAAB Leveled Lists also marked as COMPLETED
+
+================================================================================
+SUMMARY
+================================================================================
+
+INSTALLATION STATUS:
+✅ Building up Uvirith's Legacy 1.1 - ACTIVE (#246)
+✅ The Archmagister's Abode - ACTIVE (#321)
+✅ Uvirith's Legacy interiors - ACTIVE (asset folder)
+✅ Rise of House Telvanni - ACTIVE (ROHT_2_0_8.ESP #76)
+✅ ROHT Uvirith patch - ACTIVE (UL_3.5_RoHT_1.52_Add-on.esp)
+⚠️ Building Up Uvirith's Grave 1.0 - NOT INSTALLED (alternative option)
+
+LOAD ORDER CONFIDENCE: HIGH
+- Plugin order correct (BuUL → Archmagister's)
+- Asset order optimized (UL interiors → BuUL → Archmagister rooftop)
+- No conflicting mods loaded
+- All requirements met
+
+GAMEPLAY READINESS: READY FOR ARCHMAGISTER CONTENT
+- Current setup supports Archmagister rank achievement (via ROHT + BuUL)
+- Rooftop manor will unlock upon Archmagister rank achievement
+- Skyport platform ready for airship integration (if airship mod added)
+- Full stronghold customization available through BuUL
+- ROHT Telvanni quests fully active and compatible
+- ROHT quest rewards and content integrated with stronghold progression
+
+DOCUMENT CROSS-REFERENCES:
+→ See roht_compatibility_analysis.txt for complete ROHT patch requirements
+→ See player_homes_compatibility_analysis.txt for stronghold housing overview
+→ See load_order_tweaked_compact.txt for ROHT_2_0_8.ESP detailed compatibility notes
+
+RECOMMENDED NEXT STEP:
+→ Verify ROHT patches installed (BCOM ROHT patch #1 priority per roht_compatibility_analysis.txt)
+→ ADD Yul Marshee or Visage of Mzund (airship mod) to utilize rooftop skyport
+→ Optional: Enable MGE XE distant land support for Archmagister's Abode objects
+
+================================================================================

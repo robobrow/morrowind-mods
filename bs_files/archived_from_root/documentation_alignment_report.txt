@@ -1,0 +1,194 @@
+DOCUMENTATION ALIGNMENT REPORT
+================================
+Generated: 2026-01-31
+Purpose: Align all live documents according to rules (Mod Name vs ESP Filename)
+          Identify missing mods and items needing clarification
+
+================================================================================
+STRUCTURE VERIFICATION
+================================================================================
+
+✅ CORRECT STRUCTURE (Mod Name → ESP Filename):
+- Mod Name (Nexus: ID) = What's installed in left pane (MO2)
+- ESP Filename = What's active in right pane (MO2 load order)
+- Load Order # = Position in right pane
+
+✅ DOCUMENTS WITH CORRECT STRUCTURE:
+1. seyda_neen_mods_analysis.txt - ✅ Fixed
+2. tong_compatibility_analysis.txt - ✅ Fixed  
+3. vivec_mods_analysis.txt - ✅ Fixed
+4. mec_compatibility_analysis.txt - ✅ Fixed
+5. twin_lamps_mods_analysis.txt - ✅ Fixed
+6. affresh_compatibility_analysis.txt - ✅ Fixed
+7. player_homes_compatibility_analysis.txt - ✅ Fixed
+8. balmora_mods_analysis.txt - ✅ Fixed
+
+================================================================================
+MISSING MODS FROM USER'S ESP LIST
+================================================================================
+
+User provided these ESP filenames that need documentation:
+
+1. ❌ Morag Tong Redux.esp
+   - Status: NOT FOUND in load order or analysis documents
+   - Action: Search load order for this ESP or verify if it exists
+
+2. ❌ Vivec Docks.esp
+   - Status: NOT FOUND in load order or analysis documents
+   - Action: Search load order for this ESP or verify if it exists
+
+3. ⚠️ ALoP-Suran Bridge.ESP
+   - Status: Mentioned in vivec_mods_analysis.txt as optional file for Ascadia
+   - Location: vivec_mods_analysis.txt line 348 mentions "Suran bridge (with White Suran version)"
+   - Action: Document as separate ESP if installed, or clarify it's part of Ascadia mod
+
+4. ❌ GW22_Seyda_Neen.ESP
+   - Status: NOT FOUND in load order or analysis documents
+   - User note: "glutwein 22 seyda neen patch for damp little squat"
+   - Action: This appears to be a Gluhwein 2022 patch for SNDLS - document in seyda_neen_mods_analysis.txt
+
+5. ⚠️ Imperial Employment Office (MD edits).esp
+   - Status: Mentioned in seyda_neen_mods_analysis.txt line 207 as "INSTALLED"
+   - Action: Add proper entry with Mod Name and ESP Filename structure
+
+6. ⚠️ Shipyards of Vvardenfell.esp
+   - Status: Found in load order line 1134 as "shipyards of vvardenfell.esp"
+   - Status: Mentioned in seyda_neen_mods_analysis.txt line 31 as "✓ INSTALLED"
+   - Action: Add proper entry with Mod Name and ESP Filename structure
+
+7. ❌ The Merchants of Sadrith Mora.ESP
+   - Status: NOT FOUND in load order or analysis documents
+   - Action: Search load order for this ESP or verify if it exists
+
+8. ⚠️ TTD_UnderMassersGaze.esp
+   - Status: Found in load order line 404 as "Under Masser's Gaze.esp"
+   - User provided: "TTD_UnderMassersGaze.esp" (different name?)
+   - Action: Verify if these are the same mod or different ESPs
+
+9. ❌ Improved Inns Expanded + EE_Gnisis Patch.ESP
+   - Status: NOT FOUND in load order or analysis documents
+   - Action: Search load order for this ESP or verify if it exists
+
+10. ⚠️ Find Jiub.ESP
+    - Status: Mentioned in load order line 109 as "Find Jiub (5169)" but no ESP found
+    - Action: Verify if ESP exists or if it's pluginless MWSE mod
+
+11. ⚠️ Mamaea Awakened.ESP
+    - Status: Found in mec_compatibility_analysis.txt line 14 as "Mamaea Awakened.ESP (patch)"
+    - Status: Load order shows "MEC - Mamaea Awakened Patch.esp" at line 807
+    - Action: Clarify - is "Mamaea Awakened.ESP" the main mod ESP or just the patch?
+
+12. ✅ The Soggy Muffin.esp
+    - Status: Found in load order line 609
+    - Status: Mentioned in affresh_compatibility_analysis.txt
+    - Action: Add proper entry with Mod Name and ESP Filename structure
+
+13. ✅ Fortified Bal Isra.esp
+    - Status: Found in load order line 710
+    - Action: Add to appropriate analysis document (likely vivec_mods or new document)
+
+================================================================================
+STRANGE ITEMS / NEEDS CLARIFICATION
+================================================================================
+
+1. ⚠️ AFFresh.esm vs AFFresh.esp
+   - User confirmed: AFFresh.esm
+   - Load order shows: AFFresh.esp (line 406)
+   - Issue: Discrepancy between user confirmation and load order
+   - Action: Verify which ESP is actually active
+
+2. ⚠️ TTD_UnderMassersGaze.esp vs Under Masser's Gaze.esp
+   - User provided: TTD_UnderMassersGaze.esp
+   - Load order shows: Under Masser's Gaze.esp (line 404)
+   - Issue: Different ESP filenames
+   - Action: Verify if these are the same mod or different versions
+
+3. ⚠️ Mamaea Awakened.ESP
+   - User provided: Mamaea Awakened.ESP (patch)
+   - Load order shows: MEC - Mamaea Awakened Patch.esp (line 807)
+   - mec_compatibility_analysis.txt shows: "Mamaea Awakened.ESP (patch)" ✅
+   - Issue: Is there a main "Mamaea Awakened.ESP" mod ESP, or just the patch?
+   - Action: Clarify - check if main mod ESP exists in load order
+
+4. ⚠️ Find Jiub.ESP
+   - User provided: Find Jiub.ESP
+   - Load order mentions: "Find Jiub (5169)" but no ESP found
+   - Issue: May be pluginless MWSE mod or ESP not in load order
+   - Action: Verify if ESP exists or if mod is pluginless
+
+5. ⚠️ ALoP-Suran Bridge.ESP
+   - User provided: ALoP-Suran Bridge.ESP
+   - vivec_mods_analysis.txt mentions: "Suran bridge (with White Suran version)" as optional file
+   - Issue: Is this a separate ESP or part of Ascadia mod?
+   - Action: Verify if installed as separate ESP or included in Ascadia
+
+6. ⚠️ GW22_Seyda_Neen.ESP
+   - User provided: GW22_Seyda_Neen.ESP (Gluhwein 2022 Seyda Neen patch)
+   - seyda_neen_mods_analysis.txt mentions: "GITD_SNDLS.esp (#303)" as Gluhwein patch
+   - Issue: Are these the same patch or different?
+   - Action: Verify if GW22_Seyda_Neen.ESP is different from GITD_SNDLS.esp
+
+7. ⚠️ Imperial Employment Office (MD edits).esp
+   - User provided: "Imperial Employment Office (MD edits).esp (SNDLS)"
+   - seyda_neen_mods_analysis.txt mentions: "Imperial Employment Office v2.2" as available patch
+   - Issue: Is "(MD edits)" a specific version or variant?
+   - Action: Document with proper Mod Name and clarify "(MD edits)" meaning
+
+8. ⚠️ Shipyards of Vvardenfell.esp
+   - User provided: "Shipyards of Vvardenfell.esp (SNDLS)"
+   - Load order shows: "shipyards of vvardenfell.esp" (line 1134, lowercase)
+   - seyda_neen_mods_analysis.txt mentions: "Shipyards of Vvardenfell.esp ✓ INSTALLED"
+   - Issue: Case difference (user: "Shipyards", load order: "shipyards")
+   - Action: Document with correct case from load order
+
+================================================================================
+DOCUMENTS NEEDING UPDATES
+================================================================================
+
+1. seyda_neen_mods_analysis.txt
+   - Add: GW22_Seyda_Neen.ESP (if different from GITD_SNDLS.esp)
+   - Add: Imperial Employment Office (MD edits).esp with proper structure
+   - Add: Shipyards of Vvardenfell.esp with proper structure
+
+2. vivec_mods_analysis.txt
+   - Add: ALoP-Suran Bridge.ESP (if separate ESP)
+   - Add: Fortified Bal Isra.esp with proper structure
+   - Add: The Merchants of Sadrith Mora.ESP (if found)
+
+3. tong_compatibility_analysis.txt
+   - Add: Morag Tong Redux.esp (if found)
+   - Add: Vivec Docks.esp (if found)
+
+4. affresh_compatibility_analysis.txt
+   - Add: The Soggy Muffin.esp with proper structure
+
+5. NEW DOCUMENT NEEDED:
+   - Create: sadrith_mora_mods_analysis.txt (for Merchants of Sadrith Mora, if found)
+
+6. mec_compatibility_analysis.txt
+   - Clarify: Mamaea Awakened.ESP vs MEC - Mamaea Awakened Patch.esp
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Search load order for missing ESPs:
+   - Morag Tong Redux.esp
+   - Vivec Docks.esp
+   - The Merchants of Sadrith Mora.ESP
+   - Improved Inns Expanded + EE_Gnisis Patch.ESP
+   - Find Jiub.ESP
+
+2. Verify discrepancies:
+   - AFFresh.esm vs AFFresh.esp
+   - TTD_UnderMassersGaze.esp vs Under Masser's Gaze.esp
+   - GW22_Seyda_Neen.ESP vs GITD_SNDLS.esp
+
+3. Document all found mods with proper structure:
+   - Mod Name (Nexus: ID)
+   - ESP Filename: [actual ESP]
+   - Load Order: #[number]
+
+4. Update all analysis documents with missing mods
+
+5. Create new analysis documents if needed for mod categories not yet covered

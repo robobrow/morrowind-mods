@@ -1,0 +1,261 @@
+════════════════════════════════════════════════════════════════════════════════════
+BALMORA MODS - COMPLETE .ESP/.ESM FILE INVENTORY & DEPENDENCIES
+════════════════════════════════════════════════════════════════════════════════════
+
+COMPLETE PLUGIN (.ESP/.ESM) REFERENCE TABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MOD NAME                            | NEXUS ID | ESP/.ESM FILE(S)              | VERSION | MASTERS  | CONFLICTS
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+ODAI - LIFEBLOOD OF BALMORA         | 55454    | Odai - Lifeblood of           | 1.4     | MW, TR, | BCOM,
+                                    |          | Balmora.esp [MAIN]            |         | BB, BM  | Active Mine,
+                                    |          |                               |         |         | Animated MW
+                                    |          | OLOB - Patch for Purists.esp  | 1.0     | Patch   |
+                                    |          | [VARIANT - use ONE]           |         | for     |
+                                    |          |                               |         | Purists |
+                                    |          | OLOB addons (from 55536):     | 1.1+    | (varies)| (none)
+                                    |          | - Dialogue.esp                |         |         |
+                                    |          | - Water Mill.esp              |         |         |
+                                    |          | - Merchants.esp               |         |         |
+                                    |          | - Mages Guild.esp (Stav)      |         |         |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BALMORA GUILDS EXPANDED             | 46859    | Balmora Guilds Expanded.ESP   | 2.1     | MW, TR, | BCOM*
+                                    |          | [Only one version]            |         | BB, BM, | (*requires
+                                    |          |                               |         | OAAB    | .bat fix)
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BALMORA GRAVEMARKET                 | 51696    | BalmoraGravemarket.ESP        | 1.3     | MW, TR, | None
+                                    |          | OR Balmora Gravemarket.ESP    |         | BB, BM, |
+                                    |          | [Check which version]         |         | OAAB, TD|
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BALMORA - SOUTH WALL TG HIDEOUT     | 54849    | South Wall_TG_Hideout.esp     | 1.4     | MW, TR, | Bards of
+                                    |          |                               |         | BB, BM  | Vvardenfell*
+                                    |          |                               |         |         | (*load SW
+                                    |          |                               |         |         | before)
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BALMORA BATHHOUSE - REVISITED       | 56720    | Balmora Bathhouse 1.03.esp    | 1.05    | MW, TR, | BCOM*
+                                    |          |                               |         | BB, BM  | (*floating
+                                    |          |                               |         |         | objects, fixable)
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BALMORA BOAT SERVICE                | 55519    | odai-boat-service.ESP         | 1.0     | MW, TR, | None
+                                    |          |                               |         | BB, BM  |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+MORIEL BALMORA APARTMENT            | 42836    | Moriel_Balmora_Apartment.ESP  | 1.2     | TR (req) | Grumpy's
+                                    |          | [NOM version - default]       |         | BB (v)  | Apartment
+                                    |          |                               |         | BM (v)  | (*use only
+                                    |          | OR                            |         |         | one)
+                                    |          |                               |         |         |
+                                    |          | Moriel_Balmora_Apartment_     |         | TR only |
+                                    |          | no_NOM.esp                    |         |         |
+                                    |          | [No-NOM variant - TR only]    |         |         |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+EXQUISITE CLOTHING MERCHANT -       | 50718    | Joanna, better clothier in    | 1.1     | MW, TR, | None
+BALMORA                             |          | balmora.ESP                   |         | BB, BM  |
+                                    |          | [Also matches: Exquisite_     |         |         |
+                                    |          | Clothing_Merchant_Balmora]   |         |         |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+GILDERGREEN OF BALMORA              | 48680    | GildergreenOfBalmora.esp      | 1.1     | MW only | None
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+DUNE BALMORA                        | 54464    | [NONE - Plugin-less]          | 1.0.1   | N/A     | None
+                                    |          | (Texture pack only)           |         |         |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+BELL TOWERS OF VVARDENFELL -        | 52523    | BalmoraHighTownBell.ESP       | 1.1     | MW only | BCOM
+BALMORA BELL PATCH                  |          | [Vanilla version - NO DEPS]   |         |         | variant
+                                    |          |                               |         |         | (choose one)
+                                    |          | OR                            |         |         |
+                                    |          |                               |         |         |
+                                    |          | BalmoraBell_BCOM.ESP          |         | TR,     |
+                                    |          | [BCOM variant - needs TR+OAB] |         | OAAB    |
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+TADDEUS_FOODS_OF_TAMRIEL -          | 49388    | Taddeus_Foods_of_Tamriel.esp  | Latest  | MW, TR, | None (if
+BALMORA WATERWORKS EDIT             |          | [Balmora Waterworks variant]  |         | BB, BM, | using std)
+                                    |          | OPTIONAL - Only if using      |         | TD      |
+                                    |          | Balmora Waterworks mod        |         |         |
+
+RELATED COMPANION PATCHES:
+────────────────────────────────────┼──────────┼───────────────────────────────┼─────────┼──────────┼────────────────────
+JULAN AND BALMORA GRAVEMARKET       | (56060*) | Julan and Balmora Gravemarket | (from   | Julan   | None
+[PATCH - extracted from Julan v3.0] |          | .ESP                          | base +  | base,   |
+                                    |          |                               | 51696)  | Balmora |
+                                    |          |                               |         | Grave   |
+─────────────────────────────────────────────────┴───────────────────────────────┴─────────┴──────────┴────────────────────
+
+LEGEND:
+  MW = Morrowind (base game)
+  TR = Tribunal
+  BB = Bloodmoon
+  BM = Bloodmoon (alternative abbreviation)
+  OAAB = OAAB_Data.esm (required for many mods)
+  TD = Tamriel_Data.esm (required for dialogue, etc.)
+  TR Data = Tamriel Rebuilt (required for TR-dependent variants)
+  * = Conditional/workaround
+  (req) = Required
+  (v) = Varies/Optional
+  PfP = Patch for Purists.esp
+
+════════════════════════════════════════════════════════════════════════════════════
+
+MASTER FILE REQUIREMENTS SUMMARY
+──────────────────────────────────────────────────────────────────────────────────────
+
+For MOST Balmora mods to work, you need:
+
+MANDATORY:
+  ✓ Morrowind.esm (base game)
+  ✓ Tribunal.esm (most mods require this)
+  ✓ Bloodmoon.esm (recommended, some features depend on it)
+  ✓ OAAB_Data.esm (required by OLOB, BGE, Gravemarket, Bell Towers BCOM variant)
+  ✓ Tamriel_Data.esm (required by OLOB dialogue addon, BGE, Gravemarket)
+
+OPTIONAL BUT RECOMMENDED:
+  ~ Patch for Purists.esm (if using OLOB - Patch for Purists variant)
+  ~ Tamriel Rebuilt.esm (if using Bell Towers BCOM variant)
+
+OPTIONAL (Game-specific):
+  ~ Necessities of Morrowind.esm (Moriel Apartment oven feature only)
+  ~ Ashfall.esp (Balmora Wells water source)
+
+════════════════════════════════════════════════════════════════════════════════════
+
+DETAILED PLUGIN FILE LOCATIONS IN MODS FOLDER
+──────────────────────────────────────────────────────────────────────────────────────
+
+MOD FOLDER                                    | PLUGIN FILE(S) INSIDE
+──────────────────────────────────────────────┼─────────────────────────────────────────
+Odai - Lifeblood of Balmora/                  | • Odai - Lifeblood of Balmora.esp
+                                              | • OLOB - Patch for Purists.esp
+
+Balmora Guilds Expanded/                      | • Balmora Guilds Expanded.ESP
+
+Balmora Gravemarket/                          | • BalmoraGravemarket.ESP
+                                              |   (may appear as "Balmora Gravemarket.ESP")
+
+Balmora - South Wall - A Thieves Guild        | • South Wall_TG_Hideout.esp
+Hideout/
+
+Balmora Bathhouse - Revisited/                | • Balmora Bathhouse 1.03.esp
+
+Balmora Boat Service/                         | • odai-boat-service.ESP
+
+Moriel Balmora Apartment/                     | • Moriel_Balmora_Apartment.ESP [DEFAULT]
+                                              | • Moriel_Balmora_Apartment_no_NOM.esp [ALT]
+
+Exquisite clothing merchant in Balmora and    | • Joanna, better clothier in balmora.ESP
+Higher enchantability gear/
+
+Gildergreen of Balmora/                       | • GildergreenOfBalmora.esp
+
+Dune Balmora/                                 | [NO PLUGINS - Textures only]
+
+Bell Towers of Vvardenfell - Balmora Bell    | • BalmoraHighTownBell.ESP [VANILLA]
+Patch/                                        | • [BCOM variant also available in Files tab]
+
+Taddeus_Foods_of_Tamriel - Balmora           | • Taddeus_Foods_of_Tamriel.ESP
+Waterworks Edit/                              |   [Balmora-specific variant]
+
+════════════════════════════════════════════════════════════════════════════════════
+
+MASTER DEPENDENCIES BY MOD (COMPLETE)
+──────────────────────────────────────────────────────────────────────────────────────
+
+ODAI - LIFEBLOOD OF BALMORA:
+  Main files:
+    Odai - Lifeblood of Balmora.esp:
+      Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, OAAB_Data.esm, Tamriel_Data.esm, [TR_Data.esm if using TR]
+    OLOB - Patch for Purists.esp:
+      Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, OAAB_Data.esm, Tamriel_Data.esm, Patch for Purists.esm
+  Addons (Lucevar v1.1+ from Nexus 55536):
+    Dialogue addon: Masters as above
+    Water Mill addon: Masters as above
+    All addons: Load AFTER main OLOB.esp
+
+BALMORA GUILDS EXPANDED:
+  Balmora Guilds Expanded.ESP:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, OAAB_Data.esm, Tamriel_Data.esm
+    Load AFTER: Odai - Lifeblood of Balmora.esp (if using OLOB) for proper priority
+
+BALMORA GRAVEMARKET:
+  BalmoraGravemarket.ESP:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, OAAB_Data.esm, Tamriel_Data.esm
+    Optional: Balmora Waterworks (for alternate version)
+
+BALMORA - SOUTH WALL TG HIDEOUT:
+  South Wall_TG_Hideout.esp:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm
+    Note: If using OLOB, use OLOB's built-in South Wall variant instead
+
+BALMORA BATHHOUSE - REVISITED:
+  Balmora Bathhouse 1.03.esp:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm
+    Compatible with: OLOB (fully), BCOM (2 floating objects fixable)
+
+BALMORA BOAT SERVICE:
+  odai-boat-service.ESP:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm
+    Based on: Odai Boat Service edit (edit of shemalerevenge's mod)
+
+MORIEL BALMORA APARTMENT:
+  Moriel_Balmora_Apartment.ESP [NOM version]:
+    Masters: Morrowind.esm, Tribunal.esm (REQUIRED), Bloodmoon.esm (optional oven)
+    Dependencies: Necessities of Morrowind.esm (for oven functionality only)
+  Moriel_Balmora_Apartment_no_NOM.esp [Non-NOM version]:
+    Masters: Morrowind.esm, Tribunal.esm (ONLY - no Bloodmoon needed)
+
+EXQUISITE CLOTHING MERCHANT - BALMORA:
+  Joanna, better clothier in balmora.ESP:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm
+    Appearance: Better Heads mod (recommended but not required)
+
+GILDERGREEN OF BALMORA:
+  GildergreenOfBalmora.esp:
+    Masters: Morrowind.esm only (simplest mod - no expansions required!)
+
+DUNE BALMORA:
+  [NO PLUGINS - Texture-only mod]
+  Optional: High-Quality Doors (separate mod) for door textures
+
+BELL TOWERS OF VVARDENFELL - BALMORA:
+  BalmoraHighTownBell.ESP [Vanilla variant]:
+    Masters: Morrowind.esm only (zero dependencies!)
+  [BCOM variant - if available]:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, Tamriel Rebuilt.esm, OAAB_Data.esm
+
+TADDEUS_FOODS_OF_TAMRIEL - BALMORA WATERWORKS EDIT:
+  Taddeus_Foods_of_Tamriel.ESP:
+    Masters: Morrowind.esm, Tribunal.esm, Bloodmoon.esm, Tamriel_Data.esm
+    Note: Only use if incorporating Balmora Waterworks mod
+
+════════════════════════════════════════════════════════════════════════════════════
+
+QUICK REFERENCE: WHICH PLUGINS TO ACTIVATE
+──────────────────────────────────────────────────────────────────────────────────────
+
+FOR COMPREHENSIVE BALMORA SETUP (Recommended):
+
+STEP 1 - Activate these ESMs first (Data Packs):
+  □ Morrowind.esm
+  □ Tribunal.esm
+  □ Bloodmoon.esm
+  □ OAAB_Data.esm
+  □ Tamriel_Data.esm
+
+STEP 2 - Activate core Balmora plugins (in order):
+  □ Odai - Lifeblood of Balmora.esp [FIRST Balmora plugin]
+  □ [Optional: OLOB addon esps from Nexus 55536]
+
+STEP 3 - Activate secondary Balmora plugins (in order):
+  □ Balmora Guilds Expanded.ESP
+  □ Balmora Gravemarket.ESP [or BalmoraGravemarket.ESP]
+  □ Balmora Bathhouse 1.03.esp
+  □ GildergreenOfBalmora.esp
+  □ Moriel_Balmora_Apartment.ESP [choose: NOM or no-NOM variant]
+  □ Joanna, better clothier in balmora.ESP
+  □ odai-boat-service.ESP [optional]
+
+STEP 4 - Activate aesthetic/patch plugins:
+  □ BalmoraHighTownBell.ESP [Vanilla version - recommended]
+  □ Balmora Wells.ESP [if using Ashfall]
+  □ Julan and Balmora Gravemarket.ESP [if using Julan companion]
+
+TOTAL: ~13 plugins active (or 15-16 with optional addons)
+
+════════════════════════════════════════════════════════════════════════════════════

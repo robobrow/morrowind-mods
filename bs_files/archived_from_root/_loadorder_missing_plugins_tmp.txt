@@ -1,0 +1,771 @@
+﻿MODS_DIR=C:\Users\kado\AppData\Local\ModOrganizer\Morrowind\mods
+LOADORDER_PLUGIN_COUNT=766
+DISCOVERED_PLUGIN_FILES=0
+MISSING_PLUGIN_COUNT=766
+MISSING_PLUGINS:
+(AshFall) Axe Additions.ESP
+17_percent_faster_walking.esp
+A Cold Cell.ESP
+AATL Alternate Necromantic Skull of Corruption.ESP
+AATL Alternate Oblivionesque Blade of Woe.ESP
+AATL Alternate Oblivionesque Chillrend.ESP
+AATL Mini Integration - Pots and Plans.esp
+AATL Mini Integration - Static Encounters.ESP
+AATL Mini Mods - Artifacts Replica Merchant.ESP
+AATL Unique Uniques All.ESP
+AATL_Data.esm
+AATL_Playable_Classes.ESP
+ActualDwemerPuzzleBox.ESP
+Adamantium Ore Fix.ESP
+Adventurer Supply 1.0.ESP
+AFFresh - NM Hla Oad Patch.ESP
+AFFresh.esm
+Akulakhan City.esp
+Ald_Iuval_SmallHome.ESP
+Aldmeri Towers of Vvardenfell.ESP
+Ald-Ruhn game of three cups.esp
+Ald'Ruhn Outskirts - Ancestral Refuge.ESP
+Ald-ruhn.esp
+All Races and Classes Unlocked - Vanilla and Tamriel_Data.ESP
+ALoP-Suran Bridge.ESP
+Alternate Khuul.esp
+AlternateHelmets_WARES.esp
+AndromedasFastTravel.esp
+Apel's_Asura_Coast_Fix.esp
+Arach_BlankUniques.ESP
+AreaEffectArrows.esp
+Ascadia Land of Pilgrimage.ESP
+Ashfall.esp
+Ashfront Sheogorad - Grass.esp
+Ashfront Sheogorad - OAAB Shipwrecks Patch.esp
+Ashfront Sheogorad.esm
+Ashlander Greetings.ESP
+Ashlander Traders Remastered.esp
+astrologer and nightsky.esp
+Astrologians Guild.esp
+Astrology Shrines (Cheat Items).esp
+Atmospheric Delights - White Suran - PfP Patch.ESP
+Atmospheric Delights.ESP
+Aub_Tel Branora Expansion v1.1.esp
+Awful Alchemy - Tamriel Rebuilt.esp
+Awful Alchemy.esp
+Baan_Binif.ESP
+Baar Dau - Ministry of Truth.esp
+Balmora Bathhouse 1.03.esp
+Balmora Gravemarket.ESP
+Balmora Guilds Expanded - Script Fix.esp
+Balmora Guilds Expanded.ESP
+Balmora High Town Bell.ESP
+Balmora Wells.ESP
+Baram.esp
+BardicInspiration.esp
+Barristers Guild OE Questline.esp
+BCOM Rocky West Gash.esp
+Berandas Overhaul.esp
+Better Bodies.esp
+Better Clothes Complete - Bodypart Race Fix.ESP
+Better Clothes Complete.ESP
+Better Morag Tong Armor.ESP
+Better Robes TR.esp
+Better Robes.ESP
+Beware the Sixth House - Dagoth Ur Voice Addon.esp
+Beware the Sixth House.ESP
+Bigger Enchantment Pools & Constant Effect.ESP
+Bloodmoon Rebalance.ESP
+Bloodmoon.esm
+Blue Kanet.ESP
+BM_CatCompanions1_0.esp
+book-jackets.esp
+Botanical Haven - Suran Apothecary Redux.esp
+Bountiful_Blue_Kanet.ESP
+BoV.esp
+BoV_addon.esp
+Brina Cross House v1.esp
+Broadsheets and Notice Boards.ESP
+Broken Barter.esp
+BT_Whitewolf_2_0_HOTV.esm
+BT_Whitewolf_2_0_HOTV+STOTSPv2_3_Landscape_Patch.esp
+Building Up Uvirith's Legacy1.1.ESP
+Bushcrafting for Realistic Repair.ESP
+Bustling Vivec.ESP
+CaiusHome.ESP
+Caldera Barracks.ESP
+Caldera Mages Guild Expanded.ESP
+Caldera Priory.ESP
+Caldera Well.ESP
+Caldera.esp
+CalderaGovernorsManor.ESP
+Camonna Tong Boat Service.ESP
+Candles_R_US.ESP
+Canton Aqueducts.ESP
+Carefully Cluttered Cozy Cat Cottage.esp
+CasinoGambling - PC Addon.ESP
+CasinoGambling - TR Addon.ESP
+CasinoGambling - WhiteSuran Patch.ESP
+CasinoGambling.esp
+Chalk for Wares.esp
+Chalk30-Base.esp
+ChessV4.esp
+chuzei_helm_no_neck.esp
+Clayby's Cake - donut version.ESP
+Clean Vivec Cottage.esp
+Clean_Abernanit Overhaul.ESP
+Clean_Addamasartus Overhaul.ESP
+Clean_Argonian Full Helms Lore Integrated.esp
+Clean_Ashir-Dan Overhaul.esp
+Clean_Bread and Water for Ashfall.esp
+Clean_Dagon Fel - Mages Adventures.ESP
+Clean_Velkyr's Unpaid Internship.ESP
+Clean_Vennin's Mannammu.ESP
+Clean_Vennin's Pulk Overhaul.ESP
+Clean_Vennin's Punabi.ESP
+Clean_Vennin's Shal Overhaul.ESP
+Clean_Vennin's Ulummusa Overhaul.ESP
+CliffracerCounter.ESP
+Clockwork Hamlet.ESP
+Close Inspection.esp
+Clothiers_of_Vvardenfell_Wares.esp
+Collectable Dwemer Cards.ESP
+CoM - OLOB Patch.ESP
+Complete Armor Joints.esp
+Concept art Gnisis - Lightweight.ESP
+Concept art palace.esp
+Concept_Arts_plantations.esp
+Cool Khuul Docks.ESP
+Corprusarium - Sorrow Heart of Tel Fyr.ESP
+correctUV Ore Replacer_respawning.esp
+Corrupted Crime - Morag Tong Polished.esp
+Corrupted Crime.esp
+Cory - Dog Companion.esp
+Crabs Diversity.esp
+Creatures and Critters.ESP
+CREEPING - A Very Simple Underhaul.ESP
+CrimsonWatch.ESP
+CurioPortrait_Object.esp
+Cutting Room Floor - Ald-ruhn Underground.esp
+Cutting Room Floor - Characters.esp
+Cutting Room Floor - Containers.esp
+Cutting Room Floor - Corrected Interiors.esp
+Cutting Room Floor - Herders.esp
+Cutting Room Floor - Items.esp
+Cutting Room Floor - Missing Persons.esp
+Cutting Room Floor - Quests.esp
+Cutting Room Floor - Shrine Blessings.esp
+Cutting Room Floor - Spells.esp
+Cutting Room Floor - Voice Lines.esp
+Cyr_Grass.esp
+Cyr_Main.esm
+Daedric Shrine Overhaul FULL.esp
+Daggerfall Collection Ver 1.1.esp
+Daifathom Retreat - Immersive Mournhold Variation.ESP
+Dark Mora Spawns.esp
+Dark Mora Uvirith v1.2.esp
+DD_Caldera_Expansion.esp
+Diseases Restored.ESP
+Diverse Khajiit.ESP
+Divine Dreugh Redux.ESP
+Divine Eater Redux.ESP
+DM_CalderaWallPalisade.ESP
+DM_CrownOfUrshilaku.ESP
+DM_DuniraiTown.ESP
+DM_MaarGanWalls.ESP
+Doors of Oblivion+TOTSP Patch.esp
+Drunk in Morrowind.ESP
+Dubdilla Location Fix.ESP
+Dwemer Legacy Reforged - Arkngthunch-Sturdumz.esp
+Dwemer_RPG.esp
+EasyBakeryDistilleryandWinery.ESP
+Ebonheart Lighthouse.ESP
+Ebonheart_Underworks - Disable Rebirth Question.esp
+Ebonheart_Underworks.esp
+Elegant Enchant.esp
+EnchantmentEmporium.esp
+Entertainers Expanded.esp
+ESO Shimmerene Soiree.ESP
+Ethereal Magic.ESP
+Even Seedier Eight Plates.ESP
+Expanded Loot - Food and Dishes - TR Implementation.ESP
+Expanded Loot - Food and Dishes.ESP
+Expanded Loot.esm
+Expanded Sounds - Vanilla Sound Levels.esp
+Expansion Delay.ESP
+Expansions Integrated - Fewer BM Creatures.esp
+Factor's Estate Extended.esp
+Fate of Morrowind.esp
+Find Jiub.ESP
+Firewatch Markets Restored.ESP
+Flora Glow.esp
+FloraAndFauna.ESP
+Foreign Quarter Market Square.esp
+ForestMaarGan.ESP
+Forgotten Depths of Ald Redaynia.ESP
+Fortified Bal Isra.esp
+FrostmothNPCFix.ESP
+FTG.esp
+fw_kheevahouse_v1.2.ESP
+GardeningandFarming.esp
+GDR_MasterFile.esm
+GildergreenOfBalmora.esp
+GITD_Telvanni_Dormers.ESP
+GITD_WL_RR_Interiors.esp
+Glow Chalk for Wares.esp
+Glowbugs AI.ESP
+Glowbugs BC.ESP
+Glowing Atronachs.esp
+Glowing Flames - TrueLightsAndDarkness Tweaks.ESP
+Glowing_Mines.ESP
+GN - RuinedRedaynia_Dungeon_Only_DeAshlandered.ESP
+GnaarBell.ESP
+Graht Morrowind Swamp Trees.esm
+Grandfather Frost - TOTSP.ESP
+Great Service.ESP
+GreymarchDawn.ESP
+GreymarchDawn_WhiteSuranPatch.ESP
+Hanging Gardens of Suran.esp
+Heleran_Replacer_Quest_418_v1_3.esp
+Helnim_House_Pod.ESP
+Helnim_House_Pod-CloudStorageAddon.ESP
+Hidden Grotto Loot.ESP
+Hidden Sea Loot.ESP
+Hilgya for Wares.ESP
+Hircine's Ring Prevents Nightly Werewolf Transformations.ESP
+Hla Oad.ESP
+Holidays Across Tamriel - Mainland.esp
+Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+Holidays Across Tamriel - Vvardenfell.esp
+House Redoran Redux.esp
+house_portal.esp
+HSN - Lighthouse Only.esp
+Iceholme retreat_TOTSP Solstheim.ESP
+if_redoran_lighthouse.ESP
+Immersive Morrowind.ESP
+Immersive Mournhold.esp
+Imperial Employment Office (MD edits).esp
+Imperial Factions.esp
+ImperialDragonScale.ESP
+Improved Inns Expanded.esp
+Improved Temple Experience.ESP
+ingredients_rebalanced_light_TR.ESP
+interesting urns.ESP
+IO - Ashlanders.ESP
+IO - Fires of Orc Patch for DSO.ESP
+IO - Fires of Orc Patch.ESP
+IO - Imperials.ESP
+IO - Project Cyrodiil Guards.ESP
+IO - SHOTN Guards.ESP
+IO - Solstheim.ESP
+IO - TR House Guards.ESP
+IO - TR Imperial Guards.ESP
+It's Just Rum!!.ESP
+Jean Shorts.ESP
+Jiub's Locket.ESP
+Joanna, better clothier in balmora.ESP
+Join the Dissident Priests.ESP
+Joinable Sixth House - So to Speak.ESP
+Julan and Ashfall patch.esp
+Julan and Astrologians Guild.esp
+Julan and Balmora Gravemarket.ESP
+Julan and DoO patch.ESP
+Julan and Ebonheart Underworks patch.esp
+Julan and Memento Mori patch.esp
+Julan and MMH patch.esp
+Julan and OAAB_Data patch.esp
+Julan and OBJTL patch.esp
+Julan and SME patch.esp
+Julan and SSE patch.esp
+Julan and Tel Morgana patch.esp
+Julan and TR patch.esp
+Julan in Tel Eurus.esp
+Julan in the Crystal City.esp
+Karthwasten_WheatField_Home_1_3.esp
+Khuul - Reluva Lleran's Shack.ESP
+kns.ESP
+Koal Cave Overhaul.ESP
+koalcaveexp.esp
+KogoruhnExpanded.esp
+Korana Other Wares.ESP
+KS_Julan_Ashlander Companion_3.0_beta.esp
+Kumarahaz Bandit Lair.ESP
+L.O.L.ESP
+lack_vvardenfellAblutions.ESP
+Lady of Maar Gan.ESP
+Lakeside Manor.esp
+Landmarks - for Bloodmoon.ESP
+Landmarks - for TOTSP.ESP
+Landscape Waterfalls MW (OTR).ESP
+LastVoyageBook.ESP
+LB_RatPot.ESP
+LDM - Context Matters 1.7.ESP
+LeechFx - Implementations.ESP
+LeFemmArmor.esp
+Legacy of the Blades.ESP
+LGNPC_Aldruhn - Dialogue Script Fix.esp
+LGNPC_Aldruhn.esp
+LGNPC_Ebonheart.esp
+LGNPC_IndarysManor.esp
+LGNPC_Khuul.esp
+LGNPC_NoLore - Patch for Purists.esp
+LGNPC_NoLore.esp
+LGNPC_PaxRedoran - Dialogue Script Fix.esp
+LGNPC_PaxRedoran.esp
+LGNPC_SecretMasters - Dialogue Script Fix.esp
+LGNPC_SecretMasters.esp
+LGNPC_SeydaNeen.esp
+LGNPC_Suran.esp
+LGNPC_TelMora - OAAB_Tel Mora.esp
+LGNPC_TelUvirith.esp
+Library of Vivec Overhaul - Full - Dialogue Fix.esp
+Library of Vivec Overhaul - Full.esp
+Light a Candle - Project Cyrodiil.ESP
+Light of Earendils Star.ESP
+LivelyBlackShalkCornerclub.esp
+Lokken_BM_rebalance_patch.ESP
+LordOfSkooma.ESP
+LPFR_Marbles of Morrowind_V1.ESP
+LPFR_Marbles_Resource.ESP
+Lucid Disturbing Dreams.ESP
+Lucky Lockpicking.esp
+luminous_lanes_west.esp
+Lustrous Pearls.ESP
+luxurious luminescence.esp
+LW CoM Patch.ESP
+LWMW Seamless Patch.esp
+Maar_gar_ashfall_addon.ESP
+MacKom_Hairs.ESP
+Mage Robes.ESP
+Maggots and Graverobbers.esp
+Magical Lights.ESP
+Magical Mainland Homes v3.0.ESP
+Magical Missions Recharged.ESP
+Magicka Expanded.ESP
+Magnificent Soul Gems.ESP
+Mamaea Awakened.ESP
+Marandus Stronghold Bridge 1.0.6.esp
+Marbled Zafirbel Bay.ESP
+Masked Helmets Blight Resist.esp
+Master Index Journalfix.esp
+Master Index Naturalized - Script Fix.esp
+master_index.esp
+McDs.ESP
+md_corgi_companion.esp
+MEC - LGNPC Patch.esp
+MEC - MA Patch.esp
+MEC - MGToP Patch.esp
+MEC - TR Patch.esp
+Melodies and Moonlight.esp
+Memento Mori.ESP
+Merged Objects.esp
+Meteorite Ministry Palace.ESP
+Mighty Magic - Enchantments.esp
+Mighty Magic - Potions - Tamriel Data.esp
+Mighty Magic - Potions.esp
+Mighty Magic - Spells - Tamriel Data.esp
+Mighty Magic - Spells.esp
+Mighty Magic.esp
+MinorPlantationsRedone.esp
+Missing Dialoge Additions TR.ESP
+Missing Dialoge Additions.ESP
+Missing snow armor.esp
+MMC Tomb.esp
+MOBalmirak3.esp
+Molag Mar Bar.ESP
+Molag Mar Light Addon.ESP
+Molly's Vampire Parasol.ESP
+Morag Tong Redux.esp
+more_merchant_gold.ESP
+MoreCreatureMerchants - TOTSP.ESP
+MoreCreatureMerchants.ESP
+Moriel_Balmora_Apartment.ESP
+Morrowind Crafting 3.1a.ESP
+Morrowind Extended Cut.esp
+Morrowind.esm
+Morrowind_Crafting_Houses_1_1.esp
+Moving Minecarts.esp
+MTC.esp
+MTC-MC patch.ESP
+Mudcrab Island TLAD.esp
+Mudcrab Island.esp
+MW_Children_1_0.esm
+MW_Children_mini.esp
+mweditextrafile.esp
+MwEditScriptTest.esp
+mwse_Containers.esp
+mwse_PoisonCrafting.esp
+Mysterious_Affair_Sara_Shenk - BCOM.ESP
+Mzahnch Overhaul.ESP
+Nar's Frostmoth Repaired - TotSP.ESP
+Necromancer's Amulet.esp
+New Windhelm - city of kings.ESP
+Newer Gnaar Mok.ESP
+Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+Nine-holes - Caldera, Ghorak Manor.esp
+Nine-holes - Core.esp
+Nine-holes - Dagon Fel, The End of the World.esp
+Nine-holes - Ebonheart, Six Fishes.esp
+Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+Nine-holes - Suran, Goldyn Belaram.esp
+Nine-holes - Vivec, Elven Nations Cornerclub.esp
+OAAB - Shipwrecks - TR Patch.ESP
+OAAB - Shipwrecks.esm
+OAAB - Tombs and Towers.ESP
+OAAB Better Caldera Interiors.ESP
+OAAB Brother Junipers Twin Lamps - Camonna Tong Compatibility Patch.esp
+OAAB Brother Junipers Twin Lamps - Script Fix.esp
+OAAB Brother Junipers Twin Lamps.esp
+OAAB Classes.ESP
+OAAB Creature Loot.ESP
+OAAB Market.ESP
+OAAB Pomegranates.ESP
+OAAB Scrolls.ESP
+OAAB Twin Lamps - MW Extended Cut patch.ESP
+OAAB_-_Winged_Twilight_Companion_Ari-Ari.esp
+OAAB_cephalopod armor patch.ESP
+OAAB_Data.esm
+OAAB_Saplings BrotherJunipersTwinLamps patch.esp
+OAAB_Saplings Concept Arts plantations patch.esp
+OAAB_Saplings Minor Plantations Redone patch.esp
+OAAB_Saplings.esm
+OAAB_Saplings_Remover BC.esp
+OAAB_Tel Mora.ESP
+OAAB_Tel Mora_Female Guards.ESP
+OAABBrotherJunipersTwinLamps_MarbledZafirbelBay_patch.esp
+Odai - Lifeblood of Balmora.esp
+odai-boat-service.ESP
+Of Eggs and Dwarves.ESP
+Of Musk and Mer A Sadrith Mora Tale.esp
+Of Pillows and Peril.ESP
+Of_Bones_and_Barbarians.ESP
+Of_Murk_and_Mussels.esp
+OIIA.ESP
+Olive the Enchanter.esp
+OLOB - Patch for Purists.esp
+On the Cusp.ESP
+OrangeNarsis.ESP
+Passage of Prayers - Full.ESP
+Patch for Purists.esm
+Peaceful fish and Cephalopod.esp
+Pelagiad Interior Overhaul.ESP
+Perfect Pickpocket.esp
+Perry's Odd Barrel.ESP
+PetKwama.ESP
+PetScrib.ESP
+PetShalk.ESP
+PHC Tel Fyr.esp
+Pilgrimage of Storm and War.esp
+Pilgrims in Peril.esp
+Plaguebearer.ESP
+PlayableChildrenRaceCheck.esp
+Plaza Fountains.ESP
+Pocket Sanctuary.ESP
+Price Balance TR.esp
+Properly Cluttered Ald Velothi.ESP
+Provincial_Bath _Shoppe_v1.esp
+PTR Tapestries & EEC on VV.ESP
+PTR Weapons & Armor on VV.ESP
+Quest Voice Greetings.ESP
+QuestVoiceGreetings_TamrielData_patch.esp
+Rapid Running.esp
+Raven Rock Enhanced for TOTSP.ESP
+Raven Rock Smithy.esp
+Raven Rock Trader.esp
+Realistic_Repair_Optional.ESP
+RealSignposts.esp
+Reclaim Gnisis BCOM.esp
+Redaynia Restored.esp
+Redoran Exile Armor.ESP
+Relic Hunter.ESP
+Rem_AC.esp
+REM_AC_LLCS_TelAruhn.ESP
+REM_AC_No_Sheogorad.ESP
+Rem_AI.esp
+Rem_AL.esp
+Rem_BC.esp
+Rem_BCBRAK.esp
+Rem_GL.esp
+Rem_WGBRAK.esp
+Replica Crafters MWSE.ESP
+Reputation_Fixes_All.ESP
+resdayn_sonorant_apparati.ESP
+RF - Bethesda Furniture.esp
+RF - Furniture shop.esm
+RF - Lady E's Extravaganza.esp
+RF- Dongle's Delights.esp
+Ring of Surroundings - 100% chameleon.ESP
+Rise of House Telvanni.esm
+Roadmarkers.esp
+RoaringArena.esm
+RoaringArena.ESP
+RoaringArena_MageRobes.ESP
+RoaringArena_MWSE.ESP
+RoaringArena_OAAB.ESP
+RoaringArena_ProjectCyrodiil.ESP
+RoaringArena_SkyrimHomeOfTheNords.ESP
+RoaringArena_Solstheim.ESP
+RockyAzurasCoast.ESP
+ROHT - SMSOP_patch.ESP
+RoHT CoM Addon.esp
+ROHT_2_0_8.ESP
+Royal_Barenziah.ESP
+RP_Arano_Plantation_Windmill.ESP
+RP_Arena_Backstage.ESP
+RP_fireflies.ESP
+RP_Great_Scathes.ESP
+RP_Maar_Gan.ESP
+RP_Maar_Gan_Ashlander_Addon.ESP
+RP_Skylamps.ESP
+RPNR_alma_chamber_water_fix.ESP
+RPNR_Almalexia_Chamber.ESP
+RPNR_Concept Art GhostGate.ESP
+RPNR_Skywind_Style_Arena.esp
+RR_Better_Skulls_Eng.ESP
+RR_Gnisis_Arch_Eng.ESP
+RR_Holamayan_Eng.ESP
+RR_Telvanni_Lighthouse_Tel Branora_Eng.ESP
+Ruined Molag Mar.ESP
+Sadrith Mora - seat of power.esm
+Sadrith Mora_Lighthouse.ESP
+SadrithMoraMarketshroom.ESP
+Scrolls of The Nine Barriers.ESP
+Scrolls of The Nine Barriers_MagicRockPatch.ESP
+Scrolls of The Nine Barriers_TownOfPilgrimagePatch.ESP
+Sea Dog Tavern.esp
+Secret Recipes.esp
+Secret_Master_Alchemy.ESP
+SecretsOfTheCrystalCity.esp
+sermons_preachers_RandomTemplesOnly.ESP
+Seyda Neen - Damp Little Squat.ESP
+Seyda Neen House 418.esp
+Seyda Neen Well.ESP
+Sheogorad - Groves of the North.esp
+Shinies.ESP
+Shining Skills - Birthsigns.esp
+Shining Skills - Races.esp
+Shining Skills.esp
+Shipyards of Vvardenfell.esp
+Shroomdoliers and a Fishroomman.ESP
+SHUT THE FUCK UP CALVUS.ESP
+Sig_VintageMorrowind_GOTY.esp
+Sig_VintageMorrowind_TR.esp
+silt_striders_in_the_wild.esp
+Simple Service Refusal BEGONE PTR.esp
+Simple Service Refusal BEGONE.esp
+Simple Sleep Cot.ESP
+Sixth House Pirates.ESP
+Sixth House Smugglers.ESP
+Skeleton Key Unlocks Slave Bracers.ESP
+SkipTutorial1.0.esp
+Sky_Main.esm
+Sky_Main_greeting.esp
+Skyrim Mission Skyrimised.ESP
+Sload and Slavers.ESP
+Sloadic Transport.ESP
+SloadicDialogue.ESP
+sm_dress.ESP
+Snow Prince Armor Redux.ESP
+Snug Suran - Oran Manor Upgrade.ESP
+solSixthHouseAmulet.esp
+Solstheim Tomb of The Snow Prince.esm
+Solstheim_mage_tower-lite-TOTSP.ESP
+SolstheimRumorRewritten.ESP
+Somewhat_Passive_Healthy_Wildlife_TD.esp
+Sorrow Heart of Tel Fyr Doors of Oblivion 1.4 patch.ESP
+Sotha Sil Expanded - Script Fix.esp
+Sotha Sil Expanded.ESP
+Sotha Sil Treasure Hunt 2.ESP
+Sotha Sil Treasure Hunt.ESP
+South Wall - Thieves Guild Hideout.esp
+SOV_Data.esm
+Spell Tomes for Wares.esp
+St Meris Rest - Luce Edition.ESP
+ST_Upholstery_and_Furniture_Resource.esp
+Stav_WebofMephala.ESP
+StMerisRest.ESP
+Stone Halls of Solstheim_TotSP.ESP
+Strider Burial.esp
+Suran - Oran Manor Gardens - TR.ESP
+Suran - Oran Manor Gardens - WS Addon.ESP
+Suran Fix - White Suran Version.ESP
+Suran Well.ESP
+suran_bridge_demo.esp
+suran_flowery_bench.esp
+SuranBellWhite.ESP
+Swamp Stump Sanctuaries.ESP
+Talanian Estate.ESP
+Tales of Tel Branora.esp
+Tamriel_Data.esm
+Tamrielic Treasures_Caldera Shop.ESP
+Tea Merchants.ESP
+TeaMod_2.1 - Script Fix.esp
+TeaMod_2.1.esp
+TeaMod_TeaGiving.esp
+Tel Branora - Domain of the Mad Mistress.ESP
+Tel Branora Expansion.ESP
+Tel Branora Expansion_Boat_Addon.ESP
+Tel Mawia.ESP
+Tel Morgana.esp
+Tel Uvirith Better Secret Lab.ESP
+Tel Uvirith Extended.ESP
+Tel_Aruhn_Chronicles.ESP
+Tel_Eurus.esp
+TelBranoraTether.ESP
+TelFyrCompatiblityPatch.esp
+TelFyrShroom.ESP
+Telvanni Aqueduct.ESP
+Telvanni Magister Robes.esp
+TelvanniSeaBeaconsWaters.ESP
+Temple Master.ESP
+Temple Master_Bell Towers_WS2 Patch.ESP
+The Archmagister's Abode.ESP
+The Ashlanders.ESP
+The Devil's Doorstep.ESP
+The Doors of Oblivion 1.4 - Script Fix.esp
+The Doors of Oblivion 1.4.esp
+The Dream is the Door.ESP
+The Grove of Ben'Abi.ESP
+The Hand.ESP
+The Imperial Dwemer Society.ESP
+The Key Mod.esp
+The Merchants of Sadrith Mora.ESP
+The Mountain of Fear.ESP
+The Sanguine Rose.ESP
+The Scent of Suspicion.esp
+The Scholar of Dagon Fel.ESP
+The Secret Trading Hub WITHOUT Statue.ESP
+The Soggy Muffin.esp
+The Tribe Unmourned.esp
+The Wake of Hanin - TR Goblet Fix.ESP
+The Wake of Hanin.ESP
+The Waterfall House.esp
+The Waters of His Glory.ESP
+The_Fires_of_Orc.ESP
+The_magic_rock_of_Maar_Gan.ESP
+TheGardenOfDreams.esp
+TheGuarWhisperer.esp
+TheMananautsMessage.ESP
+TheMidnightOil.ESP
+Therana vs Trerayna.ESP
+TheSearchForTheWhiteWave.ESP
+Thirsk Expanded for TOTSP.ESP
+ThreeSeasonsofMorrowind_Mod.ESP
+Tirram Terala's Treasure Trove of Trinkets.ESP
+TLAD Ambient.esp
+TLAD Full - Still - Original Colors.esp
+TMR - OAAB TM Patch.ESP
+Tomb of snow prince_MW_Chilren_Patch.ESP
+tome_n_hammer.esp
+Tools of the Secret Master.esp
+TOTSP TD Content Integration.esp
+TOTSP_Forceful_Travel_NPC_Override.ESP
+TOTSP_Patch_for_Purists_5.0.6.esp
+TR Newspaper Spawns on Vvardenfell.ESP
+TR_Dra-Vashai_Vennin.ESP
+TR_Dra-VashaI-V2.esp
+TR_Factions.esp
+TR_Firewatch_wells.ESP
+TR_Mainland.esm
+TR_MainlandBorder.esp
+TR_MinorSettlements_wells.ESP
+TR_Narsis_wells.ESP
+TR_Necrom_wells.ESP
+TR_OldEbonheart_wells.ESP
+TR_PortTelvannis_wells.ESP
+TR_Seaside_House_Bal Foyen v2_1.esp
+Trappy Traps.esp
+TravelingMerchants_v2_3 - Luce Edit.esp
+Trays Itemized-no cells.ESP
+Tribunal Rebalance.ESP
+Tribunal Temple Redux.ESP
+Tribunal.esm
+Tribunal_Facelift.ESP
+TTD_UnderMassersGaze.esp
+tw_barber shop.esp
+tw_cloud_storage.esm
+tw_cloud_storage.esp
+tw_TheBanshee.esp
+UL_-_OAAB_Tel_Mora_Patch.esp
+UL_3.5_MWSE_Add-on.esp
+UL_3.5_RoHT_1.52_Add-on.esp
+UL_3.5_TR_24.12_Add-on.esp
+UL_BookJackets_Add-on.esp
+UL_Chess_Add-on.esp
+UL_CoM_Add-on.esp
+UltimateFishing.esp
+Uncharted Artifacts.esp
+Unique_Tavern_Signs_for_Tamriel_Rebuilt_v2.ESP
+UniqueNPC.ESP
+Unnamed_Isle.esp
+URH_Khuul.esp
+Utseeva's_DagonFel_MagesGuild.ESP
+Uvirith's Legacy 3.53 Sorrow heart of tel fyr patch.ESP
+Uvirith's Legacy_3.53 - Script Fix.esp
+Uvirith's Legacy_3.53.esp
+VA_clothes.ESP
+va_forgottenwastes.ESP
+Vaba-Amus_Companion_Character.ESP
+Valitys_Bitter_Coast_Addon.esp
+Valley of the Wind Atmospheric Enhancements.ESP
+Valley of the Wind Overhaul.esp
+Vanilla friendly wearables expansion.esm
+Varo Manor 3.6.esp
+Vash_Trenchcoat_Clean.esp
+VFWE - The Fires of Orc Patch.ESP
+VFWE_Bloodmoon_NPCs (Bloodmoon Rebalance).ESP
+VFWE_Daedric Shrines Addon.ESP
+VFWE_merged_objects_fix.ESP
+VFWE_Wizard_Robes_Addon.ESP
+Vivec Canal Lanterns MULTICOLORED.ESP
+Vivec Docks.esp
+Vivec Lighthouse Questline.esp
+Vivec_Lighthouse.ESP
+Vivec's Memento.esp
+Vos Well.ESP
+vss_Weird_Science.esp
+Vurt Balmirak - BC, AI, WG, GL.esp
+Vurt's BC Tree Replacer II.ESP
+Vurt's Corals.esp
+Vurt's Groundcover - BC, AI, WG, GL.esp
+Vurt's Groundcover - Reeds.esp
+Vurt's Groundcover - Solstheim.esp
+Vurt's Groundcover - The Ashlands.esp
+Vurt's Northern Ashlands Overhaul.esp
+Vvardenfell Ablutions Addon - Eight Plates.ESP
+Wanderers of Solstheim-TOTSP.ESP
+Wares_containers.ESP
+Wares_Legacy.esp
+Wares_lists_OAAB.ESP
+Wares_lists_TD.ESP
+Wares_npcs.ESP
+Wares_PC_containers.esp
+Wares_PC_npcs.esp
+Wares_PC_traders.esp
+Wares_SHOTN_containers.esp
+Wares_SHOTN_traders.esp
+Wares_traders.ESP
+Wares_vanilla_random_lists.ESP
+Wares-base.esm
+Waterfalls Tweaks.esp
+Well addon for Ashfall.ESP
+What The Heart - White Suran.esp
+What The Heart Kneads.esp
+Where Merchants Flea.ESP
+Where's Your Uniform - Endgame Medium Armor Patch.ESP
+Where's Your Uniform.ESP
+WhiteSuran_Complete.ESP
+WhiteSuran2_MD_Edition.esp
+WhiteSuran2_patch_vurt.esp
+Wishmaster Clavicus Vile Questline.esp
+WoM 4.0v Compatibility for TR Version 24.12.ESP
+wooden_animals.ESP
+Written in the Stars.esp
+WRYG.ESP
+WWGTMA.ESP
+XE Sky Variations.esp
+Yet Another Guard Diversity - Full Cephalopod.ESP
+Yet Another Guard Diversity - Hlaalu.ESP
+Yet Another Guard Diversity - Imperial.ESP
+Yet Another Guard Diversity - Ordinator.ESP
+Yet Another Guard Diversity - Redoran.ESP
+Yet Another Guard Diversity - Telvanni (Full Cephalopod).ESP
+Yul Marshee and the Visage of Mzund.ESP
+Yurt Crafting.ESP

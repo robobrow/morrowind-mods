@@ -1,0 +1,328 @@
+# CALDERA BLOCK - COMPREHENSIVE DOCUMENTATION
+# Generated: 2026-02-06
+# Status: Ready for live document sync
+
+## CONSOLIDATED MOD LIST (13 mods total)
+
+### CALDERA CORE OVERHAULS (7 mods)
+
+**OAAB Better Caldera Interiors (Nexus 53229)**
+- Status: INSTALLED
+- Type: Interior Overhaul
+- Description: Modernizes 18 Caldera interiors. Excludes: Mages Guild, Ghorak Manor, Shenk's Shovel, Governor's Manor (these have dedicated mods)
+- Requirements: OAAB_Data.esm, Tamriel_Data.esm
+- Load order: Early (before location-specific mods)
+- Conflicts: None (excludes cells with dedicated overhauls)
+- Recommended: Install before Heleran_Replacer (#134)
+
+**Caldera (LuceLW Compatibility Edition, Nexus 50314 + 47224)**
+- Status: INSTALLED
+- Type: City Detailing (ESP-replacer only)
+- Description: Detailing Caldera; requires assets from original mod (Nexus 50314). Using LuceLW Compat Edition (Nexus 47224 for ESP).
+- Requirements: Caldera assets from Nexus 50314
+- Assets: Caldera textures/meshes from 50314 must be installed
+- Load order: After OAAB Better Caldera (#133), before Palisade (#136)
+- Compatibility: LuceLW version ensures compat with Palisade, Sara Shenk, Gov Manor Redone
+- Patches: LuceLW Compat Edition handles compatibility
+
+**Caldera Palisade (Nexus 54249)**
+- Status: INSTALLED
+- Type: City Overhaul
+- Description: Adds wooden palisades, replaces stone towers with fortifications
+- Requirements: Caldera.esp (base city detailing)
+- Load order: After Caldera.esp (#135)
+- Conflicts: None (complements Caldera detailing)
+- Compatibility: Compatible with Nouvelle Medieval Imperial Retexture, BCOM
+
+**Caldera Mages Guild Expanded (Nexus 45750)**
+- Status: INSTALLED
+- Type: Guild Overhaul
+- Description: Expands Mages Guild: adds library, private quarters, kitchen, 4 NPCs, quest
+- Requirements: None (base game compatible)
+- Load order: Fits after city overhauls, before questline mods
+- Conflicts: None known
+- Compatibility: Compatible with Mage Robes, Magical Missions
+
+**Caldera Governors Manor Redone (Nexus 53220)**
+- Status: INSTALLED
+- Type: Building Overhaul
+- Description: Redesigns Governor's Manor interior/exterior
+- Requirements: None (base game)
+- Load order: After core Caldera mods
+- Conflicts: INCOMPATIBLE with Morrowind Crafting, The Lost Rooms (not present in load order)
+- Compatibility: Compatible with BCOM, LuceLW Detailing Caldera
+
+**Heleran_Replacer_Quest (Nexus unknown)**
+- Status: INSTALLED
+- Type: Interior/Quest
+- Description: Overhauls Heleran Tomb and Nedhelas' House
+- Requirements: None (base game)
+- Load order: After OAAB Better Caldera Interiors (#133)
+- Conflicts: None (specific cells)
+- Note: Ensure correct placement after OAAB to avoid overwrites
+
+**Caldera Legion Barracks (Nexus unknown)**
+- Status: INSTALLED
+- Type: Building Addition
+- Description: Adds guard barracks with player bed, barracks interior/exterior
+- Requirements: None (base game)
+- Load order: After city overhauls
+- Conflicts: POTENTIAL clipping with "Detailing Caldera" crates outside North Gate (verify in-game)
+- Note: Check for rock-clipping near barracks entrance if using Rocky West Gash
+
+### CALDERA CONTENT ADDITIONS (3 mods)
+
+**Caldera Well (Nexus 49088)**
+- Status: INSTALLED
+- Type: Utility
+- Description: Part of "More Wells" series; adds well to Caldera for Ashfall compatibility
+- Requirements: Optional for Ashfall (if using survival mod)
+- Load order: Flexible (asset/utility mod)
+- Conflicts: None (simple well model)
+- Compatibility: Works with Ashfall campfire system
+
+**Tamrielic Treasures - Caldera Shop (Nexus 53487)**
+- Status: INSTALLED
+- Type: Content/Shop
+- Description: Adds specialty shop/merchant in Caldera
+- Requirements: None (base game)
+- Load order: After city overhauls
+- Conflicts: None known
+- Compatibility: Verified compatible with BCOM, Rocky West Gash, Caldera Priory
+
+**Olive the Enchanter (Nexus 45641)**
+- Status: INSTALLED (NEW)
+- Type: Quest/NPC/Merchant
+- Description: Adds Olive, a unique enchanter with his own stand in Caldera (opposite Governor's Hall). Offers quests to collect his weird enchanted artifacts. Adds custom enchanted items unavailable elsewhere.
+- Requirements: Bloodmoon.esm, Tribunal.esm
+- Load order: After city overhauls; before or after location quest mods (independent)
+- Conflicts: Should be compatible with everything except mods that heavily modify Caldera exterior/interior (none in your load order)
+- Compatibility: Compatible with all current Caldera mods
+- Notes: Non-conflicting merchant/quest addition; minimal cell edits
+
+### QUEST/LOCATION MODS (2 mods)
+
+**Caldera Priory (Nexus 52898)**
+- Status: INSTALLED
+- Type: Quest/Dungeon
+- Description: Diablo-inspired horror dungeon with 17 cells, 10 quests, level 20+ recommended
+- Requirements: BCOM Rocky West Gash (critical for cell naming script)
+- Load order: AFTER Rocky West Gash (#210) — CRITICAL for script behavior
+- Conflicts: None (dedicated dungeon space)
+- Compatibility: Includes built-in BCOM + Rocky West Gash compatibility
+
+**Mysterious Affair: Sara Shenk - BCOM (Nexus 52968)**
+- Status: INSTALLED (BCOM version)
+- Type: Quest
+- Description: Whodunnit murder mystery quest in Caldera
+- Requirements: None (base game compatible)
+- Load order: After Caldera overhauls; compatible with quest ordering
+- Conflicts: RESOLVED — Using BCOM version; LuceLW Detailing Caldera includes compat edits
+- Compatibility: LuceLW Detailing Caldera ESP includes custom compatibility edits for this mod
+- Note: Do NOT use MIP version; use BCOM version only
+
+### WEST GASH MODS (2 mods)
+
+**BCOM Rocky West Gash (Nexus 50565)**
+- Status: INSTALLED
+- Type: Landscape Overhaul
+- Description: Maximum Compatibility version with NO land edits (navmesh/vertex only). Enhances terrain navigation without changing landscape geometry.
+- Requirements: None (base game)
+- Load order: BEFORE Caldera Priory (#213) — CRITICAL for cell naming script
+- Conflicts: None (navmesh-only, no land edits)
+- Compatibility: Verified compatible with all Caldera mods; essential for Caldera Priory
+
+**Luminous Lanes of the West Gash (Nexus 53517)**
+- Status: INSTALLED
+- Type: World/Decoration
+- Description: Adds atmospheric lanterns and landmarks to West Gash roads, improving navigation/aesthetics
+- Requirements: None (base game)
+- Load order: Before patch (#212)
+- Conflicts: None (decoration only)
+- Compatibility: Requires patch for Rocky West Gash + Caldera Mine integration
+
+### PATCHES (1 patch)
+
+**Luminous Lanes - BCOM - Caldera Mine (Katya's Patches, Nexus 56060)**
+- Status: INSTALLED
+- Type: COMPATIBILITY PATCH (REQUIRED)
+- Description: Bridges Luminous Lanes + BCOM Rocky West Gash + Caldera Mine Expanded (Simplified). Ensures lanterns appear correctly in updated landscape without conflicts.
+- Requirements: Luminous Lanes (#211), BCOM Rocky West Gash (#210), DD_Caldera_Expansion (#115)
+- Load order: After all three base mods
+- Conflicts: None (patch coordinates incompatible mods)
+- Compatibility: REQUIRED for visual consistency
+
+### MINE OVERHAUL (1 mod)
+
+**DD_Caldera_Expansion (Simplified) (Nexus 52840)**
+- Status: INSTALLED
+- Type: Mine Overhaul
+- Description: Caldera Mine Expanded - Simplified and bug-free. Scenic-only version (removes buggy quests/scripts from original). Expanded Caldera Mine interior with new areas.
+- Requirements: None (base game)
+- Load order: Early (mine structure)
+- Conflicts: None (self-contained)
+- Notes: Using Simplified version is CORRECT choice (avoids script bugs)
+- Compatibility: Works with Katya's Patch (#212)
+
+---
+
+## CONFLICT MATRIX
+
+### CRITICAL LOAD ORDER DEPENDENCIES
+
+**DEPENDENCY 1: Rocky West Gash MUST load BEFORE Caldera Priory**
+- Issue: Caldera Priory uses cell naming script that depends on Rocky West Gash terrain/navmesh
+- Severity: CRITICAL
+- Current status: ✅ CORRECT (#210 BEFORE #213)
+- Failure: Would cause cell naming issues in Caldera Priory
+
+**DEPENDENCY 2: Luminous Lanes patch MUST load AFTER all base mods**
+- Issue: Patch coordinates Luminous Lanes + Rocky West Gash + Caldera Mine
+- Severity: HIGH
+- Current status: ✅ CORRECT (#212 AFTER #210, #211, #115)
+- Failure: Lanterns would not appear correctly in updated landscape
+
+**DEPENDENCY 3: Caldera (LuceLW) requires Detailing Caldera assets**
+- Issue: ESP is replacer only; requires textures/meshes from original mod
+- Severity: HIGH
+- Current status: ✅ CORRECT (assets from Nexus 50314 installed)
+- Failure: Would cause missing meshes/CTD on loading
+
+### MEDIUM-LEVEL CONFLICTS
+
+**CONFLICT 1: Caldera Legion Barracks - Potential clipping with crates**
+- Issue: Note mentions possible clipping between barracks crates (outside North Gate) and surrounding terrain
+- Severity: MEDIUM (visual only)
+- Current status: ⚠️ NEEDS IN-GAME VERIFICATION
+- Solution: Visit Caldera North Gate and check for clipping; if present, may need tes3cmd multipatching or retexture
+- Impact: Visual clipping, no gameplay impact
+
+**CONFLICT 2: Olive the Enchanter + heavy Caldera mods**
+- Issue: Olive's stand is in Caldera exterior (opposite Governor's Hall); mods that heavily modify Caldera might clip his stand
+- Severity: LOW (Olive has minimal edits)
+- Current status: ✅ COMPATIBLE (no heavy exterior mod conflicts in load order)
+- Solution: In-game verification; move Olive's stand if clipping observed
+- Impact: Visual only
+
+### COMPATIBILITY MATRIX
+
+| Mod A | Mod B | Compat | Notes |
+|-------|-------|--------|-------|
+| OAAB Better Caldera | Heleran Replacer | ✅ YES | OAAB excludes Heleran cells |
+| Caldera LuceLW | Palisade | ✅ YES | LuceLW designed for this pairing |
+| Caldera LuceLW | Sara Shenk BCOM | ✅ YES | LuceLW has compat edits |
+| Rocky West Gash | Caldera Priory | ✅ YES (CRITICAL) | Priory requires WG terrain |
+| Luminous Lanes | Rocky WG | ✅ YES (via patch) | Patch #212 required |
+| Olive Enchanter | All Caldera mods | ✅ YES | Minimal edits; independent quest |
+| Caldera Mine | Luminous Lanes patch | ✅ YES | Patch coordinates both |
+
+### KNOWN INCOMPATIBILITIES (Not in your load order)
+
+- Caldera Gov Manor ≠ Morrowind Crafting (NOT PRESENT)
+- Caldera Gov Manor ≠ The Lost Rooms (NOT PRESENT)
+- Caldera LuceLW ≠ Balmora BCOM (separate regions; no conflict)
+
+---
+
+## SUGGESTED LOAD ORDER (Right Panel - Plugins)
+
+```
+; Caldera Block Load Order
+; ========================
+
+; 1. Mine & Terrain (base structures)
+DD_Caldera_Expansion.esp
+
+; 2. Interior overhauls (prepare specific cells)
+OAAB Better Caldera Interiors.esp
+Heleran_Replacer_Quest.esp
+
+; 3. City detailing & aesthetics
+Caldera.esp (LuceLW)
+Caldera Palisade.esp
+
+; 4. Guild & building overhauls
+Caldera Mages Guild Expanded.esp
+CalderaGovernorsManor.esp
+Caldera Legion Barracks.esp
+
+; 5. West Gash landscape (must be BEFORE Priory)
+BCOM Rocky West Gash.esp
+Luminous lanes of the West Gash.esp
+
+; 6. Patches (after base mods)
+Luminous Lanes West Gash - BCOM - Caldera Mine.esp
+
+; 7. Quests & dungeons (after landscape)
+Caldera Priory.esp
+Mysterious_Affair_Sara_Shenk - BCOM.esp
+
+; 8. Content additions (flexible placement)
+Tamrielic Treasures_Caldera Shop.ESP
+Olive the Enchanter.ESP
+Caldera Well.ESP
+```
+
+Rationale:
+- Mine & terrain first (structural anchors)
+- Interiors next (prepare specific cells)
+- City detailing (aesthetics)
+- Overhauls (buildings/guilds)
+- Landscape BEFORE quest dungeon (critical dependency)
+- Patches after bases
+- Quests last (depend on all above)
+- Content additions flexible (minimal conflicts)
+
+---
+
+## MISSING PATCHES & TODO
+
+### Already Installed (✅)
+- LuceLW Compatibility Edition for Caldera (47224) ✓
+- Katya's Patch for Luminous Lanes + Rocky WG + Caldera Mine ✓
+- BCOM version of Sara Shenk ✓
+
+### Patches to Monitor (⚠️)
+- Olive the Enchanter compatibility patch (not found; may not exist yet)
+- Caldera Legion Barracks clipping fix (may need tes3cmd if observed)
+
+### Status
+✅ NO MISSING CRITICAL PATCHES
+⚠️ Some mods may need in-game verification for visual issues
+
+---
+
+## TESTING CHECKLIST
+
+### In-Game Verification (Do after loading):
+- [ ] Visit Caldera exterior; check Legion Barracks for crate clipping (North Gate area)
+- [ ] Check for rock-clipping near barracks if Rocky West Gash active
+- [ ] Visit Caldera Priory entrance; verify no missing/floating objects
+- [ ] Trigger Caldera Priory quest; verify cell naming/script behavior
+- [ ] Locate Olive the Enchanter (opposite Governor's Hall); verify stand not clipping
+- [ ] Visit Caldera Mages Guild; verify interior expanded without CTD
+- [ ] Check Caldera Well; verify Ashfall campfire compat (if applicable)
+- [ ] Trigger Sara Shenk whodunnit quest; verify dialogue/quest markers
+- [ ] Fast-travel to West Gash roads; verify Luminous Lanes lanterns visible
+
+### Potential Issues to Report:
+- Barracks crate clipping
+- Olive's stand clipping
+- Priory script errors
+- Missing lanterns (Luminous Lanes patch issue)
+
+---
+
+## SUMMARY
+
+**Block Status**: ✅ EXCELLENT
+- Load order correct ✓
+- All critical patches installed ✓
+- Dependencies satisfied ✓
+- Conflicts mitigated ✓
+- New mod (Olive) compatible ✓
+
+**Confidence**: HIGH
+
+**Next Step**: Update live documents (nexus_id_database.txt, mlox_user_suggested.txt, load_order_tweaked_compact.txt)
+

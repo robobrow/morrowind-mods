@@ -1,0 +1,4662 @@
+================================================================================
+MLOX LOAD ORDER ANALYSIS - VIOLATIONS AND RULES
+================================================================================
+
+Plugins in MO2 loadorder.txt: 749
+Total relevant rule blocks found: 308
+Total unique order pairs: 79
+
+================================================================================
+VIOLATIONS (0 found)
+These plugins are in the WRONG ORDER per mlox rules
+================================================================================
+
+
+================================================================================
+SATISFIED ORDER RULES (7 rules OK)
+================================================================================
+
+  OK: morrowind.esm (pos 1) before tribunal.esm (pos 2) | mlox line: 93
+  OK: tribunal.esm (pos 2) before bloodmoon.esm (pos 3) | mlox line: 93
+  OK: bloodmoon.esm (pos 3) before gdr_masterfile.esm (pos 6) | mlox line: 9261
+  OK: rf- dongle's delights.esp (pos 238) before rf - bethesda furniture.esp (pos 240) | mlox line: 30534
+  OK: rf- dongle's delights.esp (pos 238) before rf - lady e's extravaganza.esp (pos 239) | mlox line: 30542
+  OK: tamriel_data.esm (pos 7) before tr_mainland.esm (pos 22) | mlox line: 35408
+  OK: whitesuran2_md_edition.esp (pos 137) before whitesuran2_patch_vurt.esp (pos 719) | mlox line: 40705
+
+================================================================================
+RULES WITH MISSING PLUGINS (72 entries)
+One plugin in the rule pair is not installed
+================================================================================
+
+  merged lands.esp not installed (should be after merged objects.esp @ pos 735) | mlox line: 175
+  ac_updater.esp not installed (should be after merged objects.esp @ pos 735) | mlox line: 1546
+  ashvampiresreplacer_ttu.esp not installed (should be after the tribe unmourned.esp @ pos 613) | mlox line: 2655
+  assassins armory - no scripts.esp not installed (should be before areaeffectarrows.esp @ pos 369) | mlox line: 3011
+  clean official plugins v1.1.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 3011
+  officialmods_v5.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 3020
+  official_2002_mods.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 3029
+  atmospheric plazas.esp not installed (should be after tlad full - still - original colors.esp @ pos 139) | mlox line: 3452
+  atmospheric plazas - illuwind.esp not installed (should be after tlad full - still - original colors.esp @ pos 139) | mlox line: 3456
+  atmospheric plazas - wg.esp not installed (should be after tlad full - still - original colors.esp @ pos 139) | mlox line: 3460
+  better morrowind armor.esp not installed (should be before snow prince armor redux.esp @ pos 691) | mlox line: 5572
+  ufr_v3dot2.esp not installed (should be after better robes.esp @ pos 190) | mlox line: 5778
+  better robes_v0.3.1 patch.esp not installed (should be after better robes.esp @ pos 190) | mlox line: 5806
+  bloodmoon landscape overhaul <ver>.esm not installed (should be after bloodmoon.esm @ pos 3) | mlox line: 6618
+  book rotate.esm not installed (should be after bloodmoon.esm @ pos 3) | mlox line: 6904
+  btb - equipment.esp not installed (should be after better robes.esp @ pos 190) | mlox line: 7427
+  buug alchemy- bloodmoon.esp not installed (should be after building up uvirith's legacy1.1.esp @ pos 600) | mlox line: 7635
+  creatures merged objects fix.esp not installed (should be after merged objects.esp @ pos 735) | mlox line: 8863
+  dark ebonheart.esp not installed (should be before better bodies.esp @ pos 716) | mlox line: 9602
+  dark uvirith exterior buug 1.0.esp not installed (should be after building up uvirith's legacy1.1.esp @ pos 600) | mlox line: 9685
+  dn_1st_person_bodies.esp not installed (should be after better bodies.esp @ pos 716) | mlox line: 12588
+  dn_1st_person_bodies-as.esp not installed (should be after better bodies.esp @ pos 716) | mlox line: 12592
+  great house dagoth ( master index compatibility ).esp not installed (should be after master_index.esp @ pos 370) | mlox line: 14405
+  hollaajith's armor overhaul - lefty.esp not installed (should be before snow prince armor redux.esp @ pos 691) | mlox line: 15884
+  hollaajith's armor overhaul.esp not installed (should be before snow prince armor redux.esp @ pos 691) | mlox line: 15888
+  index fix.esp not installed (should be after master_index.esp @ pos 370) | mlox line: 17091
+  join all houses.esp not installed (should be after building up uvirith's legacy1.1.esp @ pos 600) | mlox line: 17509
+  lgnpc_nolore.esp not installed (should be before lgnpc_teluvirith.esp @ pos 138) | mlox line: 18898
+  lg_bm_thirsk_ex_patch.esp not installed (should be after thirsk expanded.esp @ pos 515) | mlox line: 19081
+  newarrows.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 21176
+  newarrowslite.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 21180
+  valityaimod_vurttrees.esp not installed (should be before provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 21232
+  dxm_masterindex_journalfix.esp not installed (should be after master_index.esp @ pos 370) | mlox line: 21287
+  mw containers animated + lefemmarmor.esp not installed (should be after lefemmarmor.esp @ pos 371) | mlox line: 24315
+  dn-gdrv<ver>-rebirth.esp not installed (should be before better bodies.esp @ pos 716) | mlox line: 25540
+  mtc-no buff.esp not installed (should be after mtc.esp @ pos 481) | mlox line: 25777
+  mtc-comaddon.esp not installed (should be after mtc.esp @ pos 481) | mlox line: 25787
+  mrm.esm not installed (should be after morrowind.esm @ pos 1) | mlox line: 25858
+  our lady's solace - sse add-on.esp not installed (should be after sotha sil expanded.esp @ pos 659) | mlox line: 29047
+  aea-compatibility.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 29099
+  piratelords trade enhancements.esp not installed (should be before merged objects.esp @ pos 735) | mlox line: 29445
+  pte - bc patch.esp not installed (should be after merged objects.esp @ pos 735) | mlox line: 29445
+  poorly placed object fix*<ver>.esm not installed (should be after bloodmoon.esm @ pos 3) | mlox line: 29563
+  propylons1.1.esp not installed (should be after master_index.esp @ pos 370) | mlox line: 30028
+  clean ascadian styles.esp not installed (should be before provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 30115
+  suran waterfront 5.0.esp not installed (should be after provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 30121
+  suran waterfront v-5.1.esp not installed (should be after provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 30125
+  quick character creation.esp not installed (should be after quest voice greetings.esp @ pos 79) | mlox line: 30251
+  hold it.esp not installed (should be before rr_holamayan_eng.esp @ pos 135) | mlox line: 31645
+  rr_holamayan_1c.esp not installed (should be after rr_holamayan_eng.esp @ pos 135) | mlox line: 31645
+  seasons.esm not installed (should be after morrowind.esm @ pos 1) | mlox line: 32275
+  sse_nom.esp not installed (should be after sotha sil expanded.esp @ pos 659) | mlox line: 33649
+  stinkers.esp not installed (should be after lgnpc_aldruhn.esp @ pos 136) | mlox line: 34571
+  stinkers + lgnpc ald ruhn patch.esp not installed (should be after lgnpc_aldruhn.esp @ pos 136) | mlox line: 34740
+  stinkers be + lgnpc ald ruhn patch.esp not installed (should be after lgnpc_aldruhn.esp @ pos 136) | mlox line: 34748
+  ring_teleport v3_tealpanda.esp not installed (should be after master_index.esp @ pos 370) | mlox line: 35854
+  texture fix.esm not installed (should be after morrowind.esm @ pos 1) | mlox line: 36018
+  texture fix <ver>.esm not installed (should be after morrowind.esm @ pos 1) | mlox line: 36022
+  texture fix -tr -2.0.esm not installed (should be after tr_mainland.esm @ pos 22) | mlox line: 36090
+  loch_cliffs_of_fjalding.esp not installed (should be after thirsk expanded.esp @ pos 515) | mlox line: 36389
+  loch_felsaad_revamped.esp not installed (should be after thirsk expanded.esp @ pos 515) | mlox line: 36399
+  sixth house.esp not installed (should be before the tribe unmourned.esp @ pos 613) | mlox line: 36994
+  ucnature.esm not installed (should be after bloodmoon.esm @ pos 3) | mlox line: 37671
+  vality's ai for vurt's ai.esp not installed (should be before provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 38578
+  vality's ascadian isles addon.esp not installed (should be before provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 38649
+  vality's ascadian isles addon (texture fix edit).esp not installed (should be before provincial_bath _shoppe_v1.esp @ pos 549) | mlox line: 38753
+  welcome to the arena! v<ver>.esp not installed (should be after lgnpc_teluvirith.esp @ pos 138) | mlox line: 40364
+  whitesuran2.esp not installed (should be before whitesuran2_patch_vurt.esp @ pos 719) | mlox line: 40709
+  whitesuran2_ppof_patch.esp not installed (should be after whitesuran2_md_edition.esp @ pos 137) | mlox line: 40719
+  wrye patches a1.esp not installed (should be after lefemmarmor.esp @ pos 371) | mlox line: 41256
+  wrye patches w.esp not installed (should be after areaeffectarrows.esp @ pos 369) | mlox line: 41394
+  wrye travel exp.esp not installed (should be after master_index.esp @ pos 370) | mlox line: 41483
+
+
+================================================================================
+ALL RELEVANT RULE BLOCKS (detailed)
+================================================================================
+
+--- NEARSTART [mlox_base (root)] (line 47) ---
+Installed plugins in this rule: morrowind.esm, tribunal.esm, bloodmoon.esm, bloodmoon rebalance.esp, tribunal rebalance.esp
+[NearStart]
+Morrowind.esm
+Tribunal.esm
+Bloodmoon.esm
+gr_ScriptImprovements.esm
+gr_ScriptImprovements.esp
+arvisrend - fixes - books.ESP
+arvisrend - fixes - dialogue.ESP
+arvisrend - fixes - objects (no shadows).ESP
+arvisrend - fixes - objects.ESP
+arvisrend - fixes - persistent corpses.ESP
+arvisrend - fixes - scripts.ESP
+Clean_bloodmoonpatch_05.esp
+Hold it - replacer*.esp
+GFM_6.3.2_1C.esp
+Wares_*.esp
+TR_*hotfix*.esp
+Walkers of Morrowind.esp
+Unofficial Morrowind Official Plugins Patched.ESP
+Bloodmoon Rebalance.esp
+tribunal rebalance.ESP
+Morrowind Content Restoration - Merged.esp
+MWCMD_SkyDiversity.esm
+Texture Fix*.esp
+Better Clothes*.esp
+Silgrad*.esp
+ab01GOTYpatch.esp
+LAL.esp
+Mr Cellophane's Lovers and Legends*.esp
+MAO_Vanilla.esp
+MAO_Regions.esp
+MAO_Creatures.esp
+MAO_Containers.esp
+Key Namer*.esp
+PotionSorter*.esp
+Book Jackets - Morrowind.esp
+Book Jackets - Tribunal.esp
+Book Jackets - Tribunal.esp
+Antares Big Mod <VER>?.esp ; '?' because version 7.63 ( the latest ) has an erroneous space at the end of the file name (Pharis)
+Patch for Purists - Book Typos.ESP
+Patch for Purists - Semi-Purist Fixes.ESP
+Half11 misc mods + anticheese.ESP
+Morrowind Anti-Cheese.ESP
+Ownership Overhaul.esp
+Ownership Overhaul.esm
+
+--- ORDER [mlox_base (root)] (line 93) ---
+Installed plugins in this rule: morrowind.esm, tribunal.esm, bloodmoon.esm
+[Order]
+Morrowind.esm
+Tribunal.esm
+Bloodmoon.esm
+
+--- NEAREND [mlox_base (root)] (line 98) ---
+Installed plugins in this rule: merged objects.esp
+[NearEnd]
+Merged Objects.esp
+Merged Lands.esp
+Mashed Lists.esp
+multipatch.esp
+Beautiful cities of Morrowind.ESP
+Interior exterior flag reset.esp
+BCOM_pathgrid_reset.ESP
+BTBGI Loot Patch*.ESP
+Morrowind Crafting 2*.esp
+Morrowind Crafting Equipment.esp
+Morrowind Crafting Houses.esp
+Book Rotate - Expanded.esp
+mwse_ItemRotate*.esp
+mwse_Containers*.esp
+InventoryHelpers*.esp
+horationpcenhanced*.esp
+npce_mwse_patch.esp
+Third Person Crosshair.esp
+Ownership Indicator*.esp
+Open Mournhold*.esp
+XE Sky Variations*.esp
+abotXEdof*.esp
+Decorator*.esp
+xe_placement*.esp
+Close Inspection*.esp
+mel_teleportPlugin*.esp
+MAO_Voice.esp
+MAO_PCSound.esp
+MAO_PCVoice.esp
+MAO_ScriptExtender*.esp
+MAO_PDragon.esp
+ab01PCvoice*.esp
+MEN_Combat.esp
+MEN_lockBash.esp
+lin_lockBashBeta.esp
+abotMoreTraps.esp
+abotAlt.esp
+abotHideCorpse.esp
+Atmospheric Plazas - IlluWind.esp
+Atmospheric Plazas - WG.esp
+Atmospheric Plazas.esp
+True_Lights_And_Darkness*.esp
+TLAD*.esp
+Caverns Overhaul.esp
+Go To Jail*.esp
+ab01gameplay*.esp
+abotCityLanterns.esp
+ab01UnderSkar.esp
+NPC_Commands*.esp
+MEN_Combat_merged.esp
+NOM3*.esp
+RoHT NoM Addon.esp
+Owned Beds NOM.esp
+TR NoM-style Bed Renting.esp
+TR Improved Inns Add-on for NoM.esp
+YAJAN.esp
+Mixed Cantons of Vivec.esp
+Glass Domes of Vivec.esp
+No-Frills Open Vivec*.esp
+Magicka of the Third Era.esp
+fogpatch.esp
+Piratelords Trade Enhancements.esp
+NOM <VER>.esp
+GUARD-Remover.esp ; ( Ref: "Advanced GUARDS IV.doc" )
+MW Containers Animated exp.esp ; ( Ref: "aceg_readme.txt" )
+AC_Updater.esp ; ( Ref: "AC_Optimized_Readme.txt" )
+LBS_addon_hvy_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_Hvy_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_lt_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_lt_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_reg_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_reg_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+Lights 300 v5.esp ; ( Ref: "readme_Lights 300 v4.3.txt" )
+Lights 300 v5 + DBL.esp ; Dwemer Blinking Lights (q.v.) version
+TLM - Ambient Light + Fog Update.esp ; ( Ref: "TLM - ~Readme.htm" )
+
+--- ORDER [mlox_base (root)] (line 175) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Merged Objects.esp
+Merged Lands.esp
+
+;;Danae: catch-all warning, removing all GMST warnings
+
+--- NOTE [mlox_base (root)] (line 219) ---
+Installed plugins in this rule: vurt's corals.esp, vurt's groundcover - bc, ai, wg, gl.esp, vurt's groundcover - reeds.esp, vurt's groundcover - solstheim.esp, vurt's groundcover - the ashlands.esp
+[Note]
+!!! Groundcover plugins should not be enabled. For MGE XE they should be used only in the distant land
+!!! generation wizard, and for OpenMW they should be added to your 'openmw.cfg' on a "grouncover=" line.
+!!! Select only one plugin per region.
+NoM_Grass FotG+FF.esp
+Ozzy's Grass*.esp
+PC_Stirk_Grass.esp
+ReBirthGrass.esp
+Grass AC.esp
+Grass AI.esp
+Grass AL.esp
+Grass BC.esp
+Grass Beta_Ascadian Isles.esp
+Grass Beta_Bitter Coast.esp
+Grass Beta_Grazelands.esp
+Grass Beta_Tamriel rebuilt.esp
+Grass Beta_West Gash.esp
+Grass Bloodmoon.esp
+Grass GL.esp
+Grass TR*.esp
+Grass Vanilla 1.esp
+Grass Vanilla 2.esp
+Grass WG.esp
+Grass_AC&S.esp
+Grass_Ascadian Isles.esp
+Grass_Bitter Coast.esp
+Grass_Elnagor.esp
+Grass_Grazelands.esp
+Grass_West Gash.esp
+Grass_M4Ash_Knots.esp
+Grass_Mainland_Knots.esp
+Grass_Map4v1_Knots.esp
+Grass_Tamriel Rebuilt.esp
+Grass_TR_TI&M.esp
+AesAdGrass_TR_??.esp
+AesGrass_TR_??.esp
+Rem_TR_AT.esp
+AesAdGrass_TRp_??.esp
+AesGrass_TRp_??.esp
+AesAdGrass_??.esp
+AesGrass_??.esp
+GrassZ10.esp
+Grass_HOTV-STOTSP.esp
+Grass TR Custom.esp
+Grass TRp Custom.esp
+Rem_??.esp
+Rem_LoC?.esp
+Rem_Solstheim.esp
+Rem-TOTSP.esp
+Rem_??_TR.esp
+Rem_TRp_??.esp
+Sky_Main_Grass.esp
+Vurt's Corals.esp
+Vurt's Groundcover - BC, AI, WG, GL.esp
+Vurt's Groundcover - Reeds.esp
+Vurt's Groundcover - Solstheim.esp
+Vurt's Groundcover - The Ashlands.esp
+SGOTN_Aesthesia.esp
+SGOTN_Remiros.esp
+VSW-Rem-Anthology Solstheim.esp
+Rem_GL - OAAB Landscape.esp
+Gotn_Ryt_Full_Grass.esp
+Gotn_Grass_Rem_AC.esp
+Gotn_Grass_Rem_SH.esp
+Gotn_Grass_Rem_WG.esp
+Gotn_Grass_Ryt_AC.esp
+Gotn_Grass_Ryt_Cliff.esp
+Gotn_Grass_Ryt_Rem_Full.esp
+Gotn_Grass_Ryt_SH.esp
+Gotn_Grass_Ryt_WG.esp
+KN_Rem_Lokken_Grass.esp
+KN_Rem_TelMorgana_Grass.esp
+KN_Rem_BattleRite_Grass.esp
+KN_Rem_AC.esp
+KN_Rem_SheogoradGOTN_Grass.esp
+Grass rebirth 1.esp
+Grass rebirth 2.esp
+Grass for Morrowind Rebirth 4.7.1.esp
+ReBirthGrassv02.esp
+hm-grass-mainland-GROUNDCOVER.esp
+hm-grass-vvardenfell-GROUNDCOVER.esp
+hm-grass-bcom-GROUNDCOVER.esp
+Grass GL_Trackless GL.esp
+Rem_GL_Trackless_GL.ESP
+GrassRebirth1.esp
+GrassRebirth2.esp
+Grass-TR.esp
+Grass1.esp
+Grass2.esp
+Grass3.esp
+(DC) Morrowind Rebirth Grass.esp
+Legend_of_Chemua_Grass.esp
+Grass_Arktwend.esp
+Grass_DBA.esp
+Grass_MA_RoK.esp
+Grass_SOP.esp
+lush_synthesis_*.esp
+Rem_AC_No_Sheogorad.esp
+Rem_AL_RMR+Kogoruhn Expanded.esp
+Rem_WG - StoneWood Pass.esp
+AesAdGrass_AC - No Sheogorad.esp
+AesAdGrass_GL_Trackless.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Plugins using Deprecated Leveled List Functions on Bethsoft lists
+
+--- CONFLICT [mlox_base (root)] (line 373) ---
+Installed plugins in this rule: merged objects.esp
+[Conflict]
+These plugins all contain merged levelled lists by default, TES3Merge is recommended for merging levelled lists.
+Merged Objects.esp
+multipatch.esp
+Mashed Lists.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @112 Vivec Replacement 1.02 [Szazmyrr3]
+
+--- ORDER [mlox_base (root)] (line 1546) ---
+Installed plugins in this rule: merged objects.esp
+[Order] ; If you're using Merged Objects, run the updater after merging objects and load the AC_Updater.esp last. ( Ref: "AC_Optimized_Readme.txt" )
+Merged Objects.esp
+AC_Updater.esp
+
+--- CONFLICT [mlox_base (root)] (line 2032) ---
+Installed plugins in this rule: areaeffectarrows.esp, areaeffectarrows.esp
+[Conflict]
+Use only one of these plugins.
+"AreaEffectArrows.esp" is the original plugin from Bethesda.
+"Area Effect Arrows.esp" from Particle_Arrow_Replacer_v30 adds particle effects.
+"AreaEffectArrows XB Edition.esp" by Xeth-Ban makes the plugin harder to abuse.
+"Area Effect Projectiles.esp" & 'Area Effect Projectiles (PAR Edit).esp' are BTB's edited versions.
+"CleanAreaEffectArrows.esp" are from "Official Plugins Fixes 1.1" by michael163377
+"[Official]Area Effect Arrows.esp" is WH-Reaper's cleaned version of Bethesda's original.
+AreaEffectArrows.esp
+AreaEffectArrows XB Edition.esp
+Area Effect Arrows.esp
+Area Effect Projectiles.esp
+Area Effect Projectiles (PAR Edit).esp
+CleanAreaEffectArrows.esp
+
+--- REQUIRES [mlox_base (root)] (line 2639) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Requires]
+( Ref: "AshVampiresReplacer_Readme.txt" )
+AshVampiresReplacer_TTU.ESP
+The Tribe Unmourned.esp
+
+--- ORDER [mlox_base (root)] (line 2655) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Order]
+The Tribe Unmourned.esp
+AshVampiresReplacer_TTU.ESP
+
+--- ORDER [mlox_base (root)] (line 3011) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Clean Official Plugins v1.1.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;;"Official Mods 5.0" by Deathbliss
+
+--- ORDER [mlox_base (root)] (line 3020) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+OfficialMods_v5.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;;"Official 2002 Mods" by Lycianzer
+
+--- ORDER [mlox_base (root)] (line 3029) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Official_2002_Mods.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;Ghostnull's version of Area Effect Arrows
+
+--- ORDER [mlox_base (root)] (line 3086) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Official_2002_Mods.esp
+OfficialMods_v5.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+--- ORDER [mlox_base (root)] (line 3452) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas.esp
+
+--- ORDER [mlox_base (root)] (line 3456) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas - IlluWind.esp
+
+--- ORDER [mlox_base (root)] (line 3460) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas - WG.esp
+
+;; The Lighting Mod
+
+--- CONFLICT [mlox_base (root)] (line 3529) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+You should use AtmosphericSoundEffects-3.0-Tribunal.esp instead.
+( Ref: "readme_ase30.htm")
+AtmosphericSoundEffects-3.0.esp
+Tribunal.esm
+
+; Unsure if TXT file quoted comes with the download.
+; TBM.esp is for those with Bloodmoon but not Tribunal.
+; Dragon32.
+
+--- CONFLICT [mlox_base (root)] (line 3538) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+You should use "AtmosphericSoundEffects-3.0-Tribunal.esp" instead.
+(Ref. AtmosphericSoundEffects-3.0-TBM.esp.txt )
+AtmosphericSoundEffects-3.0-TBM.esp
+Tribunal.esm
+
+;;Dragon32: Just spotted some Firemoth cells in the ASE plugins; think these are needed
+
+--- ORDER [mlox_base (root)] (line 5572) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order];;Dragon32: checked with TESPCD
+Better Morrowind Armor.esp
+Snow Prince Armor Redux.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Better Music System 1.9.1 [Xiran]
+
+--- CONFLICT [mlox_base (root)] (line 5736) ---
+Installed plugins in this rule: better robes.esp
+[Conflict] ; ( Ref: "Better Robes ENG-42773-0-3-1.7z\ReadMe.txt" )
+If you want to use Moranar's "Better Robes" with "Ice NioLiv Robe Replacer" or "CanadianIce Robe Replacer" just don't activate 'Better Robes.esp'.
+Better Robes.ESP
+
+--- ORDER [mlox_base (root)] (line 5778) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+UFR_v3dot2.esp
+
+;; patch for Animated Morrowind by Spirithawke
+
+--- ORDER [mlox_base (root)] (line 5806) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+Better Robes_v0.3.1 Patch.esp
+
+--- CONFLICT [mlox_base (root)] (line 6175) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict] ; reported by Amenophis
+"The BlackMill" normally conflicts with "Tamriel Rebuilt", but abot has created a version that is compatible.
+Download "The Black Mill 1.11 fixed - moved - NOMified" from Morrowind Modding History - ( http://mw.modhistory.com/download-4-12317 )
+You must have "The BlackMill" already installed, then replace 'TheBlackMill11.esp' with 'TheBlackMill11FMN.esp'.
+TR_Mainland.esm
+TheBlackMill11.esp
+
+--- CONFLICT [mlox_base (root)] (line 6188) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+"TheBlackMill11FMN" (abot's moved Black Mill) has a landmass conflict with "Tamriel Rebuilt" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry 'from TheBlackMill11FMN.esp' in Enchanted Editor for that cell to fix the conflict.
+TR_Mainland.esm
+TheBlackMill11FMN.esp
+
+;;"Necessities of Morrowind" need to be loaded after 'TheBlackMill11fixedtransposedNOMified.esp'
+;; ( Ref: TheBlackMill11FMN - Readme.txt )
+
+--- CONFLICT [mlox_base (root)] (line 6455) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict] ; ( Ref: "blood_gore_manual.htm")
+Use 'Blood and Gore Morrowind alone add-on.esp' only if you do NOT have Tribunal, otherwise use Blood and Gore Morrowind-Tribunal add-on.esp'.
+Blood and Gore Morrowind alone add-on.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (root)] (line 6610) ---
+Installed plugins in this rule: patch for purists.esm
+[Conflict]
+Made obsolete by "Patch for Purists".
+BloodMoon-FIX.esm
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Bloodmoon Landscape Overhaul 1.1 [Slartibartfast]
+
+--- ORDER [mlox_base (root)] (line 6618) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Bloodmoon Landscape Overhaul <VER>.esm
+BT_Whitewolf_2_0.esm
+
+--- ORDER [mlox_base (root)] (line 6904) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Book Rotate.esm
+Book Rotate - Tribunal v5.3.esp
+Book Rotate - Bloodmoon v5.3.esp
+
+--- ORDER [mlox_base (root)] (line 7427) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+BTB - Equipment.esp
+
+;;"Unique Jewelry And Accessories UJA No Ench Version Load Before BTB - Equipment"
+;; ( Ref: "BTBGI - MGSO Compatability V1.5-43522-1-5.rar\Readme.txt" )
+;;See also Order rules for Unique Finery in the rules for Unique Jewelry and Accessories by Tealpanda, they match this. Which is nice.
+
+--- CONFLICT [mlox_base (root)] (line 7630) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Conflict] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+"Building Up Uvirith's Legacy" replaces Acheron's "Building Up Uvirith's Grave", you should not run both plugins.
+Building Up Uvirith's Grave 1.1.esp
+Building Up Uvirith's Legacy1.1.ESP
+
+--- ORDER [mlox_base (root)] (line 7635) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+Building Up Uvirith's Legacy1.1.ESP
+BUUG Alchemy- Bloodmoon.esp
+BUUG Alchemy- Tribunal.esp
+
+--- CONFLICT [mlox_base (root)] (line 8029) ---
+Installed plugins in this rule: skiptutorial1.0.esp
+[Conflict]
+All of the following plugins affect the player character generation (CharGen) process and so they will likely conflict with each other. You should only use one CharGen mod.
+altbegin.esp
+altbegin 2.1(nioliv).esp
+altbegin 2.1.esp
+altbegin 2.2(nioliv).esp
+altbegin 2.2.esp
+Alternate Beginnings 2.esp
+Alternate_Beginnings.esp
+Alternate_Beginnings__Simons_fix.esp
+AltStart_v3.esp
+BC altbegin 2.1(nioliv).esp
+BC altbegin 2.1.esp
+BC altbegin 2.2(nioliv).esp
+BC altbegin 2.2.esp
+bloodmoonchargen<VER>.ESP
+Character Maker (qs).esp
+Character Maker.esp
+CharGen_Revamped_v14.esp
+Chargen_Revamped_v2_1.esp
+Chargen_Revamped_v2_3.esp
+Clean altbegin.esp
+Clean Chargen_Revamped_v2_3.esp
+Clean Royal Chargen.esp
+ComprehensiveChargen.esp
+Immersive Chargen.esp
+Immersive Chargen - CM.esp
+PrivateersHold.esp
+Quick Char.esp
+Quick Char (Timescale Edit).esp
+QuickChar.esp
+QuickCharTR.esp
+SilentCharGen.esp
+SkipTutorial1.0.esp
+Tutorial Disable.esp
+ZAS1.esp
+Quick Char (Necro Timescale6 Edit).esp
+Quick Char (Necro Edit).esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @CharGen Revamped 1.4 [gman21]
+
+--- ORDER [mlox_base (root)] (line 8863) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Merged Objects.esp
+Creatures Merged Objects Fix.esp
+
+--- CONFLICT [mlox_base (root)] (line 9169) ---
+Installed plugins in this rule: daggerfall collection ver 1.1.esp, daggerfall collection ver 1.1.esp
+[Conflict]
+Use only one:
+Daggerfall Collection Ver 1.0.esp - If you only have Morrowind
+Daggerfall Collection Ver 1.1.esp - If you have both expansions.
+DaggerfallBooks.esp - If you use russian version of Morrowind only.
+( Ref: readme_DaggerfallBookCollection.doc)
+Daggerfall Collection Ver 1.1.esp
+Daggerfall Collection Ver 1.0.esp
+DaggerfallBooks.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dagon Fel Mill 1.8 [Thondur]
+
+--- ORDER [mlox_base (root)] (line 9261) ---
+Installed plugins in this rule: bloodmoon.esm, gdr_masterfile.esm
+[Order]
+Bloodmoon.esm
+GDR_MasterFile.esm
+;;DNGDR
+
+;;Dragon32: The NoM compatible version was dropped from 1.2. Still including the wild card in the rules here. NoM plugin-specific ones moved to end.
+
+--- CONFLICT [mlox_base (root)] (line 9567) ---
+Installed plugins in this rule: expansion delay.esp
+[Conflict]
+All these mods perform a similar function: delaying the Dark Brotherhood attacks:
+Assassin Ambush*.ESP - hollaajith's "Assassin Ambush"
+DB_Attack_Mod.esp - AVENGER's original "Delayed Dark Brotherhood Attack Add-On".
+DB_Attack_Mod.esp - The same plugin name is used by Kir's update to version 2 of Avenger's plugin, optimising its scripts.
+DB_Attack_Mod_Jeoshua.esp - Jeoshua's version of AVENGER'S postponed Dark Brotherhood attack
+DB_Attack_Mod3.esp - Hellwolve's update of version 3 of Avenger's plugin adding an additional condition.
+db_attack_fixed.esp - Xiran's "Dark Brotherhood Attacks Fixed" changes the Dark Brotherhood attacks to begin only when the Morrowind main quest is completed.
+DBAttack Tweaked*.esp - hollaajith's "DBAttack Tweaked" changes the Dark Brotherhood attacks to occur based on guild standings, reputation and level; optionally allows safe places to sleep. Also replaces lower level assassins armor.
+ddb.esp - etmorrowindb's "Delayed Dark Brotherhood attacks" delays the attacks based on reputation. Can also damage the player before they wake up.
+Murderous Dreams.esp & Murderous Dreams_Safe.esp - Avelon's "Murderous Dreams" delays the attacks based on player level and reputation. It makes other changes too.
+DM_DB Armor Replacer-ExpDDBA.esp & DM_DB Armor Replacer-ExpRanksDDBA.esp - Dimitri Mazieres' "Dark Brotherhood Armor Replacer" includes DDBA variants that delay the Dark Brotherhood attacks.
+Increased DB Delayed Attacks Patch.esp - Jac's "Increased Dark Brotherhood Attacks", based on Kir's modification.
+Refer to Gluby's guide, linked below and the plugin's readmes and decide which plugin you wish to use.
+( Ref: http://www.mwmythicmods.com/Gluby/Gluby_DarkBrotherhood_Mods.htm )
+Assassin Ambush - Easy.ESP
+Assassin Ambush.ESP
+DB_Attack_Mod.esp
+DB_Attack_Mod_Jeoshua.esp
+DB_Attack_Mod3.esp
+db_attack_fixed.esp
+DBAttack Tweaked <VER>-Easy.esp
+DBAttack Tweaked <VER>.esp
+ddb.esp
+Murderous Dreams.esp
+Murderous Dreams_Safe.esp
+DM_DB Armor Replacer-ExpDDBA.esp
+DM_DB Armor Replacer-ExpRanksDDBA.esp
+Increased DB Delayed Attacks Patch.esp
+Expansion Delay.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dark Ebonheart 1.60 [Chris M.]
+
+;; "Conflicts with Better Bodies[...]. It should be loaded before better bodies or it'll cause some npcs to have the default blocky body."
+
+--- ORDER [mlox_base (root)] (line 9602) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Dark Ebonheart.esp
+Better Bodies.esp
+
+--- ORDER [mlox_base (root)] (line 9685) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order]
+Building Up Uvirith's Legacy1.1.ESP
+Dark Uvirith Exterior BuUG 1.0.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dave Humphrey's Furniture Mod 2.01 [Dave Humphrey]
+
+--- CONFLICT [mlox_base (root)] (line 11077) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+Use "Dynamic Leveling 1.1 Beta ( Bloodmoon ).esp" instead, it supports characters who are werewolves.
+Dynamic Leveling 1.1 Beta.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (root)] (line 12588) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Better Bodies.esp
+DN_1st_Person_bodies.esp
+
+--- ORDER [mlox_base (root)] (line 12592) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Better Bodies.esp
+DN_1st_Person_bodies-AS.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Fishing Academy Mod 2.54 [MADMAX]
+
+--- CONFLICT [mlox_base (root)] (line 13068) ---
+Installed plugins in this rule: patch for purists.esm
+[Conflict]
+Patch for Purist already fixed this.
+ALL Brittlewind fix.esp
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Galsiah's Character Development (GCD) v1.08 AzuMite Edit [AzuMite]
+
+--- REQUIRES [mlox_base (root)] (line 13235) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+( Ref: "Ghostgate readme.txt" )
+Clean Ghostgate COM.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (root)] (line 14405) ---
+Installed plugins in this rule: master_index.esp
+[Order] ; ( Ref: readme_Great House Dagoth.txt )
+master_index.esp
+Great House Dagoth ( Master Index Compatibility ).esp
+
+--- CONFLICT [mlox_base (root)] (line 14714) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsTribunal.esp' should be used if you only have Tribunal.
+abotGuarsTribunal.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (root)] (line 14719) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsBloodmoon.esp' should be used if you only have Bloodmoon.
+abotGuarsBloodmoon.esp
+Tribunal.esm
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Guide to... replacer [Stalker]
+
+--- ORDER [mlox_base (root)] (line 15884) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul - Lefty.ESP
+Snow Prince Armor Redux.ESP
+
+--- ORDER [mlox_base (root)] (line 15888) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul.ESP
+Snow Prince Armor Redux.ESP
+
+;;Complete Armour Joints
+
+--- ORDER [mlox_base (root)] (line 15922) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul - Lefty.ESP
+Snow Prince Armor Redux.ESP
+
+--- ORDER [mlox_base (root)] (line 15926) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul.ESP
+Snow Prince Armor Redux.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Homes to Let [Princess Stomper]
+
+;;Dragon32: believe "Xia's Imported Silk Dresses" mentioned in readme is "Silk Dragon Imports" by Xiamara
+
+--- ORDER [mlox_base (root)] (line 17091) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+Index fix.esp
+
+;;all the other mods with the Master Index plugin included
+
+--- ORDER [mlox_base (root)] (line 17509) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order]
+Building Up Uvirith's Legacy1.1.ESP		;Building Up Uvirith's Legacy [Artimis Fowl the 3rd]
+Join All Houses.esp
+
+--- ORDER [mlox_base (root)] (line 18898) ---
+Installed plugins in this rule: lgnpc_teluvirith.esp
+[Order]
+LGNPC_NoLore.esp
+LGNPC_TelUvirith.esp
+
+--- ORDER [mlox_base (root)] (line 19081) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order]
+Thirsk Expanded.esp
+LG_BM_Thirsk_Ex_patch.ESP
+
+--- CONFLICT [mlox_base (root)] (line 19209) ---
+Installed plugins in this rule: lgnpc_seydaneen.esp
+[Conflict]
+Use only one version of LGNPC Seyda Neen.
+LGNPC_SeydaNeen_OM.esp
+LGNPC_SeydaNeen_Lt.esp
+Lgnpc_SN.esp
+LGNPC_SeydaNeen.esp
+LGNPC Gowns.esp
+
+--- CONFLICT [mlox_base (root)] (line 19233) ---
+Installed plugins in this rule: lgnpc_suran.esp
+[Conflict]
+Use only one version of LGNPC Suran.
+LGNPC_Suran.esp
+LGNPC_Suran_Lt.esp
+
+--- CONFLICT [mlox_base (root)] (line 19238) ---
+Installed plugins in this rule: lgnpc_ebonheart.esp
+[Conflict]
+Use only one version of LGNPC Ebonheart.
+LGNPC_Ebonheart.esp
+LGNPC_Ebonheart_Lt.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Librarian [Nicholiathan]
+
+--- REQUIRES [mlox_base (root)] (line 20141) ---
+Installed plugins in this rule: tribunal.esm
+[Requires] ; ( Ref: "lisezmoi_luminosité Élementaire1.1tr.txt" )
+luminosité elementaire1.1tr.esp
+Tribunal.esm
+
+;:Dragon32: MGEF 3; if someone's loaded the No Shield Effect mod then that has more of an immediate effect than the De-Enhancer.
+
+--- ORDER [mlox_base (root)] (line 21176) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order] ; Dragon32: Not sure about this. Just going on Last Modified Times for the two plugins. Version of AEA in Marksman Mod is earlier than newarrows.esp, Nothing in readme
+AreaEffectArrows.esp
+newarrows.esp
+
+--- ORDER [mlox_base (root)] (line 21180) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+newarrowsLITE.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Marksman Overhaul 1.0 [Xenn]
+
+--- ORDER [mlox_base (root)] (line 21232) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order] ; Provincial Bath Shoppe (Korana)
+ValityAIMod_VurtTrees.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- ORDER [mlox_base (root)] (line 21287) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+DXM_masterindex_journalfix.esp
+
+; Dragon32: Master Index plugin included in Wilderness mod, OfficialMods_v5 and
+; Official Plugins v1.0
+
+--- CONFLICT [mlox_base (root)] (line 21399) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Conflict] ; ( Ref: "MNC_Ald-ruhn_ v1.1_EV.txt" )
+"Children of Morrowind" by Emma conflicts with "Mercarryn's New Cities: Ald'ruhn" as it adds a target board and a couple of children outside Ald'ruhn's west wall, and it places a playground to the city's south eastern corner.
+With MNC: Ald'ruhn active, the target board will float in the air above Daynes Redothril's House while the children are standing under said house. The playground will be buried by Ratena Dresertani's House.
+MNC_Ald-ruhn_ v1.1_EV.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (root)] (line 24315) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Order]
+LeFemmArmor.esp
+MW Containers Animated + LeFemmArmor.esp
+
+--- ORDER [mlox_base (root)] (line 25540) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Morrowind Rebirth [Main].ESP
+DN-GDRv<VER>-Rebirth.esp
+Better Bodies.esp
+
+--- REQUIRES [mlox_base (root)] (line 25771) ---
+Installed plugins in this rule: mtc.esp
+[Requires]
+( Ref: "Morrowind trading cards.txt" )
+MTC-no buff.esp
+MTC.esp
+
+;;Dragon32: Checked with TESPCD
+
+--- ORDER [mlox_base (root)] (line 25777) ---
+Installed plugins in this rule: mtc.esp
+[Order]
+MTC.esp
+MTC-no buff.esp
+
+--- REQUIRES [mlox_base (root)] (line 25781) ---
+Installed plugins in this rule: mtc.esp
+[Requires]
+"[MTC-CoMaddon.esp] will not work without Children of Morrowind, by Emma."
+( Ref: "Morrowind trading cards.txt" )
+MTC-CoMaddon.esp
+MTC.esp
+
+--- ORDER [mlox_base (root)] (line 25787) ---
+Installed plugins in this rule: mtc.esp
+[Order]
+MTC.esp
+MTC-CoMaddon.esp
+
+--- ORDER [mlox_base (root)] (line 25858) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+MRM.esm
+
+--- CONFLICT [mlox_base (root)] (line 27359) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Conflict]
+"It doesn't work well with [...] Children Of Morrowind."
+( Ref: New_Seyda_Neen_1.6.rar\Readme.doc)
+New Seyda Neen <VER>.esp
+MW_Children_1_0.esm
+
+--- CONFLICT [mlox_base (root)] (line 27784) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+Use "HoratioNPCEnhanced12-BM.esp" or use "HoratioNPCEnhanced12-VE.esp" if you have Vampire Embrace.
+( Ref: "readme - NPC Enhanced v12.txt" )
+HoratioNPCEnhanced12-Trib.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (root)] (line 28749) ---
+Installed plugins in this rule: entertainers expanded.esp
+[Conflict]
+Use only one version of the "Entertainers" official plugin.
+entertainers.esp
+Entertainers Expanded.esp
+CleanEntertainers.esp
+
+--- CONFLICT [mlox_base (root)] (line 28764) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Conflict]
+Use only one version of the "LeFemm Armor" official plugin.
+LeFemmArmor.esp
+
+--- CONFLICT [mlox_base (root)] (line 28769) ---
+Installed plugins in this rule: master_index.esp
+[Conflict]
+Use only one version of the "Master Index" official plugin.
+master_index.esp
+Master Index Naturalized.esp
+MasterIndexRedux.esp
+CleanMasterIndex.esp
+MasterIndex.esp
+
+--- ORDER [mlox_base (root)] (line 29047) ---
+Installed plugins in this rule: sotha sil expanded.esp
+[Order]
+Sotha Sil Expanded.ESP
+Our Lady's Solace - SSE Add-on.esp
+
+--- ORDER [mlox_base (root)] (line 29099) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+AEA-Compatibility.esp
+
+--- REQUIRES [mlox_base (root)] (line 29419) ---
+Installed plugins in this rule: bloodmoon.esm
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_FreeArrows.esp
+Bloodmoon.esm
+
+--- REQUIRES [mlox_base (root)] (line 29424) ---
+Installed plugins in this rule: bloodmoon.esm
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_NoFreebies.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (root)] (line 29445) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Piratelords Trade Enhancements.esp
+Merged Objects.esp
+PTE - BC Patch.esp
+
+--- ORDER [mlox_base (root)] (line 29563) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Poorly Placed Object Fix*<VER>.esm
+
+--- ORDER [mlox_base (root)] (line 30028) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+propylons1.1.esp
+
+--- REQUIRES [mlox_base (root)] (line 30103) ---
+Installed plugins in this rule: tamriel_data.esm
+[Requires]
+"Make sure to have [...] Tamriel_Data [...] installed [to use "Province: Cyrodiil"]"
+Download "Tamriel_Data" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/
+( Ref: http://www.nexusmods.com/morrowind/mods/44922/ )
+PC_Stirk_v<VER>.ESP
+Tamriel_Data.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Provincial Bath Shoppe 1.0 [Korana]
+
+; both of the plugins modify Pelagiad (0, -7) and Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+--- ORDER [mlox_base (root)] (line 30115) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Clean Ascadian Styles.esp
+Provincial_Bath _Shoppe_v1.esp
+
+; both of the plugins modify Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+--- ORDER [mlox_base (root)] (line 30121) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Provincial_Bath _Shoppe_v1.esp
+Suran Waterfront 5.0.esp
+
+--- ORDER [mlox_base (root)] (line 30125) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Provincial_Bath _Shoppe_v1.esp
+Suran Waterfront V-5.1.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Pursuit Enhanced 1.2.4 [Yacoby]
+
+--- REQUIRES [mlox_base (root)] (line 30217) ---
+Installed plugins in this rule: tr_mainland.esm
+[Requires]
+"If you have Tamriel Rebuilt installed, use QuickCharTR.esp."
+( Ref: "Quick Char.txt" )
+QuickCharTR.esp
+TR_Mainland.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Quorn Resource Integration 1.11 [Melchior Dahrk]
+
+--- ORDER [mlox_base (root)] (line 30251) ---
+Installed plugins in this rule: quest voice greetings.esp
+[Order]
+Quest Voice Greetings.ESP
+Quick Character Creation.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Race/Birthsign Remix [paulkdad]
+
+;;Load the specific race-affecting mod after WGI
+
+--- REQUIRES [mlox_base (root)] (line 30525) ---
+Installed plugins in this rule: rf - bethesda furniture.esp, rf - furniture shop.esm
+[Requires]
+( Ref: "Readme - Real Furniture.txt" )
+RF - Bethesda Furniture.esp
+RF - Furniture shop.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Dongles Delights 1.0 [Dongle & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in this mod, a float in the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+--- ORDER [mlox_base (root)] (line 30534) ---
+Installed plugins in this rule: rf- dongle's delights.esp, rf - bethesda furniture.esp
+[Order]
+RF- Dongle's Delights.esp
+RF - Bethesda Furniture.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Lady E's Extravaganza [Lady E & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in Dongle's Delights, a float in this one and the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+--- ORDER [mlox_base (root)] (line 30542) ---
+Installed plugins in this rule: rf- dongle's delights.esp, rf - lady e's extravaganza.esp
+[Order]
+RF- Dongle's Delights.esp
+RF - Lady E's Extravaganza.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture and House of Mannequins compatibility [andoreth]
+
+--- CONFLICT [mlox_base (root)] (line 30573) ---
+Installed plugins in this rule: realsignposts.esp
+[Conflict]
+These mods all do the same thing: replace the signposts in Morrowind with alternative signs. You probably only want to enable one of them at a time.
+aru_signs.esp
+DaedricSignposts.esp
+dxm_metallic_signs.esp
+jsc_mod_Wegweiser_DV.esp
+MixedSignposts.esp
+RealSignposts.esp
+SignPosts.esp
+SignpostsRetextured.esp
+Textured_Signs.esp
+WA_Signy_Signposts(!).ESP
+WeatheredSigns.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Time Updating [Fliggerty and Yacoby]
+
+;;Dragon32: for MWSE version requirements see "MWSE (Morrowind Script Extender) [Various]"
+
+--- CONFLICT [mlox_base (root)] (line 30931) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+T.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (root)] (line 30941) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+BM.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (root)] (line 30951) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana.esp
+Bloodmoon.esm
+
+--- REQUIRES [mlox_base (root)] (line 31065) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "Rethan Expansion v2.2 Readme.txt" )
+BAR_RethanExpansion_v2.2.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (root)] (line 31204) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (root)] (line 31209) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - BM.esp
+Tribunal.esm
+
+--- REQUIRES [mlox_base (root)] (line 31214) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Tribunal.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Rings of Level Playing [Princess Stomper]
+
+--- ORDER [mlox_base (root)] (line 31645) ---
+Installed plugins in this rule: rr_holamayan_eng.esp
+[Order]
+Hold It.esp
+RR_Holamayan_Eng.esp
+RR_Holamayan_1C.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @RTS BB2 Argonian Mods 1 - Female Replacers and New Races [redwoodtreesprite]
+
+--- ORDER [mlox_base (root)] (line 32275) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Seasons.esm
+
+--- ORDER [mlox_base (root)] (line 33649) ---
+Installed plugins in this rule: sotha sil expanded.esp
+[Order]
+Sotha Sil Expanded.ESP
+SSE_NOM.ESP
+
+--- CONFLICT [mlox_base (root)] (line 34454) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict]
+"Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp" is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- ORDER [mlox_base (root)] (line 34571) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order] ; Dragon32: Assume still relevant for later versions of LGNPC Ald'Ruhn
+LGNPC_Aldruhn.esp
+Stinkers.esp
+StinkersBE.esp
+
+--- CONFLICT [mlox_base (root)] (line 34653) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+You should use Raveblack's alternative version of Korana's "Provincial Bath Shoppe", download it here:
+( http://morrowind.nexusmods.com/mods/42294 )
+Stinkers 3.0.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- CONFLICT [mlox_base (root)] (line 34659) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+Raveblack's 'Stinkers PBS for v3.esp' is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Provincial_Bath _Shoppe_v1.esp
+Stinkers PBS for v3.esp
+
+--- ORDER [mlox_base (root)] (line 34740) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order]
+LGNPC_Aldruhn.esp
+Stinkers + LGNPC Ald Ruhn Patch.ESP
+
+--- ORDER [mlox_base (root)] (line 34748) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order]
+LGNPC_Aldruhn.esp
+Stinkers BE + LGNPC Ald Ruhn Patch.ESP
+
+--- REQUIRES [mlox_base (root)] (line 34928) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+Suran Extended Family.esp
+MW_Children_1_0.esm
+
+--- REQUIRES [mlox_base (root)] (line 35387) ---
+Installed plugins in this rule: tales of tel branora.esp
+[Requires] ; ( Ref: Tales of Tel Branora Read Me.txt )
+"Tales of Tel Branora" requires Bethesda's official "LeFemm Armor" or any compilation that includes it.
+Tales of Tel Branora.esp
+
+--- ORDER [mlox_base (root)] (line 35408) ---
+Installed plugins in this rule: tamriel_data.esm, tr_mainland.esm
+[Order]
+Tamriel_Data.esm
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (root)] (line 35416) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Do not load Tamriel Rebuilt's old maps ("Map 1 - Telvannis" or "Map 2 - Antediluvian Secrets") with 'TR_Mainland.esm', which contains all previously released "Tamriel Rebuilt" maps.
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (root)] (line 35422) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Conflicts with TR_Mainland.
+( Ref: "TR_Readme.txt" )
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (root)] (line 35482) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict] ; ( Ref: http://forums.nexusmods.com/index.php?/topic/152538-tel-nechim/?p=7720962 )
+Landmass conflict. There is a moved version of Antiscamp's "Tel Nachim" available, download it here:
+( http://www.nexusmods.com/morrowind/mods/43204/ )
+TR_Mainland.esm
+Tel Nechim.esp
+
+--- CONFLICT [mlox_base (root)] (line 35498) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Landmass conflict. You may wish to use Spiffyman's moved version of "Booty Island", download it here:
+( http://www.nexusmods.com/morrowind/mods/39308/ )
+TR_Mainland.esm
+Booty.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tamriel Rebuilt: Census and Excise Links [The "Bloodthirsty" Crustacean]
+
+--- REQUIRES [mlox_base (root)] (line 35745) ---
+Installed plugins in this rule: teamod_teagiving.esp
+[Requires]
+"Tea Giving Add-on" is an add-on to Stuporstar's "The Tea Mod" and not a stand-alone mod.
+( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+TeaMod_<VER>.esp
+
+--- NOTE [mlox_base (root)] (line 35751) ---
+Installed plugins in this rule: teamod_teagiving.esp
+[Note]
+! "All the extra dialogue options [included in the Tea Giving Add-on] have the unfortunate side-effect of slowing all dialogue to a crawl on slower computers."
+! "You can unload [the Tea Giving Add-on] and still enjoy the main Tea Mod if the sharing options are lagging too much."
+! ( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tejón's Gold Weight 1.01 [Tejón]
+
+--- ORDER [mlox_base (root)] (line 35854) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+ring_teleport v3_Tealpanda.esp
+ring_teleport cost_Tealpanda.esp
+
+--- ORDER [mlox_base (root)] (line 36018) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Texture Fix.esm
+
+--- ORDER [mlox_base (root)] (line 36022) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Texture Fix <VER>.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Texture Fix - Balmora Expansion 1.4 [Slartibartfast]
+
+--- ORDER [mlox_base (root)] (line 36090) ---
+Installed plugins in this rule: tr_mainland.esm
+[Order]
+TR_Mainland.esm
+Texture Fix -TR -2.0.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Thescrib_Leather_breton [Ant & Thescrib(Tscrib)]
+
+--- CONFLICT [mlox_base (root)] (line 36377) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Conflict]
+Use only one of these plugins. Use "Thirsk Expanded Family.esp" if you have "Children of Morrowind" installed and want children.
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded.esp
+Thirsk Expanded Family.esp
+
+--- REQUIRES [mlox_base (root)] (line 36383) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+"Thirsk Expanded Family.esp" requires "Children of Morrowind".
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded Family.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (root)] (line 36389) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order] ; "Thirsk [Expanded] first, then Lochnarus [Cliffs Of Fjalding], then Skaal [Forest]. It's a load order issue, because HRM's Thirsk [Expanded] edits some of the same landscape as Lochnarus' Cliff of Fjalding mod.  If his preceeds, then you get that lovely visual quirk of half the cliffs unidirectionally invisible and cut out."
+Thirsk Expanded.esp
+LOCH_Cliffs_Of_Fjalding.esp
+Skaal Forest 1.0.esp
+
+--- ORDER [mlox_base (root)] (line 36399) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order] ; merged version of Lochnarus' mods
+Thirsk Expanded.esp
+LOCH_Felsaad_Revamped.esp
+
+--- CONFLICT [mlox_base (root)] (line 36969) ---
+Installed plugins in this rule: the tribe unmourned.esp, the tribe unmourned.esp
+[Conflict]
+Use only one of these plugins:
+The Tribe Unmourned (GHD).esp - If you use TheMadGod's "Great House Dagoth"
+The Tribe Unmourned.esp - If you do not
+( Ref: "The Tribe Unmourned.txt" )
+The Tribe Unmourned (GHD).esp
+The Tribe Unmourned.esp
+
+--- ORDER [mlox_base (root)] (line 36994) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Order]
+Sixth House.esp
+The Tribe Unmourned.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tribunal Integration - Fixed levelled lists 0.5 [Dragon32, TheOtherFelix]
+
+;; Dragon32 - Information about TheOtherFelix's original mod's use of deprecated levelled lists is under the "Plugins using Deprecated Leveled List Functions on Bethsoft lists" section.
+
+--- CONFLICT [mlox_base (root)] (line 37157) ---
+Installed plugins in this rule: mudcrab island.esp
+[Conflict]
+"Instead of using the mod's original esp [, Mudcrab Island.esp], use TLAD's [Mudcrab Island TLAD.esp]."
+( Ref: "True_Lights_And_Darkness_1.1_Readme.txt" )
+Mudcrab Island.esp
+
+--- ORDER [mlox_base (root)] (line 37671) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order] ; Bloodmoon Landscape Overhaul Order rule
+Bloodmoon.esm
+UCNature.esm
+BT_Whitewolf_2_0.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Unique Balmora [basswalker]
+
+--- CONFLICT [mlox_base (root)] (line 37931) ---
+Installed plugins in this rule: vurt's corals.esp
+[Conflict]
+"Incompatibility [between ChopSlashThrust's "Unique Ocean Landscapes" and] Vurts Corals and Reefs."
+( Ref: "UOL Beta3 - West Gash-42119-Beta3.zip\Unique Ocean Landscapes\Readme.txt" )
+Unique Ocean Landscapes.ESP
+Vurt's Corals.esp
+
+--- CONFLICT [mlox_base (root)] (line 38511) ---
+Installed plugins in this rule: rf - furniture shop.esm
+[Conflict]
+"[Andoreth's "Real Furniture" mod adds its shop] right in St. Delyn's Waistworks, which is modified by UL too. With UL loaded, the door to [Andoreth's "Real Furniture"] shop is no longer accessible."
+Uvirith's Legacy_<VER>.esp
+RF - Furniture shop.esm
+
+;;Shock Centuron Companion
+
+;;Dragon32, verified by TESPCD: "If you have Uvirith's Legacy installed, the manual Baladas gives you also gains a new unique cover by Stuporstar!"
+
+--- ORDER [mlox_base (root)] (line 38578) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Vality's AI for Vurt's AI.esp
+Provincial_Bath _Shoppe_v1.esp
+
+;;Stinkers 1.71
+
+--- ORDER [mlox_base (root)] (line 38649) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Vality's Ascadian Isles Addon.esp
+Provincial_Bath _Shoppe_v1.esp
+
+;;Stinkers 1.71
+
+--- ORDER [mlox_base (root)] (line 38753) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order] ;   - Provincial Bath Shoppe (Korana)
+Vality's Ascadian Isles Addon (Texture Fix Edit).esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- CONFLICT [mlox_base (root)] (line 39725) ---
+Installed plugins in this rule: lgnpc_seydaneen.esp
+[Conflict]
+Horny Buddha's "Vodunius Nuccius House" allows the player character to acquire Vodunius Nuccius' house. One of the features of "LGNPC Seyda Neen" is "A bed to rent for the night becomes available after the player completes Vodunius Nuccius' official quest."
+( Ref: "LGNPC_SeydaNeen_Readme.txt" and "Vodunius_Nuccius_House_V1.1_read_me.txt" )
+Vodunius_Nuccius_House_V1.1.esp
+LGNPC_SeydaNeen.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Void Gear [Kieve]
+
+--- NOTE [mlox_base (root)] (line 39765) ---
+Installed plugins in this rule: vurt's corals.esp
+[Note]
+".esp must be ticked in MGE, but not in the Morrowind launcher."
+( Ref: http://www.nexusmods.com/morrowind/mods/31051/ )
+Vurt's Corals.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Vurt's Grazelands Trees I 1.3 [Vurt]
+
+--- CONFLICT [mlox_base (root)] (line 40288) ---
+Installed plugins in this rule: dubdilla location fix.esp
+[Conflict]
+;; The Dubdillage Location Fix is already merged and integrated within RandomPal's Caverns Overhaul - Fixed. Do not use both plugins together.
+Dubdilla Location Fix.ESP
+Dubdilla Overhaul.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Weapons Overhaul 1.1 [hollaajith]
+
+--- ORDER [mlox_base (root)] (line 40364) ---
+Installed plugins in this rule: lgnpc_teluvirith.esp
+[Order] ; Kalamestari_69: "I'd suggest loading WttA after LGNPC Tel Uvirith."
+LGNPC_TelUvirith.esp
+Welcome to the Arena! v<VER>.esp
+
+--- CONFLICT [mlox_base (root)] (line 40642) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Conflict]
+Do not use Melchior Dahrk's "WhiteSuran2_MD_Edition.esp" with Basswalker's "WhiteSuran2.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2.esp
+WhiteSuran2_MD_Edition.esp
+
+--- CONFLICT [mlox_base (root)] (line 40668) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Conflict]
+"WhiteSuran2_fix_wall.esp" and "WhiteSuran2_Interiors.esp" should only be used with Basswalker's original "White Suran" mod.
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_MD_Edition.esp
+
+--- NOTE [mlox_base (root)] (line 40693) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp
+[Note]
+"If you have Vurt's Ascadian Isles II installed, consider using WhiteSuran2_patch_vurt.esp to alleviate some bleeding present otherwise"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+--- REQUIRES [mlox_base (root)] (line 40698) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp, whitesuran2_patch_vurt.esp
+[Requires]
+"WhiteSuran2_patch_vurt.esp [...] requires [Basswalker's] WhiteSuran2.esp or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+--- ORDER [mlox_base (root)] (line 40705) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp, whitesuran2_patch_vurt.esp
+[Order]
+WhiteSuran2_MD_Edition.esp
+WhiteSuran2_patch_vurt.esp
+
+--- ORDER [mlox_base (root)] (line 40709) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp
+[Order]
+WhiteSuran2.esp
+WhiteSuran2_patch_vurt.esp
+
+--- REQUIRES [mlox_base (root)] (line 40713) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Requires]
+"[Melchior Dahrk's] WhiteSuran2_MD_Edition.esp is required to run this patch."
+( Ref: "WhiteSuran2_MD_Edition_Patch_ReadMe.txt" )
+WhiteSuran2_PPOF_Patch.esp
+WhiteSuran2_MD_Edition.esp
+
+--- ORDER [mlox_base (root)] (line 40719) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Order]
+WhiteSuran2_MD_Edition.esp
+WhiteSuran2_PPOF_Patch.esp
+
+;;"This patch can be used either with/without PPOF 1.2."
+
+--- CONFLICT [mlox_base (root)] (line 40831) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+"The Wilderness Mod 2.0.esm" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Mod 2.1.doc")
+The Wilderness Mod 2.0.esm
+Tribunal.esm
+
+--- CONFLICT [mlox_base (root)] (line 40905) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+"Wilderness Sounds Bloodmoon.esp" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Bloodmoon.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (root)] (line 40911) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+"Wilderness Sounds Tribunal.esp" should only be used if you just have Tribunal.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Tribunal.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (root)] (line 41256) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Order]
+LeFemmArmor.esp
+Wrye Patches A1.esp
+
+--- ORDER [mlox_base (root)] (line 41394) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+Wrye Patches W.esp
+
+;;by Xeth-Ban
+
+--- ORDER [mlox_base (root)] (line 41483) ---
+Installed plugins in this rule: master_index.esp
+[Order] ; Dragon32: load the travel plugin for the Master Index plugin after it
+master_index.esp
+Wrye Travel Exp.esp
+
+--- REQUIRES [mlox_base (root)] (line 41722) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "Readme for the tribunal scirpts.txt" )
+Shinigami (tribunal scripts).esp
+Tribunal.esm
+;Script uses 'equip' function, if this is also fixed in Bloodmoon either expansion could be used, but author seemed unsure about this. Requirement not listed in mod header.
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @The Zone [Tarazaurus Rex]
+
+--- NEARSTART [mlox_base (subfolder)] (line 47) ---
+Installed plugins in this rule: morrowind.esm, tribunal.esm, bloodmoon.esm, bloodmoon rebalance.esp, tribunal rebalance.esp
+[NearStart]
+Morrowind.esm
+Tribunal.esm
+Bloodmoon.esm
+gr_ScriptImprovements.esm
+gr_ScriptImprovements.esp
+arvisrend - fixes - books.ESP
+arvisrend - fixes - dialogue.ESP
+arvisrend - fixes - objects (no shadows).ESP
+arvisrend - fixes - objects.ESP
+arvisrend - fixes - persistent corpses.ESP
+arvisrend - fixes - scripts.ESP
+Clean_bloodmoonpatch_05.esp
+Hold it - replacer*.esp
+GFM_6.3.2_1C.esp
+Wares_*.esp
+TR_*hotfix*.esp
+Walkers of Morrowind.esp
+Unofficial Morrowind Official Plugins Patched.ESP
+Bloodmoon Rebalance.esp
+tribunal rebalance.ESP
+Morrowind Content Restoration - Merged.esp
+MWCMD_SkyDiversity.esm
+Texture Fix*.esp
+Better Clothes*.esp
+Silgrad*.esp
+ab01GOTYpatch.esp
+LAL.esp
+Mr Cellophane's Lovers and Legends*.esp
+MAO_Vanilla.esp
+MAO_Regions.esp
+MAO_Creatures.esp
+MAO_Containers.esp
+Key Namer*.esp
+PotionSorter*.esp
+Book Jackets - Morrowind.esp
+Book Jackets - Tribunal.esp
+Book Jackets - Tribunal.esp
+Antares Big Mod <VER>?.esp ; '?' because version 7.63 ( the latest ) has an erroneous space at the end of the file name (Pharis)
+Patch for Purists - Book Typos.ESP
+Patch for Purists - Semi-Purist Fixes.ESP
+Half11 misc mods + anticheese.ESP
+Morrowind Anti-Cheese.ESP
+Ownership Overhaul.esp
+Ownership Overhaul.esm
+
+--- ORDER [mlox_base (subfolder)] (line 93) ---
+Installed plugins in this rule: morrowind.esm, tribunal.esm, bloodmoon.esm
+[Order]
+Morrowind.esm
+Tribunal.esm
+Bloodmoon.esm
+
+--- NEAREND [mlox_base (subfolder)] (line 98) ---
+Installed plugins in this rule: merged objects.esp
+[NearEnd]
+Merged Objects.esp
+Merged Lands.esp
+Mashed Lists.esp
+multipatch.esp
+Beautiful cities of Morrowind.ESP
+Interior exterior flag reset.esp
+BCOM_pathgrid_reset.ESP
+BTBGI Loot Patch*.ESP
+Morrowind Crafting 2*.esp
+Morrowind Crafting Equipment.esp
+Morrowind Crafting Houses.esp
+Book Rotate - Expanded.esp
+mwse_ItemRotate*.esp
+mwse_Containers*.esp
+InventoryHelpers*.esp
+horationpcenhanced*.esp
+npce_mwse_patch.esp
+Third Person Crosshair.esp
+Ownership Indicator*.esp
+Open Mournhold*.esp
+XE Sky Variations*.esp
+abotXEdof*.esp
+Decorator*.esp
+xe_placement*.esp
+Close Inspection*.esp
+mel_teleportPlugin*.esp
+MAO_Voice.esp
+MAO_PCSound.esp
+MAO_PCVoice.esp
+MAO_ScriptExtender*.esp
+MAO_PDragon.esp
+ab01PCvoice*.esp
+MEN_Combat.esp
+MEN_lockBash.esp
+lin_lockBashBeta.esp
+abotMoreTraps.esp
+abotAlt.esp
+abotHideCorpse.esp
+Atmospheric Plazas - IlluWind.esp
+Atmospheric Plazas - WG.esp
+Atmospheric Plazas.esp
+True_Lights_And_Darkness*.esp
+TLAD*.esp
+Caverns Overhaul.esp
+Go To Jail*.esp
+ab01gameplay*.esp
+abotCityLanterns.esp
+ab01UnderSkar.esp
+NPC_Commands*.esp
+MEN_Combat_merged.esp
+NOM3*.esp
+RoHT NoM Addon.esp
+Owned Beds NOM.esp
+TR NoM-style Bed Renting.esp
+TR Improved Inns Add-on for NoM.esp
+YAJAN.esp
+Mixed Cantons of Vivec.esp
+Glass Domes of Vivec.esp
+No-Frills Open Vivec*.esp
+Magicka of the Third Era.esp
+fogpatch.esp
+Piratelords Trade Enhancements.esp
+NOM <VER>.esp
+GUARD-Remover.esp ; ( Ref: "Advanced GUARDS IV.doc" )
+MW Containers Animated exp.esp ; ( Ref: "aceg_readme.txt" )
+AC_Updater.esp ; ( Ref: "AC_Optimized_Readme.txt" )
+LBS_addon_hvy_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_Hvy_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_lt_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_lt_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_reg_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+LBS_addon_reg_VD_v1.1.esp ; ( Ref: "LBS_addon.txt" )
+Lights 300 v5.esp ; ( Ref: "readme_Lights 300 v4.3.txt" )
+Lights 300 v5 + DBL.esp ; Dwemer Blinking Lights (q.v.) version
+TLM - Ambient Light + Fog Update.esp ; ( Ref: "TLM - ~Readme.htm" )
+
+--- ORDER [mlox_base (subfolder)] (line 175) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Merged Objects.esp
+Merged Lands.esp
+
+;;Danae: catch-all warning, removing all GMST warnings
+
+--- NOTE [mlox_base (subfolder)] (line 219) ---
+Installed plugins in this rule: vurt's corals.esp, vurt's groundcover - bc, ai, wg, gl.esp, vurt's groundcover - reeds.esp, vurt's groundcover - solstheim.esp, vurt's groundcover - the ashlands.esp
+[Note]
+!!! Groundcover plugins should not be enabled. For MGE XE they should be used only in the distant land
+!!! generation wizard, and for OpenMW they should be added to your 'openmw.cfg' on a "grouncover=" line.
+!!! Select only one plugin per region.
+NoM_Grass FotG+FF.esp
+Ozzy's Grass*.esp
+PC_Stirk_Grass.esp
+ReBirthGrass.esp
+Grass AC.esp
+Grass AI.esp
+Grass AL.esp
+Grass BC.esp
+Grass Beta_Ascadian Isles.esp
+Grass Beta_Bitter Coast.esp
+Grass Beta_Grazelands.esp
+Grass Beta_Tamriel rebuilt.esp
+Grass Beta_West Gash.esp
+Grass Bloodmoon.esp
+Grass GL.esp
+Grass TR*.esp
+Grass Vanilla 1.esp
+Grass Vanilla 2.esp
+Grass WG.esp
+Grass_AC&S.esp
+Grass_Ascadian Isles.esp
+Grass_Bitter Coast.esp
+Grass_Elnagor.esp
+Grass_Grazelands.esp
+Grass_West Gash.esp
+Grass_M4Ash_Knots.esp
+Grass_Mainland_Knots.esp
+Grass_Map4v1_Knots.esp
+Grass_Tamriel Rebuilt.esp
+Grass_TR_TI&M.esp
+AesAdGrass_TR_??.esp
+AesGrass_TR_??.esp
+Rem_TR_AT.esp
+AesAdGrass_TRp_??.esp
+AesGrass_TRp_??.esp
+AesAdGrass_??.esp
+AesGrass_??.esp
+GrassZ10.esp
+Grass_HOTV-STOTSP.esp
+Grass TR Custom.esp
+Grass TRp Custom.esp
+Rem_??.esp
+Rem_LoC?.esp
+Rem_Solstheim.esp
+Rem-TOTSP.esp
+Rem_??_TR.esp
+Rem_TRp_??.esp
+Sky_Main_Grass.esp
+Vurt's Corals.esp
+Vurt's Groundcover - BC, AI, WG, GL.esp
+Vurt's Groundcover - Reeds.esp
+Vurt's Groundcover - Solstheim.esp
+Vurt's Groundcover - The Ashlands.esp
+SGOTN_Aesthesia.esp
+SGOTN_Remiros.esp
+VSW-Rem-Anthology Solstheim.esp
+Rem_GL - OAAB Landscape.esp
+Gotn_Ryt_Full_Grass.esp
+Gotn_Grass_Rem_AC.esp
+Gotn_Grass_Rem_SH.esp
+Gotn_Grass_Rem_WG.esp
+Gotn_Grass_Ryt_AC.esp
+Gotn_Grass_Ryt_Cliff.esp
+Gotn_Grass_Ryt_Rem_Full.esp
+Gotn_Grass_Ryt_SH.esp
+Gotn_Grass_Ryt_WG.esp
+KN_Rem_Lokken_Grass.esp
+KN_Rem_TelMorgana_Grass.esp
+KN_Rem_BattleRite_Grass.esp
+KN_Rem_AC.esp
+KN_Rem_SheogoradGOTN_Grass.esp
+Grass rebirth 1.esp
+Grass rebirth 2.esp
+Grass for Morrowind Rebirth 4.7.1.esp
+ReBirthGrassv02.esp
+hm-grass-mainland-GROUNDCOVER.esp
+hm-grass-vvardenfell-GROUNDCOVER.esp
+hm-grass-bcom-GROUNDCOVER.esp
+Grass GL_Trackless GL.esp
+Rem_GL_Trackless_GL.ESP
+GrassRebirth1.esp
+GrassRebirth2.esp
+Grass-TR.esp
+Grass1.esp
+Grass2.esp
+Grass3.esp
+(DC) Morrowind Rebirth Grass.esp
+Legend_of_Chemua_Grass.esp
+Grass_Arktwend.esp
+Grass_DBA.esp
+Grass_MA_RoK.esp
+Grass_SOP.esp
+lush_synthesis_*.esp
+Rem_AC_No_Sheogorad.esp
+Rem_AL_RMR+Kogoruhn Expanded.esp
+Rem_WG - StoneWood Pass.esp
+AesAdGrass_AC - No Sheogorad.esp
+AesAdGrass_GL_Trackless.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Plugins using Deprecated Leveled List Functions on Bethsoft lists
+
+--- CONFLICT [mlox_base (subfolder)] (line 373) ---
+Installed plugins in this rule: merged objects.esp
+[Conflict]
+These plugins all contain merged levelled lists by default, TES3Merge is recommended for merging levelled lists.
+Merged Objects.esp
+multipatch.esp
+Mashed Lists.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @112 Vivec Replacement 1.02 [Szazmyrr3]
+
+--- ORDER [mlox_base (subfolder)] (line 1546) ---
+Installed plugins in this rule: merged objects.esp
+[Order] ; If you're using Merged Objects, run the updater after merging objects and load the AC_Updater.esp last. ( Ref: "AC_Optimized_Readme.txt" )
+Merged Objects.esp
+AC_Updater.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 2032) ---
+Installed plugins in this rule: areaeffectarrows.esp, areaeffectarrows.esp
+[Conflict]
+Use only one of these plugins.
+"AreaEffectArrows.esp" is the original plugin from Bethesda.
+"Area Effect Arrows.esp" from Particle_Arrow_Replacer_v30 adds particle effects.
+"AreaEffectArrows XB Edition.esp" by Xeth-Ban makes the plugin harder to abuse.
+"Area Effect Projectiles.esp" & 'Area Effect Projectiles (PAR Edit).esp' are BTB's edited versions.
+"CleanAreaEffectArrows.esp" are from "Official Plugins Fixes 1.1" by michael163377
+"[Official]Area Effect Arrows.esp" is WH-Reaper's cleaned version of Bethesda's original.
+AreaEffectArrows.esp
+AreaEffectArrows XB Edition.esp
+Area Effect Arrows.esp
+Area Effect Projectiles.esp
+Area Effect Projectiles (PAR Edit).esp
+CleanAreaEffectArrows.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 2639) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Requires]
+( Ref: "AshVampiresReplacer_Readme.txt" )
+AshVampiresReplacer_TTU.ESP
+The Tribe Unmourned.esp
+
+--- ORDER [mlox_base (subfolder)] (line 2655) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Order]
+The Tribe Unmourned.esp
+AshVampiresReplacer_TTU.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 3011) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Clean Official Plugins v1.1.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;;"Official Mods 5.0" by Deathbliss
+
+--- ORDER [mlox_base (subfolder)] (line 3020) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+OfficialMods_v5.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;;"Official 2002 Mods" by Lycianzer
+
+--- ORDER [mlox_base (subfolder)] (line 3029) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Official_2002_Mods.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+;Ghostnull's version of Area Effect Arrows
+
+--- ORDER [mlox_base (subfolder)] (line 3086) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+Assassins Armory.esm
+Assassins Armory - No Scripts.esp
+AreaEffectArrows.esp
+Official_2002_Mods.esp
+OfficialMods_v5.esp
+Assassins Armory - Arrows.esp
+Assassins Armory - Bolt Rifles.esp
+
+--- ORDER [mlox_base (subfolder)] (line 3452) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas.esp
+
+--- ORDER [mlox_base (subfolder)] (line 3456) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas - IlluWind.esp
+
+--- ORDER [mlox_base (subfolder)] (line 3460) ---
+Installed plugins in this rule: tlad full - still - original colors.esp
+[Order]
+TLAD Full - Still - Original Colors.esp
+Atmospheric Plazas - WG.esp
+
+;; The Lighting Mod
+
+--- CONFLICT [mlox_base (subfolder)] (line 3529) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+You should use AtmosphericSoundEffects-3.0-Tribunal.esp instead.
+( Ref: "readme_ase30.htm")
+AtmosphericSoundEffects-3.0.esp
+Tribunal.esm
+
+; Unsure if TXT file quoted comes with the download.
+; TBM.esp is for those with Bloodmoon but not Tribunal.
+; Dragon32.
+
+--- CONFLICT [mlox_base (subfolder)] (line 3538) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+You should use "AtmosphericSoundEffects-3.0-Tribunal.esp" instead.
+(Ref. AtmosphericSoundEffects-3.0-TBM.esp.txt )
+AtmosphericSoundEffects-3.0-TBM.esp
+Tribunal.esm
+
+;;Dragon32: Just spotted some Firemoth cells in the ASE plugins; think these are needed
+
+--- ORDER [mlox_base (subfolder)] (line 5572) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order];;Dragon32: checked with TESPCD
+Better Morrowind Armor.esp
+Snow Prince Armor Redux.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Better Music System 1.9.1 [Xiran]
+
+--- CONFLICT [mlox_base (subfolder)] (line 5736) ---
+Installed plugins in this rule: better robes.esp
+[Conflict] ; ( Ref: "Better Robes ENG-42773-0-3-1.7z\ReadMe.txt" )
+If you want to use Moranar's "Better Robes" with "Ice NioLiv Robe Replacer" or "CanadianIce Robe Replacer" just don't activate 'Better Robes.esp'.
+Better Robes.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 5778) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+UFR_v3dot2.esp
+
+;; patch for Animated Morrowind by Spirithawke
+
+--- ORDER [mlox_base (subfolder)] (line 5806) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+Better Robes_v0.3.1 Patch.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 6175) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict] ; reported by Amenophis
+"The BlackMill" normally conflicts with "Tamriel Rebuilt", but abot has created a version that is compatible.
+Download "The Black Mill 1.11 fixed - moved - NOMified" from Morrowind Modding History - ( http://mw.modhistory.com/download-4-12317 )
+You must have "The BlackMill" already installed, then replace 'TheBlackMill11.esp' with 'TheBlackMill11FMN.esp'.
+TR_Mainland.esm
+TheBlackMill11.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 6188) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+"TheBlackMill11FMN" (abot's moved Black Mill) has a landmass conflict with "Tamriel Rebuilt" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry 'from TheBlackMill11FMN.esp' in Enchanted Editor for that cell to fix the conflict.
+TR_Mainland.esm
+TheBlackMill11FMN.esp
+
+;;"Necessities of Morrowind" need to be loaded after 'TheBlackMill11fixedtransposedNOMified.esp'
+;; ( Ref: TheBlackMill11FMN - Readme.txt )
+
+--- CONFLICT [mlox_base (subfolder)] (line 6455) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict] ; ( Ref: "blood_gore_manual.htm")
+Use 'Blood and Gore Morrowind alone add-on.esp' only if you do NOT have Tribunal, otherwise use Blood and Gore Morrowind-Tribunal add-on.esp'.
+Blood and Gore Morrowind alone add-on.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 6610) ---
+Installed plugins in this rule: patch for purists.esm
+[Conflict]
+Made obsolete by "Patch for Purists".
+BloodMoon-FIX.esm
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Bloodmoon Landscape Overhaul 1.1 [Slartibartfast]
+
+--- ORDER [mlox_base (subfolder)] (line 6618) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Bloodmoon Landscape Overhaul <VER>.esm
+BT_Whitewolf_2_0.esm
+
+--- ORDER [mlox_base (subfolder)] (line 6904) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Book Rotate.esm
+Book Rotate - Tribunal v5.3.esp
+Book Rotate - Bloodmoon v5.3.esp
+
+--- ORDER [mlox_base (subfolder)] (line 7427) ---
+Installed plugins in this rule: better robes.esp
+[Order]
+Better Robes.ESP
+BTB - Equipment.esp
+
+;;"Unique Jewelry And Accessories UJA No Ench Version Load Before BTB - Equipment"
+;; ( Ref: "BTBGI - MGSO Compatability V1.5-43522-1-5.rar\Readme.txt" )
+;;See also Order rules for Unique Finery in the rules for Unique Jewelry and Accessories by Tealpanda, they match this. Which is nice.
+
+--- CONFLICT [mlox_base (subfolder)] (line 7630) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Conflict] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+"Building Up Uvirith's Legacy" replaces Acheron's "Building Up Uvirith's Grave", you should not run both plugins.
+Building Up Uvirith's Grave 1.1.esp
+Building Up Uvirith's Legacy1.1.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 7635) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+Building Up Uvirith's Legacy1.1.ESP
+BUUG Alchemy- Bloodmoon.esp
+BUUG Alchemy- Tribunal.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 8029) ---
+Installed plugins in this rule: skiptutorial1.0.esp
+[Conflict]
+All of the following plugins affect the player character generation (CharGen) process and so they will likely conflict with each other. You should only use one CharGen mod.
+altbegin.esp
+altbegin 2.1(nioliv).esp
+altbegin 2.1.esp
+altbegin 2.2(nioliv).esp
+altbegin 2.2.esp
+Alternate Beginnings 2.esp
+Alternate_Beginnings.esp
+Alternate_Beginnings__Simons_fix.esp
+AltStart_v3.esp
+BC altbegin 2.1(nioliv).esp
+BC altbegin 2.1.esp
+BC altbegin 2.2(nioliv).esp
+BC altbegin 2.2.esp
+bloodmoonchargen<VER>.ESP
+Character Maker (qs).esp
+Character Maker.esp
+CharGen_Revamped_v14.esp
+Chargen_Revamped_v2_1.esp
+Chargen_Revamped_v2_3.esp
+Clean altbegin.esp
+Clean Chargen_Revamped_v2_3.esp
+Clean Royal Chargen.esp
+ComprehensiveChargen.esp
+Immersive Chargen.esp
+Immersive Chargen - CM.esp
+PrivateersHold.esp
+Quick Char.esp
+Quick Char (Timescale Edit).esp
+QuickChar.esp
+QuickCharTR.esp
+SilentCharGen.esp
+SkipTutorial1.0.esp
+Tutorial Disable.esp
+ZAS1.esp
+Quick Char (Necro Timescale6 Edit).esp
+Quick Char (Necro Edit).esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @CharGen Revamped 1.4 [gman21]
+
+--- ORDER [mlox_base (subfolder)] (line 8863) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Merged Objects.esp
+Creatures Merged Objects Fix.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 9169) ---
+Installed plugins in this rule: daggerfall collection ver 1.1.esp, daggerfall collection ver 1.1.esp
+[Conflict]
+Use only one:
+Daggerfall Collection Ver 1.0.esp - If you only have Morrowind
+Daggerfall Collection Ver 1.1.esp - If you have both expansions.
+DaggerfallBooks.esp - If you use russian version of Morrowind only.
+( Ref: readme_DaggerfallBookCollection.doc)
+Daggerfall Collection Ver 1.1.esp
+Daggerfall Collection Ver 1.0.esp
+DaggerfallBooks.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dagon Fel Mill 1.8 [Thondur]
+
+--- ORDER [mlox_base (subfolder)] (line 9261) ---
+Installed plugins in this rule: bloodmoon.esm, gdr_masterfile.esm
+[Order]
+Bloodmoon.esm
+GDR_MasterFile.esm
+;;DNGDR
+
+;;Dragon32: The NoM compatible version was dropped from 1.2. Still including the wild card in the rules here. NoM plugin-specific ones moved to end.
+
+--- CONFLICT [mlox_base (subfolder)] (line 9567) ---
+Installed plugins in this rule: expansion delay.esp
+[Conflict]
+All these mods perform a similar function: delaying the Dark Brotherhood attacks:
+Assassin Ambush*.ESP - hollaajith's "Assassin Ambush"
+DB_Attack_Mod.esp - AVENGER's original "Delayed Dark Brotherhood Attack Add-On".
+DB_Attack_Mod.esp - The same plugin name is used by Kir's update to version 2 of Avenger's plugin, optimising its scripts.
+DB_Attack_Mod_Jeoshua.esp - Jeoshua's version of AVENGER'S postponed Dark Brotherhood attack
+DB_Attack_Mod3.esp - Hellwolve's update of version 3 of Avenger's plugin adding an additional condition.
+db_attack_fixed.esp - Xiran's "Dark Brotherhood Attacks Fixed" changes the Dark Brotherhood attacks to begin only when the Morrowind main quest is completed.
+DBAttack Tweaked*.esp - hollaajith's "DBAttack Tweaked" changes the Dark Brotherhood attacks to occur based on guild standings, reputation and level; optionally allows safe places to sleep. Also replaces lower level assassins armor.
+ddb.esp - etmorrowindb's "Delayed Dark Brotherhood attacks" delays the attacks based on reputation. Can also damage the player before they wake up.
+Murderous Dreams.esp & Murderous Dreams_Safe.esp - Avelon's "Murderous Dreams" delays the attacks based on player level and reputation. It makes other changes too.
+DM_DB Armor Replacer-ExpDDBA.esp & DM_DB Armor Replacer-ExpRanksDDBA.esp - Dimitri Mazieres' "Dark Brotherhood Armor Replacer" includes DDBA variants that delay the Dark Brotherhood attacks.
+Increased DB Delayed Attacks Patch.esp - Jac's "Increased Dark Brotherhood Attacks", based on Kir's modification.
+Refer to Gluby's guide, linked below and the plugin's readmes and decide which plugin you wish to use.
+( Ref: http://www.mwmythicmods.com/Gluby/Gluby_DarkBrotherhood_Mods.htm )
+Assassin Ambush - Easy.ESP
+Assassin Ambush.ESP
+DB_Attack_Mod.esp
+DB_Attack_Mod_Jeoshua.esp
+DB_Attack_Mod3.esp
+db_attack_fixed.esp
+DBAttack Tweaked <VER>-Easy.esp
+DBAttack Tweaked <VER>.esp
+ddb.esp
+Murderous Dreams.esp
+Murderous Dreams_Safe.esp
+DM_DB Armor Replacer-ExpDDBA.esp
+DM_DB Armor Replacer-ExpRanksDDBA.esp
+Increased DB Delayed Attacks Patch.esp
+Expansion Delay.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dark Ebonheart 1.60 [Chris M.]
+
+;; "Conflicts with Better Bodies[...]. It should be loaded before better bodies or it'll cause some npcs to have the default blocky body."
+
+--- ORDER [mlox_base (subfolder)] (line 9602) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Dark Ebonheart.esp
+Better Bodies.esp
+
+--- ORDER [mlox_base (subfolder)] (line 9685) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order]
+Building Up Uvirith's Legacy1.1.ESP
+Dark Uvirith Exterior BuUG 1.0.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dave Humphrey's Furniture Mod 2.01 [Dave Humphrey]
+
+--- CONFLICT [mlox_base (subfolder)] (line 11077) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+Use "Dynamic Leveling 1.1 Beta ( Bloodmoon ).esp" instead, it supports characters who are werewolves.
+Dynamic Leveling 1.1 Beta.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (subfolder)] (line 12588) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Better Bodies.esp
+DN_1st_Person_bodies.esp
+
+--- ORDER [mlox_base (subfolder)] (line 12592) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Better Bodies.esp
+DN_1st_Person_bodies-AS.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Fishing Academy Mod 2.54 [MADMAX]
+
+--- CONFLICT [mlox_base (subfolder)] (line 13068) ---
+Installed plugins in this rule: patch for purists.esm
+[Conflict]
+Patch for Purist already fixed this.
+ALL Brittlewind fix.esp
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Galsiah's Character Development (GCD) v1.08 AzuMite Edit [AzuMite]
+
+--- REQUIRES [mlox_base (subfolder)] (line 13235) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+( Ref: "Ghostgate readme.txt" )
+Clean Ghostgate COM.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (subfolder)] (line 14405) ---
+Installed plugins in this rule: master_index.esp
+[Order] ; ( Ref: readme_Great House Dagoth.txt )
+master_index.esp
+Great House Dagoth ( Master Index Compatibility ).esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 14714) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsTribunal.esp' should be used if you only have Tribunal.
+abotGuarsTribunal.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 14719) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsBloodmoon.esp' should be used if you only have Bloodmoon.
+abotGuarsBloodmoon.esp
+Tribunal.esm
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Guide to... replacer [Stalker]
+
+--- ORDER [mlox_base (subfolder)] (line 15884) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul - Lefty.ESP
+Snow Prince Armor Redux.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 15888) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul.ESP
+Snow Prince Armor Redux.ESP
+
+;;Complete Armour Joints
+
+--- ORDER [mlox_base (subfolder)] (line 15922) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul - Lefty.ESP
+Snow Prince Armor Redux.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 15926) ---
+Installed plugins in this rule: snow prince armor redux.esp
+[Order]
+hollaajith's Armor Overhaul.ESP
+Snow Prince Armor Redux.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Homes to Let [Princess Stomper]
+
+;;Dragon32: believe "Xia's Imported Silk Dresses" mentioned in readme is "Silk Dragon Imports" by Xiamara
+
+--- ORDER [mlox_base (subfolder)] (line 17091) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+Index fix.esp
+
+;;all the other mods with the Master Index plugin included
+
+--- ORDER [mlox_base (subfolder)] (line 17509) ---
+Installed plugins in this rule: building up uvirith's legacy1.1.esp
+[Order]
+Building Up Uvirith's Legacy1.1.ESP		;Building Up Uvirith's Legacy [Artimis Fowl the 3rd]
+Join All Houses.esp
+
+--- ORDER [mlox_base (subfolder)] (line 18898) ---
+Installed plugins in this rule: lgnpc_teluvirith.esp
+[Order]
+LGNPC_NoLore.esp
+LGNPC_TelUvirith.esp
+
+--- ORDER [mlox_base (subfolder)] (line 19081) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order]
+Thirsk Expanded.esp
+LG_BM_Thirsk_Ex_patch.ESP
+
+--- CONFLICT [mlox_base (subfolder)] (line 19209) ---
+Installed plugins in this rule: lgnpc_seydaneen.esp
+[Conflict]
+Use only one version of LGNPC Seyda Neen.
+LGNPC_SeydaNeen_OM.esp
+LGNPC_SeydaNeen_Lt.esp
+Lgnpc_SN.esp
+LGNPC_SeydaNeen.esp
+LGNPC Gowns.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 19233) ---
+Installed plugins in this rule: lgnpc_suran.esp
+[Conflict]
+Use only one version of LGNPC Suran.
+LGNPC_Suran.esp
+LGNPC_Suran_Lt.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 19238) ---
+Installed plugins in this rule: lgnpc_ebonheart.esp
+[Conflict]
+Use only one version of LGNPC Ebonheart.
+LGNPC_Ebonheart.esp
+LGNPC_Ebonheart_Lt.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Librarian [Nicholiathan]
+
+--- REQUIRES [mlox_base (subfolder)] (line 20141) ---
+Installed plugins in this rule: tribunal.esm
+[Requires] ; ( Ref: "lisezmoi_luminosité Élementaire1.1tr.txt" )
+luminosité elementaire1.1tr.esp
+Tribunal.esm
+
+;:Dragon32: MGEF 3; if someone's loaded the No Shield Effect mod then that has more of an immediate effect than the De-Enhancer.
+
+--- ORDER [mlox_base (subfolder)] (line 21176) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order] ; Dragon32: Not sure about this. Just going on Last Modified Times for the two plugins. Version of AEA in Marksman Mod is earlier than newarrows.esp, Nothing in readme
+AreaEffectArrows.esp
+newarrows.esp
+
+--- ORDER [mlox_base (subfolder)] (line 21180) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+newarrowsLITE.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Marksman Overhaul 1.0 [Xenn]
+
+--- ORDER [mlox_base (subfolder)] (line 21232) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order] ; Provincial Bath Shoppe (Korana)
+ValityAIMod_VurtTrees.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- ORDER [mlox_base (subfolder)] (line 21287) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+DXM_masterindex_journalfix.esp
+
+; Dragon32: Master Index plugin included in Wilderness mod, OfficialMods_v5 and
+; Official Plugins v1.0
+
+--- CONFLICT [mlox_base (subfolder)] (line 21399) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Conflict] ; ( Ref: "MNC_Ald-ruhn_ v1.1_EV.txt" )
+"Children of Morrowind" by Emma conflicts with "Mercarryn's New Cities: Ald'ruhn" as it adds a target board and a couple of children outside Ald'ruhn's west wall, and it places a playground to the city's south eastern corner.
+With MNC: Ald'ruhn active, the target board will float in the air above Daynes Redothril's House while the children are standing under said house. The playground will be buried by Ratena Dresertani's House.
+MNC_Ald-ruhn_ v1.1_EV.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (subfolder)] (line 24315) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Order]
+LeFemmArmor.esp
+MW Containers Animated + LeFemmArmor.esp
+
+--- ORDER [mlox_base (subfolder)] (line 25540) ---
+Installed plugins in this rule: better bodies.esp
+[Order]
+Morrowind Rebirth [Main].ESP
+DN-GDRv<VER>-Rebirth.esp
+Better Bodies.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 25771) ---
+Installed plugins in this rule: mtc.esp
+[Requires]
+( Ref: "Morrowind trading cards.txt" )
+MTC-no buff.esp
+MTC.esp
+
+;;Dragon32: Checked with TESPCD
+
+--- ORDER [mlox_base (subfolder)] (line 25777) ---
+Installed plugins in this rule: mtc.esp
+[Order]
+MTC.esp
+MTC-no buff.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 25781) ---
+Installed plugins in this rule: mtc.esp
+[Requires]
+"[MTC-CoMaddon.esp] will not work without Children of Morrowind, by Emma."
+( Ref: "Morrowind trading cards.txt" )
+MTC-CoMaddon.esp
+MTC.esp
+
+--- ORDER [mlox_base (subfolder)] (line 25787) ---
+Installed plugins in this rule: mtc.esp
+[Order]
+MTC.esp
+MTC-CoMaddon.esp
+
+--- ORDER [mlox_base (subfolder)] (line 25858) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+MRM.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 27359) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Conflict]
+"It doesn't work well with [...] Children Of Morrowind."
+( Ref: New_Seyda_Neen_1.6.rar\Readme.doc)
+New Seyda Neen <VER>.esp
+MW_Children_1_0.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 27784) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+Use "HoratioNPCEnhanced12-BM.esp" or use "HoratioNPCEnhanced12-VE.esp" if you have Vampire Embrace.
+( Ref: "readme - NPC Enhanced v12.txt" )
+HoratioNPCEnhanced12-Trib.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 28749) ---
+Installed plugins in this rule: entertainers expanded.esp
+[Conflict]
+Use only one version of the "Entertainers" official plugin.
+entertainers.esp
+Entertainers Expanded.esp
+CleanEntertainers.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 28764) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Conflict]
+Use only one version of the "LeFemm Armor" official plugin.
+LeFemmArmor.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 28769) ---
+Installed plugins in this rule: master_index.esp
+[Conflict]
+Use only one version of the "Master Index" official plugin.
+master_index.esp
+Master Index Naturalized.esp
+MasterIndexRedux.esp
+CleanMasterIndex.esp
+MasterIndex.esp
+
+--- ORDER [mlox_base (subfolder)] (line 29047) ---
+Installed plugins in this rule: sotha sil expanded.esp
+[Order]
+Sotha Sil Expanded.ESP
+Our Lady's Solace - SSE Add-on.esp
+
+--- ORDER [mlox_base (subfolder)] (line 29099) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+AEA-Compatibility.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 29419) ---
+Installed plugins in this rule: bloodmoon.esm
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_FreeArrows.esp
+Bloodmoon.esm
+
+--- REQUIRES [mlox_base (subfolder)] (line 29424) ---
+Installed plugins in this rule: bloodmoon.esm
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_NoFreebies.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (subfolder)] (line 29445) ---
+Installed plugins in this rule: merged objects.esp
+[Order]
+Piratelords Trade Enhancements.esp
+Merged Objects.esp
+PTE - BC Patch.esp
+
+--- ORDER [mlox_base (subfolder)] (line 29563) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order]
+Bloodmoon.esm
+Poorly Placed Object Fix*<VER>.esm
+
+--- ORDER [mlox_base (subfolder)] (line 30028) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+propylons1.1.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 30103) ---
+Installed plugins in this rule: tamriel_data.esm
+[Requires]
+"Make sure to have [...] Tamriel_Data [...] installed [to use "Province: Cyrodiil"]"
+Download "Tamriel_Data" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/
+( Ref: http://www.nexusmods.com/morrowind/mods/44922/ )
+PC_Stirk_v<VER>.ESP
+Tamriel_Data.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Provincial Bath Shoppe 1.0 [Korana]
+
+; both of the plugins modify Pelagiad (0, -7) and Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+--- ORDER [mlox_base (subfolder)] (line 30115) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Clean Ascadian Styles.esp
+Provincial_Bath _Shoppe_v1.esp
+
+; both of the plugins modify Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+--- ORDER [mlox_base (subfolder)] (line 30121) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Provincial_Bath _Shoppe_v1.esp
+Suran Waterfront 5.0.esp
+
+--- ORDER [mlox_base (subfolder)] (line 30125) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Provincial_Bath _Shoppe_v1.esp
+Suran Waterfront V-5.1.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Pursuit Enhanced 1.2.4 [Yacoby]
+
+--- REQUIRES [mlox_base (subfolder)] (line 30217) ---
+Installed plugins in this rule: tr_mainland.esm
+[Requires]
+"If you have Tamriel Rebuilt installed, use QuickCharTR.esp."
+( Ref: "Quick Char.txt" )
+QuickCharTR.esp
+TR_Mainland.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Quorn Resource Integration 1.11 [Melchior Dahrk]
+
+--- ORDER [mlox_base (subfolder)] (line 30251) ---
+Installed plugins in this rule: quest voice greetings.esp
+[Order]
+Quest Voice Greetings.ESP
+Quick Character Creation.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Race/Birthsign Remix [paulkdad]
+
+;;Load the specific race-affecting mod after WGI
+
+--- REQUIRES [mlox_base (subfolder)] (line 30525) ---
+Installed plugins in this rule: rf - bethesda furniture.esp, rf - furniture shop.esm
+[Requires]
+( Ref: "Readme - Real Furniture.txt" )
+RF - Bethesda Furniture.esp
+RF - Furniture shop.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Dongles Delights 1.0 [Dongle & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in this mod, a float in the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+--- ORDER [mlox_base (subfolder)] (line 30534) ---
+Installed plugins in this rule: rf- dongle's delights.esp, rf - bethesda furniture.esp
+[Order]
+RF- Dongle's Delights.esp
+RF - Bethesda Furniture.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Lady E's Extravaganza [Lady E & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in Dongle's Delights, a float in this one and the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+--- ORDER [mlox_base (subfolder)] (line 30542) ---
+Installed plugins in this rule: rf- dongle's delights.esp, rf - lady e's extravaganza.esp
+[Order]
+RF- Dongle's Delights.esp
+RF - Lady E's Extravaganza.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture and House of Mannequins compatibility [andoreth]
+
+--- CONFLICT [mlox_base (subfolder)] (line 30573) ---
+Installed plugins in this rule: realsignposts.esp
+[Conflict]
+These mods all do the same thing: replace the signposts in Morrowind with alternative signs. You probably only want to enable one of them at a time.
+aru_signs.esp
+DaedricSignposts.esp
+dxm_metallic_signs.esp
+jsc_mod_Wegweiser_DV.esp
+MixedSignposts.esp
+RealSignposts.esp
+SignPosts.esp
+SignpostsRetextured.esp
+Textured_Signs.esp
+WA_Signy_Signposts(!).ESP
+WeatheredSigns.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Time Updating [Fliggerty and Yacoby]
+
+;;Dragon32: for MWSE version requirements see "MWSE (Morrowind Script Extender) [Various]"
+
+--- CONFLICT [mlox_base (subfolder)] (line 30931) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+T.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 30941) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+BM.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 30951) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana.esp
+Bloodmoon.esm
+
+--- REQUIRES [mlox_base (subfolder)] (line 31065) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "Rethan Expansion v2.2 Readme.txt" )
+BAR_RethanExpansion_v2.2.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 31204) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Bloodmoon.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 31209) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - BM.esp
+Tribunal.esm
+
+--- REQUIRES [mlox_base (subfolder)] (line 31214) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Tribunal.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Rings of Level Playing [Princess Stomper]
+
+--- ORDER [mlox_base (subfolder)] (line 31645) ---
+Installed plugins in this rule: rr_holamayan_eng.esp
+[Order]
+Hold It.esp
+RR_Holamayan_Eng.esp
+RR_Holamayan_1C.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @RTS BB2 Argonian Mods 1 - Female Replacers and New Races [redwoodtreesprite]
+
+--- ORDER [mlox_base (subfolder)] (line 32275) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Seasons.esm
+
+--- ORDER [mlox_base (subfolder)] (line 33649) ---
+Installed plugins in this rule: sotha sil expanded.esp
+[Order]
+Sotha Sil Expanded.ESP
+SSE_NOM.ESP
+
+--- CONFLICT [mlox_base (subfolder)] (line 34454) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict]
+"Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp" is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- ORDER [mlox_base (subfolder)] (line 34571) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order] ; Dragon32: Assume still relevant for later versions of LGNPC Ald'Ruhn
+LGNPC_Aldruhn.esp
+Stinkers.esp
+StinkersBE.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 34653) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+You should use Raveblack's alternative version of Korana's "Provincial Bath Shoppe", download it here:
+( http://morrowind.nexusmods.com/mods/42294 )
+Stinkers 3.0.esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 34659) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+Raveblack's 'Stinkers PBS for v3.esp' is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Provincial_Bath _Shoppe_v1.esp
+Stinkers PBS for v3.esp
+
+--- ORDER [mlox_base (subfolder)] (line 34740) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order]
+LGNPC_Aldruhn.esp
+Stinkers + LGNPC Ald Ruhn Patch.ESP
+
+--- ORDER [mlox_base (subfolder)] (line 34748) ---
+Installed plugins in this rule: lgnpc_aldruhn.esp
+[Order]
+LGNPC_Aldruhn.esp
+Stinkers BE + LGNPC Ald Ruhn Patch.ESP
+
+--- REQUIRES [mlox_base (subfolder)] (line 34928) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+Suran Extended Family.esp
+MW_Children_1_0.esm
+
+--- REQUIRES [mlox_base (subfolder)] (line 35387) ---
+Installed plugins in this rule: tales of tel branora.esp
+[Requires] ; ( Ref: Tales of Tel Branora Read Me.txt )
+"Tales of Tel Branora" requires Bethesda's official "LeFemm Armor" or any compilation that includes it.
+Tales of Tel Branora.esp
+
+--- ORDER [mlox_base (subfolder)] (line 35408) ---
+Installed plugins in this rule: tamriel_data.esm, tr_mainland.esm
+[Order]
+Tamriel_Data.esm
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 35416) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Do not load Tamriel Rebuilt's old maps ("Map 1 - Telvannis" or "Map 2 - Antediluvian Secrets") with 'TR_Mainland.esm', which contains all previously released "Tamriel Rebuilt" maps.
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 35422) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Conflicts with TR_Mainland.
+( Ref: "TR_Readme.txt" )
+TR_Mainland.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 35482) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict] ; ( Ref: http://forums.nexusmods.com/index.php?/topic/152538-tel-nechim/?p=7720962 )
+Landmass conflict. There is a moved version of Antiscamp's "Tel Nachim" available, download it here:
+( http://www.nexusmods.com/morrowind/mods/43204/ )
+TR_Mainland.esm
+Tel Nechim.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 35498) ---
+Installed plugins in this rule: tr_mainland.esm
+[Conflict]
+Landmass conflict. You may wish to use Spiffyman's moved version of "Booty Island", download it here:
+( http://www.nexusmods.com/morrowind/mods/39308/ )
+TR_Mainland.esm
+Booty.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tamriel Rebuilt: Census and Excise Links [The "Bloodthirsty" Crustacean]
+
+--- REQUIRES [mlox_base (subfolder)] (line 35745) ---
+Installed plugins in this rule: teamod_teagiving.esp
+[Requires]
+"Tea Giving Add-on" is an add-on to Stuporstar's "The Tea Mod" and not a stand-alone mod.
+( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+TeaMod_<VER>.esp
+
+--- NOTE [mlox_base (subfolder)] (line 35751) ---
+Installed plugins in this rule: teamod_teagiving.esp
+[Note]
+! "All the extra dialogue options [included in the Tea Giving Add-on] have the unfortunate side-effect of slowing all dialogue to a crawl on slower computers."
+! "You can unload [the Tea Giving Add-on] and still enjoy the main Tea Mod if the sharing options are lagging too much."
+! ( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tejón's Gold Weight 1.01 [Tejón]
+
+--- ORDER [mlox_base (subfolder)] (line 35854) ---
+Installed plugins in this rule: master_index.esp
+[Order]
+master_index.esp
+ring_teleport v3_Tealpanda.esp
+ring_teleport cost_Tealpanda.esp
+
+--- ORDER [mlox_base (subfolder)] (line 36018) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Texture Fix.esm
+
+--- ORDER [mlox_base (subfolder)] (line 36022) ---
+Installed plugins in this rule: morrowind.esm
+[Order]
+Morrowind.esm
+Texture Fix <VER>.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Texture Fix - Balmora Expansion 1.4 [Slartibartfast]
+
+--- ORDER [mlox_base (subfolder)] (line 36090) ---
+Installed plugins in this rule: tr_mainland.esm
+[Order]
+TR_Mainland.esm
+Texture Fix -TR -2.0.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Thescrib_Leather_breton [Ant & Thescrib(Tscrib)]
+
+--- CONFLICT [mlox_base (subfolder)] (line 36377) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Conflict]
+Use only one of these plugins. Use "Thirsk Expanded Family.esp" if you have "Children of Morrowind" installed and want children.
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded.esp
+Thirsk Expanded Family.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 36383) ---
+Installed plugins in this rule: mw_children_1_0.esm
+[Requires]
+"Thirsk Expanded Family.esp" requires "Children of Morrowind".
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded Family.esp
+MW_Children_1_0.esm
+
+--- ORDER [mlox_base (subfolder)] (line 36389) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order] ; "Thirsk [Expanded] first, then Lochnarus [Cliffs Of Fjalding], then Skaal [Forest]. It's a load order issue, because HRM's Thirsk [Expanded] edits some of the same landscape as Lochnarus' Cliff of Fjalding mod.  If his preceeds, then you get that lovely visual quirk of half the cliffs unidirectionally invisible and cut out."
+Thirsk Expanded.esp
+LOCH_Cliffs_Of_Fjalding.esp
+Skaal Forest 1.0.esp
+
+--- ORDER [mlox_base (subfolder)] (line 36399) ---
+Installed plugins in this rule: thirsk expanded.esp
+[Order] ; merged version of Lochnarus' mods
+Thirsk Expanded.esp
+LOCH_Felsaad_Revamped.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 36969) ---
+Installed plugins in this rule: the tribe unmourned.esp, the tribe unmourned.esp
+[Conflict]
+Use only one of these plugins:
+The Tribe Unmourned (GHD).esp - If you use TheMadGod's "Great House Dagoth"
+The Tribe Unmourned.esp - If you do not
+( Ref: "The Tribe Unmourned.txt" )
+The Tribe Unmourned (GHD).esp
+The Tribe Unmourned.esp
+
+--- ORDER [mlox_base (subfolder)] (line 36994) ---
+Installed plugins in this rule: the tribe unmourned.esp
+[Order]
+Sixth House.esp
+The Tribe Unmourned.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tribunal Integration - Fixed levelled lists 0.5 [Dragon32, TheOtherFelix]
+
+;; Dragon32 - Information about TheOtherFelix's original mod's use of deprecated levelled lists is under the "Plugins using Deprecated Leveled List Functions on Bethsoft lists" section.
+
+--- CONFLICT [mlox_base (subfolder)] (line 37157) ---
+Installed plugins in this rule: mudcrab island.esp
+[Conflict]
+"Instead of using the mod's original esp [, Mudcrab Island.esp], use TLAD's [Mudcrab Island TLAD.esp]."
+( Ref: "True_Lights_And_Darkness_1.1_Readme.txt" )
+Mudcrab Island.esp
+
+--- ORDER [mlox_base (subfolder)] (line 37671) ---
+Installed plugins in this rule: bloodmoon.esm
+[Order] ; Bloodmoon Landscape Overhaul Order rule
+Bloodmoon.esm
+UCNature.esm
+BT_Whitewolf_2_0.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Unique Balmora [basswalker]
+
+--- CONFLICT [mlox_base (subfolder)] (line 37931) ---
+Installed plugins in this rule: vurt's corals.esp
+[Conflict]
+"Incompatibility [between ChopSlashThrust's "Unique Ocean Landscapes" and] Vurts Corals and Reefs."
+( Ref: "UOL Beta3 - West Gash-42119-Beta3.zip\Unique Ocean Landscapes\Readme.txt" )
+Unique Ocean Landscapes.ESP
+Vurt's Corals.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 38511) ---
+Installed plugins in this rule: rf - furniture shop.esm
+[Conflict]
+"[Andoreth's "Real Furniture" mod adds its shop] right in St. Delyn's Waistworks, which is modified by UL too. With UL loaded, the door to [Andoreth's "Real Furniture"] shop is no longer accessible."
+Uvirith's Legacy_<VER>.esp
+RF - Furniture shop.esm
+
+;;Shock Centuron Companion
+
+;;Dragon32, verified by TESPCD: "If you have Uvirith's Legacy installed, the manual Baladas gives you also gains a new unique cover by Stuporstar!"
+
+--- ORDER [mlox_base (subfolder)] (line 38578) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Vality's AI for Vurt's AI.esp
+Provincial_Bath _Shoppe_v1.esp
+
+;;Stinkers 1.71
+
+--- ORDER [mlox_base (subfolder)] (line 38649) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order]
+Vality's Ascadian Isles Addon.esp
+Provincial_Bath _Shoppe_v1.esp
+
+;;Stinkers 1.71
+
+--- ORDER [mlox_base (subfolder)] (line 38753) ---
+Installed plugins in this rule: provincial_bath _shoppe_v1.esp
+[Order] ;   - Provincial Bath Shoppe (Korana)
+Vality's Ascadian Isles Addon (Texture Fix Edit).esp
+Provincial_Bath _Shoppe_v1.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 39725) ---
+Installed plugins in this rule: lgnpc_seydaneen.esp
+[Conflict]
+Horny Buddha's "Vodunius Nuccius House" allows the player character to acquire Vodunius Nuccius' house. One of the features of "LGNPC Seyda Neen" is "A bed to rent for the night becomes available after the player completes Vodunius Nuccius' official quest."
+( Ref: "LGNPC_SeydaNeen_Readme.txt" and "Vodunius_Nuccius_House_V1.1_read_me.txt" )
+Vodunius_Nuccius_House_V1.1.esp
+LGNPC_SeydaNeen.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Void Gear [Kieve]
+
+--- NOTE [mlox_base (subfolder)] (line 39765) ---
+Installed plugins in this rule: vurt's corals.esp
+[Note]
+".esp must be ticked in MGE, but not in the Morrowind launcher."
+( Ref: http://www.nexusmods.com/morrowind/mods/31051/ )
+Vurt's Corals.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Vurt's Grazelands Trees I 1.3 [Vurt]
+
+--- CONFLICT [mlox_base (subfolder)] (line 40288) ---
+Installed plugins in this rule: dubdilla location fix.esp
+[Conflict]
+;; The Dubdillage Location Fix is already merged and integrated within RandomPal's Caverns Overhaul - Fixed. Do not use both plugins together.
+Dubdilla Location Fix.ESP
+Dubdilla Overhaul.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Weapons Overhaul 1.1 [hollaajith]
+
+--- ORDER [mlox_base (subfolder)] (line 40364) ---
+Installed plugins in this rule: lgnpc_teluvirith.esp
+[Order] ; Kalamestari_69: "I'd suggest loading WttA after LGNPC Tel Uvirith."
+LGNPC_TelUvirith.esp
+Welcome to the Arena! v<VER>.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 40642) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Conflict]
+Do not use Melchior Dahrk's "WhiteSuran2_MD_Edition.esp" with Basswalker's "WhiteSuran2.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2.esp
+WhiteSuran2_MD_Edition.esp
+
+--- CONFLICT [mlox_base (subfolder)] (line 40668) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Conflict]
+"WhiteSuran2_fix_wall.esp" and "WhiteSuran2_Interiors.esp" should only be used with Basswalker's original "White Suran" mod.
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_MD_Edition.esp
+
+--- NOTE [mlox_base (subfolder)] (line 40693) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp
+[Note]
+"If you have Vurt's Ascadian Isles II installed, consider using WhiteSuran2_patch_vurt.esp to alleviate some bleeding present otherwise"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 40698) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp, whitesuran2_patch_vurt.esp
+[Requires]
+"WhiteSuran2_patch_vurt.esp [...] requires [Basswalker's] WhiteSuran2.esp or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+--- ORDER [mlox_base (subfolder)] (line 40705) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp, whitesuran2_patch_vurt.esp
+[Order]
+WhiteSuran2_MD_Edition.esp
+WhiteSuran2_patch_vurt.esp
+
+--- ORDER [mlox_base (subfolder)] (line 40709) ---
+Installed plugins in this rule: whitesuran2_patch_vurt.esp
+[Order]
+WhiteSuran2.esp
+WhiteSuran2_patch_vurt.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 40713) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Requires]
+"[Melchior Dahrk's] WhiteSuran2_MD_Edition.esp is required to run this patch."
+( Ref: "WhiteSuran2_MD_Edition_Patch_ReadMe.txt" )
+WhiteSuran2_PPOF_Patch.esp
+WhiteSuran2_MD_Edition.esp
+
+--- ORDER [mlox_base (subfolder)] (line 40719) ---
+Installed plugins in this rule: whitesuran2_md_edition.esp
+[Order]
+WhiteSuran2_MD_Edition.esp
+WhiteSuran2_PPOF_Patch.esp
+
+;;"This patch can be used either with/without PPOF 1.2."
+
+--- CONFLICT [mlox_base (subfolder)] (line 40831) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+"The Wilderness Mod 2.0.esm" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Mod 2.1.doc")
+The Wilderness Mod 2.0.esm
+Tribunal.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 40905) ---
+Installed plugins in this rule: tribunal.esm
+[Conflict]
+"Wilderness Sounds Bloodmoon.esp" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Bloodmoon.esp
+Tribunal.esm
+
+--- CONFLICT [mlox_base (subfolder)] (line 40911) ---
+Installed plugins in this rule: bloodmoon.esm
+[Conflict]
+"Wilderness Sounds Tribunal.esp" should only be used if you just have Tribunal.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Tribunal.esp
+Bloodmoon.esm
+
+--- ORDER [mlox_base (subfolder)] (line 41256) ---
+Installed plugins in this rule: lefemmarmor.esp
+[Order]
+LeFemmArmor.esp
+Wrye Patches A1.esp
+
+--- ORDER [mlox_base (subfolder)] (line 41394) ---
+Installed plugins in this rule: areaeffectarrows.esp
+[Order]
+AreaEffectArrows.esp
+Wrye Patches W.esp
+
+;;by Xeth-Ban
+
+--- ORDER [mlox_base (subfolder)] (line 41483) ---
+Installed plugins in this rule: master_index.esp
+[Order] ; Dragon32: load the travel plugin for the Master Index plugin after it
+master_index.esp
+Wrye Travel Exp.esp
+
+--- REQUIRES [mlox_base (subfolder)] (line 41722) ---
+Installed plugins in this rule: tribunal.esm
+[Requires]
+( Ref: "Readme for the tribunal scirpts.txt" )
+Shinigami (tribunal scripts).esp
+Tribunal.esm
+;Script uses 'equip' function, if this is also fixed in Bloodmoon either expansion could be used, but author seemed unsure about this. Requirement not listed in mod header.
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @The Zone [Tarazaurus Rex]
+
+
+================================================================================
+REQUIRES RULES (plugins that need other plugins)
+================================================================================
+
+[mlox_base (root)] line 2639:
+[Requires]
+( Ref: "AshVampiresReplacer_Readme.txt" )
+AshVampiresReplacer_TTU.ESP
+The Tribe Unmourned.esp
+
+[mlox_base (root)] line 13235:
+[Requires]
+( Ref: "Ghostgate readme.txt" )
+Clean Ghostgate COM.esp
+MW_Children_1_0.esm
+
+[mlox_base (root)] line 20141:
+[Requires] ; ( Ref: "lisezmoi_luminosité Élementaire1.1tr.txt" )
+luminosité elementaire1.1tr.esp
+Tribunal.esm
+
+;:Dragon32: MGEF 3; if someone's loaded the No Shield Effect mod then that has more of an immediate effect than the De-Enhancer.
+
+[mlox_base (root)] line 25771:
+[Requires]
+( Ref: "Morrowind trading cards.txt" )
+MTC-no buff.esp
+MTC.esp
+
+;;Dragon32: Checked with TESPCD
+
+[mlox_base (root)] line 25781:
+[Requires]
+"[MTC-CoMaddon.esp] will not work without Children of Morrowind, by Emma."
+( Ref: "Morrowind trading cards.txt" )
+MTC-CoMaddon.esp
+MTC.esp
+
+[mlox_base (root)] line 29419:
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_FreeArrows.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 29424:
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_NoFreebies.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 30103:
+[Requires]
+"Make sure to have [...] Tamriel_Data [...] installed [to use "Province: Cyrodiil"]"
+Download "Tamriel_Data" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/
+( Ref: http://www.nexusmods.com/morrowind/mods/44922/ )
+PC_Stirk_v<VER>.ESP
+Tamriel_Data.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Provincial Bath Shoppe 1.0 [Korana]
+
+; both of the plugins modify Pelagiad (0, -7) and Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+[mlox_base (root)] line 30217:
+[Requires]
+"If you have Tamriel Rebuilt installed, use QuickCharTR.esp."
+( Ref: "Quick Char.txt" )
+QuickCharTR.esp
+TR_Mainland.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Quorn Resource Integration 1.11 [Melchior Dahrk]
+
+[mlox_base (root)] line 30525:
+[Requires]
+( Ref: "Readme - Real Furniture.txt" )
+RF - Bethesda Furniture.esp
+RF - Furniture shop.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Dongles Delights 1.0 [Dongle & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in this mod, a float in the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+[mlox_base (root)] line 31065:
+[Requires]
+( Ref: "Rethan Expansion v2.2 Readme.txt" )
+BAR_RethanExpansion_v2.2.esp
+Tribunal.esm
+
+[mlox_base (root)] line 31214:
+[Requires]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Tribunal.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Rings of Level Playing [Princess Stomper]
+
+[mlox_base (root)] line 34928:
+[Requires]
+Suran Extended Family.esp
+MW_Children_1_0.esm
+
+[mlox_base (root)] line 35387:
+[Requires] ; ( Ref: Tales of Tel Branora Read Me.txt )
+"Tales of Tel Branora" requires Bethesda's official "LeFemm Armor" or any compilation that includes it.
+Tales of Tel Branora.esp
+
+[mlox_base (root)] line 35745:
+[Requires]
+"Tea Giving Add-on" is an add-on to Stuporstar's "The Tea Mod" and not a stand-alone mod.
+( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+TeaMod_<VER>.esp
+
+[mlox_base (root)] line 36383:
+[Requires]
+"Thirsk Expanded Family.esp" requires "Children of Morrowind".
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded Family.esp
+MW_Children_1_0.esm
+
+[mlox_base (root)] line 40698:
+[Requires]
+"WhiteSuran2_patch_vurt.esp [...] requires [Basswalker's] WhiteSuran2.esp or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+[mlox_base (root)] line 40713:
+[Requires]
+"[Melchior Dahrk's] WhiteSuran2_MD_Edition.esp is required to run this patch."
+( Ref: "WhiteSuran2_MD_Edition_Patch_ReadMe.txt" )
+WhiteSuran2_PPOF_Patch.esp
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (root)] line 41722:
+[Requires]
+( Ref: "Readme for the tribunal scirpts.txt" )
+Shinigami (tribunal scripts).esp
+Tribunal.esm
+;Script uses 'equip' function, if this is also fixed in Bloodmoon either expansion could be used, but author seemed unsure about this. Requirement not listed in mod header.
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @The Zone [Tarazaurus Rex]
+
+[mlox_base (subfolder)] line 2639:
+[Requires]
+( Ref: "AshVampiresReplacer_Readme.txt" )
+AshVampiresReplacer_TTU.ESP
+The Tribe Unmourned.esp
+
+[mlox_base (subfolder)] line 13235:
+[Requires]
+( Ref: "Ghostgate readme.txt" )
+Clean Ghostgate COM.esp
+MW_Children_1_0.esm
+
+[mlox_base (subfolder)] line 20141:
+[Requires] ; ( Ref: "lisezmoi_luminosité Élementaire1.1tr.txt" )
+luminosité elementaire1.1tr.esp
+Tribunal.esm
+
+;:Dragon32: MGEF 3; if someone's loaded the No Shield Effect mod then that has more of an immediate effect than the De-Enhancer.
+
+[mlox_base (subfolder)] line 25771:
+[Requires]
+( Ref: "Morrowind trading cards.txt" )
+MTC-no buff.esp
+MTC.esp
+
+;;Dragon32: Checked with TESPCD
+
+[mlox_base (subfolder)] line 25781:
+[Requires]
+"[MTC-CoMaddon.esp] will not work without Children of Morrowind, by Emma."
+( Ref: "Morrowind trading cards.txt" )
+MTC-CoMaddon.esp
+MTC.esp
+
+[mlox_base (subfolder)] line 29419:
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_FreeArrows.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 29424:
+[Requires]
+(Bloodmoon must be installed, but doesn't have to be active)
+PhijamaWeaponsCompanions_NoFreebies.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 30103:
+[Requires]
+"Make sure to have [...] Tamriel_Data [...] installed [to use "Province: Cyrodiil"]"
+Download "Tamriel_Data" from Morrowind Nexus - http://www.nexusmods.com/morrowind/mods/44537/
+( Ref: http://www.nexusmods.com/morrowind/mods/44922/ )
+PC_Stirk_v<VER>.ESP
+Tamriel_Data.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Provincial Bath Shoppe 1.0 [Korana]
+
+; both of the plugins modify Pelagiad (0, -7) and Pelagiad (0, -8).
+; ( Ref: reported by Marcus La Tendresse)
+
+[mlox_base (subfolder)] line 30217:
+[Requires]
+"If you have Tamriel Rebuilt installed, use QuickCharTR.esp."
+( Ref: "Quick Char.txt" )
+QuickCharTR.esp
+TR_Mainland.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Quorn Resource Integration 1.11 [Melchior Dahrk]
+
+[mlox_base (subfolder)] line 30525:
+[Requires]
+( Ref: "Readme - Real Furniture.txt" )
+RF - Bethesda Furniture.esp
+RF - Furniture shop.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Furniture - Dongles Delights 1.0 [Dongle & andoreth]
+
+;;Dragon32: Global jjsFurnRot is a short in this mod, a float in the Beth furniture one. I think a float is better for something dealing with precise rotations
+
+[mlox_base (subfolder)] line 31065:
+[Requires]
+( Ref: "Rethan Expansion v2.2 Readme.txt" )
+BAR_RethanExpansion_v2.2.esp
+Tribunal.esm
+
+[mlox_base (subfolder)] line 31214:
+[Requires]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Tribunal.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Rings of Level Playing [Princess Stomper]
+
+[mlox_base (subfolder)] line 34928:
+[Requires]
+Suran Extended Family.esp
+MW_Children_1_0.esm
+
+[mlox_base (subfolder)] line 35387:
+[Requires] ; ( Ref: Tales of Tel Branora Read Me.txt )
+"Tales of Tel Branora" requires Bethesda's official "LeFemm Armor" or any compilation that includes it.
+Tales of Tel Branora.esp
+
+[mlox_base (subfolder)] line 35745:
+[Requires]
+"Tea Giving Add-on" is an add-on to Stuporstar's "The Tea Mod" and not a stand-alone mod.
+( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+TeaMod_<VER>.esp
+
+[mlox_base (subfolder)] line 36383:
+[Requires]
+"Thirsk Expanded Family.esp" requires "Children of Morrowind".
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded Family.esp
+MW_Children_1_0.esm
+
+[mlox_base (subfolder)] line 40698:
+[Requires]
+"WhiteSuran2_patch_vurt.esp [...] requires [Basswalker's] WhiteSuran2.esp or [Melchior Dahrk's] WhiteSuran2_MD_edition.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+[mlox_base (subfolder)] line 40713:
+[Requires]
+"[Melchior Dahrk's] WhiteSuran2_MD_Edition.esp is required to run this patch."
+( Ref: "WhiteSuran2_MD_Edition_Patch_ReadMe.txt" )
+WhiteSuran2_PPOF_Patch.esp
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (subfolder)] line 41722:
+[Requires]
+( Ref: "Readme for the tribunal scirpts.txt" )
+Shinigami (tribunal scripts).esp
+Tribunal.esm
+;Script uses 'equip' function, if this is also fixed in Bloodmoon either expansion could be used, but author seemed unsure about this. Requirement not listed in mod header.
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @The Zone [Tarazaurus Rex]
+
+
+================================================================================
+CONFLICT RULES (plugins that conflict with each other)
+================================================================================
+
+[mlox_base (root)] line 373:
+[Conflict]
+These plugins all contain merged levelled lists by default, TES3Merge is recommended for merging levelled lists.
+Merged Objects.esp
+multipatch.esp
+Mashed Lists.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @112 Vivec Replacement 1.02 [Szazmyrr3]
+
+[mlox_base (root)] line 2032:
+[Conflict]
+Use only one of these plugins.
+"AreaEffectArrows.esp" is the original plugin from Bethesda.
+"Area Effect Arrows.esp" from Particle_Arrow_Replacer_v30 adds particle effects.
+"AreaEffectArrows XB Edition.esp" by Xeth-Ban makes the plugin harder to abuse.
+"Area Effect Projectiles.esp" & 'Area Effect Projectiles (PAR Edit).esp' are BTB's edited versions.
+"CleanAreaEffectArrows.esp" are from "Official Plugins Fixes 1.1" by michael163377
+"[Official]Area Effect Arrows.esp" is WH-Reaper's cleaned version of Bethesda's original.
+AreaEffectArrows.esp
+AreaEffectArrows XB Edition.esp
+Area Effect Arrows.esp
+Area Effect Projectiles.esp
+Area Effect Projectiles (PAR Edit).esp
+CleanAreaEffectArrows.esp
+
+[mlox_base (root)] line 3529:
+[Conflict]
+You should use AtmosphericSoundEffects-3.0-Tribunal.esp instead.
+( Ref: "readme_ase30.htm")
+AtmosphericSoundEffects-3.0.esp
+Tribunal.esm
+
+; Unsure if TXT file quoted comes with the download.
+; TBM.esp is for those with Bloodmoon but not Tribunal.
+; Dragon32.
+
+[mlox_base (root)] line 3538:
+[Conflict]
+You should use "AtmosphericSoundEffects-3.0-Tribunal.esp" instead.
+(Ref. AtmosphericSoundEffects-3.0-TBM.esp.txt )
+AtmosphericSoundEffects-3.0-TBM.esp
+Tribunal.esm
+
+;;Dragon32: Just spotted some Firemoth cells in the ASE plugins; think these are needed
+
+[mlox_base (root)] line 5736:
+[Conflict] ; ( Ref: "Better Robes ENG-42773-0-3-1.7z\ReadMe.txt" )
+If you want to use Moranar's "Better Robes" with "Ice NioLiv Robe Replacer" or "CanadianIce Robe Replacer" just don't activate 'Better Robes.esp'.
+Better Robes.ESP
+
+[mlox_base (root)] line 6175:
+[Conflict] ; reported by Amenophis
+"The BlackMill" normally conflicts with "Tamriel Rebuilt", but abot has created a version that is compatible.
+Download "The Black Mill 1.11 fixed - moved - NOMified" from Morrowind Modding History - ( http://mw.modhistory.com/download-4-12317 )
+You must have "The BlackMill" already installed, then replace 'TheBlackMill11.esp' with 'TheBlackMill11FMN.esp'.
+TR_Mainland.esm
+TheBlackMill11.esp
+
+[mlox_base (root)] line 6188:
+[Conflict]
+"TheBlackMill11FMN" (abot's moved Black Mill) has a landmass conflict with "Tamriel Rebuilt" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry 'from TheBlackMill11FMN.esp' in Enchanted Editor for that cell to fix the conflict.
+TR_Mainland.esm
+TheBlackMill11FMN.esp
+
+;;"Necessities of Morrowind" need to be loaded after 'TheBlackMill11fixedtransposedNOMified.esp'
+;; ( Ref: TheBlackMill11FMN - Readme.txt )
+
+[mlox_base (root)] line 6455:
+[Conflict] ; ( Ref: "blood_gore_manual.htm")
+Use 'Blood and Gore Morrowind alone add-on.esp' only if you do NOT have Tribunal, otherwise use Blood and Gore Morrowind-Tribunal add-on.esp'.
+Blood and Gore Morrowind alone add-on.esp
+Tribunal.esm
+
+[mlox_base (root)] line 6610:
+[Conflict]
+Made obsolete by "Patch for Purists".
+BloodMoon-FIX.esm
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Bloodmoon Landscape Overhaul 1.1 [Slartibartfast]
+
+[mlox_base (root)] line 7630:
+[Conflict] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+"Building Up Uvirith's Legacy" replaces Acheron's "Building Up Uvirith's Grave", you should not run both plugins.
+Building Up Uvirith's Grave 1.1.esp
+Building Up Uvirith's Legacy1.1.ESP
+
+[mlox_base (root)] line 8029:
+[Conflict]
+All of the following plugins affect the player character generation (CharGen) process and so they will likely conflict with each other. You should only use one CharGen mod.
+altbegin.esp
+altbegin 2.1(nioliv).esp
+altbegin 2.1.esp
+altbegin 2.2(nioliv).esp
+altbegin 2.2.esp
+Alternate Beginnings 2.esp
+Alternate_Beginnings.esp
+Alternate_Beginnings__Simons_fix.esp
+AltStart_v3.esp
+BC altbegin 2.1(nioliv).esp
+BC altbegin 2.1.esp
+BC altbegin 2.2(nioliv).esp
+BC altbegin 2.2.esp
+bloodmoonchargen<VER>.ESP
+Character Maker (qs).esp
+Character Maker.esp
+CharGen_Revamped_v14.esp
+Chargen_Revamped_v2_1.esp
+Chargen_Revamped_v2_3.esp
+Clean altbegin.esp
+Clean Chargen_Revamped_v2_3.esp
+Clean Royal Chargen.esp
+ComprehensiveChargen.esp
+Immersive Chargen.esp
+Immersive Chargen - CM.esp
+PrivateersHold.esp
+Quick Char.esp
+Quick Char (Timescale Edit).esp
+QuickChar.esp
+QuickCharTR.esp
+SilentCharGen.esp
+SkipTutorial1.0.esp
+Tutorial Disable.esp
+ZAS1.esp
+Quick Char (Necro Timescale6 Edit).esp
+Quick Char (Necro Edit).esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @CharGen Revamped 1.4 [gman21]
+
+[mlox_base (root)] line 9169:
+[Conflict]
+Use only one:
+Daggerfall Collection Ver 1.0.esp - If you only have Morrowind
+Daggerfall Collection Ver 1.1.esp - If you have both expansions.
+DaggerfallBooks.esp - If you use russian version of Morrowind only.
+( Ref: readme_DaggerfallBookCollection.doc)
+Daggerfall Collection Ver 1.1.esp
+Daggerfall Collection Ver 1.0.esp
+DaggerfallBooks.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dagon Fel Mill 1.8 [Thondur]
+
+[mlox_base (root)] line 9567:
+[Conflict]
+All these mods perform a similar function: delaying the Dark Brotherhood attacks:
+Assassin Ambush*.ESP - hollaajith's "Assassin Ambush"
+DB_Attack_Mod.esp - AVENGER's original "Delayed Dark Brotherhood Attack Add-On".
+DB_Attack_Mod.esp - The same plugin name is used by Kir's update to version 2 of Avenger's plugin, optimising its scripts.
+DB_Attack_Mod_Jeoshua.esp - Jeoshua's version of AVENGER'S postponed Dark Brotherhood attack
+DB_Attack_Mod3.esp - Hellwolve's update of version 3 of Avenger's plugin adding an additional condition.
+db_attack_fixed.esp - Xiran's "Dark Brotherhood Attacks Fixed" changes the Dark Brotherhood attacks to begin only when the Morrowind main quest is completed.
+DBAttack Tweaked*.esp - hollaajith's "DBAttack Tweaked" changes the Dark Brotherhood attacks to occur based on guild standings, reputation and level; optionally allows safe places to sleep. Also replaces lower level assassins armor.
+ddb.esp - etmorrowindb's "Delayed Dark Brotherhood attacks" delays the attacks based on reputation. Can also damage the player before they wake up.
+Murderous Dreams.esp & Murderous Dreams_Safe.esp - Avelon's "Murderous Dreams" delays the attacks based on player level and reputation. It makes other changes too.
+DM_DB Armor Replacer-ExpDDBA.esp & DM_DB Armor Replacer-ExpRanksDDBA.esp - Dimitri Mazieres' "Dark Brotherhood Armor Replacer" includes DDBA variants that delay the Dark Brotherhood attacks.
+Increased DB Delayed Attacks Patch.esp - Jac's "Increased Dark Brotherhood Attacks", based on Kir's modification.
+Refer to Gluby's guide, linked below and the plugin's readmes and decide which plugin you wish to use.
+( Ref: http://www.mwmythicmods.com/Gluby/Gluby_DarkBrotherhood_Mods.htm )
+Assassin Ambush - Easy.ESP
+Assassin Ambush.ESP
+DB_Attack_Mod.esp
+DB_Attack_Mod_Jeoshua.esp
+DB_Attack_Mod3.esp
+db_attack_fixed.esp
+DBAttack Tweaked <VER>-Easy.esp
+DBAttack Tweaked <VER>.esp
+ddb.esp
+Murderous Dreams.esp
+Murderous Dreams_Safe.esp
+DM_DB Armor Replacer-ExpDDBA.esp
+DM_DB Armor Replacer-ExpRanksDDBA.esp
+Increased DB Delayed Attacks Patch.esp
+Expansion Delay.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dark Ebonheart 1.60 [Chris M.]
+
+;; "Conflicts with Better Bodies[...]. It should be loaded before better bodies or it'll cause some npcs to have the default blocky body."
+
+[mlox_base (root)] line 11077:
+[Conflict]
+Use "Dynamic Leveling 1.1 Beta ( Bloodmoon ).esp" instead, it supports characters who are werewolves.
+Dynamic Leveling 1.1 Beta.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 13068:
+[Conflict]
+Patch for Purist already fixed this.
+ALL Brittlewind fix.esp
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Galsiah's Character Development (GCD) v1.08 AzuMite Edit [AzuMite]
+
+[mlox_base (root)] line 14714:
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsTribunal.esp' should be used if you only have Tribunal.
+abotGuarsTribunal.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 14719:
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsBloodmoon.esp' should be used if you only have Bloodmoon.
+abotGuarsBloodmoon.esp
+Tribunal.esm
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Guide to... replacer [Stalker]
+
+[mlox_base (root)] line 19209:
+[Conflict]
+Use only one version of LGNPC Seyda Neen.
+LGNPC_SeydaNeen_OM.esp
+LGNPC_SeydaNeen_Lt.esp
+Lgnpc_SN.esp
+LGNPC_SeydaNeen.esp
+LGNPC Gowns.esp
+
+[mlox_base (root)] line 19233:
+[Conflict]
+Use only one version of LGNPC Suran.
+LGNPC_Suran.esp
+LGNPC_Suran_Lt.esp
+
+[mlox_base (root)] line 19238:
+[Conflict]
+Use only one version of LGNPC Ebonheart.
+LGNPC_Ebonheart.esp
+LGNPC_Ebonheart_Lt.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Librarian [Nicholiathan]
+
+[mlox_base (root)] line 21399:
+[Conflict] ; ( Ref: "MNC_Ald-ruhn_ v1.1_EV.txt" )
+"Children of Morrowind" by Emma conflicts with "Mercarryn's New Cities: Ald'ruhn" as it adds a target board and a couple of children outside Ald'ruhn's west wall, and it places a playground to the city's south eastern corner.
+With MNC: Ald'ruhn active, the target board will float in the air above Daynes Redothril's House while the children are standing under said house. The playground will be buried by Ratena Dresertani's House.
+MNC_Ald-ruhn_ v1.1_EV.esp
+MW_Children_1_0.esm
+
+[mlox_base (root)] line 27359:
+[Conflict]
+"It doesn't work well with [...] Children Of Morrowind."
+( Ref: New_Seyda_Neen_1.6.rar\Readme.doc)
+New Seyda Neen <VER>.esp
+MW_Children_1_0.esm
+
+[mlox_base (root)] line 27784:
+[Conflict]
+Use "HoratioNPCEnhanced12-BM.esp" or use "HoratioNPCEnhanced12-VE.esp" if you have Vampire Embrace.
+( Ref: "readme - NPC Enhanced v12.txt" )
+HoratioNPCEnhanced12-Trib.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 28749:
+[Conflict]
+Use only one version of the "Entertainers" official plugin.
+entertainers.esp
+Entertainers Expanded.esp
+CleanEntertainers.esp
+
+[mlox_base (root)] line 28764:
+[Conflict]
+Use only one version of the "LeFemm Armor" official plugin.
+LeFemmArmor.esp
+
+[mlox_base (root)] line 28769:
+[Conflict]
+Use only one version of the "Master Index" official plugin.
+master_index.esp
+Master Index Naturalized.esp
+MasterIndexRedux.esp
+CleanMasterIndex.esp
+MasterIndex.esp
+
+[mlox_base (root)] line 30573:
+[Conflict]
+These mods all do the same thing: replace the signposts in Morrowind with alternative signs. You probably only want to enable one of them at a time.
+aru_signs.esp
+DaedricSignposts.esp
+dxm_metallic_signs.esp
+jsc_mod_Wegweiser_DV.esp
+MixedSignposts.esp
+RealSignposts.esp
+SignPosts.esp
+SignpostsRetextured.esp
+Textured_Signs.esp
+WA_Signy_Signposts(!).ESP
+WeatheredSigns.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Time Updating [Fliggerty and Yacoby]
+
+;;Dragon32: for MWSE version requirements see "MWSE (Morrowind Script Extender) [Various]"
+
+[mlox_base (root)] line 30931:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+T.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 30941:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+BM.esp
+Tribunal.esm
+
+[mlox_base (root)] line 30951:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 31204:
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Bloodmoon.esm
+
+[mlox_base (root)] line 31209:
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - BM.esp
+Tribunal.esm
+
+[mlox_base (root)] line 34454:
+[Conflict]
+"Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp" is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp
+Provincial_Bath _Shoppe_v1.esp
+
+[mlox_base (root)] line 34653:
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+You should use Raveblack's alternative version of Korana's "Provincial Bath Shoppe", download it here:
+( http://morrowind.nexusmods.com/mods/42294 )
+Stinkers 3.0.esp
+Provincial_Bath _Shoppe_v1.esp
+
+[mlox_base (root)] line 34659:
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+Raveblack's 'Stinkers PBS for v3.esp' is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Provincial_Bath _Shoppe_v1.esp
+Stinkers PBS for v3.esp
+
+[mlox_base (root)] line 35416:
+[Conflict]
+Do not load Tamriel Rebuilt's old maps ("Map 1 - Telvannis" or "Map 2 - Antediluvian Secrets") with 'TR_Mainland.esm', which contains all previously released "Tamriel Rebuilt" maps.
+TR_Mainland.esm
+
+[mlox_base (root)] line 35422:
+[Conflict]
+Conflicts with TR_Mainland.
+( Ref: "TR_Readme.txt" )
+TR_Mainland.esm
+
+[mlox_base (root)] line 35482:
+[Conflict] ; ( Ref: http://forums.nexusmods.com/index.php?/topic/152538-tel-nechim/?p=7720962 )
+Landmass conflict. There is a moved version of Antiscamp's "Tel Nachim" available, download it here:
+( http://www.nexusmods.com/morrowind/mods/43204/ )
+TR_Mainland.esm
+Tel Nechim.esp
+
+[mlox_base (root)] line 35498:
+[Conflict]
+Landmass conflict. You may wish to use Spiffyman's moved version of "Booty Island", download it here:
+( http://www.nexusmods.com/morrowind/mods/39308/ )
+TR_Mainland.esm
+Booty.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tamriel Rebuilt: Census and Excise Links [The "Bloodthirsty" Crustacean]
+
+[mlox_base (root)] line 36377:
+[Conflict]
+Use only one of these plugins. Use "Thirsk Expanded Family.esp" if you have "Children of Morrowind" installed and want children.
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded.esp
+Thirsk Expanded Family.esp
+
+[mlox_base (root)] line 36969:
+[Conflict]
+Use only one of these plugins:
+The Tribe Unmourned (GHD).esp - If you use TheMadGod's "Great House Dagoth"
+The Tribe Unmourned.esp - If you do not
+( Ref: "The Tribe Unmourned.txt" )
+The Tribe Unmourned (GHD).esp
+The Tribe Unmourned.esp
+
+[mlox_base (root)] line 37157:
+[Conflict]
+"Instead of using the mod's original esp [, Mudcrab Island.esp], use TLAD's [Mudcrab Island TLAD.esp]."
+( Ref: "True_Lights_And_Darkness_1.1_Readme.txt" )
+Mudcrab Island.esp
+
+[mlox_base (root)] line 37931:
+[Conflict]
+"Incompatibility [between ChopSlashThrust's "Unique Ocean Landscapes" and] Vurts Corals and Reefs."
+( Ref: "UOL Beta3 - West Gash-42119-Beta3.zip\Unique Ocean Landscapes\Readme.txt" )
+Unique Ocean Landscapes.ESP
+Vurt's Corals.esp
+
+[mlox_base (root)] line 38511:
+[Conflict]
+"[Andoreth's "Real Furniture" mod adds its shop] right in St. Delyn's Waistworks, which is modified by UL too. With UL loaded, the door to [Andoreth's "Real Furniture"] shop is no longer accessible."
+Uvirith's Legacy_<VER>.esp
+RF - Furniture shop.esm
+
+;;Shock Centuron Companion
+
+;;Dragon32, verified by TESPCD: "If you have Uvirith's Legacy installed, the manual Baladas gives you also gains a new unique cover by Stuporstar!"
+
+[mlox_base (root)] line 39725:
+[Conflict]
+Horny Buddha's "Vodunius Nuccius House" allows the player character to acquire Vodunius Nuccius' house. One of the features of "LGNPC Seyda Neen" is "A bed to rent for the night becomes available after the player completes Vodunius Nuccius' official quest."
+( Ref: "LGNPC_SeydaNeen_Readme.txt" and "Vodunius_Nuccius_House_V1.1_read_me.txt" )
+Vodunius_Nuccius_House_V1.1.esp
+LGNPC_SeydaNeen.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Void Gear [Kieve]
+
+[mlox_base (root)] line 40288:
+[Conflict]
+;; The Dubdillage Location Fix is already merged and integrated within RandomPal's Caverns Overhaul - Fixed. Do not use both plugins together.
+Dubdilla Location Fix.ESP
+Dubdilla Overhaul.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Weapons Overhaul 1.1 [hollaajith]
+
+[mlox_base (root)] line 40642:
+[Conflict]
+Do not use Melchior Dahrk's "WhiteSuran2_MD_Edition.esp" with Basswalker's "WhiteSuran2.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2.esp
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (root)] line 40668:
+[Conflict]
+"WhiteSuran2_fix_wall.esp" and "WhiteSuran2_Interiors.esp" should only be used with Basswalker's original "White Suran" mod.
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (root)] line 40831:
+[Conflict]
+"The Wilderness Mod 2.0.esm" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Mod 2.1.doc")
+The Wilderness Mod 2.0.esm
+Tribunal.esm
+
+[mlox_base (root)] line 40905:
+[Conflict]
+"Wilderness Sounds Bloodmoon.esp" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Bloodmoon.esp
+Tribunal.esm
+
+[mlox_base (root)] line 40911:
+[Conflict]
+"Wilderness Sounds Tribunal.esp" should only be used if you just have Tribunal.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Tribunal.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 373:
+[Conflict]
+These plugins all contain merged levelled lists by default, TES3Merge is recommended for merging levelled lists.
+Merged Objects.esp
+multipatch.esp
+Mashed Lists.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @112 Vivec Replacement 1.02 [Szazmyrr3]
+
+[mlox_base (subfolder)] line 2032:
+[Conflict]
+Use only one of these plugins.
+"AreaEffectArrows.esp" is the original plugin from Bethesda.
+"Area Effect Arrows.esp" from Particle_Arrow_Replacer_v30 adds particle effects.
+"AreaEffectArrows XB Edition.esp" by Xeth-Ban makes the plugin harder to abuse.
+"Area Effect Projectiles.esp" & 'Area Effect Projectiles (PAR Edit).esp' are BTB's edited versions.
+"CleanAreaEffectArrows.esp" are from "Official Plugins Fixes 1.1" by michael163377
+"[Official]Area Effect Arrows.esp" is WH-Reaper's cleaned version of Bethesda's original.
+AreaEffectArrows.esp
+AreaEffectArrows XB Edition.esp
+Area Effect Arrows.esp
+Area Effect Projectiles.esp
+Area Effect Projectiles (PAR Edit).esp
+CleanAreaEffectArrows.esp
+
+[mlox_base (subfolder)] line 3529:
+[Conflict]
+You should use AtmosphericSoundEffects-3.0-Tribunal.esp instead.
+( Ref: "readme_ase30.htm")
+AtmosphericSoundEffects-3.0.esp
+Tribunal.esm
+
+; Unsure if TXT file quoted comes with the download.
+; TBM.esp is for those with Bloodmoon but not Tribunal.
+; Dragon32.
+
+[mlox_base (subfolder)] line 3538:
+[Conflict]
+You should use "AtmosphericSoundEffects-3.0-Tribunal.esp" instead.
+(Ref. AtmosphericSoundEffects-3.0-TBM.esp.txt )
+AtmosphericSoundEffects-3.0-TBM.esp
+Tribunal.esm
+
+;;Dragon32: Just spotted some Firemoth cells in the ASE plugins; think these are needed
+
+[mlox_base (subfolder)] line 5736:
+[Conflict] ; ( Ref: "Better Robes ENG-42773-0-3-1.7z\ReadMe.txt" )
+If you want to use Moranar's "Better Robes" with "Ice NioLiv Robe Replacer" or "CanadianIce Robe Replacer" just don't activate 'Better Robes.esp'.
+Better Robes.ESP
+
+[mlox_base (subfolder)] line 6175:
+[Conflict] ; reported by Amenophis
+"The BlackMill" normally conflicts with "Tamriel Rebuilt", but abot has created a version that is compatible.
+Download "The Black Mill 1.11 fixed - moved - NOMified" from Morrowind Modding History - ( http://mw.modhistory.com/download-4-12317 )
+You must have "The BlackMill" already installed, then replace 'TheBlackMill11.esp' with 'TheBlackMill11FMN.esp'.
+TR_Mainland.esm
+TheBlackMill11.esp
+
+[mlox_base (subfolder)] line 6188:
+[Conflict]
+"TheBlackMill11FMN" (abot's moved Black Mill) has a landmass conflict with "Tamriel Rebuilt" at cell 13,21. There is no cell entry, just landscape changes. It appears to be safe to just delete the landscape entry 'from TheBlackMill11FMN.esp' in Enchanted Editor for that cell to fix the conflict.
+TR_Mainland.esm
+TheBlackMill11FMN.esp
+
+;;"Necessities of Morrowind" need to be loaded after 'TheBlackMill11fixedtransposedNOMified.esp'
+;; ( Ref: TheBlackMill11FMN - Readme.txt )
+
+[mlox_base (subfolder)] line 6455:
+[Conflict] ; ( Ref: "blood_gore_manual.htm")
+Use 'Blood and Gore Morrowind alone add-on.esp' only if you do NOT have Tribunal, otherwise use Blood and Gore Morrowind-Tribunal add-on.esp'.
+Blood and Gore Morrowind alone add-on.esp
+Tribunal.esm
+
+[mlox_base (subfolder)] line 6610:
+[Conflict]
+Made obsolete by "Patch for Purists".
+BloodMoon-FIX.esm
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Bloodmoon Landscape Overhaul 1.1 [Slartibartfast]
+
+[mlox_base (subfolder)] line 7630:
+[Conflict] ; ( Ref: Building Up Uvirith's Legacy Readme.txt )
+"Building Up Uvirith's Legacy" replaces Acheron's "Building Up Uvirith's Grave", you should not run both plugins.
+Building Up Uvirith's Grave 1.1.esp
+Building Up Uvirith's Legacy1.1.ESP
+
+[mlox_base (subfolder)] line 8029:
+[Conflict]
+All of the following plugins affect the player character generation (CharGen) process and so they will likely conflict with each other. You should only use one CharGen mod.
+altbegin.esp
+altbegin 2.1(nioliv).esp
+altbegin 2.1.esp
+altbegin 2.2(nioliv).esp
+altbegin 2.2.esp
+Alternate Beginnings 2.esp
+Alternate_Beginnings.esp
+Alternate_Beginnings__Simons_fix.esp
+AltStart_v3.esp
+BC altbegin 2.1(nioliv).esp
+BC altbegin 2.1.esp
+BC altbegin 2.2(nioliv).esp
+BC altbegin 2.2.esp
+bloodmoonchargen<VER>.ESP
+Character Maker (qs).esp
+Character Maker.esp
+CharGen_Revamped_v14.esp
+Chargen_Revamped_v2_1.esp
+Chargen_Revamped_v2_3.esp
+Clean altbegin.esp
+Clean Chargen_Revamped_v2_3.esp
+Clean Royal Chargen.esp
+ComprehensiveChargen.esp
+Immersive Chargen.esp
+Immersive Chargen - CM.esp
+PrivateersHold.esp
+Quick Char.esp
+Quick Char (Timescale Edit).esp
+QuickChar.esp
+QuickCharTR.esp
+SilentCharGen.esp
+SkipTutorial1.0.esp
+Tutorial Disable.esp
+ZAS1.esp
+Quick Char (Necro Timescale6 Edit).esp
+Quick Char (Necro Edit).esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @CharGen Revamped 1.4 [gman21]
+
+[mlox_base (subfolder)] line 9169:
+[Conflict]
+Use only one:
+Daggerfall Collection Ver 1.0.esp - If you only have Morrowind
+Daggerfall Collection Ver 1.1.esp - If you have both expansions.
+DaggerfallBooks.esp - If you use russian version of Morrowind only.
+( Ref: readme_DaggerfallBookCollection.doc)
+Daggerfall Collection Ver 1.1.esp
+Daggerfall Collection Ver 1.0.esp
+DaggerfallBooks.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dagon Fel Mill 1.8 [Thondur]
+
+[mlox_base (subfolder)] line 9567:
+[Conflict]
+All these mods perform a similar function: delaying the Dark Brotherhood attacks:
+Assassin Ambush*.ESP - hollaajith's "Assassin Ambush"
+DB_Attack_Mod.esp - AVENGER's original "Delayed Dark Brotherhood Attack Add-On".
+DB_Attack_Mod.esp - The same plugin name is used by Kir's update to version 2 of Avenger's plugin, optimising its scripts.
+DB_Attack_Mod_Jeoshua.esp - Jeoshua's version of AVENGER'S postponed Dark Brotherhood attack
+DB_Attack_Mod3.esp - Hellwolve's update of version 3 of Avenger's plugin adding an additional condition.
+db_attack_fixed.esp - Xiran's "Dark Brotherhood Attacks Fixed" changes the Dark Brotherhood attacks to begin only when the Morrowind main quest is completed.
+DBAttack Tweaked*.esp - hollaajith's "DBAttack Tweaked" changes the Dark Brotherhood attacks to occur based on guild standings, reputation and level; optionally allows safe places to sleep. Also replaces lower level assassins armor.
+ddb.esp - etmorrowindb's "Delayed Dark Brotherhood attacks" delays the attacks based on reputation. Can also damage the player before they wake up.
+Murderous Dreams.esp & Murderous Dreams_Safe.esp - Avelon's "Murderous Dreams" delays the attacks based on player level and reputation. It makes other changes too.
+DM_DB Armor Replacer-ExpDDBA.esp & DM_DB Armor Replacer-ExpRanksDDBA.esp - Dimitri Mazieres' "Dark Brotherhood Armor Replacer" includes DDBA variants that delay the Dark Brotherhood attacks.
+Increased DB Delayed Attacks Patch.esp - Jac's "Increased Dark Brotherhood Attacks", based on Kir's modification.
+Refer to Gluby's guide, linked below and the plugin's readmes and decide which plugin you wish to use.
+( Ref: http://www.mwmythicmods.com/Gluby/Gluby_DarkBrotherhood_Mods.htm )
+Assassin Ambush - Easy.ESP
+Assassin Ambush.ESP
+DB_Attack_Mod.esp
+DB_Attack_Mod_Jeoshua.esp
+DB_Attack_Mod3.esp
+db_attack_fixed.esp
+DBAttack Tweaked <VER>-Easy.esp
+DBAttack Tweaked <VER>.esp
+ddb.esp
+Murderous Dreams.esp
+Murderous Dreams_Safe.esp
+DM_DB Armor Replacer-ExpDDBA.esp
+DM_DB Armor Replacer-ExpRanksDDBA.esp
+Increased DB Delayed Attacks Patch.esp
+Expansion Delay.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Dark Ebonheart 1.60 [Chris M.]
+
+;; "Conflicts with Better Bodies[...]. It should be loaded before better bodies or it'll cause some npcs to have the default blocky body."
+
+[mlox_base (subfolder)] line 11077:
+[Conflict]
+Use "Dynamic Leveling 1.1 Beta ( Bloodmoon ).esp" instead, it supports characters who are werewolves.
+Dynamic Leveling 1.1 Beta.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 13068:
+[Conflict]
+Patch for Purist already fixed this.
+ALL Brittlewind fix.esp
+Patch for Purists.esm
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Galsiah's Character Development (GCD) v1.08 AzuMite Edit [AzuMite]
+
+[mlox_base (subfolder)] line 14714:
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsTribunal.esp' should be used if you only have Tribunal.
+abotGuarsTribunal.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 14719:
+[Conflict] ; ( Ref: "abotGuars.txt" )
+'abotGuarsBloodmoon.esp' should be used if you only have Bloodmoon.
+abotGuarsBloodmoon.esp
+Tribunal.esm
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Guide to... replacer [Stalker]
+
+[mlox_base (subfolder)] line 19209:
+[Conflict]
+Use only one version of LGNPC Seyda Neen.
+LGNPC_SeydaNeen_OM.esp
+LGNPC_SeydaNeen_Lt.esp
+Lgnpc_SN.esp
+LGNPC_SeydaNeen.esp
+LGNPC Gowns.esp
+
+[mlox_base (subfolder)] line 19233:
+[Conflict]
+Use only one version of LGNPC Suran.
+LGNPC_Suran.esp
+LGNPC_Suran_Lt.esp
+
+[mlox_base (subfolder)] line 19238:
+[Conflict]
+Use only one version of LGNPC Ebonheart.
+LGNPC_Ebonheart.esp
+LGNPC_Ebonheart_Lt.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Librarian [Nicholiathan]
+
+[mlox_base (subfolder)] line 21399:
+[Conflict] ; ( Ref: "MNC_Ald-ruhn_ v1.1_EV.txt" )
+"Children of Morrowind" by Emma conflicts with "Mercarryn's New Cities: Ald'ruhn" as it adds a target board and a couple of children outside Ald'ruhn's west wall, and it places a playground to the city's south eastern corner.
+With MNC: Ald'ruhn active, the target board will float in the air above Daynes Redothril's House while the children are standing under said house. The playground will be buried by Ratena Dresertani's House.
+MNC_Ald-ruhn_ v1.1_EV.esp
+MW_Children_1_0.esm
+
+[mlox_base (subfolder)] line 27359:
+[Conflict]
+"It doesn't work well with [...] Children Of Morrowind."
+( Ref: New_Seyda_Neen_1.6.rar\Readme.doc)
+New Seyda Neen <VER>.esp
+MW_Children_1_0.esm
+
+[mlox_base (subfolder)] line 27784:
+[Conflict]
+Use "HoratioNPCEnhanced12-BM.esp" or use "HoratioNPCEnhanced12-VE.esp" if you have Vampire Embrace.
+( Ref: "readme - NPC Enhanced v12.txt" )
+HoratioNPCEnhanced12-Trib.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 28749:
+[Conflict]
+Use only one version of the "Entertainers" official plugin.
+entertainers.esp
+Entertainers Expanded.esp
+CleanEntertainers.esp
+
+[mlox_base (subfolder)] line 28764:
+[Conflict]
+Use only one version of the "LeFemm Armor" official plugin.
+LeFemmArmor.esp
+
+[mlox_base (subfolder)] line 28769:
+[Conflict]
+Use only one version of the "Master Index" official plugin.
+master_index.esp
+Master Index Naturalized.esp
+MasterIndexRedux.esp
+CleanMasterIndex.esp
+MasterIndex.esp
+
+[mlox_base (subfolder)] line 30573:
+[Conflict]
+These mods all do the same thing: replace the signposts in Morrowind with alternative signs. You probably only want to enable one of them at a time.
+aru_signs.esp
+DaedricSignposts.esp
+dxm_metallic_signs.esp
+jsc_mod_Wegweiser_DV.esp
+MixedSignposts.esp
+RealSignposts.esp
+SignPosts.esp
+SignpostsRetextured.esp
+Textured_Signs.esp
+WA_Signy_Signposts(!).ESP
+WeatheredSigns.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Real Time Updating [Fliggerty and Yacoby]
+
+;;Dragon32: for MWSE version requirements see "MWSE (Morrowind Script Extender) [Various]"
+
+[mlox_base (subfolder)] line 30931:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+T.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 30941:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana_Regen-MW+BM.esp
+Tribunal.esm
+
+[mlox_base (subfolder)] line 30951:
+[Conflict]
+( Ref: "Regional_Mana_README.txt" )
+Regional_Mana.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 31204:
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - TR.esp
+Bloodmoon.esm
+
+[mlox_base (subfolder)] line 31209:
+[Conflict]
+( Ref: "RCS_ReadMe.txt" )
+Ring Capability Shop - BM.esp
+Tribunal.esm
+
+[mlox_base (subfolder)] line 34454:
+[Conflict]
+"Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp" is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Stinkers v2 - Provincial Bath Shoppe Alt Plugin.esp
+Provincial_Bath _Shoppe_v1.esp
+
+[mlox_base (subfolder)] line 34653:
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+You should use Raveblack's alternative version of Korana's "Provincial Bath Shoppe", download it here:
+( http://morrowind.nexusmods.com/mods/42294 )
+Stinkers 3.0.esp
+Provincial_Bath _Shoppe_v1.esp
+
+[mlox_base (subfolder)] line 34659:
+[Conflict] ; ( Ref: "v3 Addons Readme.rtf")
+Raveblack's 'Stinkers PBS for v3.esp' is a replacement for Korana's "Provincial Bath Shoppe" and should not be used with Korana's original.
+Provincial_Bath _Shoppe_v1.esp
+Stinkers PBS for v3.esp
+
+[mlox_base (subfolder)] line 35416:
+[Conflict]
+Do not load Tamriel Rebuilt's old maps ("Map 1 - Telvannis" or "Map 2 - Antediluvian Secrets") with 'TR_Mainland.esm', which contains all previously released "Tamriel Rebuilt" maps.
+TR_Mainland.esm
+
+[mlox_base (subfolder)] line 35422:
+[Conflict]
+Conflicts with TR_Mainland.
+( Ref: "TR_Readme.txt" )
+TR_Mainland.esm
+
+[mlox_base (subfolder)] line 35482:
+[Conflict] ; ( Ref: http://forums.nexusmods.com/index.php?/topic/152538-tel-nechim/?p=7720962 )
+Landmass conflict. There is a moved version of Antiscamp's "Tel Nachim" available, download it here:
+( http://www.nexusmods.com/morrowind/mods/43204/ )
+TR_Mainland.esm
+Tel Nechim.esp
+
+[mlox_base (subfolder)] line 35498:
+[Conflict]
+Landmass conflict. You may wish to use Spiffyman's moved version of "Booty Island", download it here:
+( http://www.nexusmods.com/morrowind/mods/39308/ )
+TR_Mainland.esm
+Booty.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tamriel Rebuilt: Census and Excise Links [The "Bloodthirsty" Crustacean]
+
+[mlox_base (subfolder)] line 36377:
+[Conflict]
+Use only one of these plugins. Use "Thirsk Expanded Family.esp" if you have "Children of Morrowind" installed and want children.
+( Ref: "Thirsk Expanded Readme.rtf")
+Thirsk Expanded.esp
+Thirsk Expanded Family.esp
+
+[mlox_base (subfolder)] line 36969:
+[Conflict]
+Use only one of these plugins:
+The Tribe Unmourned (GHD).esp - If you use TheMadGod's "Great House Dagoth"
+The Tribe Unmourned.esp - If you do not
+( Ref: "The Tribe Unmourned.txt" )
+The Tribe Unmourned (GHD).esp
+The Tribe Unmourned.esp
+
+[mlox_base (subfolder)] line 37157:
+[Conflict]
+"Instead of using the mod's original esp [, Mudcrab Island.esp], use TLAD's [Mudcrab Island TLAD.esp]."
+( Ref: "True_Lights_And_Darkness_1.1_Readme.txt" )
+Mudcrab Island.esp
+
+[mlox_base (subfolder)] line 37931:
+[Conflict]
+"Incompatibility [between ChopSlashThrust's "Unique Ocean Landscapes" and] Vurts Corals and Reefs."
+( Ref: "UOL Beta3 - West Gash-42119-Beta3.zip\Unique Ocean Landscapes\Readme.txt" )
+Unique Ocean Landscapes.ESP
+Vurt's Corals.esp
+
+[mlox_base (subfolder)] line 38511:
+[Conflict]
+"[Andoreth's "Real Furniture" mod adds its shop] right in St. Delyn's Waistworks, which is modified by UL too. With UL loaded, the door to [Andoreth's "Real Furniture"] shop is no longer accessible."
+Uvirith's Legacy_<VER>.esp
+RF - Furniture shop.esm
+
+;;Shock Centuron Companion
+
+;;Dragon32, verified by TESPCD: "If you have Uvirith's Legacy installed, the manual Baladas gives you also gains a new unique cover by Stuporstar!"
+
+[mlox_base (subfolder)] line 39725:
+[Conflict]
+Horny Buddha's "Vodunius Nuccius House" allows the player character to acquire Vodunius Nuccius' house. One of the features of "LGNPC Seyda Neen" is "A bed to rent for the night becomes available after the player completes Vodunius Nuccius' official quest."
+( Ref: "LGNPC_SeydaNeen_Readme.txt" and "Vodunius_Nuccius_House_V1.1_read_me.txt" )
+Vodunius_Nuccius_House_V1.1.esp
+LGNPC_SeydaNeen.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Void Gear [Kieve]
+
+[mlox_base (subfolder)] line 40288:
+[Conflict]
+;; The Dubdillage Location Fix is already merged and integrated within RandomPal's Caverns Overhaul - Fixed. Do not use both plugins together.
+Dubdilla Location Fix.ESP
+Dubdilla Overhaul.ESP
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Weapons Overhaul 1.1 [hollaajith]
+
+[mlox_base (subfolder)] line 40642:
+[Conflict]
+Do not use Melchior Dahrk's "WhiteSuran2_MD_Edition.esp" with Basswalker's "WhiteSuran2.esp"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2.esp
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (subfolder)] line 40668:
+[Conflict]
+"WhiteSuran2_fix_wall.esp" and "WhiteSuran2_Interiors.esp" should only be used with Basswalker's original "White Suran" mod.
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_MD_Edition.esp
+
+[mlox_base (subfolder)] line 40831:
+[Conflict]
+"The Wilderness Mod 2.0.esm" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Mod 2.1.doc")
+The Wilderness Mod 2.0.esm
+Tribunal.esm
+
+[mlox_base (subfolder)] line 40905:
+[Conflict]
+"Wilderness Sounds Bloodmoon.esp" should only be used if you just have Bloodmoon.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Bloodmoon.esp
+Tribunal.esm
+
+[mlox_base (subfolder)] line 40911:
+[Conflict]
+"Wilderness Sounds Tribunal.esp" should only be used if you just have Tribunal.
+( Ref: "Wilderness Sounds 3.0.doc")
+Wilderness Sounds Tribunal.esp
+Bloodmoon.esm
+
+
+================================================================================
+NOTE RULES (informational)
+================================================================================
+
+[mlox_base (root)] line 219:
+[Note]
+!!! Groundcover plugins should not be enabled. For MGE XE they should be used only in the distant land
+!!! generation wizard, and for OpenMW they should be added to your 'openmw.cfg' on a "grouncover=" line.
+!!! Select only one plugin per region.
+NoM_Grass FotG+FF.esp
+Ozzy's Grass*.esp
+PC_Stirk_Grass.esp
+ReBirthGrass.esp
+Grass AC.esp
+Grass AI.esp
+Grass AL.esp
+Grass BC.esp
+Grass Beta_Ascadian Isles.esp
+Grass Beta_Bitter Coast.esp
+Grass Beta_Grazelands.esp
+Grass Beta_Tamriel rebuilt.esp
+Grass Beta_West Gash.esp
+Grass Bloodmoon.esp
+Grass GL.esp
+Grass TR*.esp
+Grass Vanilla 1.esp
+Grass Vanilla 2.esp
+Grass WG.esp
+Grass_AC&S.esp
+Grass_Ascadian Isles.esp
+Grass_Bitter Coast.esp
+Grass_Elnagor.esp
+Grass_Grazelands.esp
+Grass_West Gash.esp
+Grass_M4Ash_Knots.esp
+Grass_Mainland_Knots.esp
+Grass_Map4v1_Knots.esp
+Grass_Tamriel Rebuilt.esp
+Grass_TR_TI&M.esp
+AesAdGrass_TR_??.esp
+AesGrass_TR_??.esp
+Rem_TR_AT.esp
+AesAdGrass_TRp_??.esp
+AesGrass_TRp_??.esp
+AesAdGrass_??.esp
+AesGrass_??.esp
+GrassZ10.esp
+Grass_HOTV-STOTSP.esp
+Grass TR Custom.esp
+Grass TRp Custom.esp
+Rem_??.esp
+Rem_LoC?.esp
+Rem_Solstheim.esp
+Rem-TOTSP.esp
+Rem_??_TR.esp
+Rem_TRp_??.esp
+Sky_Main_Grass.esp
+Vurt's Corals.esp
+Vurt's Groundcover - BC, AI, WG, GL.esp
+Vurt's Groundcover - Reeds.esp
+Vurt's Groundcover - Solstheim.esp
+Vurt's Groundcover - The Ashlands.esp
+SGOTN_Aesthesia.esp
+SGOTN_Remiros.esp
+VSW-Rem-Anthology Solstheim.esp
+Rem_GL - OAAB Landscape.esp
+Gotn_Ryt_Full_Grass.esp
+Gotn_Grass_Rem_AC.esp
+Gotn_Grass_Rem_SH.esp
+Gotn_Grass_Rem_WG.esp
+Gotn_Grass_Ryt_AC.esp
+Gotn_Grass_Ryt_Cliff.esp
+Gotn_Grass_Ryt_Rem_Full.esp
+Gotn_Grass_Ryt_SH.esp
+Gotn_Grass_Ryt_WG.esp
+KN_Rem_Lokken_Grass.esp
+KN_Rem_TelMorgana_Grass.esp
+KN_Rem_BattleRite_Grass.esp
+KN_Rem_AC.esp
+KN_Rem_SheogoradGOTN_Grass.esp
+Grass rebirth 1.esp
+Grass rebirth 2.esp
+Grass for Morrowind Rebirth 4.7.1.esp
+ReBirthGrassv02.esp
+hm-grass-mainland-GROUNDCOVER.esp
+hm-grass-vvardenfell-GROUNDCOVER.esp
+hm-grass-bcom-GROUNDCOVER.esp
+Grass GL_Trackless GL.esp
+Rem_GL_Trackless_GL.ESP
+GrassRebirth1.esp
+GrassRebirth2.esp
+Grass-TR.esp
+Grass1.esp
+Grass2.esp
+Grass3.esp
+(DC) Morrowind Rebirth Grass.esp
+Legend_of_Chemua_Grass.esp
+Grass_Arktwend.esp
+Grass_DBA.esp
+Grass_MA_RoK.esp
+Grass_SOP.esp
+lush_synthesis_*.esp
+Rem_AC_No_Sheogorad.esp
+Rem_AL_RMR+Kogoruhn Expanded.esp
+Rem_WG - StoneWood Pass.esp
+AesAdGrass_AC - No Sheogorad.esp
+AesAdGrass_GL_Trackless.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Plugins using Deprecated Leveled List Functions on Bethsoft lists
+
+[mlox_base (root)] line 35751:
+[Note]
+! "All the extra dialogue options [included in the Tea Giving Add-on] have the unfortunate side-effect of slowing all dialogue to a crawl on slower computers."
+! "You can unload [the Tea Giving Add-on] and still enjoy the main Tea Mod if the sharing options are lagging too much."
+! ( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tejón's Gold Weight 1.01 [Tejón]
+
+[mlox_base (root)] line 39765:
+[Note]
+".esp must be ticked in MGE, but not in the Morrowind launcher."
+( Ref: http://www.nexusmods.com/morrowind/mods/31051/ )
+Vurt's Corals.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Vurt's Grazelands Trees I 1.3 [Vurt]
+
+[mlox_base (root)] line 40693:
+[Note]
+"If you have Vurt's Ascadian Isles II installed, consider using WhiteSuran2_patch_vurt.esp to alleviate some bleeding present otherwise"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+
+[mlox_base (subfolder)] line 219:
+[Note]
+!!! Groundcover plugins should not be enabled. For MGE XE they should be used only in the distant land
+!!! generation wizard, and for OpenMW they should be added to your 'openmw.cfg' on a "grouncover=" line.
+!!! Select only one plugin per region.
+NoM_Grass FotG+FF.esp
+Ozzy's Grass*.esp
+PC_Stirk_Grass.esp
+ReBirthGrass.esp
+Grass AC.esp
+Grass AI.esp
+Grass AL.esp
+Grass BC.esp
+Grass Beta_Ascadian Isles.esp
+Grass Beta_Bitter Coast.esp
+Grass Beta_Grazelands.esp
+Grass Beta_Tamriel rebuilt.esp
+Grass Beta_West Gash.esp
+Grass Bloodmoon.esp
+Grass GL.esp
+Grass TR*.esp
+Grass Vanilla 1.esp
+Grass Vanilla 2.esp
+Grass WG.esp
+Grass_AC&S.esp
+Grass_Ascadian Isles.esp
+Grass_Bitter Coast.esp
+Grass_Elnagor.esp
+Grass_Grazelands.esp
+Grass_West Gash.esp
+Grass_M4Ash_Knots.esp
+Grass_Mainland_Knots.esp
+Grass_Map4v1_Knots.esp
+Grass_Tamriel Rebuilt.esp
+Grass_TR_TI&M.esp
+AesAdGrass_TR_??.esp
+AesGrass_TR_??.esp
+Rem_TR_AT.esp
+AesAdGrass_TRp_??.esp
+AesGrass_TRp_??.esp
+AesAdGrass_??.esp
+AesGrass_??.esp
+GrassZ10.esp
+Grass_HOTV-STOTSP.esp
+Grass TR Custom.esp
+Grass TRp Custom.esp
+Rem_??.esp
+Rem_LoC?.esp
+Rem_Solstheim.esp
+Rem-TOTSP.esp
+Rem_??_TR.esp
+Rem_TRp_??.esp
+Sky_Main_Grass.esp
+Vurt's Corals.esp
+Vurt's Groundcover - BC, AI, WG, GL.esp
+Vurt's Groundcover - Reeds.esp
+Vurt's Groundcover - Solstheim.esp
+Vurt's Groundcover - The Ashlands.esp
+SGOTN_Aesthesia.esp
+SGOTN_Remiros.esp
+VSW-Rem-Anthology Solstheim.esp
+Rem_GL - OAAB Landscape.esp
+Gotn_Ryt_Full_Grass.esp
+Gotn_Grass_Rem_AC.esp
+Gotn_Grass_Rem_SH.esp
+Gotn_Grass_Rem_WG.esp
+Gotn_Grass_Ryt_AC.esp
+Gotn_Grass_Ryt_Cliff.esp
+Gotn_Grass_Ryt_Rem_Full.esp
+Gotn_Grass_Ryt_SH.esp
+Gotn_Grass_Ryt_WG.esp
+KN_Rem_Lokken_Grass.esp
+KN_Rem_TelMorgana_Grass.esp
+KN_Rem_BattleRite_Grass.esp
+KN_Rem_AC.esp
+KN_Rem_SheogoradGOTN_Grass.esp
+Grass rebirth 1.esp
+Grass rebirth 2.esp
+Grass for Morrowind Rebirth 4.7.1.esp
+ReBirthGrassv02.esp
+hm-grass-mainland-GROUNDCOVER.esp
+hm-grass-vvardenfell-GROUNDCOVER.esp
+hm-grass-bcom-GROUNDCOVER.esp
+Grass GL_Trackless GL.esp
+Rem_GL_Trackless_GL.ESP
+GrassRebirth1.esp
+GrassRebirth2.esp
+Grass-TR.esp
+Grass1.esp
+Grass2.esp
+Grass3.esp
+(DC) Morrowind Rebirth Grass.esp
+Legend_of_Chemua_Grass.esp
+Grass_Arktwend.esp
+Grass_DBA.esp
+Grass_MA_RoK.esp
+Grass_SOP.esp
+lush_synthesis_*.esp
+Rem_AC_No_Sheogorad.esp
+Rem_AL_RMR+Kogoruhn Expanded.esp
+Rem_WG - StoneWood Pass.esp
+AesAdGrass_AC - No Sheogorad.esp
+AesAdGrass_GL_Trackless.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Plugins using Deprecated Leveled List Functions on Bethsoft lists
+
+[mlox_base (subfolder)] line 35751:
+[Note]
+! "All the extra dialogue options [included in the Tea Giving Add-on] have the unfortunate side-effect of slowing all dialogue to a crawl on slower computers."
+! "You can unload [the Tea Giving Add-on] and still enjoy the main Tea Mod if the sharing options are lagging too much."
+! ( Ref: "TeaMod_1.2_ReadMe.txt" )
+TeaMod_TeaGiving.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Tejón's Gold Weight 1.01 [Tejón]
+
+[mlox_base (subfolder)] line 39765:
+[Note]
+".esp must be ticked in MGE, but not in the Morrowind launcher."
+( Ref: http://www.nexusmods.com/morrowind/mods/31051/ )
+Vurt's Corals.esp
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; @Vurt's Grazelands Trees I 1.3 [Vurt]
+
+[mlox_base (subfolder)] line 40693:
+[Note]
+"If you have Vurt's Ascadian Isles II installed, consider using WhiteSuran2_patch_vurt.esp to alleviate some bleeding present otherwise"
+( Ref: "WhiteSuran_2 MD Edition.txt" )
+WhiteSuran2_patch_vurt.esp
+

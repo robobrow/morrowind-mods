@@ -1,0 +1,473 @@
+# SURAN CITY ECOSYSTEM - COMPREHENSIVE DOCUMENTATION
+# 17-MOD INTEGRATED BLOCK
+# Last Updated: 2026-02-14
+# Status: CONSOLIDATED & VERIFIED
+
+## EXECUTIVE SUMMARY
+- **Total Suran mods**: 17 ESPs
+- **Load order strategy**: 7-phase modular setup (Base → Fixes → Additions → Interiors → NPCs/Quests → Patches → Optional)
+- **Base texture foundation**: White Suran 2 - MD Edition (v3.4) — NOT Pearl
+- **Key dependencies**: OAAB_Data, Tamriel_Data, Patch for Purists, MWSE, MCP
+- **Critical conflicts resolved**: Atmospheric Delights variants (kept PfP only), excluded Pearl mod
+- **Status**: Ready for testing
+
+---
+
+## PHASE-BY-PHASE BREAKDOWN (7 Phases = 17 Mods)
+
+### PHASE 1: Base Texture Foundation & Placement Fixes (3 ESPs)
+Purpose: Establish white marble visual foundation and fix placement issues
+
+1. **White Suran 2 - MD Edition.ESP**
+   - Nexus: 44153 (v3.4, Melchior Dahrk & Basswalker)
+   - ESP: `WhiteSuran2_MD_Edition.esp`
+   - Type: Texture/Visual Overhaul (pluginless option available)
+   - Requirements: Morrowind, Tribunal, Bloodmoon (no master dependencies)
+   - Architecture: Atlased meshes using Project Atlas; pearly white marble retexture
+   - Conflicts: None with standalone mods; test with other Suran city overhauls
+   - Load order: FIRST in Suran block
+   - Description: Complete retexturing of Suran exteriors with pearly white marble. Atlased meshes for performance. Includes Patch for Purists integration.
+   - Confidence: HIGH
+
+2. **White Suran 2 - MD Edition (Vurt texture variant).ESP**
+   - Nexus: 44153 (optional file)
+   - ESP: `WhiteSuran2_patch_vurt.esp`
+   - Type: Texture patch (optional—use if Vurt groundcover enabled)
+   - Requirements: White Suran 2 - MD Edition.esp
+   - Conflicts: None
+   - Load order: Immediately after WhiteSuran2_MD_Edition.esp
+   - Description: Vurt's texture patch ensuring tree/ground textures integrate with white-stone aesthetic
+   - Confidence: HIGH
+   - NOTE: Only enable if using Vurt's Groundcover
+
+3. **Suran Placement Fixes - White Suran Edition.ESP**
+   - Nexus: Unknown (part of modlist; check readmes)
+   - ESP: `Suran Fix - White Suran Version.ESP`
+   - Type: Bug fix (fixes White Suran placement/clipping)
+   - Requirements: White Suran 2 - MD Edition.esp
+   - Conflicts: None
+   - Load order: IMMEDIATELY AFTER Vurt variant (if used); BEFORE other Suran mods
+   - Purpose: Resolves mesh clipping/object placement issues introduced by White Suran
+   - Confidence: HIGH
+
+---
+
+### PHASE 2: Quest Setup & Atmosphere Layers (2 ESPs)
+Purpose: Add Jyggalag quest mod with aesthetic consistency
+
+4. **Greymarch Dawn - Whispers of Jyggalag.ESP**
+   - Nexus: 53679 (v1.2.3)
+   - ESP: `GreymarchDawn.ESP`
+   - Type: Quest/Atmosphere mod (MWSE-enhanced)
+   - Requirements: OAAB_Data.esm (>=2.2.2), Tamriel_Data.esm
+   - Masters: Morrowind, Tribunal, Bloodmoon
+   - Conflicts: None documented
+   - Load order: Early-mid in Suran block (after placement fixes)
+   - Description: Jyggalag prequel quest embedded in Suran. Engaging storyline spanning multiple locations with multiple solution paths. Uses Suran as hub for faction-based Chaotic Good/Neutral content.
+   - Author: Multiple (Globemallow, Hurdrax Custos, Lord Zircon, Markond, Melchior Dahrk)
+   - Confidence: HIGH
+   - Note: Main quest mod—LOAD FIRST in this phase
+
+5. **Greymarch Dawn - Whispers of Jyggalag (White Suran Patch).ESP**
+   - Nexus: 53679 (optional file)
+   - ESP: `GreymarchDawn_WhiteSuranPatch.ESP`
+   - Type: Aesthetic consistency patch
+   - Requirements: GreymarchDawn.ESP, White Suran 2 - MD Edition.esp
+   - Masters: Identical to main mod
+   - Conflicts: None (applies WS + Glass Glowset textures to Greymarch interiors)
+   - Load order: AFTER GreymarchDawn.ESP
+   - Purpose: Applies white marble aesthetic to Greymarch interior areas (not cell modifications; texture consistency only)
+   - Confidence: HIGH
+   - Note: CRITICAL—matches Greymarch interiors to White Suran aesthetic
+
+---
+
+### PHASE 3: Spatial Additions & Mesh Variants (3 ESPs)
+Purpose: Add minor decorative buildings/structures
+
+6. **A Flowery Bench in Suran.ESP**
+   - Nexus: Unknown (verify in mod folder)
+   - ESP: `suran_flowery_bench.esp`
+   - Type: Placement/furniture mod (small scale)
+   - Requirements: Morrowind, Tribunal, Bloodmoon (no masters)
+   - Conflicts: None (adds only small corner area content)
+   - Load order: Mid-phase placement
+   - Description: Adds benches, trees, flowers, and well to neglected corner of Suran exterior
+   - Confidence: HIGH
+   - Notes: Safe—minimal conflict potential
+
+7. **Stylish Suran Bridge.ESP**
+   - Nexus: Unknown (verify in mod folder)
+   - ESP: `suran_bridge_demo.esp`
+   - Type: Mesh/architecture variant
+   - Requirements: Morrowind, Tribunal, Bloodmoon (no masters)
+   - Conflicts: None directly; TEST vs. "Suran Bridge from Ascadia" (Phase 7)—they're alternatives
+   - Load order: Mid-phase
+   - Description: Bridge mesh variant for Suran. Minimal scripting; primarily mesh placement.
+   - Confidence: MEDIUM (verify mesh integrity in-game)
+   - NOTES:
+     - Public domain (CC0)
+     - Requires manual retexturing/placement in some builds
+     - ⚠️ ALTERNATIVE to "Suran Bridge from Ascadia Land of Pilgrimage"
+
+8. **Bell Towers of Vvardenfell - Suran Bell Patch.ESP**
+   - Nexus: Unknown (Bell Towers series)
+   - ESP: `SuranBellWhite.ESP`
+   - Type: Regional location patch (cross-region mod)
+   - Requirements: OAAB_Data.esm, Tamriel_Data.esm (if using White Suran variant)
+   - ⚠️ CRITICAL NOTE: Two variants exist
+     - **White Suran variant** (current): Requires OAAB_Data + Tamriel_Data
+     - **Vanilla variant**: No extra requirements
+     - Using WHITE SURAN VARIANT (matches aesthetic)
+   - Conflicts: None (bell towers only; sound + mesh placement)
+   - Load order: Early-mid
+   - Description: Adds bell towers to Suran with chiming sounds at dawn/midday/dusk
+   - Confidence: HIGH (WHITE SURAN VARIANT in use)
+   - WARNING: ⚠️ Verify this is the White Suran variant, NOT vanilla variant
+
+---
+
+### PHASE 4: Major Location Expansions - Core Content (5 ESPs)
+Purpose: Significant interior/exterior overhauls; ORDER CRITICAL (cell edits overlap)
+
+9. **Suran - Oran Manor Gardens - TR.ESP**
+   - Nexus: 56047 (v1.2, Lucevar)
+   - ESP: `Suran - Oran Manor Gardens - TR.ESP`
+   - Type: Location expansion + quest (TR variant)
+   - Requirements: Tribunal.esm, Bloodmoon.esm, OAAB_Data.esm, Tamriel_Data.esm
+   - Conflicts: None (tested with Hanging Gardens, Botanical Haven, Pearl, BCOM)
+   - Load order: Mid-phase (Phase 4, first)
+   - Cells modified: Oran Manor exterior + new garden quest area
+   - Description: Expands Oran Manor with botanical garden. Includes interactive quest (plant growth cycle). TR edition required for quest elements.
+   - Confidence: HIGH
+   - Associated mods: Patch (next item), Snug Suran (interior upgrade)
+
+10. **Suran - Oran Manor Gardens - White Suran Patch.ESP**
+    - Nexus: 56047 (addon file)
+    - ESP: `Suran - Oran Manor Gardens - WS Addon.ESP`
+    - Type: Texture consistency patch
+    - Requirements: White Suran 2 - MD Edition.esp, Suran - Oran Manor Gardens - TR.ESP
+    - Conflicts: None (pure texture override)
+    - Load order: IMMEDIATELY AFTER Suran - Oran Manor Gardens - TR.ESP (dependency chain)
+    - Purpose: Applies white marble aesthetic to Manor exterior meshes
+    - Confidence: HIGH
+    - NOTE: Mandatory if using White Suran 2 for visual consistency
+
+11. **Snug Suran - OAAB Oran Manor Upgrade.ESP**
+    - Nexus: 53784 (v1.0, Lucevar)
+    - ESP: `Snug Suran - Oran Manor Upgrade.ESP`
+    - Type: Interior redesign mod
+    - Requirements: OAAB_Data.esm, Tamriel_Data.esm, White Suran 2 (for White Suran variant; vanilla variant available too)
+    - Conflicts: None (interior-only; no cell conflicts with Hanging Gardens or Botanical Haven)
+    - Load order: Mid-Phase 4 (after Oran Manor Gardens + patch)
+    - Cells modified: Oran Manor INTERIOR only
+    - Description: Cosmetic improvement of Oran Manor interior to look like a nobleman's residence. Ground floor keeps shop (Hlaalu business), upstairs adds lounge and kitchen. Makes Oran Manor look more prestigious.
+    - Author: Lucevar
+    - Confidence: HIGH (specifically designed for modular Suran ecosystem)
+    - Notes: Comes in vanilla or White Suran versions; using WHITE SURAN variant
+    - Recommended mods (per readme): High Art, Vaba-Amus, Greymarch Dawn, Temple Master, Hanging Gardens, Atmospheric Delights, Botanical Haven, Docks of Suran, Quest Voice Greetings
+
+12. **Hanging Gardens of Suran.ESP**
+    - Nexus: 53316 (v1.0)
+    - ESP: `Hanging Gardens of Suran.esp`
+    - Type: Location expansion (exterior add-ons)
+    - Requirements: OAAB_Data.esm, Tamriel_Data.esm, Morrowind, Tribunal, Bloodmoon
+    - Conflicts: None (adds NEW references only; no vanilla ref modifications; no cell corruption)
+    - Load order: After Oran Manor suite; before Botanical Haven
+    - Cells modified: Suran exterior (adds vertical planters throughout; no changes to existing structures)
+    - Description: Adds extensive botanical garden expansion with vertical planters throughout Suran. Safe to combine with other Suran mods (no object duplication). Provides "light" and "full" versions.
+    - Confidence: HIGH (tested; caspering-safe)
+    - Important: Out-of-box compatible with Docks of Suran, Temple Master, Botanical Haven, Pearl (patch available for Pearl)
+
+13. **Botanical Haven - Suran Apothecary Redux.ESP**
+    - Nexus: 53332 (v1.0)
+    - ESP: `Botanical Haven - Suran Apothecary Redux.esp`
+    - Type: Interior redesign (alchemist shop)
+    - Requirements: OAAB_Data.esm, Tamriel_Data.esm, Morrowind, Tribunal, Bloodmoon
+    - ⚠️ CRITICAL: Edits Suran Alchemist interior cell (suran_alchemist)
+    - Conflicts: INCOMPATIBLE with other alchemist interior redesigns; only ONE allowed
+    - Load order: AFTER Hanging Gardens; before patches
+    - Cells modified: Suran Alchemist interior ONLY; redesigns with flora, vines, shelving, clutter
+    - Description: Complete redesign of Suran's alchemist shop. Interior flora-filled redesign matching botanical/apothecary theme. Two versions (full and light). Includes White Suran texture patch for consistency.
+    - Confidence: HIGH (well-tested mod)
+    - Important: Must load BEFORE "Atmospheric Delights - White Suran" patches to avoid texture conflicts
+    - Associated patch: White Suran texture variant included in mod
+
+---
+
+### PHASE 5: NPC & Social Content (2 ESPs)
+Purpose: Add companion and quest content (minimal cell conflicts—exteriors only)
+
+14. **Vaba-Amus Companion Character.ESP**
+    - Nexus: 45711 (v1.0+)
+    - ESP: `Vaba-Amus_Companion_Character.ESP`
+    - Type: MWSE Companion mod + quest content
+    - Requirements: 
+      - MWSE (newest version required)
+      - Morrowind Code Patch (MCP—specifically "Service Refusal Filtering" patch REQUIRED)
+      - MGE XE recommended (for Warp Shader feature)
+    - Conflicts: None with spatial Suran mods (companion found outside building, not in cell)
+    - Load order: Phase 5 (no cell edit conflicts)
+    - Location interaction: Outside Desele's House of Earthly Delights, alleyway to right of entrance
+    - Description: 
+      - Unique scrib companion character (Vaba-Amus—inebriated, crude sense of humor)
+      - Social/immersion-focused rather than combat
+      - Extensive 10-quest questline involving Suran denizens
+      - Unique companion interface (Companion Share style)
+      - Can carry companion in inventory or have ride on player's head
+      - Optional voice acting
+      - ~1 hour of content
+    - Author: TheDrunkenMudcrab, Greatness7, MementoMoritius
+    - Confidence: HIGH (MWSE integration solid; script-heavy but well-tested)
+    - ⚠️ CRITICAL REQUIREMENTS:
+      - Newest MWSE version (outdated versions WILL NOT work)
+      - MCP "Service Refusal Filtering" patch MUST be enabled in MCP
+      - If using MGE XE warp shader, follow separate shader installation instructions
+    - Notes: Finnicky in small interior corridors when in mounted form—dismount recommended
+
+15. **Where Merchants Flea.ESP**
+    - Nexus: 51691 (v1.2)
+    - ESP: `Where Merchants Flea.ESP`
+    - Type: Quest mod (ModJam 2022 entry)
+    - Requirements: Morrowind, Tribunal, Bloodmoon (no master dependencies)
+    - Conflicts: None
+    - Load order: Phase 5
+    - Quest location: Suran (Bula gra-Muk NPC location)
+    - Description: 
+      - Short errand quest for Bula gra-Muk (orc in Suran)
+      - Bula purchased a pillow from traveling Khajiit containing parasitic fleas
+      - Multiple solution paths—different target locations each playthrough (randomized)
+      - Travel across Vvardenfell (player's expense initially, then Bula covers travel)
+      - Rewards: Unique tapestry sample (decorative), flea ingredient (gives jump effect)
+      - Short mod (~20-30 minutes playtime)
+    - Author: Melchior Dahrk (ModJam 2022 theme: "Wild Goose Chase + Flea Market")
+    - Confidence: HIGH (quest logic simple; minimal scripting)
+    - Notes: Perfect Placement recommended for tapestry reward placement
+
+---
+
+### PHASE 6: Aesthetic Consistency Patches (1 ESP)
+Purpose: Ensure House of Earthly Delights matches white marble aesthetic
+
+16. **Atmospheric Delights Patch - White Suran (PfP variant).ESP**
+    - Nexus: 47472 (patch file)
+    - ESP: `Atmospheric Delights - White Suran - PfP Patch.ESP`
+    - Type: Texture consistency patch (Patch for Purists variant)
+    - Requirements: 
+      - Atmospheric Delights 2.0.ESP (base mod)
+      - Patch for Purists.esm (REQUIRED)
+      - White Suran 2 - MD Edition.esp
+      - OAAB_Data.esm, Tamriel_Data.esm
+    - Conflicts: ⚠️ MUTUALLY EXCLUSIVE with "Atmospheric Delights - White Suran Addon.ESP"
+    - Load order: After Botanical Haven; before regional patches
+    - Purpose: Applies white marble textures to House of Earthly Delights interior (overrides PfP wall caspering fix)
+    - Description: Patch ensures House of Earthly Delights brothel walls match white marble aesthetic of White Suran
+    - Confidence: HIGH
+    - ⚠️ CRITICAL DECISION MADE: Using PfP variant (you use Patch for Purists)
+    - MATCHING CONFIGURATION: Atmospheric Delights base mod + Patch for Purists = use this patch
+
+**DEACTIVATED (Conflict with PfP variant above):**
+- **Atmospheric Delights - White Suran Addon.ESP** (DISABLED)
+  - ESP: `Atmospheric Delights - White Suran Addon.ESP`
+  - Purpose: Standalone variant (no Patch for Purists required)
+  - Status: DISABLED because you use Patch for Purists (use PfP variant instead)
+  - Note: Search your load order (right panel) and remove this ESP
+
+---
+
+### PHASE 7: Optional Regional Connections (1 ESP)
+Purpose: Bridge Suran to Ascadia expansion if installed
+
+17. **Suran Bridge (White Suran) from Ascadia Land of Pilgrimage.ESP**
+    - Nexus: 55707 (optional file from Ascadia mod)
+    - ESP: `ALoP-Suran Bridge.ESP`
+    - Type: Regional connection patch
+    - Requirements: Ascadia - Land of Pilgrimage (main mod), White Suran 2 - MD Edition.esp, OAAB_Data.esm, Tamriel_Data.esm
+    - Conflicts: None (adds connecting bridge structure)
+    - Load order: Phase 7 (last in Suran block if using ALoP)
+    - Purpose: Connects Suran to Ascadia geography with matching bridge
+    - Description: Optional file that adds bridge structure connecting Suran to Ascadia - Land of Pilgrimage areas. Includes white marble texture matching.
+    - Confidence: HIGH
+    - NOTE: Only load if you have Ascadia - Land of Pilgrimage main mod active
+
+---
+
+## EXCLUDED MODS (Decision-Based)
+
+**Suran - The Pearl of the Ascadian Isles.ESP** ❌ EXCLUDED
+- Nexus: Unknown (verify)
+- Reason: Alternative to entire White Suran 2 MD setup (Phase 1-6)
+- Status: Pearl is comprehensive merged overhaul combining Docks + Waterfront + White Suran into one ESP
+- Compatibility: Pearl conflicts with Phases 4-5 mods (Hanging Gardens, Botanical Haven, Oran Manor expansions)
+- Decision: Using modular setup (White Suran 2 MD + individual expansions) instead of Pearl all-in-one
+- If you want to switch: Disable all Phases 1-6, enable Pearl alone (simpler but less flexible)
+
+---
+
+## CRITICAL DEPENDENCIES - ALL VERIFIED ✅
+
+| Dependency | Status | Location | Notes |
+|---|---|---|---|
+| Morrowind.esm | ✅ Required | Game base | All 17 ESPs require |
+| Tribunal.esm | ✅ Required | Tribunal DLC | All 17 ESPs require |
+| Bloodmoon.esm | ✅ Required | Bloodmoon DLC | All 17 ESPs require |
+| OAAB_Data.esm | ✅ Required | Plugin | Phases 2-6 require |
+| Tamriel_Data.esm | ✅ Required | Plugin | Phases 2-6 require |
+| Patch for Purists.esm | ✅ Required | Plugin | Atmospheric Delights patch requires |
+| MWSE | ✅ Required | Runtime/Lua | Vaba-Amus requires (newest version) |
+| MCP (Service Refusal Filtering) | ✅ Required | Patcher | Vaba-Amus requires specific patch |
+| Ascadia - Land of Pilgrimage | ✅ Optional | If using Phase 7 | Suran Bridge - ALoP requires |
+
+---
+
+## LOAD ORDER VERIFICATION
+
+**Correct load order** (from top to bottom in Right Panel):
+
+```
+[All ESM files automatically top, including TR/OAAB/Tamriel_Data]
+...
+[Patch for Purists.esm]
+...
+[Then ESPs:]
+1. WhiteSuran2_MD_Edition.esp
+2. WhiteSuran2_patch_vurt.esp [IF using Vurt]
+3. Suran Fix - White Suran Version.ESP
+4. GreymarchDawn.ESP
+5. GreymarchDawn_WhiteSuranPatch.ESP
+6. suran_flowery_bench.esp
+7. suran_bridge_demo.esp
+8. SuranBellWhite.ESP
+9. Suran - Oran Manor Gardens - TR.ESP
+10. Suran - Oran Manor Gardens - WS Addon.ESP
+11. Snug Suran - Oran Manor Upgrade.ESP
+12. Hanging Gardens of Suran.esp
+13. Botanical Haven - Suran Apothecary Redux.esp
+14. Vaba-Amus_Companion_Character.ESP
+15. Where Merchants Flea.ESP
+16. Atmospheric Delights - White Suran - PfP Patch.ESP
+17. ALoP-Suran Bridge.ESP [IF using Ascadia]
+```
+
+---
+
+## TESTING CHECKLIST
+
+BEFORE loading save:
+- [ ] Disable "Atmospheric Delights - White Suran Addon.ESP" from right panel (conflicts with PfP)
+- [ ] Verify all 17 ESPs in left panel (modlist.txt) in correct order
+- [ ] Verify all 15-17 ESPs in right panel (loadorder.txt) below Patch for Purists.esm
+
+IN-GAME TESTING:
+- [ ] Load game; spawn in Suran exterior
+- [ ] Check white marble textures consistent (no color shifts)
+- [ ] Verify no mesh clipping or floating objects
+- [ ] Locate Oran Manor > interior has noble amenities (kitchen, lounge)
+- [ ] Locate Hanging Gardens > vertical planters visible throughout
+- [ ] Locate Alchemist shop > redesigned with flora (Botanical Haven)
+- [ ] Locate Vaba-Amus > outside Desele's House (alleyway to right of entrance)
+- [ ] Attempt Where Merchants Flea quest > locate Bula gra-Muk
+- [ ] Fast-travel to Greymarch Dawn quest hub > verify aesthetics match WS
+- [ ] Check bell tower sounds at dawn/midday/dusk
+- [ ] Inspect Flowery Bench area > benches/trees/flowers visible
+- [ ] Verify no quest conflicts between Greymarch + Where Merchants Flea
+
+PERFORMANCE CHECK:
+- [ ] Run FPS test in Suran exterior (benchmark: should be stable)
+- [ ] Check interior FPS (alchemist, Oran Manor, Desele's House)
+- [ ] Monitor for script lag (Vaba-Amus, Greymarch Dawn MWSE scripts)
+
+CONFLICT CHECK:
+- [ ] Run mlox sorter on modlist_working.txt > verify Suran ESPs ordered correctly
+- [ ] Check Warnings.txt for any new conflicts
+- [ ] Search TES3View for cell edits > verify Botanical Haven only edits alchemist interior
+
+---
+
+## OPTIONAL FILES / VARIANTS
+
+| Mod | Variant Option | Recommendation |
+|---|---|---|
+| White Suran 2 - MD Edition | v3.x OpenMW OR older MGE XE version | Using v3.4 (latest; needs Static Switching if OpenMW target) |
+| White Suran 2 - Vurt patch | Include or skip | Include (Vurt groundcover active) |
+| Bell Towers - Suran | Vanilla OR White Suran | Using WHITE SURAN variant ✅ |
+| Oran Manor Gardens | TR variant (quest) OR vanilla | Using TR variant for quest ✅ |
+| Botanical Haven | Full OR Light version | (Unknown—verify in-game which installed) |
+| Hanging Gardens | Full OR Light version | (Unknown—verify in-game which installed) |
+| Snug Suran | Vanilla OR White Suran | Using WHITE SURAN variant ✅ |
+| Atmospheric Delights | PfP patch OR Addon patch | Using PfP ✅ (you use Patch for Purists) |
+| Suran Bridge/Ascadia | Stylish variant OR Ascadia variant | Using STYLISH variant; Ascadia optional |
+
+---
+
+## NEXUS IDS REFERENCE
+
+| Mod | Nexus ID | Current Version | Status |
+|---|---|---|---|
+| White Suran 2 - MD Edition | 44153 | v3.4 | ✅ Active |
+| Hanging Gardens of Suran | 53316 | v1.0 | ✅ Active |
+| Suran - Oran Manor Gardens | 56047 | v1.2 | ✅ Active |
+| Snug Suran - Oran Manor Upgrade | 53784 | v1.0 | ✅ Active |
+| Where Merchants Flea | 51691 | v1.2 | ✅ Active |
+| Vaba-Amus Companion Character | 45711 | Latest | ✅ Active |
+| Greymarch Dawn - Whispers of Jyggalag | 53679 | v1.2.3 | ✅ Active |
+| Botanical Haven - Suran Apothecary Redux | 53332 | v1.0 | ✅ Active |
+| Atmospheric Delights 2.0 | 47472 | Latest | ✅ Active |
+| Bell Towers of Vvardenfell | Unknown | Latest | ✅ Active |
+| Suran Placement Fixes | Unknown | Latest | ✅ Active |
+| Ascadia - Land of Pilgrimage | 55707 | v1.1.1 | ⚠️ Optional |
+| Suran - The Pearl of the Ascadian Isles | Unknown | Latest | ❌ Excluded (using White Suran 2 MD instead) |
+
+---
+
+## KNOWN ISSUES & WORKAROUNDS
+
+1. **Vaba-Amus MWSE version requirement**
+   - Issue: Companion mod requires newest MWSE version
+   - Workaround: Download latest MWSE from nullcascade.com; older versions will NOT work
+   - Verification: Check MWSE version in modlist; should say "Latest"
+
+2. **Atmospheric Delights patch confusion**
+   - Issue: Two patches exist (PfP and Addon variants); using both will cause conflicts
+   - Workaround: Disabled "Addon" variant in load order; using "PfP" variant only
+   - Verification: Check right panel—only "Atmospheric Delights - White Suran - PfP Patch.ESP" should be active
+
+3. **Bell Towers Suran variant uncertainty**
+   - Issue: Two Bell Towers variants exist (vanilla and White Suran); file name doesn't clarify
+   - Workaround: Check mod folder readme for "SuranBellWhite.ESP"
+   - Verification: Load in TES3View; check if cells reference White Suran textures or vanilla
+
+4. **Greymarch Dawn initial quest location**
+   - Issue: Quest hub location might not be immediately obvious to new players
+   - Workaround: Check notes.txt or Nexus page for quest starting location
+   - Verification: Quest should update journal on game load or after entering Suran
+
+5. **Vaba-Amus finnicky in interiors**
+   - Issue: Companion mounted form has pathfinding issues in small corridors
+   - Workaround: Dismount companion before entering tight interior spaces
+   - Verification: Use companion interface to manage mounting/dismounting
+
+---
+
+## SYNC STATUS
+
+- [x] modlist_working.txt - SURAN BLOCK updated (17 mods, 7 phases)
+- [ ] load_order_tweaked_compact.txt - Awaiting update
+- [ ] nexus_id_database.txt - Awaiting entries for new 4 mods
+- [ ] mlox_user_suggested.txt - Awaiting Suran rules documentation
+- [ ] mo2_left_pane_priority_full.txt - Synced with modlist_working.txt
+- [ ] modlist.txt - Will sync after final verification
+
+---
+
+## NEXT STEPS
+
+1. ✅ COMPLETED: Consolidate 17 Suran mods into SURAN BLOCK in modlist_working.txt
+2. ⏳ TODO: Update load_order_tweaked_compact.txt with all 17 mods + dependencies
+3. ⏳ TODO: Add new 4 mods to nexus_id_database.txt with full documentation
+4. ⏳ TODO: Add Suran rules to mlox_user_suggested.txt (ORDER, REQUIRES, CONFLICTS)
+5. ⏳ TODO: Cross-check modlist_working.txt Suran block vs mlox_base.txt
+6. ⏳ TODO: Final live doc sync verification
+7. ⏳ TODO: Run mlox sorter on complete modlist
+8. ⏳ TODO: Move to next city block (Balmora)
+

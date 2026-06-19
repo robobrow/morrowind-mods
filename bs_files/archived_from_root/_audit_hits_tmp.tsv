@@ -1,0 +1,109 @@
+﻿Bloodmoon Rebalance	Bloodmoon Rebalance.esp	47	66	NearStart	Bloodmoon Rebalance.esp
+Brina Cross House for Sale - A Project Cyrodiil Player Home	PC_	219	225	Note	PC_Stirk_Grass.esp
+Brina Cross House for Sale - A Project Cyrodiil Player Home	PC_	30103	30107	Requires	PC_Stirk_v<VER>.ESP
+Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)	Frostmoth	12849	12851	Conflict	Frostmoth Docks.ESP
+Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)	Frostmoth	12878	12881	Conflict	Frostmoth.ESP
+Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)	Frostmoth	12885	12888	Conflict	Frostmoth.ESP
+Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)	Frostmoth	33557	33562	Conflict	frostmoth_repaired_v0_31.esp
+Frostmoth Repaired - TotSP	Frostmoth	12849	12851	Conflict	Frostmoth Docks.ESP
+Frostmoth Repaired - TotSP	Frostmoth	12878	12881	Conflict	Frostmoth.ESP
+Frostmoth Repaired - TotSP	Frostmoth	12885	12888	Conflict	Frostmoth.ESP
+Frostmoth Repaired - TotSP	Frostmoth	33557	33562	Conflict	frostmoth_repaired_v0_31.esp
+Frostmoth Repaired - TotSP	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Frostmoth Repaired - TotSP	TOTSP	219	267	Note	Rem-TOTSP.esp
+Frostmoth Repaired - TotSP	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Interesting Outfits - Project Cyrodiil Guards	PC_	219	225	Note	PC_Stirk_Grass.esp
+Interesting Outfits - Project Cyrodiil Guards	PC_	30103	30107	Requires	PC_Stirk_v<VER>.ESP
+Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch	TOTSP	219	267	Note	Rem-TOTSP.esp
+Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Morrowind Crafting Houses 1.1	Morrowind Crafting Houses.esp	98	109	NearEnd	Morrowind Crafting Houses.esp
+Ownership indicator - Red Hand from Oblivion	Ownership Indicator*.esp	33276	33284	Conflict	Ownership Indicator.esp]
+Ownership indicator - Red Hand from Oblivion	Ownership Indicator*.esp	36364	36372	Conflict	Ownership Indicator.esp
+Patch for Purists	Patch for Purists.esm	2222	2250	Requires	Patch for Purists.esm
+Patch for Purists	Patch for Purists.esm	6610	6613	Conflict	Patch for Purists.esm
+Patch for Purists	Patch for Purists.esm	13068	13071	Conflict	Patch for Purists.esm
+Project Cyrodiil	PC_	219	225	Note	PC_Stirk_Grass.esp
+Project Cyrodiil	PC_	30103	30107	Requires	PC_Stirk_v<VER>.ESP
+Project Cyrodiil Grass	PC_	219	225	Note	PC_Stirk_Grass.esp
+Project Cyrodiil Grass	PC_	30103	30107	Requires	PC_Stirk_v<VER>.ESP
+Solstheim - Tomb of the Snow Prince	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Solstheim - Tomb of the Snow Prince	TOTSP	219	267	Note	Rem-TOTSP.esp
+Solstheim - Tomb of the Snow Prince	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Solstheim Mage Tower Lite for TOTSP	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Solstheim Mage Tower Lite for TOTSP	TOTSP	219	267	Note	Rem-TOTSP.esp
+Solstheim Mage Tower Lite for TOTSP	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Tamriel Rebuilt	TR_	5729	5757	Order	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	6133	6179	Requires	TR_Mainland.esm
+Tamriel Rebuilt	TR_	6188	6190	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	6753	6784	Order	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	8698	8704	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	23412	23417	Patch	TR_Mainland.esm
+Tamriel Rebuilt	TR_	24442	24448	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	29524	29529	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	30217	30221	Requires	TR_Mainland.esm
+Tamriel Rebuilt	TR_	32288	32291	Requires	TR_Map1.esm
+Tamriel Rebuilt	TR_	32843	32848	Requires	TR_Mainland.esm
+Tamriel Rebuilt	TR_	34062	34069	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	34217	34222	Requires	TR_Map1.esm
+Tamriel Rebuilt	TR_	34217	34223	Requires	TR_Map2.esm
+Tamriel Rebuilt	TR_	35408	35410	Order	TR_Mainland.esm
+Tamriel Rebuilt	TR_	35408	35413	Order	TR_Preview.esp
+Tamriel Rebuilt	TR_	35408	35414	Order	TR_Travels.esp
+Tamriel Rebuilt	TR_	35416	35418	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	35416	35420	Conflict	TR_Map1.esm]
+Tamriel Rebuilt	TR_	35422	35425	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	35458	35461	Conflict	TR_Preview.esp
+Tamriel Rebuilt	TR_	35469	35472	Conflict	TR_Preview.esp]
+Tamriel Rebuilt	TR_	35475	35479	Conflict	TR_Preview.esp]
+Tamriel Rebuilt	TR_	35475	35485	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	35488	35491	Conflict	TR_Preview.esp
+Tamriel Rebuilt	TR_	35488	35495	Conflict	TR_Preview.esp
+Tamriel Rebuilt	TR_	35498	35501	Conflict	TR_Mainland.esm
+Tamriel Rebuilt	TR_	35507	35508	Requires	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35507	35510	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	35513	35515	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35517	35519	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35521	35523	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35525	35527	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35529	35531	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35533	35535	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35537	35539	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35541	35543	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35545	35547	Order	TR_CensusAndExciseTravel.esp
+Tamriel Rebuilt	TR_	35549	35560	Note	TR_CensusAndExciseTravel.esp]
+Tamriel Rebuilt	TR_	35549	35571	Note	TR_CharGen (Firewatch - Map 1).esp
+Tamriel Rebuilt	TR_	35549	35577	Note	TR_CharGen (Firewatch - Map 1).esp
+Tamriel Rebuilt	TR_	35549	35593	Note	TR_TransportLinks.ESP
+Tamriel Rebuilt	TR_	35549	35595	Note	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	35549	35598	Note	TR_Transport.ESP
+Tamriel Rebuilt	TR_	35549	35600	Note	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	35979	35984	Requires	TR_Mainland.esm
+Tamriel Rebuilt	TR_	36090	36091	Order	TR_Mainland.esm
+Tamriel Rebuilt	TR_	37477	37482	Patch	TR_Mainland.esm
+Tamriel Rebuilt	TR_	38107	38114	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	40499	40517	Note	TR_WestlyFCOT_Addon2.ESP
+Tamriel Rebuilt	TR_	40499	40520	Note	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	40522	40524	Order	TR_WestlyFCOT_Addon2.ESP
+Tamriel Rebuilt	TR_	41049	41058	Requires	TR_Mainland.esm]
+Tamriel Rebuilt	TR_	41140	41145	Conflict	TR_Preview.esp]
+Thirsk Expanded-TOTSP compatible	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Thirsk Expanded-TOTSP compatible	TOTSP	219	267	Note	Rem-TOTSP.esp
+Thirsk Expanded-TOTSP compatible	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Tomb of the Snow Prince - PA and GitD Patch	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Tomb of the Snow Prince - PA and GitD Patch	TOTSP	219	267	Note	Rem-TOTSP.esp
+Tomb of the Snow Prince - PA and GitD Patch	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+TOTSP - Patch for Purists Patch for PfP 5.0.6	Patch for Purists.esm	2222	2250	Requires	Patch for Purists.esm
+TOTSP - Patch for Purists Patch for PfP 5.0.6	Patch for Purists.esm	6610	6613	Conflict	Patch for Purists.esm
+TOTSP - Patch for Purists Patch for PfP 5.0.6	Patch for Purists.esm	13068	13071	Conflict	Patch for Purists.esm
+TOTSP - Patch for Purists Patch for PfP 5.0.6	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+TOTSP - Patch for Purists Patch for PfP 5.0.6	TOTSP	219	267	Note	Rem-TOTSP.esp
+TOTSP - Patch for Purists Patch for PfP 5.0.6	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Tribunal Rebalance	tribunal rebalance.ESP	47	67	NearStart	tribunal rebalance.ESP
+Unofficial Morrowind Official Plugins Patched	Unofficial Morrowind Official Plugins Patched.ESP	47	65	NearStart	Unofficial Morrowind Official Plugins Patched.ESP
+Upscaled TotSP Textures	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Upscaled TotSP Textures	TOTSP	219	267	Note	Rem-TOTSP.esp
+Upscaled TotSP Textures	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP
+Various Patches for TOTSP	TOTSP	219	261	Note	Grass_HOTV-STOTSP.esp
+Various Patches for TOTSP	TOTSP	219	267	Note	Rem-TOTSP.esp
+Various Patches for TOTSP	TOTSP	33589	33593	Patch	Lokken-STOTSP Patch.ESP

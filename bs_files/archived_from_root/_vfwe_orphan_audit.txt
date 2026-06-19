@@ -1,0 +1,38 @@
+3`tPatch for Purists.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Patch for Purists\Patch for Purists.esm
+5`tTamriel_Data.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Tamriel_Data\Tamriel_Data.esm
+13`tRise of House Telvanni.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\Rise of House Telvanni.esm
+15`tTR_Mainland.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Tamriel Rebuilt\TR_Mainland.esm
+22`tVanilla friendly wearables expansion.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Vanilla friendly wearables expansion.esm
+22`tVanilla friendly wearables expansion.esm`tNPC=True`tKEY=True`tC:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Vanilla friendly wearables expansion.esm
+23`tBT_Whitewolf_2_0_HOTV.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Landscape Overhaul for The White Wolf of Lokken Mountain\BT_Whitewolf_2_0_HOTV.esm
+25`tRoaringArena.esm`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena.esm
+48`tWares_npcs.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_npcs.ESP
+60`tUvirith's Legacy_3.53.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\Uvirith's Legacy_3.53.esp
+66`tLGNPC_SecretMasters.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\lgnpc_secret_masters_\LGNPC_SecretMasters.esp
+100`tCaldera Mages Guild Expanded.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Caldera Mages Guild Expanded\Caldera Mages Guild Expanded.ESP
+134`tLGNPC_Ebonheart.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\lgnpc_ebonheart_\LGNPC_Ebonheart.esp
+148`tClean_Dagon Fel - Mages Adventures.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Dagon Fel - Mages Adventures\Clean_Dagon Fel - Mages Adventures.ESP
+148`tClean_Dagon Fel - Mages Adventures.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Dagon Fel Mages Adventures - Re-Cleaned\Clean_Dagon Fel - Mages Adventures.ESP
+205`tMage Robes.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Mage Robes\Mage Robes.ESP
+241`tRPNR_Skywind_Style_Arena.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Skywind Concept Art Arena\RPNR_Skywind_Style_Arena.esp
+262`tKS_Julan_Ashlander Companion_3.0_beta.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\KS_Julan_Ashlander_Companion_3.0_beta\KS_Julan_Ashlander Companion_3.0_beta.esp
+275`tMorrowind Extended Cut.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\Morrowind Extended Cut.esp
+275`tMorrowind Extended Cut.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Morrowind Extended Cut\Morrowind Extended Cut.esp
+281`tFate of Morrowind.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Morrowind Extended Cut\Fate of Morrowind.esp
+294`tQuest Voice Greetings.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Minor patches and fixes - Tamriel Quest Voices\Quest Voice Greetings.ESP
+294`tQuest Voice Greetings.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\Quest Voice Greetings.ESP
+294`tQuest Voice Greetings.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Quest Voice Greetings\Quest Voice Greetings.ESP
+298`tMagical Missions Recharged.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Magical Missions Recharged\Magical Missions Recharged.ESP
+299`tTTD_UnderMassersGaze.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Under Masser's Gaze\TTD_UnderMassersGaze.esp
+327`tImperial Factions.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\Imperial Factions.esp
+351`tBroadsheets and Notice Boards.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Broadsheets and Notice Boards Redone\Broadsheets and Notice Boards.ESP
+418`tLGNPC_PaxRedoran.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\lgnpc_paxredoran_\LGNPC_PaxRedoran.esp
+419`tVFWE_MD_Magekey_Definition_Fix.ESP`tNPC=False`tKEY=True`tC:\Games\Morrowind mods\Mods\VFWE_MD_Magekey_Definition_Fix\VFWE_MD_Magekey_Definition_Fix.ESP
+420`tVFWE_key_vivec_jeweller_Definition_Fix.ESP`tNPC=False`tKEY=True`tC:\Games\Morrowind mods\Mods\VFWE_key_vivec_jeweller_Definition_Fix\VFWE_key_vivec_jeweller_Definition_Fix.ESP
+421`tVFWE_merged_objects_fix.ESP`tNPC=True`tKEY=True`tC:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE_merged_objects_fix.ESP
+488`tIO - Imperials.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Interesting Outfits - Imperials\IO - Imperials.ESP
+535`tBalmora Guilds Expanded.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Balmora Guilds Expanded\Balmora Guilds Expanded.ESP
+556`tROHT_2_0_8.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Rise of House Telvanni - 2.0\ROHT_2_0_8.ESP
+556`tROHT_2_0_8.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Tel Aruhn Chronicles\ROHT_2_0_8.ESP
+686`tLGNPC_Suran.esp`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\lgnpc_suran_\LGNPC_Suran.esp
+706`tVaba-Amus_Companion_Character.ESP`tNPC=True`tKEY=False`tC:\Games\Morrowind mods\Mods\Vaba-Amus Companion Character\Vaba-Amus_Companion_Character.ESP

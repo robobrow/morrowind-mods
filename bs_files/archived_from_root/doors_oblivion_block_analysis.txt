@@ -1,0 +1,210 @@
+# DOORS OF OBLIVION BLOCK - COMPREHENSIVE ANALYSIS
+# Generated: 2026-02-05
+# Status: Preparing for live document sync
+
+## CONSOLIDATED MOD LIST (8 mods)
+
+### CORE MOD - The Doors of Oblivion (Nexus 44398)
+Nexus ID: 44398
+Version: 1.4.0.0
+Category: Quests and Adventures
+Status: INSTALLED (4 variants found)
+Plugin Options:
+  - The Doors of Oblivion 1.0.esp (base v1.0)
+  - The Doors of Oblivion 1.4.esp (v1.4 patch + v1.4 extras)
+
+Variants Installed:
+  1. "The Doors of Oblivion" (v1.0.0.0) — Base mod
+  2. "The Doors of Oblivion 1.4 Patch" (d2025.6.19.0) — Patch for v1.4, uses 1.4.esp
+  3. "The Doors of Oblivion 1.4 Extras and Fixes" (v1.4.0.0) — Full v1.4 with extras, uses 1.4.esp
+  4. "The Doors of Oblivion 1.4 latest .esp only" — Plugin-only version, uses 1.4.esp
+
+### RELATED ASSET MOD - The Doors of Oblivion Full Upscale (Nexus 53351)
+Nexus ID: 53351
+Version: d2025.6.10.0
+Category: Textures / Graphics
+Status: INSTALLED (NO ESP — assets only)
+Purpose: High-resolution texture pack for base Doors of Oblivion mod
+Notes: Does NOT contain plugin; meshes/textures only for Doors gates
+
+### COMPATIBILITY PATCHES
+#### Rev's Ashfall Patches (Nexus 49722)
+Nexus ID: 49722
+Version: 1.0.0.0
+Category: Patches
+Status: INSTALLED
+Plugin: Rev's Ashfall Patches.esp (if present)
+Purpose: **Interoperability for Doors of Oblivion + Ashfall**
+Notes: User noted "interlop for doors of oblivion and ashfall"
+
+#### The Doors of Oblivion Patches - Ashfall & Summoning
+Nexus ID: 0 (custom/community patch — NOT on Nexus)
+Version: d2025.6.19.0
+Category: Patches
+Status: INSTALLED (custom)
+Purpose: Additional Ashfall & Summoning system compatibility
+Notes: User-provided or community-created patch; verify ESP presence locally
+
+### RELATED QUESTLINES
+
+#### The Devil's Doorstep (Nexus 55550)
+Nexus ID: 55550
+Version: Unknown (not extracted)
+Category: Quests and Adventures
+Status: INSTALLED
+Plugin: The Devil's Doorstep.ESP
+Purpose: Separate gateway/Oblivion quest (Ordinator encounter at Lucky Lockup)
+Compatibility: Has optional Snowy Holly Bushes Patch (Nexus 55550, file variant)
+Relationships: 
+  - Complements Doors of Oblivion (separate quest, no direct conflict)
+  - May interact with shrine/Daedric location mods
+  - Ashfall compatibility possible
+
+#### The Dream is the Door (Nexus 47423)
+Nexus ID: 47423
+Version: 1.3.0.0
+Category: Quests and Adventures
+Status: INSTALLED
+Plugin: The Dream is the Door.ESP
+Purpose: Another gateway/Oblivion questline
+Relationships:
+  - Independent of Doors of Oblivion
+  - Likely compatible (separate quest spaces)
+  - No known conflicts with Ashfall or Daedric mods
+
+### DAEDRIC QUESTLINE
+
+#### The Sanguine Rose (Nexus 46214)
+Nexus ID: 46214
+Version: 1.4.0.0
+Category: Daedric Quest / Artifact
+Status: INSTALLED
+Plugin: The Sanguine Rose.ESP
+Purpose: Daedric questline for Sanguine shrine (Lucky Lockup entrance)
+Features:
+  - New Daedric artifact (Sanguine Rose — summons Lesser Daedra)
+  - Shrine with voice acting
+  - Multi-path pacifist quest option
+  - Betrayal option (alert Ordinators)
+Requirements: MCP GetSpellEffects tweak (for artifact enchantment detection)
+Relationships:
+  - **CONFLICT POTENTIAL**: Lucky Lockup location — may overlap with Devil's Doorstep (both use Lucky Lockup)
+  - Daedric-themed; complements Daedric Shrine Overhaul
+  - Best completed AFTER Berel Sala quests (he goes missing at quest end)
+
+### DAEDRIC SHRINE INTEGRATION
+
+#### Daedric Shrine Overhaul FULL (Nexus 54679)
+Nexus ID: 54679
+Version: 1.1.1.0
+Category: Shrines / Daedric Overhauls
+Status: INSTALLED (plugin-only: Daedric Shrine Overhaul FULL.esp)
+Purpose: Comprehensive overhaul of all Daedric shrines
+Available Options (download variants, not all installed):
+  - Daedric Shrine Overhaul Vaermina
+  - Daedric Shrine Overhaul Sheogorath (interior)
+  - Daedric Shrine Overhaul Exterior Sheogorath
+  - Daedric Shrine Overhaul Malacath (interior)
+  - Daedric Shrine Overhaul Exteriors Malacath
+  - Daedric Shrine Overhaul Mehrunes Dagon (interior)
+  - Daedric Shrine Overhaul Exteriors Mehrunes Dagon and Molag Bal (combined exterior)
+  - Daedric Shrine Overhaul Molag Bal (interior)
+Installed Plugin: Daedric Shrine Overhaul FULL.esp (master file including all variants)
+Relationships:
+  - **Covers all Daedric shrine locations** (including Sanguine's Lucky Lockup shrine)
+  - **Potential conflict**: If Sanguine Rose adds new shrine interior, may need compatibility patch
+  - Complements Doors of Oblivion (Daedric aesthetic consistency)
+  - May require load order adjustment with other Daedric/shrine mods
+
+---
+
+## CONFLICT MATRIX
+
+### PLUGIN LOAD ORDER CONFLICTS
+
+**CRITICAL CONFLICTS:**
+1. **Doors of Oblivion 1.0.esp vs. Doors of Oblivion 1.4.esp**
+   - Issue: MUTUALLY EXCLUSIVE — do NOT load both simultaneously
+   - Solution: Choose ONE:
+     * Use v1.4 (newer, patched) with either "1.4 Patch" OR "1.4 Extras and Fixes" folder
+     * Do NOT use base v1.0 folder if v1.4 variants are present
+   - Recommendation: Install v1.4.esp (use "1.4 Extras and Fixes" or "1.4 Patch" folder, not base "The Doors of Oblivion")
+
+2. **Sanguine Rose.ESP vs. Daedric Shrine Overhaul FULL.esp — LUCKY LOCKUP OVERLAP**
+   - Issue: Both mods may modify/add to Lucky Lockup shrine interior/exterior
+   - Severity: MEDIUM — likely compatible but needs testing
+   - Solution Options:
+     * Load in order: Doors of Oblivion 1.4.esp → Daedric Shrine Overhaul FULL.esp → The Sanguine Rose.ESP
+       (This allows Sanguine to override DSO shrine in Lucky Lockup for quest access)
+     * OR: Load Daedric Shrine Overhaul FULL.esp LAST to ensure shrine aesthetics win
+     * Test both orderings and verify Sanguine's shrine entrance is accessible
+   - Status: NEEDS TESTING — no known patch available yet
+
+3. **Devil's Doorstep.ESP vs. Sanguine Rose.ESP — LUCKY LOCKUP LOCATION CONFLICT**
+   - Issue: Devil's Doorstep quest also uses Lucky Lockup location
+   - Severity: LOW-MEDIUM — quests may occupy same space
+   - Solution: Load in order: Devil's Doorstep → Sanguine Rose (Sanguine quest wins for shrine access)
+   - Status: NEEDS TESTING — verify both quests can trigger independently
+
+### ASSET/TEXTURE CONFLICTS
+
+4. **The Doors of Oblivion Full Upscale + other Oblivion gate replacers**
+   - Issue: Full Upscale provides high-res textures; other mods may also touch gate meshes/textures
+   - Severity: LOW — textures typically layer (last-wins)
+   - Solution: Load Upscale AFTER any conflicting texture mods in left panel (MO2 priority)
+   - Status: Verify no other "oblivion gate" texture replacers installed
+
+### LOAD ORDER RECOMMENDATIONS
+
+**CONFIRMED REQUIRED PATCH:**
+- "Doors of Oblivion + TOTSP Patch.esp" (from load_order_tweaked_compact.txt line 864)
+  → Load AFTER both mods; ensures portal/quest behavior compatibility
+
+**SUGGESTED LOAD ORDER (right panel — plugins):**
+```
+The Doors of Oblivion 1.4.esp
+[optional: Doors of Oblivion + TOTSP Patch.esp]
+The Devil's Doorstep.ESP
+The Dream is the Door.ESP
+[optional: Rev's Ashfall Patches.esp — if present]
+[optional: The Doors of Oblivion Patches - Ashfall & Summoning.esp]
+Daedric Shrine Overhaul FULL.esp
+The Sanguine Rose.ESP
+```
+
+Reasoning:
+- Base Doors mod first (quest anchor)
+- Related quests next (Devil's Doorstep, Dream is the Door)
+- Patches before shrine mods (ensure compatibility)
+- Daedric Shrine BEFORE Sanguine Rose (allows Sanguine to customize Lucky Lockup shrine)
+- Sanguine Rose last (ensures quest shrine is accessible)
+
+---
+
+## MISSING INFORMATION & NEXT STEPS
+
+### REQUIRE NEXUS FETCH (once rate-limiting permits):
+1. **The Doors of Oblivion (44398)** — Full description, detailed requirements, known conflicts
+2. **The Devil's Doorstep (55550)** — Full description, Lucky Lockup conflict analysis with other mods
+3. **Daedric Shrine Overhaul FULL (54679)** — Detailed shrine list, mod interaction notes
+
+### REQUIRE LOCAL VERIFICATION:
+1. Confirm which Doors of Oblivion folder variant is intended (1.0 base vs. 1.4 variants)
+2. Verify "The Doors of Oblivion Patches - Ashfall & Summoning" ESP exists and version
+3. Test Sanguine Rose + Daedric Shrine Overhaul compatibility (Lucky Lockup access)
+4. Confirm Rev's Ashfall Patches.esp location and interop scope
+
+### MISSING PATCHES TO INVESTIGATE:
+- "Doors of Oblivion + Daedric Shrine Overhaul compatibility patch" (not found)
+- "Sanguine Rose + Devil's Doorstep interop patch" (not found)
+
+---
+
+## SUMMARY FOR DOCUMENTATION
+
+**Block Category**: Quests, Daedric Content, Portals/Gateways
+**Total Mods**: 8 (6 plugins, 1 asset-only, 1 custom patch)
+**Confidence**: HIGH for Doors of Oblivion + TOTSP; MEDIUM for Daedric/Sanguine interactions
+**Testing Status**: Doors mod verified working; Sanguine/DSO interaction needs testing
+**Patch Status**: TOTSP patch required; DSO compatibility unclear
+

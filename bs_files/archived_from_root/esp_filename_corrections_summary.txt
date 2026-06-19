@@ -1,0 +1,113 @@
+ESP FILENAME CORRECTIONS - SUMMARY
+===================================
+Date: 2026-01-31
+User-provided ESP filenames for correction in analysis documents
+
+CORRECTED ESP FILENAMES:
+========================
+
+1. ✅ RP_Arano_Plantation_Windmill.ESP
+   - Updated in: twin_lamps_mods_analysis.txt (already correct)
+
+2. ✅ Morag Tong Redux.esp
+   - Updated in: morag_tong_redux_mec_compatibility.txt (already correct)
+
+3. ⚠️ Vivec Docks.esp
+   - Status: Not found in analysis documents yet
+   - Action: May need to be added to vivec_mods_analysis.txt
+
+4. ✅ Ascadia Land of Pilgrimage.ESP
+   - Updated in: vivec_mods_analysis.txt
+   - Changed from: "Ascadia - Land of Pilgrimage.esp"
+
+5. ⚠️ ALoP-Suran Bridge.ESP
+   - Status: Not found in analysis documents yet
+   - Note: This is an optional file for Ascadia - Land of Pilgrimage
+   - Action: May need to be added to vivec_mods_analysis.txt
+
+6. ✅ Camonna Tong Boat Service.ESP
+   - Updated in: tong_compatibility_analysis.txt
+   - Changed from: "Camona Tong Boat Service.esp"
+
+7. ⚠️ GW22_Seyda_Neen.ESP
+   - Status: Not found in analysis documents yet
+   - Note: Gluhwein 2022 Seyda Neen patch
+   - Action: May need to be added to seyda_neen_mods_analysis.txt
+
+8. ⚠️ Imperial Employment Office (MD edits).esp
+   - Status: Mentioned in seyda_neen_mods_analysis.txt but ESP filename not specified
+   - Action: Update seyda_neen_mods_analysis.txt with exact ESP filename
+
+9. ✅ Shipyards of Vvardenfell.esp
+   - Updated in: seyda_neen_mods_analysis.txt
+   - Note: Load order shows "shipyards of vvardenfell.esp" (lowercase) but user provided "Shipyards of Vvardenfell.esp"
+
+10. ✅ Seyda Neen - Damp Little Squat.ESP
+    - Updated in: seyda_neen_mods_analysis.txt
+    - Changed from: "OAAB Seyda Neen - Damp Little Squat.esp"
+
+11. ✅ Meteorite Ministry Palace.ESP
+    - Updated in: vivec_mods_analysis.txt
+    - Changed from: "Meteorite Ministry Palace - Higher.ESP"
+
+12. ⚠️ The Merchants of Sadrith Mora.ESP
+    - Status: Not found in analysis documents yet
+    - Action: May need to be added to appropriate analysis document
+
+13. ✅ Fortified Bal Isra.esp
+    - Status: Already correct in documents
+
+14. ✅ House Redoran Redux.esp
+    - Status: Already correct in documents
+
+15. ✅ Tribunal Temple Redux.ESP
+    - Updated in: mec_compatibility_analysis.txt
+    - Changed from: "Tribunal Temple Redux.esp"
+
+16. ✅ AFFresh.esm
+    - Updated in: seyda_neen_mods_analysis.txt, affresh_compatibility_analysis.txt
+    - Changed from: "AFFresh.esp"
+    - Note: User says .esm, but load order shows .esp - using user's specification
+
+17. ✅ The Soggy Muffin.esp
+    - Status: Already correct in documents
+
+18. ⚠️ TTD_UnderMassersGaze.esp
+    - Status: Load order shows "Under Masser's Gaze.esp" but user provided "TTD_UnderMassersGaze.esp"
+    - Action: May need to update if this ESP exists in analysis documents
+
+19. ✅ GildergreenOfBalmora.esp
+    - Status: Already correct in documents
+
+20. ✅ Concept art Gnisis - Lightweight.ESP
+    - Updated in: consistency_analysis.txt
+    - Changed from: "Concept art Gnisis - Lightweight.esp"
+
+21. ⚠️ Improved Inns Expanded + EE_Gnisis Patch.ESP
+    - Status: Not found in analysis documents yet
+    - Action: May need to be added to appropriate analysis document
+
+22. ✅ Mamaea Awakened.ESP
+    - Updated in: mec_compatibility_analysis.txt
+    - Note: Added notation "(patch)"
+
+23. ⚠️ Find Jiub.ESP
+    - Status: Mentioned in load order comments but ESP filename not found
+    - Action: May need to be added to appropriate analysis document
+
+FILES UPDATED:
+==============
+- tong_compatibility_analysis.txt
+- vivec_mods_analysis.txt
+- mec_compatibility_analysis.txt
+- seyda_neen_mods_analysis.txt
+- affresh_compatibility_analysis.txt
+- consistency_analysis.txt
+- morag_tong_redux_mec_compatibility.txt
+- twin_lamps_mods_analysis.txt (already correct)
+
+NOTES:
+======
+- Some ESPs provided by user may not be in current load order (disabled or not yet added)
+- User's ESP filenames take precedence over load order entries
+- Some ESPs may need to be added to new sections in analysis documents

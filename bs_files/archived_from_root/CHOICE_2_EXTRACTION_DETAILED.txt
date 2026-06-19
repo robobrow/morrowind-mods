@@ -1,0 +1,173 @@
+# CHOICE 2 EXTRACTION PLAN - DETAILED SCATTERING MAP
+# ====================================================
+# All Tamriel Rebuilt, Project Cyrodiil, SHOTN, Solstheim mods scattered across file
+
+## CURRENT STATE ANALYSIS
+## =====================
+
+TAMRIEL REBUILT MODS (16 matches across file):
+├─ Line 30: +Tamriel Rebuilt (SECTION 2 — parent master mod)
+├─ Lines 42-50: +Tamriel Rebuilt related (SECTION 3 — already somewhat consolidated)
+│  ├─ Line 42: +Tamriel Rebuilt Bal Foyen House for Sale
+│  ├─ Line 43: +Better Robes - Updated Tamriel Rebuilt Patch
+│  ├─ Line 44: +Interesting Outfits - Tamriel Rebuilt Guards
+│  ├─ Line 45: +Tamriel Rebuilt - Wells - Cities
+│  ├─ Line 46: +Tamriel Rebuilt - Wells - Settlements
+│  ├─ Line 47: +Tamriel Rebuilt Introduction Quest
+│  ├─ Line 48: +The Tamriel Rebuilt Christmas Special
+│  ├─ Line 49: +Unique Tavern Signs for Tamriel Rebuilt
+│  └─ Line 50: +Vintage Morrowind for Tamriel Rebuilt
+└─ SECTION 13 DUPLICATES (worldspace section):
+   ├─ Line 604: +Tamriel Rebuilt Bal Foyen House for Sale (DUPLICATE of line 42)
+   ├─ Line 699: +Better Robes - Updated Tamriel Rebuilt Patch (DUPLICATE of line 43)
+   ├─ Line 754: +Interesting Outfits - Tamriel Rebuilt Guards (DUPLICATE of line 44)
+   ├─ Line 823: +The Tamriel Rebuilt Christmas Special (DUPLICATE of line 48)
+   ├─ Line 831: +Unique Tavern Signs for Tamriel Rebuilt (DUPLICATE of line 49)
+   └─ Line 837: +Vintage Morrowind for Tamriel Rebuilt (DUPLICATE of line 50)
+
+ACTION: Remove SECTION 13 duplicates, consolidate all TR mods to new SECTION 3
+
+---
+
+PROJECT CYRODIIL MODS (11 matches across file):
+├─ Line 29: +Project Cyrodiil (SECTION 2 — parent master mod)
+├─ Lines 53-58: +Project Cyrodiil related (SECTION 4 — already consolidated)
+│  ├─ Line 53: +Project Cyrodiil (DUPLICATE of line 29!)
+│  ├─ Line 54: +Project Cyrodiil Grass
+│  ├─ Line 56: +Brina Cross House for Sale - A Project Cyrodiil Player Home
+│  ├─ Line 57: +Interesting Outfits - Project Cyrodiil Guards
+│  └─ Line 58: +Light a Candle - Project Cyrodiil
+└─ SECTION 13 DUPLICATES (worldspace section):
+   ├─ Line 323: +Project Cyrodiil Grass (DUPLICATE of line 54)
+   ├─ Line 668: +Brina Cross House for Sale (DUPLICATE of line 56)
+   ├─ Line 752: +Interesting Outfits - Project Cyrodiil Guards (DUPLICATE of line 57)
+   └─ Line 761: +Light a Candle - Project Cyrodiil (DUPLICATE of line 58)
+
+ACTION: Remove SECTION 13 duplicates, consolidate all PC mods to new SECTION 4
+
+---
+
+SOLSTHEIM & TOTSP MODS (13 matches across file):
+├─ Line 32: +Solstheim - Tomb of the Snow Prince (SECTION 2 — parent master mod)
+├─ Lines 64-82: +Solstheim/TOTSP related (SECTION 6 — already somewhat consolidated)
+│  ├─ Line 64: +Solstheim - Tomb of the Snow Prince (DUPLICATE of line 32!)
+│  ├─ Line 65: +Interesting Outfits - Solstheim
+│  ├─ Line 66: +Solstheim Graphical Replacer
+│  ├─ Line 67: +Solstheim Rumor Rewritten
+│  ├─ Line 68: +Tomb of the Snow Prince - PA and GitD Patch
+│  ├─ Line 69: +Children of Morrowind for BCoM and TOTSP Patch (RandomPal)
+│  ├─ Line 70: +Julan BCOM TOTSP patch
+│  ├─ Line 71: +Landscape Overhaul for The White Wolf of Lokken Mountain
+│  ├─ Line 72: +Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch
+│  ├─ Line 73: +Raven Rock Enhanced
+│  ├─ Line 74: +Raven Rock HD
+│  ├─ Line 75: +Raven Rock Smithy
+│  ├─ Line 76: +Raven Rock Trader
+│  ├─ Line 77: +Return of the King - Karstaag Overhaul
+│  ├─ Line 78: +The Stone Halls of Solstheim - Reforged
+│  ├─ Line 79: +Solstheim Mage Tower Lite for TOTSP
+│  ├─ Line 80: +TOTSP - Patch for Purists Patch for PfP 5.0.6
+│  └─ Line 82: +Upscaled TotSP Textures
+└─ SECTION 13 DUPLICATES:
+   ├─ Line 245: +Interesting Outfits - Solstheim (DUPLICATE of line 65)
+   ├─ Line 367: +Solstheim Graphical Replacer (DUPLICATE of line 66)
+   ├─ Line 368: +Solstheim Rumor Rewritten (DUPLICATE of line 67)
+   ├─ Line 589: +Solstheim Mage Tower Lite for TOTSP (DUPLICATE of line 79)
+   └─ Line 822: +The Stone Halls of Solstheim - Reforged (DUPLICATE of line 78)
+
+ACTION: Remove SECTION 13 duplicates, consolidate all Solstheim mods to new SECTION 6
+
+---
+
+## SKYRIM HOME OF THE NORDS (SHOTN) MODS
+├─ Line 31: +Skyrim Home Of The Nords (SECTION 2 — parent master mod)
+└─ Line 753: +Interesting Outfits - SHOTN Guards (SECTION 13)
+
+ACTION: Consolidate to new SECTION 5, verify no other duplicates
+
+---
+
+## DUPLICATES TO REMOVE
+## ====================
+
+Priority 1 — Master mod duplicates:
+✗ Line 53: +Project Cyrodiil (DUPLICATE of line 29)
+✗ Line 64: +Solstheim - Tomb of the Snow Prince (DUPLICATE of line 32)
+
+Priority 2 — SECTION 13 scattered duplicates:
+✗ Line 323: +Project Cyrodiil Grass
+✗ Line 604: +Tamriel Rebuilt Bal Foyen House for Sale
+✗ Line 668: +Brina Cross House for Sale - A Project Cyrodiil Player Home
+✗ Line 699: +Better Robes - Updated Tamriel Rebuilt Patch
+✗ Line 752: +Interesting Outfits - Project Cyrodiil Guards
+✗ Line 754: +Interesting Outfits - Tamriel Rebuilt Guards
+✗ Line 761: +Light a Candle - Project Cyrodiil
+✗ Line 823: +The Tamriel Rebuilt Christmas Special
+✗ Line 831: +Unique Tavern Signs for Tamriel Rebuilt
+✗ Line 837: +Vintage Morrowind for Tamriel Rebuilt
+✗ Line 245: +Interesting Outfits - Solstheim
+✗ Line 367: +Solstheim Graphical Replacer
+✗ Line 368: +Solstheim Rumor Rewritten
+✗ Line 589: +Solstheim Mage Tower Lite for TOTSP
+✗ Line 822: +The Stone Halls of Solstheim - Reforged
+
+Total duplicates: ~17 mods to remove
+
+---
+
+## CONSOLIDATION STRATEGY
+## =====================
+
+NEW SECTION 3: TAMRIEL REBUILT
+Location: After SECTION 2B (expansion patches)
+Include:
+├─ +Tamriel Rebuilt (from old SECTION 2, line 30)
+├─ All TR mods from old SECTION 3 (lines 42-50)
+└─ Consolidated — no more duplication from SECTION 13
+Total: ~11 mods
+
+NEW SECTION 4: PROJECT CYRODIIL
+Location: After SECTION 3
+Include:
+├─ +Project Cyrodiil (from old SECTION 2, line 29)
+├─ All PC mods from old SECTION 4 (lines 54, 56-58, skip duplicate line 53)
+└─ Consolidated — no more duplication from SECTION 13
+Total: ~5 mods
+
+NEW SECTION 5: SKYRIM HOME OF THE NORDS
+Location: After SECTION 4
+Include:
+├─ +Skyrim Home Of The Nords (from old SECTION 2, line 31)
+├─ +Interesting Outfits - SHOTN Guards (from line 753)
+└─ Total: ~2 mods (check for others)
+
+NEW SECTION 6: SOLSTHEIM & TOMB OF SNOW PRINCE
+Location: After SECTION 5
+Include:
+├─ +Solstheim - Tomb of the Snow Prince (from old SECTION 2, line 32, skip old SECTION 6 duplicate line 64)
+├─ All Solstheim/TOTSP mods from old SECTION 6 (lines 65-82, skip duplicate line 64)
+├─ Consolidated — no more duplication from SECTION 13
+└─ Total: ~19-20 mods
+
+---
+
+## RESULT AFTER CONSOLIDATION
+## ============================
+
+SECTION 13 (WORLDSPACE EXPANSIONS) will lose:
+- All Tamriel Rebuilt duplicates (~6 mods)
+- All Project Cyrodiil duplicates (~4 mods)
+- All Solstheim duplicates (~5 mods)
+- Interesting Outfits - SHOTN Guards (~1 mod)
+Total ~17 duplicates removed
+
+New SECTION 14 (old SECTION 13 with duplicates removed):
+- Approximate size: 237 - 17 = ~220 mods
+- Contains: Pure worldspace/city expansions and content
+
+ESTIMATED FINAL FILE SIZE:
+- Original: ~860 lines
+- Removed duplicates: ~17 mods × 1 line = ~17 lines
+- Added section headers: ~8 new headers × 1 line = ~8 lines
+- NEW FINAL: ~851 lines (acceptable tolerance)
+
