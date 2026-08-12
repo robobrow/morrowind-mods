@@ -1,6 +1,6 @@
-﻿# Morrowind modding project — track docs, scripts, configs, and Kado patches only.
+﻿# Morrowind modding — docs, scripts, configs, Kado patch sources only.
 
-# --- Vanilla / Bethesda ---
+# Vanilla / Bethesda
 /Morrowind.esm
 /Tribunal.esm
 /Bloodmoon.esm
@@ -10,7 +10,7 @@
 /Data Files/
 /Data Files/**
 
-# --- Runtime / session ---
+# Runtime
 /Morrowind.ini
 /Warnings.txt
 /Journal.htm
@@ -26,10 +26,10 @@
 *.bak
 *.old
 
-# --- Binaries / vendor installers ---
-*.dll
-*.exe
-*.pdb
+# Vendor binaries / installers (root)
+/*.dll
+/*.exe
+/*.pdb
 *.zip
 *.7z
 *.rar
@@ -40,42 +40,30 @@
 /mwedit/
 /reshade-shaders/
 /plox*
-MGEXEgui.exe
-mgeHost64.exe
-uninstall_MGEXE.exe
-binkw32.dll
 
-# --- Large binary assets (rebuild from Nexus / generators) ---
+# Large assets anywhere except we keep mods/**/*.esp|lua|txt|md|json|ini|toml|py|bat
 *.dds
 *.nif
 *.tga
 *.mp3
 *.wav
 *.bsa
-*.esp
-*.esm
 *.omwaddon
-# Allow tiny text-side configs under mods that are not binary:
-!mods/**/*.txt
-!mods/**/*.md
-!mods/**/*.lua
-!mods/**/*.json
-!mods/**/*.ini
-!mods/**/*.toml
-!mods/**/*.py
-!mods/**/*.bat
 
-# --- FF7 work lives in robobrow/ff7-pc-autobattle-mod ---
+# Root game plugins (vanilla/third-party dumps) — Kado ESPs live under mods/
+/*.esp
+/*.esm
+
+# FF7 moved to robobrow/ff7-pc-autobattle-mod
 /tools/ff7/
 /tools/ff7/**
-/tools/ff7_menu_snap*/
-/tools/ff7_menu_snap*/**
 /docs/ff7/
 /docs/ff7/**
 
-# --- Scratch ---
+# Scratch
 /Backup/
 /_*
 /__pycache__/
+**/__pycache__/
 *.pyc
 .venv/
