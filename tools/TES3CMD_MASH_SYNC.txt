@@ -1,0 +1,35 @@
+Abot Mash64 master-sync workflow (Kado / MO2)
+=============================================
+
+Problem: Mash Mods tab shows yellow/red masters; Update Masters throws
+"unknown characters" on some plugins. Caused by outdated master sizes
+(e.g. Tamriel_Data.esm grew since a plugin was built).
+
+Fix (periodic, or after updating Tamriel_Data / TR / big ESMs):
+
+  1. Close Mash64 completely.
+  2. In MO2, run executable: "tes3cmd sync all masters"
+     (runs tools\tes3cmd_syncall.bat — needs MO2 VFS + profile ini)
+  3. Read tools\tes3cmd_syncall_out.txt for ERROR/FATAL lines.
+  4. Start Mash again — Mods tab should stay green longer.
+
+Command (what the batch runs):
+
+  tes3cmd.exe header --synchronize --hide-backups --active
+
+Requires tes3cmd 0.40+ (--active). Installed: 0.40-PRE-RELEASE-2.
+
+MO2 executable setup (one-time):
+  Binary:    C:\Games\Steam\steamapps\common\Morrowind\tools\tes3cmd_syncall.bat
+  Arguments: (leave empty)
+  Start in:  C:\Games\Steam\steamapps\common\Morrowind
+  Title:     tes3cmd sync all masters
+
+Do NOT run the batch by double-clicking with MO2 closed:
+  - Game-folder Morrowind.ini only has a stub load list (~4 plugins).
+  - Mod ESPs are not in real Data Files without MO2's virtual FS.
+
+Single-plugin sync (when you know the file):
+
+  tes3cmd.exe header --synchronize --hide-backups "Data Files\SomePlugin.esp"
+  (also via MO2 Run, with Tamriel_Data etc. visible in Data Files)

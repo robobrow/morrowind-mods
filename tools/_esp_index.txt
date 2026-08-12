@@ -1,0 +1,1101 @@
+﻿(ashfall) axe additions.esp	C:\Games\Morrowind mods\Mods\(AshFall) Axe Additions\(AshFall) Axe Additions.ESP
+17_percent_faster_walking.esp	C:\Games\Morrowind mods\Mods\17 Percent Faster Walking\17_percent_faster_walking.esp
+a cold cell.esp	C:\Games\Morrowind mods\Mods\A Cold Cell - A Quest Mod\A Cold Cell.ESP
+a merchant's whim.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\A Merchant's Whim.ESP
+aatl alternate necromantic skull of corruption.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Alternate Necromantic Skull of Corruption.ESP
+aatl alternate oblivionesque blade of woe.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Alternate Oblivionesque Blade of Woe.ESP
+aatl alternate oblivionesque chillrend.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Alternate Oblivionesque Chillrend.ESP
+aatl mini integration - pots and plans.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Mini Integration - Pots and Plans.esp
+aatl mini integration - static encounters.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Mini Integration - Static Encounters.ESP
+aatl mini mods - artifacts replica merchant.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Mini Mods - Artifacts Replica Merchant.ESP
+aatl saturan depths.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL Saturan Depths.ESP
+aatl_data.esm	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Data\AATL_Data.esm
+aatl_data.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Data\AATL_Data.esp
+aatl_playable_classes.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\AATL_Playable_Classes.ESP
+abcmod - dagoth ur voice addon.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\ABCmod - Dagoth Ur Voice Addon.esp
+actualdwemerpuzzlebox.esp	C:\Games\Morrowind mods\Mods\Actual Dwemer Puzzle Box\ActualDwemerPuzzleBox.ESP
+adamantium ore fix.esp	C:\Games\Morrowind mods\Mods\Adamantium Ore Fix\Adamantium Ore Fix.ESP
+adamantiumarmor.esp	C:\Games\Morrowind mods\Mods\Unofficial Morrowind Official Plugins Patched\optional\adamantiumarmor.esp
+adanumuran reclaimed.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Adanumuran Reclaimed.esp
+adventurer supply 1.0.esp	C:\Games\Morrowind mods\Mods\Adventurer Supplies\Adventurer Supply 1.0.ESP
+af_kishni_fix.esp	C:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\AF_Kishni_fix.ESP
+affresh - nm hla oad patch.esp	C:\Games\Morrowind mods\Mods\AFFresh - NM Hla Oad Patch\AFFresh - NM Hla Oad Patch.ESP
+affresh.esm	C:\Games\Morrowind mods\Mods\AFFresh\AFFresh.esm
+ajira deflowered - patch for purists.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Ajira Deflowered - Patch for Purists.esp
+akulakhan city.esp	C:\Games\Morrowind mods\Mods\Akulakhan City\Akulakhan City.esp
+ald'ruhn outskirts - ancestral refuge.esp	C:\Games\Morrowind mods\Mods\Ald'Ruhn Outskirts - Ancestral Refuge\Ald'Ruhn Outskirts - Ancestral Refuge.ESP
+ald-ruhn game of three cups.esp	C:\Games\Morrowind mods\Mods\Game of Three Cups\Ald-Ruhn game of three cups.esp
+ald-ruhn.esp	C:\Games\Morrowind mods\Mods\Ald'ruhn\Ald-ruhn.esp
+ald_iuval_smallhome.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt Ald Iuval Small Home\Ald_Iuval_SmallHome.ESP
+aldmeri towers of vvardenfell.esp	C:\Games\Morrowind mods\Mods\Aldmeri Towers of Vvardenfell and City Ruins of Bal Fell\Aldmeri Towers of Vvardenfell.ESP
+alicel93 vanilla quest tweaks - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\AliceL93 Vanilla Quest Tweaks - Script Fix.esp
+alicel93 vanilla quest tweaks - tr_factions compatibility patch.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\AliceL93 Vanilla Quest Tweaks - TR_Factions Compatibility Patch.esp
+all races and classes unlocked - vanilla and tamriel_data.esp	C:\Games\Morrowind mods\Mods\All Races and Classes Unlocked - Vanilla and Tamriel_Data\All Races and Classes Unlocked - Vanilla and Tamriel_Data.ESP
+almalexia_voicev1 - pfp.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Almalexia_Voicev1 - PFP.esp
+almalexia_voicev1 - sotha sil expanded.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Almalexia_Voicev1 - Sotha Sil Expanded.esp
+alms and donations - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Alms and Donations - Script Fix.esp
+alop-suran bridge.esp	C:\Games\Morrowind mods\Mods\Suran Bridge (White Suran) from Ascadia Land of Pilgrimage\ALoP-Suran Bridge.ESP
+alternate khuul.esp	C:\Games\Morrowind mods\Mods\Alternate Khuul\Alternate Khuul.esp
+an addendum to tamrielic lore - the imperial archivist.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\An Addendum to Tamrielic Lore - The Imperial Archivist.ESP
+andromedasfasttravel.esp	C:\Games\Morrowind mods\Mods\Andromedas Fast Travel\AndromedasFastTravel.esp
+anvilfactionskiff.esp	C:\Games\Morrowind mods\Mods\Project Cyrodil - Anvil Faction Skiff\anvilfactionskiff.ESP
+apel's_asura_coast_fix.esp	C:\Games\Morrowind mods\Mods\Apel's Asura Coast and Sheogorath Region Retexture Fixv2\Apel's_Asura_Coast_Fix.esp
+arach_blankuniques.esp	C:\Games\Morrowind mods\Mods\Blank Uniques\Arach_BlankUniques.ESP
+area effect projectiles integrated - lefemmarmor.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Area Effect Projectiles Integrated - LeFemmArmor.esp
+area effect projectiles integrated - quill of feyfolken 2.0.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Area Effect Projectiles Integrated - Quill of Feyfolken 2.0.esp
+areaeffectarrows.esp	C:\Games\Morrowind mods\Mods\Unofficial Morrowind Official Plugins Patched\AreaEffectArrows.esp
+arkayn rites.esp	C:\Games\Morrowind mods\Mods\Arkayn Rites\Arkayn Rites.ESP
+ascadia land of pilgrimage.esp	C:\Games\Morrowind mods\Mods\Ascadia Land of Pilgrimage 1.1.1 (No Main Gate)\Ascadia Land of Pilgrimage.ESP
+ash vampire script fix.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\optional\Ash Vampire Script Fix.esp
+ashfall.esp	C:\Games\Morrowind mods\Mods\Ashfall - A Camping Survival and Needs Mod\Ashfall.esp
+ashfront sheogorad - grass.esp	C:\Games\Morrowind mods\Mods\Ashfront - Sheogorad\Ashfront Sheogorad - Grass.esp
+ashfront sheogorad - oaab shipwrecks patch.esp	C:\Games\Morrowind mods\Mods\Ashfront - Sheogorad\Ashfront Sheogorad - OAAB Shipwrecks Patch.esp
+ashfront sheogorad.esm	C:\Games\Morrowind mods\Mods\Ashfront - Sheogorad\Ashfront Sheogorad.esm
+ashlander greetings.esp	C:\Games\Morrowind mods\Mods\Ashlander Voices\Ashlander Greetings.ESP
+ashlander traders remastered.esp	C:\Games\Morrowind mods\Mods\Lucewind - Brother Juniper's Ashlander Traders Remastered - Rocky West Gash\Ashlander Traders Remastered.esp
+astrologer and nightsky.esp	C:\Games\Morrowind mods\Mods\The Astrologer and the Nightsky\astrologer and nightsky.esp
+astrologians guild.esp	C:\Games\Morrowind mods\Mods\Astrologian's Guild\Astrologians Guild.esp
+astrology shrines (cheat items).esp	C:\Games\Morrowind mods\Mods\Astrology Shrines\Astrology Shrines (Cheat Items).esp
+astrology shrines (shrines only).esp	C:\Games\Morrowind mods\Mods\Astrology Shrines\optional\Astrology Shrines (Shrines Only).esp
+atmospheric delights - white suran - pfp patch.esp	C:\Games\Morrowind mods\Mods\Atmospheric Delights Patch - White Suran\Atmospheric Delights - White Suran - PfP Patch.ESP
+atmospheric delights - white suran addon.esp	C:\Games\Morrowind mods\Mods\Atmospheric Delights Patch - White Suran\optional\Atmospheric Delights - White Suran Addon.ESP
+atmospheric delights.esp	C:\Games\Morrowind mods\Mods\Atmospheric Delights 2.0\Atmospheric Delights.ESP
+aub_tel branora expansion v1.1.esp	C:\Games\Morrowind mods\Mods\Expansion de Tel Branora\Aub_Tel Branora Expansion v1.1.esp
+baan_binif.esp	C:\Games\Morrowind mods\Mods\Tales from the Ashlands - The Great Hive Baan Binif\Baan_Binif.ESP
+baar dau - ministry of truth.esp	C:\Games\Morrowind mods\Mods\Baar Dau - Ministry of Truth\Baar Dau - Ministry of Truth.esp
+balmora bathhouse 1.03.esp	C:\Games\Morrowind mods\Mods\Balmora - Bathhouse - Revisited\Balmora Bathhouse 1.03.esp
+balmora gravemarket.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\Balmora Gravemarket.ESP
+balmora guilds expanded - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Balmora Guilds Expanded - Script Fix.esp
+balmora guilds expanded.esp	C:\Games\Morrowind mods\Mods\Balmora Guilds Expanded\Balmora Guilds Expanded.ESP
+balmora high town bell.esp	C:\Games\Morrowind mods\Mods\Odai - Lifeblood of Balmora (OLOB) - Official Patches\Balmora High Town Bell.ESP
+balmora lucewind.esp	C:\Games\Morrowind mods\Mods\Lucewind - Balmora\Balmora Lucewind.ESP
+balmora outskirts - stoneflower trading post.esp	C:\Games\Morrowind mods\Mods\Balmora - Stoneflower Trading Post\Balmora Outskirts - Stoneflower trading post.esp
+balmora wells.esp	C:\Games\Morrowind mods\Mods\More wells - an addon for Ashfall\optional\Balmora Wells.ESP
+balmoradocks.esp	C:\Games\Morrowind mods\Mods\Lucewind - Balmora Docks\BalmoraDocks.ESP
+balmoragravemarket.esp	C:\Games\Morrowind mods\Mods\Balmora - Gravemarket\BalmoraGravemarket.ESP
+balmorahightownbell.esp	C:\Games\Morrowind mods\Mods\Bell Towers of Vvardenfell - Balmora Bell Patch\optional\BalmoraHighTownBell.ESP
+balmorahightownbellbcom.esp	C:\Games\Morrowind mods\Mods\Bell Towers of Vvardenfell - Balmora Bell Patch\optional\BalmoraHighTownBellBCOM.ESP
+balmoratemplequestsv1.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\BalmoraTemplequestsv1.esp
+bardicinspiration.esp	C:\Games\Morrowind mods\Mods\Bardic Inspiration\BardicInspiration.esp
+barristers guild oe questline.esp	C:\Games\Morrowind mods\Mods\Barristers Guild - Old Ebonheart Questline\Barristers Guild OE Questline.esp
+bcom rocky west gash.esp	C:\Games\Morrowind mods\Mods\BCOM Rocky West Gash\BCOM Rocky West Gash.esp
+berandas overhaul.esp	C:\Games\Morrowind mods\Mods\Berandas Overhaul\Berandas Overhaul.esp
+better bodies.esp	C:\Games\Morrowind mods\Mods\Better Bodies 3.2 (Better Beasts)\Better Bodies.esp
+better clothes complete - bodypart race fix.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\Better Clothes Complete - Bodypart Race Fix.ESP
+better clothes complete - bodypart race fix~1.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\optional\Better Clothes Complete - Bodypart Race Fix~1.ESP
+better clothes complete - bodypart race fix~2.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\optional\Better Clothes Complete - Bodypart Race Fix~2.ESP
+better clothes complete - bodypart race fix~3.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\optional\Better Clothes Complete - Bodypart Race Fix~3.ESP
+better clothes complete - bodypart race fix~4.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\optional\Better Clothes Complete - Bodypart Race Fix~4.ESP
+better clothes complete - bodypart race fix~5.esp	C:\Games\Morrowind mods\Mods\Better Clothes Bodypart Race Fix\optional\Better Clothes Complete - Bodypart Race Fix~5.ESP
+better clothes complete.esp	C:\Games\Morrowind mods\Mods\Better Clothes Complete\Better Clothes Complete.ESP
+better morag tong armor.esp	C:\Games\Morrowind mods\Mods\Better Morag Tong Armor\Better Morag Tong Armor.ESP
+better robes tr.esp	C:\Games\Morrowind mods\Mods\Better Robes\optional\Better Robes TR.esp
+better robes.esp	C:\Games\Morrowind mods\Mods\Better Robes\Better Robes.ESP
+bettertrbodies.esp	C:\Games\Morrowind mods\Mods\Better Bodies for Tamriel Data\BetterTRBodies.ESP
+beware the sixth house - dagoth ur voice addon.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Beware the Sixth House - Dagoth Ur Voice Addon.esp
+beware the sixth house.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\Beware the Sixth House.ESP
+bigger enchantment pools & constant effect.esp	C:\Games\Morrowind mods\Mods\Bigger Enchant Pools and Constant Effect\Bigger Enchantment Pools & Constant Effect.ESP
+bloodmoon rebalance.esp	C:\Games\Morrowind mods\Mods\Bloodmoon Rebalance\Bloodmoon Rebalance.ESP
+blue kanet.esp	C:\Games\Morrowind mods\Mods\Blue Kanet Organic Integration\Blue Kanet.ESP
+bm_catcompanions1_0.esp	C:\Games\Morrowind mods\Mods\Companionable Cats - featuring Cait's models\BM_CatCompanions1_0.esp
+book-jackets.esp	C:\Games\Morrowind mods\Mods\Book Jackets Complete Collection HD\book-jackets.esp
+booze for purist.esp	C:\Games\Morrowind mods\Mods\Booze for Purists fixed\Booze for Purist.esp
+bopc.esp	C:\Games\Morrowind mods\Mods\Baths of Project Cyrodiil BoV\BoPC.esp
+boshotn.esp	C:\Games\Morrowind mods\Mods\Baths of Skyrim Home of the Nords BoV\BoSHotN.ESP
+botanical haven - suran apothecary redux.esp	C:\Games\Morrowind mods\Mods\Botanical Haven - Suran Apothecary Redux\Botanical Haven - Suran Apothecary Redux.esp
+bountiful_blue_kanet.esp	C:\Games\Morrowind mods\Mods\Bountiful Blue Kanet\Bountiful_Blue_Kanet.ESP
+bov.esm	C:\Games\Morrowind mods\Mods\BoV\BoV.esm
+bov_addon.esp	C:\Games\Morrowind mods\Mods\BoV\BoV_addon.esp
+bov_olob patch.esp	C:\Games\Morrowind mods\Mods\BoV\optional\BoV_OLoB Patch.esp
+bov_patchfix_water_height.esp	C:\Games\Morrowind mods\Mods\BoV\BoV_patchfix_water_height.esp
+bov_sgotn patch.esp	C:\Games\Morrowind mods\Mods\BoV\BoV_SGotN Patch.esp
+boys in the hood - balmora waterworks.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Boys in the Hood - Balmora Waterworks.esp
+brina cross house v1.esp	C:\Games\Morrowind mods\Mods\Brina Cross House for Sale - A Project Cyrodiil Player Home\Brina Cross House v1.esp
+broadsheets and notice boards.esp	C:\Games\Morrowind mods\Mods\Broadsheets and Notice Boards Redone\Broadsheets and Notice Boards.ESP
+bt_whitewolf_2_0_hotv+stotspv2_3_landscape_patch.esp	C:\Games\Morrowind mods\Mods\Landscape Overhaul for the White Wolf of Lokken Mountain and STOTSP 2.3 Patch\BT_Whitewolf_2_0_HOTV+STOTSPv2_3_Landscape_Patch.esp
+bt_whitewolf_2_0_hotv.esm	C:\Games\Morrowind mods\Mods\Landscape Overhaul for The White Wolf of Lokken Mountain\BT_Whitewolf_2_0_HOTV.esm
+building up uvirith's legacy1.1.esp	C:\Games\Morrowind mods\Mods\Building up Uvirith's Legacy\Building Up Uvirith's Legacy1.1.ESP
+bushcrafting for realistic repair.esp	C:\Games\Morrowind mods\Mods\Ashfall Bushcrafting for Realistic Repair\Bushcrafting for Realistic Repair.ESP
+bustling vivec.esp	C:\Games\Morrowind mods\Mods\Bustling Vivec\Bustling Vivec.ESP
+bustling vivec~1.esp	C:\Games\Morrowind mods\Mods\Bustling Vivec\optional\Bustling Vivec~1.ESP
+caiushome.esp	C:\Games\Morrowind mods\Mods\Believably better Caius Cosades home. More storage containers. Vanilla friendly\CaiusHome.ESP
+caldera barracks.esp	C:\Games\Morrowind mods\Mods\Caldera Legion Barracks - check for compatibility\Caldera Barracks.ESP
+caldera mages guild expanded.esp	C:\Games\Morrowind mods\Mods\Caldera Mages Guild Expanded\Caldera Mages Guild Expanded.ESP
+caldera priory.esp	C:\Games\Morrowind mods\Mods\Caldera Priory and the Depths of Blood and Bone\Caldera Priory.ESP
+caldera well.esp	C:\Games\Morrowind mods\Mods\More wells - an addon for Ashfall\Caldera Well.ESP
+caldera.esp	C:\Games\Morrowind mods\Mods\Caldera\Caldera.esp
+calderagovernorsmanor.esp	C:\Games\Morrowind mods\Mods\Caldera Governors Manor Redone\CalderaGovernorsManor.ESP
+camonna tong boat service.esp	C:\Games\Morrowind mods\Mods\Camonna Tong Boat Service\Camonna Tong Boat Service.ESP
+candles_r_us.esp	C:\Games\Morrowind mods\Mods\Decorative Candles\Candles_R_US.ESP
+canton aqueducts.esp	C:\Games\Morrowind mods\Mods\The Waters of His Glory\Canton Aqueducts.ESP
+carefully cluttered cozy cat cottage.esp	C:\Games\Morrowind mods\Mods\Carefully Cluttered Cozy Cat Cottage\Carefully Cluttered Cozy Cat Cottage.esp
+casinogambling - pc addon.esp	C:\Games\Morrowind mods\Mods\Casino Gambling - MWSE\CasinoGambling - PC Addon.ESP
+casinogambling - tr addon.esp	C:\Games\Morrowind mods\Mods\Casino Gambling - MWSE\CasinoGambling - TR Addon.ESP
+casinogambling - whitesuran patch.esp	C:\Games\Morrowind mods\Mods\Casino Gambling - MWSE\CasinoGambling - WhiteSuran Patch.ESP
+casinogambling.esp	C:\Games\Morrowind mods\Mods\Casino Gambling - MWSE\CasinoGambling.esp
+ccm-secretsofvos-v2-tb - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\CCM-SecretsofVos-V2-TB - Script Fix.esp
+census_and_excise_office_faction - btbgi - contraband.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Census_and_Excise_Office_Faction - BTBGI - Contraband.esp
+chalk for wares.esp	C:\Games\Morrowind mods\Mods\Chalk for Wares\Chalk for Wares.esp
+chalk30-base.esp	C:\Games\Morrowind mods\Mods\Chalk 30\Chalk30-Base.esp
+chalk30-glow.esp	C:\Games\Morrowind mods\Mods\Chalk 30\optional\Chalk30-Glow.esp
+chessv4.esp	C:\Games\Morrowind mods\Mods\Chess Mod\ChessV4.esp
+chessv4blank.esp	C:\Games\Morrowind mods\Mods\Chess Mod\optional\ChessV4Blank.esp
+chuzei_helm_no_neck - btbgi.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\chuzei_helm_no_neck - BTBGI.esp
+clayby's cake - donut version.esp	C:\Games\Morrowind mods\Mods\Clayby's Cream Cheese and Cherry Cake\Clayby's Cake - donut version.ESP
+clean vivec cottage.esp	C:\Games\Morrowind mods\Mods\Vivec Cottage\Clean Vivec Cottage.esp
+clean_abernanit overhaul.esp	C:\Games\Morrowind mods\Mods\Vennin's Abernanit Overhaul\Clean_Abernanit Overhaul.ESP
+clean_addamasartus overhaul.esp	C:\Games\Morrowind mods\Mods\Vennin's Addamasartus Overhaul\Clean_Addamasartus Overhaul.ESP
+clean_ashir-dan overhaul.esp	C:\Games\Morrowind mods\Mods\Ashir-Dan Overhaul\Clean_Ashir-Dan Overhaul.esp
+clean_bread and water for ashfall.esp	C:\Games\Morrowind mods\Mods\Bread and Water\Clean_Bread and Water for Ashfall.esp
+clean_dagon fel - mages adventures.esp	C:\Games\Morrowind mods\Mods\Dagon Fel - Mages Adventures\Clean_Dagon Fel - Mages Adventures.ESP
+clean_mines & caverns - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Clean_Mines & Caverns - Script Fix.esp
+clean_velkyr's unpaid internship.esp	C:\Games\Morrowind mods\Mods\Velkyr's Unpaid Internship\Clean_Velkyr's Unpaid Internship.ESP
+clean_vennin's mannammu.esp	C:\Games\Morrowind mods\Mods\Vennin's Mannammu Overhaul\Clean_Vennin's Mannammu.ESP
+clean_vennin's pulk overhaul.esp	C:\Games\Morrowind mods\Mods\Vennin's Pulk Overhaul\Clean_Vennin's Pulk Overhaul.ESP
+clean_vennin's punabi.esp	C:\Games\Morrowind mods\Mods\Vennin's Punabi Overhaul\Clean_Vennin's Punabi.ESP
+clean_vennin's shal overhaul.esp	C:\Games\Morrowind mods\Mods\Vennin's Shal Overhaul\Clean_Vennin's Shal Overhaul.ESP
+clean_vennin's ulummusa overhaul.esp	C:\Games\Morrowind mods\Mods\Vennin's Ulummusa Overhaul\Clean_Vennin's Ulummusa Overhaul.ESP
+cliffracercounter.esp	C:\Games\Morrowind mods\Mods\The Counting Plume - Cliffracer Counter\CliffracerCounter.ESP
+clockwork hamlet.esp	C:\Games\Morrowind mods\Mods\Clockwork Hamlet\Clockwork Hamlet.ESP
+close inspection.esp	C:\Games\Morrowind mods\Mods\Abot Gameplay tweaks w Close Inspection\Close Inspection.esp
+clothiers_of_vvardenfell_wares.esp	C:\Games\Morrowind mods\Mods\Korana's Mods for Wares\Clothiers_of_Vvardenfell_Wares.esp
+collectable dwemer cards.esp	C:\Games\Morrowind mods\Mods\Collectable Dwemer Cards\Collectable Dwemer Cards.ESP
+com - olob patch.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\CoM - OLOB Patch.ESP
+complete armor joints.esp	C:\Games\Morrowind mods\Mods\Complete Armor Joints\Complete Armor Joints.esp
+complete lusty argonian maid.esp	C:\Games\Morrowind mods\Mods\The Complete Lusty Argonian Maid\Complete Lusty Argonian Maid.ESP
+concept art gnisis - lightweight.esp	C:\Games\Morrowind mods\Mods\Lightweight Concept Art Gnisis\Concept art Gnisis - Lightweight.ESP
+concept art palace.esp	C:\Games\Morrowind mods\Mods\Concept Art Palace - Simplified Patch (RandomPal)\Concept art palace.esp
+concept_arts_plantations.esp	C:\Games\Morrowind mods\Mods\Concept Arts plantations\Concept_Arts_plantations.esp
+cooking and eating - enable hunger.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Cooking and Eating - Enable Hunger.esp
+cool khuul docks.esp	C:\Games\Morrowind mods\Mods\Cool Khuul Docks\Cool Khuul Docks.ESP
+corprusarium - sorrow heart of tel fyr.esp	C:\Games\Morrowind mods\Mods\Corprusarium - Sorrow Heart of Tel Fyr\Corprusarium - Sorrow Heart of Tel Fyr.ESP
+correctuv ore replacer_fixed.esp	C:\Games\Morrowind mods\Mods\GH Patches and Replacers\optional\correctUV Ore Replacer_fixed.esp
+correctuv ore replacer_respawning.esp	C:\Games\Morrowind mods\Mods\GH Patches and Replacers\correctUV Ore Replacer_respawning.esp
+cory - dog companion.esp	C:\Games\Morrowind mods\Mods\Cory - Dog Companion\Cory - Dog Companion.esp
+crabs diversity.esp	C:\Games\Morrowind mods\Mods\Crabs Diversity\Crabs Diversity.esp
+creatures and critters light the path.esp	C:\Games\Morrowind mods\Mods\Creatures and Critters\optional\Creatures and Critters Light the Path.ESP
+creatures and critters.esp	C:\Games\Morrowind mods\Mods\Creatures and Critters\Creatures and Critters.ESP
+creeping - a very simple underhaul.esp	C:\Games\Morrowind mods\Mods\CREEPING - A Very Simple Underhaul that gives him more gold\CREEPING - A Very Simple Underhaul.ESP
+crimsonwatch.esp	C:\Games\Morrowind mods\Mods\The Crimson Watch\CrimsonWatch.ESP
+curioportrait_object.esp	C:\Games\Morrowind mods\Mods\Portrait of Crassius Curio\CurioPortrait_Object.esp
+curioportrait_static.esp	C:\Games\Morrowind mods\Mods\Portrait of Crassius Curio\optional\CurioPortrait_Static.esp
+cutting room floor - ald redaynia.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Ald Redaynia.esp
+cutting room floor - ald-ruhn underground.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Ald-ruhn Underground.esp
+cutting room floor - bal ur ordinators.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Bal Ur Ordinators.esp
+cutting room floor - blightstorm.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Blightstorm.esp
+cutting room floor - characters.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Characters.esp
+cutting room floor - code patch.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Code Patch.esp
+cutting room floor - conjuration.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Conjuration.esp
+cutting room floor - containers.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Containers.esp
+cutting room floor - corrected interiors.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Corrected Interiors.esp
+cutting room floor - creatures & diseases.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Creatures & Diseases.esp
+cutting room floor - dagoth.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Dagoth.esp
+cutting room floor - dead heroes.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Dead Heroes.esp
+cutting room floor - extra jobs.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Extra Jobs.esp
+cutting room floor - extra orders.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Extra Orders.esp
+cutting room floor - free slaves.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Free Slaves.esp
+cutting room floor - herders.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Herders.esp
+cutting room floor - items.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Items.esp
+cutting room floor - keys.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Keys.esp
+cutting room floor - kill neloth.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Kill Neloth.esp
+cutting room floor - missing persons.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Missing Persons.esp
+cutting room floor - mournhold caverns.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Mournhold Caverns.esp
+cutting room floor - other extras.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Other Extras.esp
+cutting room floor - quests.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Quests.esp
+cutting room floor - shrine blessings.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Shrine Blessings.esp
+cutting room floor - solstheim travel.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Solstheim Travel.esp
+cutting room floor - sounds.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Sounds.esp
+cutting room floor - spells.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Spells.esp
+cutting room floor - taverns.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Taverns.esp
+cutting room floor - voice lines.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\Cutting Room Floor - Voice Lines.esp
+cutting room floor - vor lair.esp	C:\Games\Morrowind mods\Mods\Cutting Room Floor\optional\Cutting Room Floor - Vor Lair.esp
+cyr_grass.esp	C:\Games\Morrowind mods\Mods\Project Cyrodiil Grass\Cyr_Grass.esp
+cyr_main.esm	C:\Games\Morrowind mods\Mods\Project Cyrodiil\Cyr_Main.esm
+da_sobitur_facility_clean - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\DA_Sobitur_Facility_Clean - Script Fix.esp
+da_sobitur_quest_part_1 clean - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\DA_Sobitur_Quest_Part_1 Clean - Script Fix.esp
+daedric shrine overhaul full.esp	C:\Games\Morrowind mods\Mods\Daedric Shrine Overhaul FULL\Daedric Shrine Overhaul FULL.esp
+daggerfall collection ver 1.1.esp	C:\Games\Morrowind mods\Mods\Daggerfall Book Collection\Daggerfall Collection Ver 1.1.esp
+daifathom retreat - immersive mournhold variation.esp	C:\Games\Morrowind mods\Mods\Daifathom Retreat\Daifathom Retreat - Immersive Mournhold Variation.ESP
+daifathom retreat.esp	C:\Games\Morrowind mods\Mods\Daifathom Retreat\optional\Daifathom Retreat.ESP
+dark brotherhood armor nerf.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional\dark brotherhood armor nerf.ESP
+dark mora spawns+eclf.esp	C:\Games\Morrowind mods\Mods\Mora Uvirith Dark - Creature Spawn Remover\ECLF\Dark Mora Spawns+ECLF.esp
+dark mora spawns.esp	C:\Games\Morrowind mods\Mods\Mora Uvirith Dark - Creature Spawn Remover\Dark Mora Spawns.esp
+dark mora uvirith v1.2.esp	C:\Games\Morrowind mods\Mods\Mora Uvirith Dark\Dark Mora Uvirith v1.2.esp
+dd_caldera_expansion - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\DD_Caldera_Expansion - Script Fix.esp
+dd_caldera_expansion.esp	C:\Games\Morrowind mods\Mods\Caldera Mine Expanded - Simplified and bug-free\DD_Caldera_Expansion.esp
+diseases restored.esp	C:\Games\Morrowind mods\Mods\Diseases Restored\Diseases Restored.ESP
+diverse khajiit.esp	C:\Games\Morrowind mods\Mods\Diverse Khajiit - New and Improved\Diverse Khajiit.ESP
+divine dreugh redux.esp	C:\Games\Morrowind mods\Mods\Divine Dreugh Redux\Divine Dreugh Redux.ESP
+divine eater redux.esp	C:\Games\Morrowind mods\Mods\Divine Eater Redux\Divine Eater Redux.ESP
+dm_ayleidremnants.esp	C:\Games\Morrowind mods\Mods\Ayleid Remnants Redone\DM_AyleidRemnants.ESP
+dm_calderawallpalisade.esp	C:\Games\Morrowind mods\Mods\Caldera Palisade\DM_CalderaWallPalisade.ESP
+dm_crownofurshilaku.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\DM_CrownOfUrshilaku.ESP
+dm_crownofurshilaku~1.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~1.ESP
+dm_crownofurshilaku~2.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~2.ESP
+dm_crownofurshilaku~3.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~3.ESP
+dm_crownofurshilaku~4.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~4.ESP
+dm_crownofurshilaku~5.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~5.ESP
+dm_crownofurshilaku~6.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~6.ESP
+dm_crownofurshilaku~7.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~7.ESP
+dm_crownofurshilaku~8.esp	C:\Games\Morrowind mods\Mods\CrownOfUrshilakuUndecoratedUniform\optional\DM_CrownOfUrshilaku~8.ESP
+dm_duniraitown.esp	C:\Games\Morrowind mods\Mods\Dunirai Town\DM_DuniraiTown.ESP
+dm_maarganwalls.esp	C:\Games\Morrowind mods\Mods\Maar Gan Walls - The Bulwark of St. Roris\DM_MaarGanWalls.ESP
+doors of oblivion+totsp patch.esp	C:\Games\Morrowind mods\Mods\MOMW Patches\Doors of Oblivion+TOTSP Patch.esp
+drpv1.9 - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\DRPV1.9 - Script Fix.esp
+drunk in morrowind.esp	C:\Games\Morrowind mods\Mods\Drunk in Morrowind (MWSE)\Drunk in Morrowind.ESP
+dubdilla location fix.esp	C:\Games\Morrowind mods\Mods\Dubdilla Location Fix\Dubdilla Location Fix.ESP
+dura gra-bol's house reclaimed - balmora waterworks patch.esp	C:\Games\Morrowind mods\Mods\Balmora - Dura gra-Bol's House Reclaimed - And the Grab-All Gang\optional\Dura Gra-Bol's House Reclaimed - Balmora Waterworks Patch.ESP
+dura gra-bol's house reclaimed.esp	C:\Games\Morrowind mods\Mods\Balmora - Dura gra-Bol's House Reclaimed - And the Grab-All Gang\Dura Gra-Bol's House Reclaimed.ESP
+dwemer legacy reforged - arkngthunch-sturdumz.esp	C:\Games\Morrowind mods\Mods\Dwemer Legacy Reforged - Arkngthunch-Sturdumz\Dwemer Legacy Reforged - Arkngthunch-Sturdumz.esp
+dwemer_rpg.esp	C:\Games\Morrowind mods\Mods\Dwemer RPG\Dwemer_RPG.esp
+easybakerydistilleryandwinery.esp	C:\Games\Morrowind mods\Mods\Easy Bakery Distillery and Winery\EasyBakeryDistilleryandWinery.ESP
+ebonheart lighthouse.esp	C:\Games\Morrowind mods\Mods\The Ebonheart Lighthouse\Ebonheart Lighthouse.ESP
+ebonheart_underworks - disable rebirth question.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Ebonheart_Underworks - Disable Rebirth Question.esp
+ebonheart_underworks.esp	C:\Games\Morrowind mods\Mods\Ebonheart Underworks\Ebonheart_Underworks.esp
+ebony claymore.esp	C:\Games\Morrowind mods\Mods\Improved Weapon Mesh Compilation\Ebony Claymore.esp
+ebq_artifact.esp	C:\Games\Morrowind mods\Mods\Unofficial Morrowind Official Plugins Patched\EBQ_Artifact.esp
+enchantmentemporium.esp	C:\Games\Morrowind mods\Mods\The Enchanting Emporium (aka The Telvanni Abolitionists)\EnchantmentEmporium.esp
+entertainers expanded - btbgi.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Entertainers Expanded - BTBGI.esp
+entertainers expanded.esp	C:\Games\Morrowind mods\Mods\Entertainers Expanded\Entertainers Expanded.esp
+eso shimmerene soiree.esp	C:\Games\Morrowind mods\Mods\Shimmerene Soiree - BB\ESO Shimmerene Soiree.ESP
+ethereal magic.esp	C:\Games\Morrowind mods\Mods\Ethereal Magic in Gnisis\Ethereal Magic.ESP
+even seedier eight plates.esp	C:\Games\Morrowind mods\Mods\Balmora - Even Seedier Eight Plates\Even Seedier Eight Plates.ESP
+expanded loot - food and dishes - tr implementation.esp	C:\Games\Morrowind mods\Mods\Expanded Loot - Food and Dishes\Expanded Loot - Food and Dishes - TR Implementation.ESP
+expanded loot - food and dishes.esp	C:\Games\Morrowind mods\Mods\Expanded Loot - Food and Dishes\Expanded Loot - Food and Dishes.ESP
+expanded loot.esm	C:\Games\Morrowind mods\Mods\Expanded Loot - Food and Dishes\Expanded Loot.esm
+expanded sounds - vanilla sound levels.esp	C:\Games\Morrowind mods\Mods\Expanded Sounds - Vanila Sound Levels\Expanded Sounds - Vanilla Sound Levels.esp
+expanded sounds.esp	C:\Games\Morrowind mods\Mods\Expanded Sounds\Expanded Sounds.esp
+expansion delay.esp	C:\Games\Morrowind mods\Mods\Expansion Delay\Expansion Delay.ESP
+expansions integrated - fewer bm creatures.esp	C:\Games\Morrowind mods\Mods\Expansions Integrated\Expansions Integrated - Fewer BM Creatures.esp
+expansions integrated.esp	C:\Games\Morrowind mods\Mods\Expansions Integrated\optional\Expansions Integrated.esp
+factor's estate extended.esp	C:\Games\Morrowind mods\Mods\Factor's Estate Extended\Factor's Estate Extended.esp
+fast eddie fix v .0001.esp	C:\Games\Morrowind mods\Mods\Building up Uvirith's Legacy\optional\Fast Eddie Fix v .0001.esp
+fate of morrowind.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\Fate of Morrowind.esp
+find jiub.esp	C:\Games\Morrowind mods\Mods\Find Jiub\Find Jiub.ESP
+firewatch markets restored.esp	C:\Games\Morrowind mods\Mods\Firewatch Markets Restored\Firewatch Markets Restored.ESP
+flora glow.esp	C:\Games\Morrowind mods\Mods\Flora Glow\Flora Glow.esp
+floraandfauna.esp	C:\Games\Morrowind mods\Mods\Flora and Fauna - MWSE\FloraAndFauna.ESP
+fmi - alice's package - entertainers expanded.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\FMI - Alice's Package - Entertainers Expanded.esp
+fmi_hulstop 1.6 - balmora waterworks.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\FMI_HulStop 1.6 - Balmora Waterworks.esp
+foreign quarter market square.esp	C:\Games\Morrowind mods\Mods\Foreign Quarter Market Square\Foreign Quarter Market Square.esp
+forestmaargan.esp	C:\Games\Morrowind mods\Mods\Another Markgran Forest\ForestMaarGan.ESP
+forgotten depths of ald redaynia.esp	C:\Games\Morrowind mods\Mods\Whispers of Hermaeus Mora or Forgotten Depths of Ald Redaynia\Forgotten Depths of Ald Redaynia.ESP
+fortified bal isra.esp	C:\Games\Morrowind mods\Mods\Fortified Bal Isra\Fortified Bal Isra.esp
+frostmothnpcfix.esp	C:\Games\Morrowind mods\Mods\Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)\FrostmothNPCFix.ESP
+frostwind - rebalance - openmw.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Frostwind - Rebalance - OpenMW.esp
+ftg.esp	C:\Games\Morrowind mods\Mods\Fives toes guild\FTG.esp
+ftg_pants_vanillabodyfix.esp	C:\Games\Morrowind mods\Mods\FTG_Pants_VanillaBodyFix\FTG_Pants_VanillaBodyFix.esp
+fw_kheevahouse_v1.2.esp	C:\Games\Morrowind mods\Mods\Bal Foyen Seaside Home\fw_kheevahouse_v1.2.ESP
+gardeningandfarming.esp	C:\Games\Morrowind mods\Mods\Gardening and Farming\GardeningandFarming.esp
+gdr_masterfile.esm	C:\Games\Morrowind mods\Mods\Sotha Sil Expanded\GDR_MasterFile.esm
+gedna relvel rebalance.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional\gedna relvel rebalance.ESP
+gildergreenofbalmora.esp	C:\Games\Morrowind mods\Mods\Gildergreen of Balmora\GildergreenOfBalmora.esp
+gitd_telvanni_dormers.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\GITD_Telvanni_Dormers.ESP
+gitd_telvanni_dormers_nouvirith.esp	C:\Games\Morrowind mods\Mods\Glow in the Dahrk\optional\GITD_Telvanni_Dormers_NoUvirith.ESP
+gitd_wl_rr_interiors.esp	C:\Games\Morrowind mods\Mods\Glow in the Dahrk\GITD_WL_RR_Interiors.esp
+glow chalk for wares.esp	C:\Games\Morrowind mods\Mods\Chalk for Wares\Glow Chalk for Wares.esp
+glowing atronachs.esp	C:\Games\Morrowind mods\Mods\Glowing Atronachs 1.01\Glowing Atronachs.esp
+glowing flames - nomorelightlessflames v1.1.esp	C:\Games\Morrowind mods\Mods\Glowing Flames\optional\Glowing Flames - NoMoreLightlessFlames v1.1.ESP
+glowing flames - truelightsanddarkness tweaks.esp	C:\Games\Morrowind mods\Mods\Glowing Flames\Glowing Flames - TrueLightsAndDarkness Tweaks.ESP
+glowing_mines.esp	C:\Games\Morrowind mods\Mods\Glass Glowset (Definitive - check for the grey error)\Glowing_Mines.ESP
+gmst olob.esp	C:\Games\Morrowind mods\Mods\Odai - Lifeblood of Balmora (OLOB) - Official Patches\optional\GMST OLOB.ESP
+gn - ruinedredaynia_dungeon_only_deashlandered.esp	C:\Games\Morrowind mods\Mods\Gray North - Ruined Redaynia - Dungeon Only\GN - RuinedRedaynia_Dungeon_Only_DeAshlandered.ESP
+gnaarbell.esp	C:\Games\Morrowind mods\Mods\Bell Towers of Vvardenfell - Gnar Mok Bell Patch\GnaarBell.ESP
+gnisis tamnsumiran door position fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Gnisis Tamnsumiran Door Position Fix.esp
+goldbrandreforged.esp	C:\Games\Morrowind mods\Mods\Goldbrand Reforged - The Quest for Eltonbrand\GoldbrandReforged.ESP
+graht morrowind swamp trees.esm	C:\Games\Morrowind mods\Mods\Graht Morrowind Swamp Trees\Graht Morrowind Swamp Trees.esm
+grandfather frost - totsp - btbgi.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Grandfather Frost - TOTSP - BTBGI.esp
+grandfather frost - totsp.esp	C:\Games\Morrowind mods\Mods\Various Patches for TOTSP\Grandfather Frost - TOTSP.ESP
+great seawall of vivec.esp	C:\Games\Morrowind mods\Mods\Witness Structure - The Seawall of Vivec\Great Seawall of Vivec.ESP
+great service.esp	C:\Games\Morrowind mods\Mods\Great Service\Great Service.ESP
+greymarchdawn.esp	C:\Games\Morrowind mods\Mods\Greymarch Dawn - Whispers of Jyggalag (w White Suran + Glass Glowset Patch)\GreymarchDawn.ESP
+greymarchdawn_whitesuranpatch.esp	C:\Games\Morrowind mods\Mods\Greymarch Dawn - Whispers of Jyggalag (w White Suran + Glass Glowset Patch)\GreymarchDawn_WhiteSuranPatch.ESP
+gull racer.esp	C:\Games\Morrowind mods\Mods\Gull Racer\Gull Racer.ESP
+gw22_seyda_neen.esp	C:\Games\Morrowind mods\Mods\Gluhwein 2022 - Seyda Neen\GW22_Seyda_Neen.ESP
+hammer and prongs.esm	C:\Games\Morrowind mods\Mods\Hammer and Prongs - A Blacksmithing Mod\Hammer and Prongs.esm
+hammer and prongs.esp	C:\Games\Morrowind mods\Mods\Hammer and Prongs - A Blacksmithing Mod\optional\Hammer and Prongs.ESP
+hanging gardens of suran.esp	C:\Games\Morrowind mods\Mods\Hanging Gardens of Suran\Hanging Gardens of Suran.esp
+headless horseman.esp	C:\Games\Morrowind mods\Mods\Headless Horseman (Halloween Mod)\Headless Horseman.esp
+heleran_replacer_quest_418_v1_3.esp	C:\Games\Morrowind mods\Mods\Heleran Tomb Replacer - a tomb under Nedhelas House in Caldera\Heleran_Replacer_Quest_418_v1_3.esp
+helnim_house_pod-cloudstorageaddon.esp	C:\Games\Morrowind mods\Mods\HelnimHousepod-CloudStorageAddon\Helnim_House_Pod-CloudStorageAddon.ESP
+helnim_house_pod.esp	C:\Games\Morrowind mods\Mods\Helnim Housepod\Helnim_House_Pod.ESP
+hidden grotto loot.esp	C:\Games\Morrowind mods\Mods\Hidden Grotto Loot\Hidden Grotto Loot.ESP
+hidden sea loot.esp	C:\Games\Morrowind mods\Mods\Hidden Sea Loot\Hidden Sea Loot.ESP
+hilgya for wares.esp	C:\Games\Morrowind mods\Mods\Hilgya the Seamstress for Wares\Hilgya for Wares.ESP
+hircine's ring prevents nightly werewolf transformations.esp	C:\Games\Morrowind mods\Mods\Hircine's Ring Prevents Nightly Werewolf Transformations\Hircine's Ring Prevents Nightly Werewolf Transformations.ESP
+hla oad.esp	C:\Games\Morrowind mods\Mods\Hla Oad\Hla Oad.ESP
+holidays across tamriel - mainland.esp	C:\Games\Morrowind mods\Mods\Holidays Across Tamriel - Morrowind Mainland\Holidays Across Tamriel - Mainland.esp
+holidays across tamriel - vvardenfell - rr holamayan mod.esp	C:\Games\Morrowind mods\Mods\Holidays Across Tamriel - Vvardenfell\optional\Holidays Across Tamriel - Vvardenfell - RR Holamayan mod.esp
+holidays across tamriel - vvardenfell.esp	C:\Games\Morrowind mods\Mods\Holidays Across Tamriel - Vvardenfell\Holidays Across Tamriel - Vvardenfell.esp
+house redoran redux.esp	C:\Games\Morrowind mods\Mods\House Redoran Redux\House Redoran Redux.esp
+house_portal.esp	C:\Games\Morrowind mods\Mods\House Portal - Gain a Stronghold at the End\house_portal.esp
+iceholme retreat_no solstheim edits.esp	C:\Games\Morrowind mods\Mods\Iceholme Retreat\optional\Iceholme Retreat_No Solstheim Edits.ESP
+iceholme retreat_totsp solstheim.esp	C:\Games\Morrowind mods\Mods\Iceholme Retreat\Iceholme retreat_TOTSP Solstheim.ESP
+iceholme retreat_vanilla solstheim.esp	C:\Games\Morrowind mods\Mods\Iceholme Retreat\optional\Iceholme retreat_Vanilla Solstheim.ESP
+ieo_seydaneenlighthousepatch.esp	C:\Games\Morrowind mods\Mods\Imperial Employment Office (MD Edit)\optional\IEO_SeydaNeenLighthousePatch.esp
+if_redoran_lighthouse.esp	C:\Games\Morrowind mods\Mods\Ald Gash - a Redoran Lighthouse\if_redoran_lighthouse.ESP
+illuminated order improved.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Illuminated Order Improved.ESP
+immersive morrowind.esp	C:\Games\Morrowind mods\Mods\Immersive Morrowind\Immersive Morrowind.ESP
+immersive mournhold.esp	C:\Games\Morrowind mods\Mods\Immersive Mournhold\Immersive Mournhold.esp
+imperial employment office (md edits).esp	C:\Games\Morrowind mods\Mods\Imperial Employment Office (MD Edit)\Imperial Employment Office (MD edits).esp
+imperialcultexpansionv1.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\imperialcultexpansionv1.esp
+imperialdragonscale.esp	C:\Games\Morrowind mods\Mods\Imperial Dragon Scale fix\ImperialDragonScale.ESP
+improved inns expanded + ee_gnisis patch.esp	C:\Games\Morrowind mods\Mods\Lightweight Concept Art Gnisis\Improved Inns Expanded + EE_Gnisis Patch.ESP
+improved inns expanded - esep patch.esp	C:\Games\Morrowind mods\Mods\Improved Inns Expanded\optional\Improved Inns Expanded - ESEP Patch.esp
+improved inns expanded - lgnpc seyda neen - entertainers.esp	C:\Games\Morrowind mods\Mods\Compatibility Patches for OOAB Seyda Neen\Improved Inns Expanded - LGNPC Seyda Neen - Entertainers.ESP
+improved inns expanded - pc addon.esp	C:\Games\Morrowind mods\Mods\Improved Inns Expanded\optional\Improved Inns Expanded - PC Addon.esp
+improved inns expanded - shotn addon.esp	C:\Games\Morrowind mods\Mods\Improved Inns Expanded\optional\Improved Inns Expanded - SHotN Addon.esp
+improved inns expanded - tr addon.esp	C:\Games\Morrowind mods\Mods\Improved Inns Expanded\optional\Improved Inns Expanded - TR Addon.esp
+improved inns expanded.esp	C:\Games\Morrowind mods\Mods\Improved Inns Expanded\Improved Inns Expanded.esp
+improved temple experience.esp	C:\Games\Morrowind mods\Mods\Improved Temple Experience\Improved Temple Experience.ESP
+indoranyon map fix.esp	C:\Games\Morrowind mods\Mods\Propylon Passion Patch\Indoranyon Map Fix.esp
+indoril glass armor.esp	C:\Games\Morrowind mods\Mods\Everything Must Glow - Indoril Glass Armor\optional\Indoril Glass Armor.esp
+ingredients_rebalanced_balanced.esp	C:\Games\Morrowind mods\Mods\Ingredients Rebalanced\optional\ingredients_rebalanced_balanced.ESP
+ingredients_rebalanced_light.esp	C:\Games\Morrowind mods\Mods\Ingredients Rebalanced\optional\ingredients_rebalanced_light.ESP
+ingredients_rebalanced_light_tr.esp	C:\Games\Morrowind mods\Mods\Ingredients Rebalanced\ingredients_rebalanced_light_TR.ESP
+interesting urns.esp	C:\Games\Morrowind mods\Mods\Interesting Urns\interesting urns.ESP
+io - ashlanders.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Ashlanders\IO - Ashlanders.ESP
+io - cultists.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Cultists - Dark Brotherhood mods - Compatibility Version\IO - Cultists.ESP
+io - fires of orc patch for dso.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Cultists - Dark Brotherhood mods - Compatibility Version\IO - Fires of Orc Patch for DSO.ESP
+io - fires of orc patch.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Cultists - Dark Brotherhood mods - Compatibility Version\optional\IO - Fires of Orc Patch.ESP
+io - imperials.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Imperials\IO - Imperials.ESP
+io - kinsmer.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Kinsmer\IO - Kinsmer.ESP
+io - project cyrodiil guards.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Project Cyrodiil Guards\IO - Project Cyrodiil Guards.ESP
+io - shotn guards.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - SHOTN Guards\IO - SHOTN Guards.ESP
+io - solstheim.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Solstheim\IO - Solstheim.ESP
+io - tr house guards.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Tamriel Rebuilt Guards\IO - TR House Guards.ESP
+io - tr imperial guards.esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Tamriel Rebuilt Guards\IO - TR Imperial Guards.ESP
+io - vivec palace armigers (helmed).esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Kinsmer\optional\IO - Vivec Palace Armigers (Helmed).ESP
+io - vivec palace armigers (unhelmed).esp	C:\Games\Morrowind mods\Mods\Interesting Outfits - Kinsmer\IO - Vivec Palace Armigers (Unhelmed).ESP
+it's just rum!!.esp	C:\Games\Morrowind mods\Mods\It's Just Rum\It's Just Rum!!.ESP
+jean shorts.esp	C:\Games\Morrowind mods\Mods\Morrowind Jean Shorts\Jean Shorts.ESP
+jiub's locket.esp	C:\Games\Morrowind mods\Mods\Locket of Jiub\Jiub's Locket.ESP
+joanna, better clothier in balmora.esp	C:\Games\Morrowind mods\Mods\Balmora -Exquisite clothing merchant - higher enchantability gear\Joanna, better clothier in balmora.ESP
+join the dissident priests.esp	C:\Games\Morrowind mods\Mods\Join the Dissident Priests\Join the Dissident Priests.ESP
+joinable sixth house - so to speak.esp	C:\Games\Morrowind mods\Mods\Joinable Sixth House - So to Speak\Joinable Sixth House - So to Speak.ESP
+julan and ashfall patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Ashfall patch.ESP
+julan and astrologians guild.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Astrologians Guild.ESP
+julan and balmora gravemarket.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Balmora Gravemarket.ESP
+julan and deg redaynia patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\optional\Julan and DEG Redaynia patch.ESP
+julan and doo patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and DoO patch.ESP
+julan and ebonheart underworks patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Ebonheart Underworks patch.ESP
+julan and memento mori patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Memento Mori patch.esp
+julan and mmh patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and MMH patch.esp
+julan and oaab_data patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and OAAB_Data patch.ESP
+julan and objtl patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and OBJTL patch.esp
+julan and sme patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\optional\Julan and SME patch.esp
+julan and sse patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and SSE patch.ESP
+julan and tel morgana patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan and Tel Morgana patch.ESP
+julan and tr patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion TR Patch\Julan and TR patch.esp
+julan and undercity patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\optional\Julan and Undercity patch.esp
+julan and vwe patch.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\optional\Julan and VWE patch.ESP
+julan and welcome home.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\optional\Julan and Welcome Home.esp
+julan in tel eurus.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan in Tel Eurus.esp
+julan in the crystal city.esp	C:\Games\Morrowind mods\Mods\Julan Ashlander Companion v3.0 Patches\Julan in the Crystal City.ESP
+juniper's twin lamps (1.1 tribunal).esp	C:\Games\Morrowind mods\Mods\OAAB Brother Junipers Twin Lamps\Docs\Juniper's Twin Lamps (1.1 Tribunal).esp
+kado balmirak olob land fix.esp	C:\Games\Morrowind mods\Mods\Kado Balmirak Land Fix (OLOB)\Kado Balmirak OLOB Land Fix.ESP
+kado bardic entertainers interop.esp	C:\Games\Morrowind mods\Mods\Kado Bardic Entertainers Interop\Kado Bardic Entertainers Interop.ESP
+kado bathhouse clean.esp	C:\Games\Morrowind mods\Mods\Kado Bathhouse Clean (No Dirty Cells)\Kado Bathhouse Clean.ESP
+kado bc pants groin-only.esp	C:\Games\Morrowind mods\Mods\Kado BC Pants Groin-Only (BodyPart CTD Fix)\Kado BC Pants Groin-Only.ESP
+kado better robes chest-only.esp	C:\Games\Morrowind mods\Mods\Kado Better Robes Chest-Only (BodyPart CTD Fix)\Kado Better Robes Chest-Only.ESP
+kado bov windy banner fix.esp	C:\Games\Morrowind mods\Mods\Kado BoV Windy Banner Texture Fix\Kado BoV Windy Banner Fix.ESP
+kado caldera helvi chest fix.esp	C:\Games\Morrowind mods\Mods\Kado Caldera Helvi Chest Fix (Governors Manor)\Kado Caldera Helvi Chest Fix.ESP
+kado cs fairkey stub.esp	C:\Games\Morrowind mods\Mods\Kado CS FairKey Stub (Twin Lamps Camonna Tong)\Kado CS FairKey Stub.ESP
+kado desele wall fix.esp	C:\Games\Morrowind mods\Mods\Kado Desele Wall Fix (Atmospheric Delights White Suran PfP)\Kado Desele Wall Fix.ESP
+kado flora fauna anim fix.esp	C:\Games\Morrowind mods\Mods\Kado Flora Fauna Anim Fix (Syanide)\Kado Flora Fauna Anim Fix.ESP
+kado ftg pants agt crash fix.esp	C:\Games\Morrowind mods\Mods\Kado FTG Velvet Hand Pants Agt Crash Fix\Kado FTG Pants Agt Crash Fix.ESP
+kado gildergreen lucewind pathgrid fix.esp	C:\Games\Morrowind mods\Mods\Kado Gildergreen Pathgrid Fix (Lucewind)\Kado Gildergreen Lucewind Pathgrid Fix.ESP
+kado gildergreen olob pathgrid fix.esp	C:\Games\Morrowind mods\Mods\Kado Gildergreen Pathgrid Fix (OLOB)\Kado Gildergreen OLOB Pathgrid Fix.ESP
+kado gildergreen tree only.esp	C:\Games\Morrowind mods\Mods\Kado Gildergreen Tree Only\Kado Gildergreen Tree Only.ESP
+Kado Lucewind Balmirak (-4_-2) West Delete.esp	C:\Games\Morrowind mods\Mods\Kado Lucewind Balmirak (-4_-2) West Delete\Kado Lucewind Balmirak (-4_-2) West Delete.ESP
+Kado Lucewind Balmirak (-4_-3) Delete.esp	C:\Games\Morrowind mods\Mods\Kado Lucewind Balmirak (-4_-3) Delete\Kado Lucewind Balmirak (-4_-3) Delete.ESP
+kado lucewind gg well platform delete.esp	C:\Games\Morrowind mods\Mods\Kado Lucewind GG Well Platform Delete\Kado Lucewind GG Well Platform Delete.ESP
+kado mc galdalior tr id fix.esp	C:\Games\Morrowind mods\Mods\Kado Galdalior TR ID Fix (Morrowind Crafting)\Kado MC Galdalior TR ID Fix.ESP
+kado mmh narsis chest wares fix.esp	C:\Games\Morrowind mods\Mods\Kado Narsis Chest Wares Fix (Magical Mainland Homes)\Kado MMH Narsis Chest Wares Fix.ESP
+kado post-merge clothing graft strip.esp	C:\Games\Morrowind mods\Mods\Kado Post-Merge Clothing Graft Strip (BodyPart CTD Fix)\Kado Post-Merge Clothing Graft Strip.ESP
+kado vfwe md magekey definition jeweller definition merged objects fix.esp	C:\Games\Morrowind mods\Mods\Kado VFWE MD Magekey Definition Jeweller Definition Merged Objects Fix\Kado VFWE MD Magekey Definition Jeweller Definition Merged Objects Fix.ESP
+karthwasten_wheatfield_home_1_3.esp	C:\Games\Morrowind mods\Mods\Karthwasten House for Sale - Wheatfield Home\Karthwasten_WheatField_Home_1_3.esp
+kawaiijiit - standalone.esp	C:\Games\Morrowind mods\Mods\Kawaiijiit - A Khajiit Encutification Mod\optional\Kawaiijiit - Standalone.ESP
+kawaiijiit addon - shorter khajiit.esp	C:\Games\Morrowind mods\Mods\Kawaiijiit - A Khajiit Encutification Mod\optional\Kawaiijiit AddOn - Shorter Khajiit.ESP
+kawaiijiit.esp	C:\Games\Morrowind mods\Mods\Kawaiijiit - A Khajiit Encutification Mod\Kawaiijiit.ESP
+keening belongs to odros.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\optional\Keening belongs to odros.ESP
+khuul - reluva lleran's shack.esp	C:\Games\Morrowind mods\Mods\Khuul - Reluva Lleran's Shack\Khuul - Reluva Lleran's Shack.ESP
+khuul - reluva lleran's shack~1.esp	C:\Games\Morrowind mods\Mods\Khuul - Reluva Lleran's Shack\optional\Khuul - Reluva Lleran's Shack~1.ESP
+khuul - reluva lleran's shack~2.esp	C:\Games\Morrowind mods\Mods\Khuul - Reluva Lleran's Shack\optional\Khuul - Reluva Lleran's Shack~2.ESP
+khuul - reluva lleran's shack~3.esp	C:\Games\Morrowind mods\Mods\Khuul - Reluva Lleran's Shack\optional\Khuul - Reluva Lleran's Shack~3.ESP
+know thy ancestors.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Know Thy Ancestors.ESP
+kns.esp	C:\Games\Morrowind mods\Mods\Khajiiti Nightshade Garb\kns.ESP
+koal cave overhaul.esp	C:\Games\Morrowind mods\Mods\Koal Cave Overhaul\Koal Cave Overhaul.ESP
+koalcaveexp.esp	C:\Games\Morrowind mods\Mods\Selfishness of the Sea\koalcaveexp.esp
+kogoruhn - extinct city of ash and sulfur.esp	C:\Games\Morrowind mods\Mods\Kogoruhn - Extinct City of Ash and Sulfur\Kogoruhn - Extinct City of Ash and Sulfur.esp
+korana other wares.esp	C:\Games\Morrowind mods\Mods\Korana's Mods for Wares\Korana Other Wares.ESP
+ks_julan_ashlander companion_3.0_beta.esp	C:\Games\Morrowind mods\Mods\Julan BCOM TOTSP patch\KS_Julan_Ashlander Companion_3.0_beta.esp
+ks_julan_ashlander companion_3.0_beta~1.esp	C:\Games\Morrowind mods\Mods\KS_Julan_Ashlander_Companion_3.0_beta\optional\KS_Julan_Ashlander Companion_3.0_beta~1.esp
+kumarahaz bandit lair.esp	C:\Games\Morrowind mods\Mods\Kumarahaz - The Bandit Lair\Kumarahaz Bandit Lair.ESP
+l.o.l.esp	C:\Games\Morrowind mods\Mods\L.O.L. (Less Orange Lights)\L.O.L.ESP
+lack_vvardenfellablutions.esp	C:\Games\Morrowind mods\Mods\Vvardenfell Ablutions - A Bathing Mod\lack_vvardenfellAblutions.ESP
+lady of maar gan.esp	C:\Games\Morrowind mods\Mods\Lady of Maar Gan\Lady of Maar Gan.ESP
+lakeside manor.esp	C:\Games\Morrowind mods\Mods\Lakeside Manor - Ascadian Isles player home\Lakeside Manor.esp
+landmarks - for bloodmoon.esp	C:\Games\Morrowind mods\Mods\Landmarks\Landmarks - for Bloodmoon.ESP
+landmarks - for totsp.esp	C:\Games\Morrowind mods\Mods\Landmarks\Landmarks - for TOTSP.ESP
+landscape waterfalls mw (otr).esp	C:\Games\Morrowind mods\Mods\Landscape Waterfalls MW\Landscape Waterfalls MW (OTR).ESP
+lastvoyagebook.esp	C:\Games\Morrowind mods\Mods\Last Voyage of the Deep Sea Mariner book\LastVoyageBook.ESP
+lb_ratpot.esp	C:\Games\Morrowind mods\Mods\Rat in the Pot - OAAB-ified and TR'd\LB_RatPot.ESP
+ldm - context matters 1.7.esp	C:\Games\Morrowind mods\Mods\LDM - Context Matters (load before Juniper Twin Lamps)\LDM - Context Matters 1.7.ESP
+leechfx - implementations.esp	C:\Games\Morrowind mods\Mods\Leech Effects for ME V3\LeechFx - Implementations.ESP
+lefemmarmor.esp	C:\Games\Morrowind mods\Mods\Unofficial Morrowind Official Plugins Patched\optional\LeFemmArmor.esp
+legacy of the blades.esp	C:\Games\Morrowind mods\Mods\Legacy of the Blades\Legacy of the Blades.ESP
+lgnpc_aldruhn - dialogue script fix.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\LGNPC_Aldruhn - Dialogue Script Fix.esp
+lgnpc_aldruhn - improved inns expanded entertainers.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\optional\LGNPC_Aldruhn - Improved Inns Expanded Entertainers.esp
+lgnpc_aldruhn - va_othercouncilclub.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\optional\LGNPC_Aldruhn - VA_OtherCouncilClub.esp
+lgnpc_aldruhn.esp	C:\Games\Morrowind mods\Mods\lgnpc_aldruhn_\LGNPC_Aldruhn.esp
+lgnpc_ebonheart.esp	C:\Games\Morrowind mods\Mods\lgnpc_ebonheart_\LGNPC_Ebonheart.esp
+lgnpc_indarysmanor.esp	C:\Games\Morrowind mods\Mods\lgnpc_indarys_\LGNPC_IndarysManor.esp
+lgnpc_khuul.esp	C:\Games\Morrowind mods\Mods\lgnpc_khuul_\LGNPC_Khuul.esp
+lgnpc_nolore - patch for purists.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\LGNPC_NoLore - Patch for Purists.esp
+lgnpc_nolore.esp	C:\Games\Morrowind mods\Mods\lgnpc_nolore_\LGNPC_NoLore.esp
+lgnpc_paxredoran - dialogue script fix.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\LGNPC_PaxRedoran - Dialogue Script Fix.esp
+lgnpc_paxredoran.esp	C:\Games\Morrowind mods\Mods\lgnpc_paxredoran_\LGNPC_PaxRedoran.esp
+lgnpc_secretmasters - dialogue script fix.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\LGNPC_SecretMasters - Dialogue Script Fix.esp
+lgnpc_secretmasters - sv terrors of the night.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\optional\LGNPC_SecretMasters - SV Terrors Of The Night.esp
+lgnpc_secretmasters.esp	C:\Games\Morrowind mods\Mods\lgnpc_secret_masters_\LGNPC_SecretMasters.esp
+lgnpc_secretmasters_mca5.esp	C:\Games\Morrowind mods\Mods\lgnpc_secret_masters_\optional\LGNPC_SecretMasters_MCA5.esp
+lgnpc_seydaneen.esp	C:\Games\Morrowind mods\Mods\lgnpc_seyda_neen_\LGNPC_SeydaNeen.esp
+lgnpc_soulsicknesspatch_v1_00.esp	C:\Games\Morrowind mods\Mods\lgnpc_paxredoran_\optional\LGNPC_SoulSicknessPatch_v1_00.esp
+lgnpc_suran.esp	C:\Games\Morrowind mods\Mods\lgnpc_suran_\LGNPC_Suran.esp
+lgnpc_telmora - oaab_tel mora.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\LGNPC_TelMora - OAAB_Tel Mora.esp
+lgnpc_telmora.esp	C:\Games\Morrowind mods\Mods\lgnpc_tel_mora_\LGNPC_TelMora.esp
+lgnpc_teluvirith.esp	C:\Games\Morrowind mods\Mods\lgnpc_tel_uvirith_\LGNPC_TelUvirith.esp
+lgnpc_vivecfq - dialogue script fix.esp	C:\Games\Morrowind mods\Mods\LGNPC - Patch\optional\LGNPC_VivecFQ - Dialogue Script Fix.esp
+library of vivec overhaul - full - dialogue fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Library of Vivec Overhaul - Full - Dialogue Fix.esp
+library of vivec overhaul - full.esp	C:\Games\Morrowind mods\Mods\Library of Vivec Overhaul\Library of Vivec Overhaul - Full.esp
+light a candle - project cyrodiil.esp	C:\Games\Morrowind mods\Mods\Light a Candle - Project Cyrodiil\Light a Candle - Project Cyrodiil.ESP
+light of earendils star.esp	C:\Games\Morrowind mods\Mods\Light of Earendil's Star\Light of Earendils Star.ESP
+livelier lucky lockup.esp	C:\Games\Morrowind mods\Mods\Balmora - OAAB Livelier Lucky Lockup\Livelier Lucky Lockup.ESP
+livelyblackshalkcornerclub.esp	C:\Games\Morrowind mods\Mods\Lively Black Shalk Cornerclub\LivelyBlackShalkCornerclub.esp
+lokken_bm_rebalance_patch.esp	C:\Games\Morrowind mods\Mods\Landscape Overhaul for The White Wolf of Lokken Mountain\Lokken_BM_rebalance_patch.ESP
+lokkenhotvaesgrass.esp	C:\Games\Morrowind mods\Mods\Landscape Overhaul for The White Wolf of Lokken Mountain\optional\LokkenHOTVAesGrass.esp
+lordofskooma.esp	C:\Games\Morrowind mods\Mods\Lord of Skooma (and beverages)\LordOfSkooma.ESP
+lpfr_marbles of morrowind_v1.esp	C:\Games\Morrowind mods\Mods\Marbles of Morrowind\LPFR_Marbles of Morrowind_V1.ESP
+lpfr_marbles_resource.esp	C:\Games\Morrowind mods\Mods\LPFR_Marbles_Resource\LPFR_Marbles_Resource.ESP
+lucewind balmora egg merchant addon no olob.esp	C:\Games\Morrowind mods\Mods\Lucewind - Balmora Egg Merchant Addon No OLOB\Lucewind Balmora Egg Merchant Addon No OLOB.ESP
+lucewind balmora merchants addon no olob.esp	C:\Games\Morrowind mods\Mods\Lucewind - Balmora Merchants Addon No OLOB\Lucewind Balmora Merchants Addon No OLOB.ESP
+lucid disturbing dreams.esp	C:\Games\Morrowind mods\Mods\Lucid Disturbing Dreams\Lucid Disturbing Dreams.ESP
+luminous_lanes_west.esp	C:\Games\Morrowind mods\Mods\Luminous lanes of the West Gash\luminous_lanes_west.esp
+lustrous pearls.esp	C:\Games\Morrowind mods\Mods\Lustrous Pearls\Lustrous Pearls.ESP
+luxurious luminescence.esp	C:\Games\Morrowind mods\Mods\Luxurious Luminescence\luxurious luminescence.esp
+luxurious luminescence~1.esp	C:\Games\Morrowind mods\Mods\Luxurious Luminescence\optional\luxurious luminescence~1.esp
+luxurious luminescence~2.esp	C:\Games\Morrowind mods\Mods\Luxurious Luminescence\optional\luxurious luminescence~2.esp
+luxurious luminescence~3.esp	C:\Games\Morrowind mods\Mods\Luxurious Luminescence\optional\luxurious luminescence~3.esp
+lw com patch.esp	C:\Games\Morrowind mods\Mods\Patch for RP's edition of CoM\LW CoM Patch.ESP
+lwmw seamless patch.esp	C:\Games\Morrowind mods\Mods\LWMW Seamless Patch\LWMW Seamless Patch.esp
+maar_gar_ashfall_addon.esp	C:\Games\Morrowind mods\Mods\The magic rock of Maar Gan\Maar_gar_ashfall_addon.ESP
+mackom_hairs.esp	C:\Games\Morrowind mods\Mods\MacKom Hairs\MacKom_Hairs.ESP
+mage robes - rise of house telvanni.esp	C:\Games\Morrowind mods\Mods\Mage Robes\Mage Robes - Rise of House Telvanni.ESP
+mage robes.esp	C:\Games\Morrowind mods\Mods\Mage Robes\Mage Robes.ESP
+maggots and graverobbers.esp	C:\Games\Morrowind mods\Mods\Maggots and Graverobbers\Maggots and Graverobbers.esp
+magical lights.esp	C:\Games\Morrowind mods\Mods\Magical lights for Telvanni\Magical Lights.ESP
+magical lights_council pathway.esp	C:\Games\Morrowind mods\Mods\Magical lights for Telvanni\optional\Magical Lights_Council Pathway.ESP
+magical mainland homes v3.1.esp	C:\Games\Morrowind mods\Mods\Magical Mainland Homes\Magical Mainland Homes v3.1.ESP
+magical missions recharged.esp	C:\Games\Morrowind mods\Mods\Magical Missions Recharged\Magical Missions Recharged.ESP
+magicka expanded.esp	C:\Games\Morrowind mods\Mods\Magicka Expanded\Magicka Expanded.ESP
+magnificent soul gems.esp	C:\Games\Morrowind mods\Mods\Magnificent Soul Gems\Magnificent Soul Gems.ESP
+mamaea awakened.esp	C:\Games\Morrowind mods\Mods\Lightweight Concept Art Gnisis\Mamaea Awakened.ESP
+marandus stronghold bridge 1.0.6.esp	C:\Games\Morrowind mods\Mods\Marandus Stronghold Bridge\Marandus Stronghold Bridge 1.0.6.esp
+marbled zafirbel bay.esp	C:\Games\Morrowind mods\Mods\Marbled Zafirbel Bay\Marbled Zafirbel Bay.ESP
+markgran forest.esp	C:\Games\Morrowind mods\Mods\Markgran Forest (Maar Gan Forest)\Markgran Forest.esp
+masked helmets blight resist.esp	C:\Games\Morrowind mods\Mods\Masked Helmets Blight Resist\Masked Helmets Blight Resist.esp
+master index journalfix.esp	C:\Games\Morrowind mods\Mods\Master Index Journalfix\Master Index Journalfix.esp
+master index naturalized - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Master Index Naturalized - Script Fix.esp
+master_index.esp	C:\Games\Morrowind mods\Mods\Unofficial Morrowind Official Plugins Patched\master_index.esp
+mcds.esp	C:\Games\Morrowind mods\Mods\Welcome to McDagoth's\McDs.ESP
+md_boo.esp	C:\Games\Morrowind mods\Mods\md_boo_1.1\md_boo.ESP
+md_corgi_companion.esp	C:\Games\Morrowind mods\Mods\Corgi Companion\md_corgi_companion.esp
+mec - dura patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\MEC - Dura Patch.esp
+mec - ma patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\MEC - MA Patch.esp
+mec - mgtop patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\MEC - MGToP Patch.esp
+mec - tr patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\MEC - TR Patch.esp
+mec - wom patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\MEC - WoM Patch.esp
+melodies and moonlight.esp	C:\Games\Morrowind mods\Mods\Of Melodies and Moonlight - A Sadrith Mora Artist\Melodies and Moonlight.esp
+memento mori.esp	C:\Games\Morrowind mods\Mods\Memento Mori\Memento Mori.ESP
+meteorite ministry palace - higher.esp	C:\Games\Morrowind mods\Mods\Meteorite Ministry\optional\Meteorite Ministry Palace - Higher.ESP
+meteorite ministry palace.esp	C:\Games\Morrowind mods\Mods\Meteorite Ministry\Meteorite Ministry Palace.ESP
+meteorite ministry temple - higher.esp	C:\Games\Morrowind mods\Mods\Meteorite Ministry\optional\Meteorite Ministry Temple - Higher.ESP
+meteorite ministry temple.esp	C:\Games\Morrowind mods\Mods\Meteorite Ministry\optional\Meteorite Ministry Temple.ESP
+mid mushroom overhaul.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Mid Mushroom Overhaul.ESP
+mining pick requirement - correctuv ore replacer_fixed from gh.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Mining Pick Requirement - correctUV Ore Replacer_fixed from GH.esp
+mining pick requirement - diamond rocks.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Mining Pick Requirement - Diamond Rocks.esp
+minorplantationsredone.esp	C:\Games\Morrowind mods\Mods\Minor Plantations Redone\MinorPlantationsRedone.esp
+missing dialoge additions tr.esp	C:\Games\Morrowind mods\Mods\Missing Dialogue Additions\Missing Dialoge Additions TR.ESP
+missing dialoge additions.esp	C:\Games\Morrowind mods\Mods\Missing Dialogue Additions\Missing Dialoge Additions.ESP
+missing snow armor - btbgi.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Missing snow armor - BTBGI.esp
+missing snow armor.esp	C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince\Missing snow armor.esp
+mistify.esp	C:\Games\Morrowind mods\Mods\Mistify\mistify.ESP
+mmc tomb.esp	C:\Games\Morrowind mods\Mods\Morrowind Modding Community Ancestral Tomb\MMC Tomb.esp
+mobalmirak3.esp	C:\Games\Morrowind mods\Mods\Balmirak\MOBalmirak3.esp
+molag mar bar.esp	C:\Games\Morrowind mods\Mods\Molag Mar Waistworks Shop\Molag Mar Bar.ESP
+molag mar light addon.esp	C:\Games\Morrowind mods\Mods\Molag Mar Light Addon\Molag Mar Light Addon.ESP
+molly's vampire parasol.esp	C:\Games\Morrowind mods\Mods\The Vampire's Parasol - Prevents Sun Damage\Molly's Vampire Parasol.ESP
+moonlightontheodairiver - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\MoonlightOnTheOdaiRiver - Script Fix.esp
+moonlightontheodairiver.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\MoonlightOnTheOdaiRiver.esp
+morag tong polished.esp	C:\Games\Morrowind mods\Mods\Balmora - Even Seedier Eight Plates\optional\Morag Tong Polished.esp
+morag tong redux.esp	C:\Games\Morrowind mods\Mods\Morag Tong Redux\Morag Tong Redux.esp
+more_merchant_gold.esp	C:\Games\Morrowind mods\Mods\More Merchant Gold (Tamriel Rebuilt)\more_merchant_gold.ESP
+morecreaturemerchants - totsp.esp	C:\Games\Morrowind mods\Mods\More Creature Merchants\MoreCreatureMerchants - TOTSP.ESP
+morecreaturemerchants.esp	C:\Games\Morrowind mods\Mods\More Creature Merchants\MoreCreatureMerchants.ESP
+moriel_balmora_apartment.esp	C:\Games\Morrowind mods\Mods\Moriel Balmora Apartment\Moriel_Balmora_Apartment.ESP
+moriel_balmora_apartment_no_nom.esp	C:\Games\Morrowind mods\Mods\Moriel Balmora Apartment\Extras\Moriel_Balmora_Apartment_no_NOM.ESP
+morrowind - tombs leveled lists flag fixed.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Morrowind - Tombs Leveled Lists Flag Fixed.esp
+morrowind crafting 3.1a.esp	C:\Games\Morrowind mods\Mods\Morrowind Crafting 3.1a Full (TR Edition)\Morrowind Crafting 3.1a.ESP
+morrowind crafting 3.1a~1.esp	C:\Games\Morrowind mods\Mods\Morrowind Crafting 3.1a Full (TR Edition)\optional\Morrowind Crafting 3.1a~1.ESP
+morrowind crafting 3.1a~2.esp	C:\Games\Morrowind mods\Mods\Morrowind Crafting 3.1a Full (TR Edition)\optional\Morrowind Crafting 3.1a~2.ESP
+morrowind crafting 3.1a~3.esp	C:\Games\Morrowind mods\Mods\Morrowind Crafting 3.1a Full (TR Edition)\optional\Morrowind Crafting 3.1a~3.ESP
+morrowind extended cut.esp	C:\Games\Morrowind mods\Mods\Morrowind Extended Cut\Morrowind Extended Cut.esp
+morrowind_crafting_houses_1_1.esp	C:\Games\Morrowind mods\Mods\Morrowind Crafting Houses 1.1\Morrowind_Crafting_Houses_1_1.esp
+moving minecarts.esp	C:\Games\Morrowind mods\Mods\Moving Minecarts\Moving Minecarts.esp
+mtc-comaddon.esp	C:\Games\Morrowind mods\Mods\Morrowind Trading Cards\AddOns\MTC-CoMaddon.esp
+mtc-mc patch.esp	C:\Games\Morrowind mods\Mods\Morrowind Trading Cards - MC Patch\MTC-MC patch.ESP
+mtc-no buff.esp	C:\Games\Morrowind mods\Mods\Morrowind Trading Cards\AddOns\MTC-no buff.esp
+mtc.esp	C:\Games\Morrowind mods\Mods\Morrowind Trading Cards\MTC.esp
+mudcrab island tlad.esp	C:\Games\Morrowind mods\Mods\Mudcrab Island TLAD-BCOM Patch\Mudcrab Island TLAD.esp
+mudcrab island.esp	C:\Games\Morrowind mods\Mods\Mudcrab Island\Mudcrab Island.esp
+muffinwind rebaked.esp	C:\Games\Morrowind mods\Mods\Muffinwind Rebaked\Muffinwind Rebaked.esp
+muffinwind vanilla.esp	C:\Games\Morrowind mods\Mods\Muffinwind Rebaked\optional\Muffinwind Vanilla.esp
+mw_children_1_0.esm	C:\Games\Morrowind mods\Mods\Children of Morrowind 2.0 (Original - assets only)\optional\MW_Children_1_0.esm
+mw_children_mini.esp	C:\Games\Morrowind mods\Mods\Emma's Playable Children - Patched\MW_Children_mini.esp
+mwse_containers.esp	C:\Games\Morrowind mods\Mods\mwse Containers\mwse_Containers.esp
+mwse_poisoncrafting.esp	C:\Games\Morrowind mods\Mods\Poison Crafting\mwse_PoisonCrafting.esp
+mysterious_affair_sara_shenk - bcom.esp	C:\Games\Morrowind mods\Mods\The Mysterious Affair of Sara Shenk\Mysterious_Affair_Sara_Shenk - BCOM.ESP
+mysterious_affair_sara_shenk mip.esp	C:\Games\Morrowind mods\Mods\The Mysterious Affair of Sara Shenk\optional\Mysterious_Affair_Sara_Shenk MIP.ESP
+mzahnch overhaul.esp	C:\Games\Morrowind mods\Mods\Mzahnch Expanded\Mzahnch Overhaul.ESP
+nar's frostmoth repaired - totsp.esp	C:\Games\Morrowind mods\Mods\Frostmoth Repaired - TotSP\Nar's Frostmoth Repaired - TotSP.ESP
+nar's restore health shrine option.esp	C:\Games\Morrowind mods\Mods\Shrine Restore Health Option - Fixed\Nar's Restore Health Shrine Option.esp
+necromancer's amulet.esp	C:\Games\Morrowind mods\Mods\Necromancer's Amulet Replacer\Necromancer's Amulet.esp
+new windhelm - city of kings.esp	C:\Games\Morrowind mods\Mods\Windhelm - City of the Kings\New Windhelm - city of kings.ESP
+newer gnaar mok.esp	C:\Games\Morrowind mods\Mods\Newer Gnaar Mok\Newer Gnaar Mok.ESP
+nine-holes - ald-ruhn, the rat in the pot.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Ald-ruhn, The Rat In The Pot.esp
+nine-holes - caldera, ghorak manor.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Caldera, Ghorak Manor.esp
+nine-holes - core.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Core.esp
+nine-holes - dagon fel, the end of the world.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Dagon Fel, The End of the World.esp
+nine-holes - ebonheart, six fishes.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Ebonheart, Six Fishes.esp
+nine-holes - sadrith mora, dirty muriel's cornerclub.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Sadrith Mora, Dirty Muriel's Cornerclub.esp
+nine-holes - seyda neen, arrille's tradehouse.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Seyda Neen, Arrille's Tradehouse.esp
+nine-holes - suran, goldyn belaram.esp	C:\Games\Morrowind mods\Mods\Nine-holes\optional\Nine-holes - Suran, Goldyn Belaram.esp
+nine-holes - vivec, elven nations cornerclub.esp	C:\Games\Morrowind mods\Mods\Nine-holes\Nine-holes - Vivec, Elven Nations Cornerclub.esp
+oaab - foyada mamaea.esp	C:\Games\Morrowind mods\Mods\OAAB - Foyada Mamaea\optional\OAAB - Foyada Mamaea.ESP
+oaab - shipwrecks - tr patch.esp	C:\Games\Morrowind mods\Mods\OAAB Shipwrecks\OAAB - Shipwrecks - TR Patch.ESP
+oaab - shipwrecks.esm	C:\Games\Morrowind mods\Mods\OAAB Shipwrecks\OAAB - Shipwrecks.esm
+oaab - tombs and towers.esm	C:\Games\Morrowind mods\Mods\OAAB - Tombs and Towers\OAAB - Tombs and Towers.esm
+oaab better caldera interiors.esp	C:\Games\Morrowind mods\Mods\OAAB Better Caldera Interiors\OAAB Better Caldera Interiors.ESP
+oaab brother junipers twin lamps - camonna tong compatibility patch.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\OAAB Brother Junipers Twin Lamps - Camonna Tong Compatibility Patch.esp
+oaab brother junipers twin lamps - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\OAAB Brother Junipers Twin Lamps - Script Fix.esp
+oaab brother junipers twin lamps.esp	C:\Games\Morrowind mods\Mods\OAAB Brother Junipers Twin Lamps\OAAB Brother Junipers Twin Lamps.esp
+oaab classes.esp	C:\Games\Morrowind mods\Mods\OAAB Classes\OAAB Classes.ESP
+oaab creature loot.esp	C:\Games\Morrowind mods\Mods\OAAB Creature Loot\OAAB Creature Loot.ESP
+oaab dwemer pavements.esm	C:\Games\Morrowind mods\Mods\OAAB Dwemer Pavements\OAAB Dwemer Pavements.esm
+oaab dwemer pavements_ashfront patch.esp	C:\Games\Morrowind mods\Mods\OAAB Dwemer Pavements\OAAB Dwemer Pavements_Ashfront Patch.ESP
+oaab market.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - OAAB Market\OAAB Market.ESP
+oaab odai plateau.esp	C:\Games\Morrowind mods\Mods\OAAB Odai Plateau\OAAB Odai Plateau.esp
+oaab pomegranates.esp	C:\Games\Morrowind mods\Mods\OAAB Pomegranates\OAAB Pomegranates.ESP
+oaab twin lamps - mw extended cut patch.esp	C:\Games\Morrowind mods\Mods\OAAB Brother Junipers Twin Lamps extended cut patch\OAAB Twin Lamps - MW Extended Cut patch.ESP
+oaab_-_winged_twilight_companion_ari-ari.esp	C:\Games\Morrowind mods\Mods\OAAB Winged Twilight Ari-Ari - Ruffin Vangarr version 2.3\OAAB_-_Winged_Twilight_Companion_Ari-Ari.esp
+oaab_cephalopod armor patch.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\OAAB_cephalopod armor patch.ESP
+oaab_data.esm	C:\Games\Morrowind mods\Mods\OAAB_Data\OAAB_Data.esm
+oaab_redviolet_glowbugs.esp	C:\Games\Morrowind mods\Mods\Glowbugs Automated\OAAB_RedViolet_Glowbugs.ESP
+oaab_saplings brotherjuniperstwinlamps patch.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings BrotherJunipersTwinLamps patch.esp
+oaab_saplings concept arts plantations patch.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings Concept Arts plantations patch.esp
+oaab_saplings great seawall of vivec patch.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings Great Seawall of Vivec patch.esp
+oaab_saplings minor plantations redone patch.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings Minor Plantations Redone patch.esp
+oaab_saplings road to the lighouse patch.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\optional\OAAB_Saplings Road to the Lighouse Patch.esp
+oaab_saplings.esm	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings.esm
+oaab_saplings_remover ac.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings_Remover AC.esp
+oaab_saplings_remover ai.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings_Remover AI.esp
+oaab_saplings_remover bc.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings_Remover BC.esp
+oaab_saplings_remover wg.esp	C:\Games\Morrowind mods\Mods\OAAB_Saplings\OAAB_Saplings_Remover WG.esp
+oaab_tel mora.esp	C:\Games\Morrowind mods\Mods\OAAB Tel Mora\OAAB_Tel Mora.ESP
+oaab_tel mora_female guards.esp	C:\Games\Morrowind mods\Mods\OAAB Tel Mora\OAAB_Tel Mora_Female Guards.ESP
+odai - lifeblood of balmora.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB)\Odai - Lifeblood of Balmora.esp
+odai - lifeblood of balmora~1.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB)\tes3cmdbck\Odai - Lifeblood of Balmora~1.esp
+odai - lifeblood of balmora~2.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB)\tes3cmdbck\Odai - Lifeblood of Balmora~2.esp
+odai-boat-service.esp	C:\Games\Morrowind mods\Mods\Odai - Balmora Boat Service\odai-boat-service.ESP
+of eggs and dwarves.esp	C:\Games\Morrowind mods\Mods\Of Eggs and Dwarves - Gnisis Eggmine and Bethamez Overhaul\Of Eggs and Dwarves.ESP
+of musk and mer a sadrith mora tale.esp	C:\Games\Morrowind mods\Mods\Of Musk and Mer - A Sadrith Mora Tale\Of Musk and Mer A Sadrith Mora Tale.esp
+of pillows and peril.esp	C:\Games\Morrowind mods\Mods\Of Pillows and Peril\Of Pillows and Peril.ESP
+of_bones_and_barbarians.esp	C:\Games\Morrowind mods\Mods\Of Bones and Barbarians An Ald Ruhn Blacksmith\Of_Bones_and_Barbarians.ESP
+of_murk_and_mussels.esp	C:\Games\Morrowind mods\Mods\Of Murk and Mussels - A Sadrith Mora Trader\Of_Murk_and_Mussels.esp
+oiia.esp	C:\Games\Morrowind mods\Mods\OIIA Cat (Ethel) Follower\OIIA.ESP
+olive the enchanter.esp	C:\Games\Morrowind mods\Mods\Olive the Enchanter\Olive the Enchanter.esp
+olob - even seedier eight plates.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\OLOB - Even Seedier Eight Plates.ESP
+olob water life patch.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\OLOB Water Life Patch.ESP
+on the cusp.esp	C:\Games\Morrowind mods\Mods\On the Cusp - A Birthsign Mod\On the Cusp.ESP
+oop-olob.esp	C:\Games\Morrowind mods\Mods\Odai Plateau Hotfix - OLOB Patch\OOP-OLOB.ESP
+orangenarsis.esp	C:\Games\Morrowind mods\Mods\Orange Narsis - Shipal-Shin wall retexture\OrangeNarsis.ESP
+passage of prayers - full.esp	C:\Games\Morrowind mods\Mods\Passage of Prayers - High Fane Corridor Overhaul\Passage of Prayers - Full.ESP
+patch for purists - clean_mines & caverns - mat.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Patch for Purists - Clean_Mines & Caverns - Mat.esp
+patch for purists.esm	C:\Games\Morrowind mods\Mods\Patch for Purists\Patch for Purists.esm
+peaceful fish and cephalopod.esp	C:\Games\Morrowind mods\Mods\Peaceful fish and Cephalopod\Peaceful fish and Cephalopod.esp
+pelagiad interior overhaul.esp	C:\Games\Morrowind mods\Mods\OAAB Pelagiad Interior Overhaul\Pelagiad Interior Overhaul.ESP
+perry's odd barrel.esp	C:\Games\Morrowind mods\Mods\Perry's Odd Barrel (Essential Items)\Perry's Odd Barrel.ESP
+petkwama.esp	C:\Games\Morrowind mods\Mods\Petting the Scribs n' Shalks\PetKwama.ESP
+petscrib.esp	C:\Games\Morrowind mods\Mods\Petting the Scribs n' Shalks\PetScrib.ESP
+petshalk.esp	C:\Games\Morrowind mods\Mods\Petting the Scribs n' Shalks\PetShalk.ESP
+phc tel fyr.esp	C:\Games\Morrowind mods\Mods\Tel Fyr - A Village in Mourning - PHC\PHC Tel Fyr.esp
+pilgrimage of storm and war.esp	C:\Games\Morrowind mods\Mods\Pilgrimage of Storm and War\Pilgrimage of Storm and War.esp
+pilgrims in peril.esp	C:\Games\Morrowind mods\Mods\Pilgrims in Peril\Pilgrims in Peril.esp
+pillow mage manor.esp	C:\Games\Morrowind mods\Mods\Pillow Mage Manor\optional\Pillow Mage Manor.esp
+plaguebearer.esp	C:\Games\Morrowind mods\Mods\Plaguebearer\Plaguebearer.ESP
+playablechildrenracecheck.esp	C:\Games\Morrowind mods\Mods\Emma's Playable Children - Patched\PlayableChildrenRaceCheck.esp
+plaza fountains.esp	C:\Games\Morrowind mods\Mods\The Waters of His Glory\Plaza Fountains.ESP
+pocket sanctuary.esp	C:\Games\Morrowind mods\Mods\Nerevar's Pocket Sanctuary\Pocket Sanctuary.ESP
+price balance tr.esp	C:\Games\Morrowind mods\Mods\Price Balance (TR)\Price Balance TR.esp
+properly cluttered ald velothi.esp	C:\Games\Morrowind mods\Mods\Properly cluttered Ald Velothi\Properly Cluttered Ald Velothi.ESP
+propylon orientation fix.esp	C:\Games\Morrowind mods\Mods\Propylon Passion Patch\Propylon Orientation Fix.esp
+propylon warp coordinate fix.esp	C:\Games\Morrowind mods\Mods\Propylon Passion Patch\Propylon Warp Coordinate Fix.esp
+provincial_bath _shoppe_v1.esp	C:\Games\Morrowind mods\Mods\Provincial Bath Shoppe\Provincial_Bath _Shoppe_v1.esp
+psy_ironmeshimprove_uniques_bme.esp	C:\Games\Morrowind mods\Mods\Psy IMI -Uniques\Psy_IronMeshImprove_Uniques_BME.esp
+psy_ironmeshimprove_uniques_bmi.esp	C:\Games\Morrowind mods\Mods\Psy IMI -Uniques\Psy_IronMeshImprove_Uniques_BMI.esp
+psy_ironmeshimprove_uniques_e.esp	C:\Games\Morrowind mods\Mods\Psy IMI -Uniques\Psy_IronMeshImprove_Uniques_E.esp
+psy_ironmeshimprove_uniques_i.esp	C:\Games\Morrowind mods\Mods\Psy IMI -Uniques\Psy_IronMeshImprove_Uniques_I.esp
+ptr tapestries & eec on vv.esp	C:\Games\Morrowind mods\Mods\PTR Tapestries and EEC assets on Vvardenfell\PTR Tapestries & EEC on VV.ESP
+ptr weapons & armor on vv.esp	C:\Games\Morrowind mods\Mods\PTR Weapons and Armor on Vvardenfell\PTR Weapons & Armor on VV.ESP
+quest voice greetings.esp	C:\Games\Morrowind mods\Mods\Minor patches and fixes - Tamriel Quest Voices\Quest Voice Greetings.ESP
+quests for clans and vampire legends - morrowind anti-cheese.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Quests for Clans and Vampire Legends - Morrowind Anti-Cheese.esp
+quests for clans and vampire legends - vampire clans - clutter monkey overhaul.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Quests for Clans and Vampire Legends - Vampire Clans - Clutter Monkey Overhaul.esp
+questvoicegreetings_tamrieldata_patch.esp	C:\Games\Morrowind mods\Mods\MOMW Patches\QuestVoiceGreetings_TamrielData_patch.esp
+r3 - core - no pickpocket.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Core - no pickpocket.esp
+r3 - creatures.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Creatures.esp
+r3 - enchantments.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Enchantments.esp
+r3 - factions.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Factions.esp
+r3 - optional - morag tong polished.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Optional - Morag Tong Polished.esp
+r3 - optional - no magic insufficient charge messagebox.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\optional\R3 - Optional - No Magic Insufficient Charge Messagebox.esp
+r3 - optional - one hour barter gold reset delay.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\optional\R3 - Optional - One Hour Barter Gold Reset Delay.esp
+r3 - races only.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Races only.esp
+r3 - spells & potions.esp	C:\Games\Morrowind mods\Mods\Remastered Rebalance Redux\R3 - Spells & Potions.esp
+raven rock enhanced for totsp.esp	C:\Games\Morrowind mods\Mods\Raven Rock Enhanced\Raven Rock Enhanced for TOTSP.ESP
+raven rock smithy.esp	C:\Games\Morrowind mods\Mods\Raven Rock Smithy\Raven Rock Smithy.esp
+raven rock trader.esp	C:\Games\Morrowind mods\Mods\Raven Rock Trader\Raven Rock Trader.esp
+realistic_repair_add-on.esp	C:\Games\Morrowind mods\Mods\Odai - Lifeblood of Balmora (OLOB) - Official Patches\optional\Realistic_Repair_Add-on.ESP
+realistic_repair_optional.esp	C:\Games\Morrowind mods\Mods\Realistic Repair\Realistic_Repair_Optional.ESP
+realsignposts.esp	C:\Games\Morrowind mods\Mods\Real Signposts\RealSignposts.esp
+realtimeblocking.esp	C:\Games\Morrowind mods\Mods\Real Time Blocking\RealTimeBlocking.ESP
+reclaim gnisis - pax redoran patch.esp	C:\Games\Morrowind mods\Mods\Reclaim Gnisis\optional\Reclaim Gnisis - PAX Redoran patch.ESP
+reclaim gnisis bcom.esp	C:\Games\Morrowind mods\Mods\Reclaim Gnisis\Reclaim Gnisis BCOM.esp
+reclaim gnisis.esp	C:\Games\Morrowind mods\Mods\Reclaim Gnisis\optional\Reclaim Gnisis.ESP
+redaynia restored.esp	C:\Games\Morrowind mods\Mods\Redaynia Restored\Redaynia Restored.esp
+redoran exile armor.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Redoran Exile Armor.ESP
+relic hunter.esp	C:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\Relic Hunter.ESP
+rem-totsp.esp	C:\Games\Morrowind mods\Mods\Solstheim Graphical Replacer\optional\Rem-TOTSP.esp
+rem_ac.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\Rem_AC.esp
+rem_ac_llcs_telaruhn.esp	C:\Games\Morrowind mods\Mods\Tel Aruhn Chronicles - Grass Patch\REM_AC_LLCS_TelAruhn.ESP
+rem_ac_no_sheogorad.esp	C:\Games\Morrowind mods\Mods\Ashfront - Sheogorad\REM_AC_No_Sheogorad.ESP
+rem_ac_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_AC_TR.esp
+rem_ai.esp	C:\Games\Morrowind mods\Mods\Concept Arts plantations\Rem_AI.esp
+rem_ai_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_AI_TR.esp
+rem_al.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\Rem_AL.esp
+rem_al_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_AL_TR.esp
+rem_at_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_AT_TR.esp
+rem_bc.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\Rem_BC.esp
+rem_bc_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_BC_TR.esp
+rem_bcbrak.esp	C:\Games\Morrowind mods\Mods\Balmirak 3 Remiros\Rem_BCBRAK.esp
+rem_gl.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\Rem_GL.esp
+rem_gl_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_GL_TR.esp
+rem_lokken_rp_grass.esp	C:\Games\Morrowind mods\Mods\Landscape Overhaul for The White Wolf of Lokken Mountain\optional\Rem_Lokken_RP_Grass.esp
+rem_rr_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_RR_TR.esp
+rem_solstheim.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_Solstheim.esp
+rem_vm_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_VM_TR.esp
+rem_wg.esp	C:\Games\Morrowind mods\Mods\Caldera Priory and the Depths of Blood and Bone\optional\Rem_WG.esp
+rem_wg_tr.esp	C:\Games\Morrowind mods\Mods\Remiros' Groundcover\optional\Rem_WG_TR.esp
+rem_wgbrak.esp	C:\Games\Morrowind mods\Mods\Balmirak 3 Remiros\Rem_WGBRAK.esp
+replica crafters mwse.esp	C:\Games\Morrowind mods\Mods\Replica Crafting MWSE\Replica Crafters MWSE.ESP
+reputation_fixes_all.esp	C:\Games\Morrowind mods\Mods\Reputation Fixes\Reputation_Fixes_All.ESP
+resdayn_sonorant_apparati.esp	C:\Games\Morrowind mods\Mods\Resdayn Sonorant Apparati - Instruments of Tamriel\resdayn_sonorant_apparati.ESP
+rf - bethesda furniture.esp	C:\Games\Morrowind mods\Mods\RF-Real Furniture\RF - Bethesda Furniture.esp
+rf - furniture shop.esm	C:\Games\Morrowind mods\Mods\RF-Real Furniture\RF - Furniture shop.esm
+rf - lady e's extravaganza.esp	C:\Games\Morrowind mods\Mods\RF-Real Furniture\RF - Lady E's Extravaganza.esp
+rf- dongle's delights.esp	C:\Games\Morrowind mods\Mods\RF-Real Furniture\RF- Dongle's Delights.esp
+riders - your own ashlander tribe.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\riders - Your Own Ashlander Tribe.esp
+ring of surroundings - 100% chameleon.esp	C:\Games\Morrowind mods\Mods\Ring of Surroundings - 100 Chameleon\Ring of Surroundings - 100% chameleon.ESP
+rise of house telvanni.esm	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\Rise of House Telvanni.esm
+roadmarkers.esp	C:\Games\Morrowind mods\Mods\Roadmarkers by ddfields\Roadmarkers.esp
+roaringarena.esm	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena.esm
+roaringarena.esp	C:\Games\Morrowind mods\Mods\Lore Accurate Arena with Skywind Arena Open\RoaringArena.ESP
+roaringarena_magerobes.esp	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena_MageRobes.ESP
+roaringarena_mwse.esp	C:\Games\Morrowind mods\Mods\Player Bonus Hotfix (Only needed for MWSE)\RoaringArena_MWSE.ESP
+roaringarena_oaab.esp	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena_OAAB.ESP
+roaringarena_projectcyrodiil.esp	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena_ProjectCyrodiil.ESP
+roaringarena_skyrimhomeofthenords.esp	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena_SkyrimHomeOfTheNords.ESP
+roaringarena_solstheim.esp	C:\Games\Morrowind mods\Mods\Roaring Arena - Betting and Bloodletting\RoaringArena_Solstheim.ESP
+rockyazurascoast.esp	C:\Games\Morrowind mods\Mods\Azuras Coast Redone\RockyAzurasCoast.ESP
+roht - smsop_patch.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\optional\ROHT - SMSOP_patch.ESP
+roht com addon.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\RoHT CoM Addon.esp
+roht gdr aleft patch.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT GDR Aleft Patch.esp
+roht havish patch.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT Havish Patch.esp
+roht nom v2 addon.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT NoM v2 Addon.esp
+roht nom v3 addon.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT NoM v3 Addon.esp
+roht taddeus balancing.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT Taddeus Balancing.esp
+roht tlsh patch.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni v1_52\optional\RoHT TLSH Patch.esp
+roht_2_0_8.esp	C:\Games\Morrowind mods\Mods\Rise of House Telvanni - 2.0\ROHT_2_0_8.ESP
+royal_barenziah.esp	C:\Games\Morrowind mods\Mods\Royal Barenziah\Royal_Barenziah.ESP
+rp_arano_plantation_windmill.esp	C:\Games\Morrowind mods\Mods\Arano Plantation Windmill\RP_Arano_Plantation_Windmill.ESP
+rp_arena_backstage.esp	C:\Games\Morrowind mods\Mods\Lore Accurate Arena\RP_Arena_Backstage.ESP
+rp_fireflies.esp	C:\Games\Morrowind mods\Mods\Fireflies\RP_fireflies.ESP
+rp_great_scathes.esp	C:\Games\Morrowind mods\Mods\Concept Art Molag Amur Region - The Great Scathes\RP_Great_Scathes.ESP
+rp_maar_gan.esp	C:\Games\Morrowind mods\Mods\Maar Gan - Town of Pilgrimage\RP_Maar_Gan.ESP
+rp_maar_gan_ashlander_addon.esp	C:\Games\Morrowind mods\Mods\Maar Gan - Town of Pilgrimage\RP_Maar_Gan_Ashlander_Addon.ESP
+rp_skylamps.esp	C:\Games\Morrowind mods\Mods\Skylamps\RP_Skylamps.ESP
+rpnr_alma_chamber_static_water_fix.esp	C:\Games\Morrowind mods\Mods\Almalexia's Chamber Overhaul\optional\RPNR_alma_chamber_static_water_fix.ESP
+rpnr_alma_chamber_water_fix.esp	C:\Games\Morrowind mods\Mods\Almalexia's Chamber Overhaul\RPNR_alma_chamber_water_fix.ESP
+rpnr_almalexia_chamber.esp	C:\Games\Morrowind mods\Mods\Almalexia's Chamber Overhaul\RPNR_Almalexia_Chamber.ESP
+rpnr_concept art ghostgate.esp	C:\Games\Morrowind mods\Mods\Concept Art Ghostfence Enhanced C.A.G.E\RPNR_Concept Art GhostGate.ESP
+rpnr_skywind_style_arena.esp	C:\Games\Morrowind mods\Mods\Skywind Concept Art Arena\RPNR_Skywind_Style_Arena.esp
+rpnr_who.esp	C:\Games\Morrowind mods\Mods\The Wolverine Hall\RPNR_WHO.ESP
+rr_better_skulls_eng.esp	C:\Games\Morrowind mods\Mods\RR - Better Skulls and Bones\RR_Better_Skulls_Eng.ESP
+rr_gnisis_arch_eng.esp	C:\Games\Morrowind mods\Mods\RR Mod Series - Better Gnisis Arch\RR_Gnisis_Arch_Eng.ESP
+rr_holamayan_eng.esp	C:\Games\Morrowind mods\Mods\RR Mod Series - Holamayan Monastery Replacer\RR_Holamayan_Eng.ESP
+rr_telvanni_lighthouse_tel branora_eng.esp	C:\Games\Morrowind mods\Mods\RR Mod Series - Telvanni Lighthouse Tel Branora\RR_Telvanni_Lighthouse_Tel Branora_Eng.ESP
+rugged bedroll.esp	C:\Games\Morrowind mods\Mods\Simple Sleep Cot for Wares\Rugged Bedroll.ESP
+ruined molag mar.esp	C:\Games\Morrowind mods\Mods\Ruined Molag Mar\Ruined Molag Mar.ESP
+ruinedredaynia_emptyscriptfix.esp	C:\Games\Morrowind mods\Mods\RuinedRedaynia_EmptyScriptFix\RuinedRedaynia_EmptyScriptFix.esp
+sadrith mora - seat of power.esm	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\optional\Sadrith Mora - seat of power.esm
+sadrith mora_lighthouse.esp	C:\Games\Morrowind mods\Mods\Telvanni Lighthouse in Sadrith Mora\Sadrith Mora_Lighthouse.ESP
+sadrithmoramarketshroom.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora Market Mushroom\SadrithMoraMarketshroom.ESP
+samarys - the sunken tomb.esp	C:\Games\Morrowind mods\Mods\An Addendum to Tamrielic Lore Main\Samarys - The Sunken Tomb.esp
+saturalia postcards.esp	C:\Games\Morrowind mods\Mods\Saturalia Postcards - A Seasonal Errand\Saturalia Postcards.ESP
+scrolls of the nine barriers.esp	C:\Games\Morrowind mods\Mods\Scrolls of The Nine Barriers\Scrolls of The Nine Barriers.ESP
+scrolls of the nine barriers_magicrockpatch.esp	C:\Games\Morrowind mods\Mods\Scrolls of The Nine Barriers\Scrolls of The Nine Barriers_MagicRockPatch.ESP
+scrolls of the nine barriers_townofpilgrimagepatch.esp	C:\Games\Morrowind mods\Mods\Scrolls of The Nine Barriers\Scrolls of The Nine Barriers_TownOfPilgrimagePatch.ESP
+sea dog tavern.esp	C:\Games\Morrowind mods\Mods\Sea Dog Tavern\Sea Dog Tavern.esp
+secret recipes.esp	C:\Games\Morrowind mods\Mods\Secret Recipes from NPCs\Secret Recipes.esp
+secret_master_alchemy.esp	C:\Games\Morrowind mods\Mods\Secret Master apparatus restored\Secret_Master_Alchemy.ESP
+secretsofthecrystalcity.esp	C:\Games\Morrowind mods\Mods\Secrets of the Crystal City\SecretsOfTheCrystalCity.esp
+sermons_preachers_randomtemplesonly.esp	C:\Games\Morrowind mods\Mods\Odai - Lifeblood of Balmora Patches (OLOB) - Zzarcon\sermons_preachers_RandomTemplesOnly.ESP
+seyda neen - damp little squat.esp	C:\Games\Morrowind mods\Mods\OAAB Seyda Neen - Damp Little Squat\Seyda Neen - Damp Little Squat.ESP
+seyda neen house 418.esp	C:\Games\Morrowind mods\Mods\Seyda Neen Player Home 418\Seyda Neen House 418.esp
+seyda neen well.esp	C:\Games\Morrowind mods\Mods\More wells - an addon for Ashfall\Seyda Neen Well.ESP
+sgotn_remiros.esp	C:\Games\Morrowind mods\Mods\Sheogorad GOTN (RandomPal Version)\optional\SGOTN_Remiros.ESP
+sheogorad - groves of the north.esp	C:\Games\Morrowind mods\Mods\Sheogorad GOTN (RandomPal Version)\Sheogorad - Groves of the North.esp
+shinies.esp	C:\Games\Morrowind mods\Mods\Shinies\Shinies.ESP
+shipyards of vvardenfell.esp	C:\Games\Morrowind mods\Mods\Mod patches and fixes Compendium\Shipyards of Vvardenfell.esp
+shrine_overhaul_graphics.esp	C:\Games\Morrowind mods\Mods\Improved Tribunal shrine meshes\Shrine_Overhaul_Graphics.ESP
+shroomdoliers and a fishroomman.esp	C:\Games\Morrowind mods\Mods\Shroomdoliers and a Fishrooman\Shroomdoliers and a Fishroomman.ESP
+shs - bloodskal barrow - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\SHS - Bloodskal Barrow - Script Fix.esp
+shut the fuck up calvus.esp	C:\Games\Morrowind mods\Mods\SHUT THE FUCK UP CALVUS\SHUT THE FUCK UP CALVUS.ESP
+siege at firemoth naturalized - btbgi - ward of akavir enchanting.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Siege at Firemoth Naturalized - BTBGI - Ward of Akavir Enchanting.esp
+siege at firemoth naturalized - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Siege at Firemoth Naturalized - Script Fix.esp
+sig_vintagemorrowind_goty.esp	C:\Games\Morrowind mods\Mods\Vintage Morrowind - Alcoholic beverage mod\Sig_VintageMorrowind_GOTY.esp
+sig_vintagemorrowind_tr.esp	C:\Games\Morrowind mods\Mods\Vintage Morrowind for Tamriel Rebuilt\Sig_VintageMorrowind_TR.esp
+silt_striders_in_the_wild.esp	C:\Games\Morrowind mods\Mods\Silt Striders in the Wild\silt_striders_in_the_wild.esp
+simple service refusal begone ptr.esp	C:\Games\Morrowind mods\Mods\Simple Service Refusals BEGONE\Simple Service Refusal BEGONE PTR.esp
+simple service refusal begone.esp	C:\Games\Morrowind mods\Mods\Simple Service Refusals BEGONE\Simple Service Refusal BEGONE.esp
+sixth house pirates.esp	C:\Games\Morrowind mods\Mods\Sixth House Pirates\Sixth House Pirates.ESP
+sixth house rebalance.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\optional\Sixth House Rebalance.ESP
+sixth house smugglers.esp	C:\Games\Morrowind mods\Mods\Sixth House Smugglers\Sixth House Smugglers.ESP
+skeleton key unlocks slave bracers.esp	C:\Games\Morrowind mods\Mods\Skeleton Key Unlocks Slave Bracers\Skeleton Key Unlocks Slave Bracers.ESP
+skiptutorial1.0.esp	C:\Games\Morrowind mods\Mods\Skip Tutorial\SkipTutorial1.0.esp
+sky_main.esm	C:\Games\Morrowind mods\Mods\Skyrim Home Of The Nords\Sky_Main.esm
+sky_main_grass.esp	C:\Games\Morrowind mods\Mods\Skyrim Home Of The Nords\optional\Sky_Main_Grass.esp
+sky_main_greeting.esp	C:\Games\Morrowind mods\Mods\SHOTN - Fully Voiced - Quest Voice Greetings Only\Sky_Main_greeting.esp
+skyrim mission skyrimised.esp	C:\Games\Morrowind mods\Mods\Skyrim Mission Skyrimised\Skyrim Mission Skyrimised.ESP
+sload and slavers.esp	C:\Games\Morrowind mods\Mods\Sload and Slavers Ruined Molag Mar Patch\Sload and Slavers.ESP
+sloadic transport necro.esp	C:\Games\Morrowind mods\Mods\Sloadic Transports\optional\Sloadic Transport Necro.ESP
+sloadic transport.esp	C:\Games\Morrowind mods\Mods\Sloadic Transports\Sloadic Transport.ESP
+sloadicdialogue.esp	C:\Games\Morrowind mods\Mods\Sloadic Dialogue\SloadicDialogue.ESP
+sm_dress.esp	C:\Games\Morrowind mods\Mods\SM Dress Gown Set\sm_dress.ESP
+sndls idle calm patch.esp	C:\Games\Morrowind mods\Mods\SNDLS Idle Calm Patch\SNDLS Idle Calm Patch.esp
+sndls idle calm patch~1.esp	C:\Games\Morrowind mods\Mods\SNDLS Idle Calm Patch\SNDLS Idle Calm Patch~1.esp
+snow prince armor redux.esp	C:\Games\Morrowind mods\Mods\SnowPrinceArmorReduxBMA\Snow Prince Armor Redux.ESP
+snug suran - oran manor upgrade.esp	C:\Games\Morrowind mods\Mods\Snug Suran - Oran Manor Upgrade\Snug Suran - Oran Manor Upgrade.ESP
+solsixthhouseamulet.esp	C:\Games\Morrowind mods\Mods\Solthas Sixth House Amulet\solSixthHouseAmulet.esp
+solstheim tomb of the snow prince - bloodmoon rebalance.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Solstheim Tomb of The Snow Prince - Bloodmoon Rebalance.esp
+solstheim tomb of the snow prince.esm	C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince\Solstheim Tomb of The Snow Prince.esm
+solstheim_mage_tower-lite-totsp.esp	C:\Games\Morrowind mods\Mods\Solstheim Mage Tower Lite for TOTSP\Solstheim_mage_tower-lite-TOTSP.ESP
+solstheimrumorrewritten.esp	C:\Games\Morrowind mods\Mods\Solstheim Rumor Rewritten\SolstheimRumorRewritten.ESP
+somewhat_passive_healthy_wildlife_td.esp	C:\Games\Morrowind mods\Mods\Somewhat Passive Healthy Wildlife (TD)\Somewhat_Passive_Healthy_Wildlife_TD.esp
+sorrow heart of tel fyr doors of oblivion 1.4 patch.esp	C:\Games\Morrowind mods\Mods\Sorrow Heart of Tel Fyr & Doors of Oblivion 1.4 patch\Sorrow Heart of Tel Fyr Doors of Oblivion 1.4 patch.ESP
+sotha sil expanded - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Sotha Sil Expanded - Script Fix.esp
+sotha sil expanded.esp	C:\Games\Morrowind mods\Mods\Sotha Sil Expanded\Sotha Sil Expanded.ESP
+sotha sil treasure hunt 2.esp	C:\Games\Morrowind mods\Mods\Sotha Sil Treasure Hunt 2\Sotha Sil Treasure Hunt 2.ESP
+sotha sil treasure hunt.esp	C:\Games\Morrowind mods\Mods\Sotha Sil Treasure Hunt\Sotha Sil Treasure Hunt.ESP
+sound_data.esm	C:\Games\Morrowind mods\Mods\Sound_Data\Sound_Data.esm
+south wall - thieves guild hideout.esp	C:\Games\Morrowind mods\Mods\Odai - Lifeblood of Balmora (OLOB) - Official Patches\South Wall - Thieves Guild Hideout.esp
+south wall_rp.esp	C:\Games\Morrowind mods\Mods\Balmora - Atmospheric South Wall Cornerclub\South Wall_RP.ESP
+sov_data.esm	C:\Games\Morrowind mods\Mods\SOV_Data\SOV_Data.esm
+spelltomes for wares.esp	C:\Games\Morrowind mods\Mods\The Spell Tomes - Magic Books of Morrowind to Study and Cast to\SpellTomes for WARES.esp
+spelltomes.esp	C:\Games\Morrowind mods\Mods\The Spell Tomes - Magic Books of Morrowind to Study and Cast to\SpellTomes.esp
+st meris rest - luce edition.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\St Meris Rest - Luce Edition.ESP
+st_upholstery_and_furniture_resource.esp	C:\Games\Morrowind mods\Mods\Pillow Mage Manor\ST_Upholstery_and_Furniture_Resource.esp
+st_upholstery_standalone.esp	C:\Games\Morrowind mods\Mods\ST_Upholstery_Standalone\ST_Upholstery_Standalone.esp
+stav_webofmephala.esp	C:\Games\Morrowind mods\Mods\Web of Mephala Morag Tong Headquarters\Stav_WebofMephala.ESP
+steel_broadsword_alternative.esp	C:\Games\Morrowind mods\Mods\Improved Weapon Mesh Compilation\Steel_broadsword_alternative.esp
+stinkers 2.0 to 3.0 upgrader.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\Addons\Stinkers 2.0 to 3.0 Upgrader.esp
+stmerisrest.esp	C:\Games\Morrowind mods\Mods\St Meris' Rest\StMerisRest.ESP
+stone halls of solstheim.esp	C:\Games\Morrowind mods\Mods\The Stone Halls of Solstheim - Reforged\optional\Stone Halls of Solstheim.ESP
+stone halls of solstheim_totsp.esp	C:\Games\Morrowind mods\Mods\The Stone Halls of Solstheim - Reforged\Stone Halls of Solstheim_TotSP.ESP
+strider burial.esp	C:\Games\Morrowind mods\Mods\StriderBurialSimplified\Strider Burial.esp
+stripes.esp	C:\Games\Morrowind mods\Mods\Stripes the Cat\Stripes.esp
+sunder and keening hurt on pickup.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\optional\Sunder and keening hurt on pickup.ESP
+suran - oran manor gardens - tr.esp	C:\Games\Morrowind mods\Mods\Suran - Oran Manor Gardens\Suran - Oran Manor Gardens - TR.ESP
+suran - oran manor gardens - ws addon.esp	C:\Games\Morrowind mods\Mods\Suran - Oran Manor Gardens - White Suran Patch\Suran - Oran Manor Gardens - WS Addon.ESP
+suran fix - white suran version.esp	C:\Games\Morrowind mods\Mods\Kado Suran Fix Oran Wall Clean (White Suran)\Suran Fix - White Suran Version.ESP
+suran well.esp	C:\Games\Morrowind mods\Mods\More wells - an addon for Ashfall\Suran Well.ESP
+suran_bridge_demo.esp	C:\Games\Morrowind mods\Mods\Stylish Suran Bridge\suran_bridge_demo.esp
+suran_flowery_bench.esp	C:\Games\Morrowind mods\Mods\A Flowery Bench in Suran\suran_flowery_bench.esp
+suranbell.esp	C:\Games\Morrowind mods\Mods\Bell Towers of Vvardenfell - Suran Bell Patch\optional\SuranBell.ESP
+suranbellwhite.esp	C:\Games\Morrowind mods\Mods\Bell Towers of Vvardenfell - Suran Bell Patch\SuranBellWhite.ESP
+swamp stump sanctuaries.esp	C:\Games\Morrowind mods\Mods\Swamp Stump Sanctuaries\Swamp Stump Sanctuaries.ESP
+taddeus_foods_of_tamriel.esp	C:\Games\Morrowind mods\Mods\Taddeus' Foods of Tamriel fixed\Taddeus_Foods_of_Tamriel.ESP
+talanian estate.esp	C:\Games\Morrowind mods\Mods\The Talanian Estate\Talanian Estate.ESP
+tales and tallows - pelagiad's night.esp	C:\Games\Morrowind mods\Mods\Tales and Tallows - Pelagiad's Night (Halloween Mod)\Tales and Tallows - Pelagiad's night.ESP
+tales of tel branora.esp	C:\Games\Morrowind mods\Mods\4. Tales of Tel Branora and Kumarahaz Patch\Tales of Tel Branora.esp
+talos cult conspiracy.esp	C:\Games\Morrowind mods\Mods\Talos Cult Conspiracy\Talos Cult Conspiracy.esp
+tamriel_data.esm	C:\Games\Morrowind mods\Mods\Tamriel_Data\Tamriel_Data.esm
+tamrielic treasures_caldera shop.esp	C:\Games\Morrowind mods\Mods\Tamrielic Treasures - A Caldera shop with mannequins\Tamrielic Treasures_Caldera Shop.ESP
+tamrielicwildlands.esm	C:\Games\Morrowind mods\Mods\Beyond Vvardenfell - Tamrielic Wildlands\TamrielicWildlands.esm
+tamrielwaterlife.esp	C:\Games\Morrowind mods\Mods\Tamriel Water Life\Tamrielwaterlife.esp
+taskmaster of house telvanni part i - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Taskmaster of House Telvanni Part I - Script Fix.esp
+tea merchants.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Tea Merchants.ESP
+teamod_2.1 - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\TeaMod_2.1 - Script Fix.esp
+teamod_2.1.esp	C:\Games\Morrowind mods\Mods\From the Archives - Stuporstar's The Tea Mod\TeaMod_2.1.esp
+teamod_nom_patch.esp	C:\Games\Morrowind mods\Mods\From the Archives - Stuporstar's The Tea Mod\optional\TeaMod_NoM_Patch.esp
+teamod_teagiving.esp	C:\Games\Morrowind mods\Mods\From the Archives - Stuporstar's The Tea Mod\optional\TeaMod_TeaGiving.esp
+tel branora - domain of the mad mistress.esp	C:\Games\Morrowind mods\Mods\Tel Branora - Domain of the Mad Mistress\Tel Branora - Domain of the Mad Mistress.ESP
+tel branora expansion.esp	C:\Games\Morrowind mods\Mods\Tel Branora Expansion\Tel Branora Expansion.ESP
+tel branora expansion_boat_addon.esp	C:\Games\Morrowind mods\Mods\Tel Branora Expansion\Tel Branora Expansion_Boat_Addon.ESP
+tel mawia.esp	C:\Games\Morrowind mods\Mods\Tel Mawia\Tel Mawia.ESP
+tel morgana.esp	C:\Games\Morrowind mods\Mods\Tel Morgana\Tel Morgana.esp
+tel uvirith better secret lab.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy Secret Lab QoL\Tel Uvirith Better Secret Lab.ESP
+tel_aruhn_chronicles.esp	C:\Games\Morrowind mods\Mods\Tel Aruhn Chronicles\Tel_Aruhn_Chronicles.ESP
+tel_eurus.esp	C:\Games\Morrowind mods\Mods\Investigations at Tel Eurus\Tel_Eurus.esp
+telbranoratether.esp	C:\Games\Morrowind mods\Mods\TelBranoaMadMistressRetethered\TelBranoraTether.ESP
+telfyrcompatiblitypatch.esp	C:\Games\Morrowind mods\Mods\Tel Fyr Compatibility Patch\TelFyrCompatiblityPatch.esp
+telfyrshroom.esp	C:\Games\Morrowind mods\Mods\Telvanni Beacon Mushroom Caps\TelFyrShroom.ESP
+telvanni aqueduct.esp	C:\Games\Morrowind mods\Mods\The Waters of His Glory\Telvanni Aqueduct.ESP
+telvanni magister robes.esp	C:\Games\Morrowind mods\Mods\Telvanni Magister Robes\Telvanni Magister Robes.esp
+telvanniseabeacons.esp	C:\Games\Morrowind mods\Mods\Telvanni Sea Beacons\TelvanniSeaBeacons.ESP
+temple master.esp	C:\Games\Morrowind mods\Mods\Temple Master\Temple Master.ESP
+temple master_bell towers_ws2 patch.esp	C:\Games\Morrowind mods\Mods\Temple Master\Temple Master_Bell Towers_WS2 Patch.ESP
+the archmagister's abode.esp	C:\Games\Morrowind mods\Mods\The Archmagister's Abode\The Archmagister's Abode.ESP
+the ashlanders.esp	C:\Games\Morrowind mods\Mods\The Ashlanders\The Ashlanders.ESP
+the devil's doorstep.esp	C:\Games\Morrowind mods\Mods\The Devil's Doorstep\The Devil's Doorstep.ESP
+the devils tower.esp	C:\Games\Morrowind mods\Mods\The Devils Tower\The Devils Tower.ESP
+the doors of oblivion 1.0.esp	C:\Games\Morrowind mods\Mods\The Doors of Oblivion\optional\The Doors of Oblivion 1.0.esp
+the doors of oblivion 1.4 - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\The Doors of Oblivion 1.4 - Script Fix.esp
+the doors of oblivion 1.4.esp	C:\Games\Morrowind mods\Mods\The Doors of Oblivion 1.4 Patch\The Doors of Oblivion 1.4.esp
+the dream is the door.esp	C:\Games\Morrowind mods\Mods\The Dream is the Door\The Dream is the Door.ESP
+the great fantasco - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\The Great Fantasco - Script Fix.esp
+the grove of ben'abi.esp	C:\Games\Morrowind mods\Mods\Simplified Grove of Ben'Abi\The Grove of Ben'Abi.ESP
+the hammer of orsinium - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\The Hammer of Orsinium - Script Fix.esp
+the hand.esp	C:\Games\Morrowind mods\Mods\The Hand\The Hand.ESP
+the imperial dwemer society.esp	C:\Games\Morrowind mods\Mods\The Imperial Dwemer Society\The Imperial Dwemer Society.ESP
+the imperial dwemer societydrpv.esp	C:\Games\Morrowind mods\Mods\The Imperial Dwemer Society\optional\The Imperial Dwemer SocietyDRPV.ESP
+the key mod - no names.esp	C:\Games\Morrowind mods\Mods\The Key Mod\optional\The Key Mod - No Names.esp
+the key mod.esp	C:\Games\Morrowind mods\Mods\The Key Mod\The Key Mod.esp
+the law of house telvanni.esp	C:\Games\Morrowind mods\Mods\The Law of House Telvanni\The Law of House Telvanni.esp
+the lonely lady.esp	C:\Games\Morrowind mods\Mods\The Lonely Lady - A Short Tamriel Rebuilt Romance Mod\The Lonely Lady.ESP
+the merchants of sadrith mora.esp	C:\Games\Morrowind mods\Mods\The Merchants of Sadrith Mora\The Merchants of Sadrith Mora.ESP
+the mountain of fear.esp	C:\Games\Morrowind mods\Mods\The Mountain of Fear Simplified\The Mountain of Fear.ESP
+the sanguine rose.esp	C:\Games\Morrowind mods\Mods\The Sanguine Rose\The Sanguine Rose.ESP
+the scent of suspicion.esp	C:\Games\Morrowind mods\Mods\The Scent of Suspicion\The Scent of Suspicion.esp
+the scholar of dagon fel.esp	C:\Games\Morrowind mods\Mods\The Scholar of Dagon Fel\The Scholar of Dagon Fel.ESP
+the secret trading hub without statue.esp	C:\Games\Morrowind mods\Mods\The Secret Trading Hub - Seyda Neen\The Secret Trading Hub WITHOUT Statue.ESP
+the soggy muffin.esm	C:\Games\Morrowind mods\Mods\The Soggy Muffin\The Soggy Muffin.esm
+the wake of hanin - tr goblet fix.esp	C:\Games\Morrowind mods\Mods\The Wake of Hanin - Ibar-Dad Overhaul\The Wake of Hanin - TR Goblet Fix.ESP
+the wake of hanin.esp	C:\Games\Morrowind mods\Mods\The Wake of Hanin - Ibar-Dad Overhaul\The Wake of Hanin.ESP
+the waterfall house.esp	C:\Games\Morrowind mods\Mods\The Waterfall House - Orange\The Waterfall House.esp
+the waters of his glory.esp	C:\Games\Morrowind mods\Mods\The Waters of His Glory\The Waters of His Glory.ESP
+the_fires_of_orc.esp	C:\Games\Morrowind mods\Mods\The Fires of Orc\The_Fires_of_Orc.ESP
+the_magic_rock_of_maar_gan.esp	C:\Games\Morrowind mods\Mods\Maar Gan - Town of Pilgrimage\The_magic_rock_of_Maar_Gan.ESP
+thegardenofdreams.esp	C:\Games\Morrowind mods\Mods\The Garden of Dreams\TheGardenOfDreams.esp
+theguarwhisperer.esp	C:\Games\Morrowind mods\Mods\The Guar Whisperer\TheGuarWhisperer.esp
+thehennigbrand.esp	C:\Games\Morrowind mods\Mods\The Hennigbrand\TheHennigbrand.ESP
+themananautsmessage.esp	C:\Games\Morrowind mods\Mods\The Mananaut's Message\TheMananautsMessage.ESP
+themidnightoil.esp	C:\Games\Morrowind mods\Mods\The Midnight Oil - Lighting Overhaul\TheMidnightOil.ESP
+therana vs trerayna.esp	C:\Games\Morrowind mods\Mods\Therana vs Trerayna\Therana vs Trerayna.ESP
+thesearchforthewhitewave.esp	C:\Games\Morrowind mods\Mods\The Search for the White Wave\TheSearchForTheWhiteWave.ESP
+thirsk expanded family.esp	C:\Games\Morrowind mods\Mods\thirskexpandedv\optional\Thirsk Expanded Family.esp
+thirsk expanded for totsp.esp	C:\Games\Morrowind mods\Mods\Various Patches for TOTSP\Thirsk Expanded for TOTSP.ESP
+thirsk expanded.esp	C:\Games\Morrowind mods\Mods\Thirsk Expanded-TOTSP compatible\Thirsk Expanded.esp
+threeseasonsofmorrowind_mod.esp	C:\Games\Morrowind mods\Mods\The Three Seasons of Morrowind - A Children's Book\ThreeSeasonsofMorrowind_Mod.ESP
+tirram terala's treasure trove of trinkets.esp	C:\Games\Morrowind mods\Mods\Tirram Terala's Treasure Trove of Trinkets\Tirram Terala's Treasure Trove of Trinkets.ESP
+tlad ambient.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\TLAD Ambient.esp
+tlad daylight - bcom.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness\optional\TLAD Daylight - BCOM.esp
+tlad daylight - no vivec plazas.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Daylight - No Vivec Plazas.esp
+tlad daylight.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Daylight.esp
+tlad full - still - necro colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Full - Still - Necro Colors.esp
+tlad full - still - original colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\TLAD Full - Still - Original Colors.esp
+tlad lights - logical flicker - necro colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Lights - Logical Flicker - Necro Colors.esp
+tlad lights - logical flicker - original colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Lights - Logical Flicker - Original Colors.esp
+tlad lights - still - necro colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Lights - Still - Necro Colors.esp
+tlad lights - still - original colors.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness - Necro Edit\optional\TLAD Lights - Still - Original Colors.esp
+tlad lights-logicalflicker-originalcolors-expsnd.esp	C:\Games\Morrowind mods\Mods\True Lights and Darkness\optional\TLAD Lights-LogicalFlicker-OriginalColors-ExpSnd.esp
+tmr - oaab tm patch.esp	C:\Games\Morrowind mods\Mods\Telvanni Magister Robes Patch for OAAB Tel Mora\TMR - OAAB TM Patch.ESP
+tomb of snow prince_mw_chilren_patch.esp	C:\Games\Morrowind mods\Mods\Various Patches for TOTSP\Tomb of snow prince_MW_Chilren_Patch.ESP
+tomb of snow prince_mw_chilren_patch~1.esp	C:\Games\Morrowind mods\Mods\Various Patches for TOTSP\optional\Tomb of snow prince_MW_Chilren_Patch~1.ESP
+tombs of zafirbel bay.esp	C:\Games\Morrowind mods\Mods\Tombs of Zafirbel Bay\Tombs of Zafirbel Bay.ESP
+tome_n_hammer.esp	C:\Games\Morrowind mods\Mods\Tome of Spell Making n Hammer of Enchanting\tome_n_hammer.esp
+tools of the secret master.esp	C:\Games\Morrowind mods\Mods\Tools of the Secret Master\Tools of the Secret Master.esp
+totsp td content integration.esp	C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince\TOTSP TD Content Integration.esp
+totsp_forceful_travel_npc_override.esp	C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince\TOTSP_Forceful_Travel_NPC_Override.ESP
+totsp_patch_for_purists_4.0.2.esp	C:\Games\Morrowind mods\Mods\Solstheim - Tomb of the Snow Prince\optional\TOTSP_Patch_for_Purists_4.0.2.esp
+totsp_patch_for_purists_5.0.6.esp	C:\Games\Morrowind mods\Mods\TOTSP - Patch for Purists Patch for PfP 5.0.6\TOTSP_Patch_for_Purists_5.0.6.esp
+tr newspaper spawns on vvardenfell.esp	C:\Games\Morrowind mods\Mods\TR Newspapers on Vvardenfell\TR Newspaper Spawns on Vvardenfell.ESP
+tr_christmas_special.esp	C:\Games\Morrowind mods\Mods\The Tamriel Rebuilt Christmas Special\TR_Christmas_Special.esp
+tr_dra-vashai-v2.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt Introduction Quest - Help a Khajiit reach the City of Good People\TR_Dra-VashaI-V2.esp
+tr_dra-vashai_vennin.esp	C:\Games\Morrowind mods\Mods\Patch - Vennin's Addamasartus Overhaul and 1John418 Help a Khajiit reach the City of Good People\TR_Dra-Vashai_Vennin.ESP
+tr_factions.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt\TR_Factions.esp
+tr_firewatch_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Cities\TR_Firewatch_wells.ESP
+tr_mainland.esm	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt\TR_Mainland.esm
+tr_mainlandborder.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt Border\TR_MainlandBorder.esp
+tr_minorsettlements_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Settlements\TR_MinorSettlements_wells.ESP
+tr_narsis_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Cities\TR_Narsis_wells.ESP
+tr_necrom_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Cities\TR_Necrom_wells.ESP
+tr_oldebonheart_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Cities\TR_OldEbonheart_wells.ESP
+tr_porttelvannis_wells.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt - Wells - Cities\TR_PortTelvannis_wells.ESP
+tr_seaside_house_bal foyen v2_1.esp	C:\Games\Morrowind mods\Mods\Tamriel Rebuilt Bal Foyen House for Sale\TR_Seaside_House_Bal Foyen v2_1.esp
+travelingmerchants_v2_3 - luce edit.esp	C:\Games\Morrowind mods\Mods\Lucewind - Traveling Merchants 2.3\TravelingMerchants_v2_3 - Luce Edit.esp
+travelingmerchants_v2_3.esp	C:\Games\Morrowind mods\Mods\TravelingMerchants_v23\optional\TravelingMerchants_v2_3.esp
+trays itemized-no cells.esp	C:\Games\Morrowind mods\Mods\Trays Itemized MWSE\Trays Itemized-no cells.ESP
+tribunal - rare durzogs in vvardenfell caves.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Tribunal - Rare Durzogs In Vvardenfell Caves.esp
+tribunal goblin rebalance.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional\tribunal goblin rebalance.ESP
+tribunal integrated.esp	C:\Games\Morrowind mods\Mods\Expansions Integrated\optional\Tribunal Integrated.esp
+tribunal more goblins.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional modular files\tribunal more goblins.ESP
+tribunal npc rebalance.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional\tribunal npc rebalance.ESP
+tribunal rebalance.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\Tribunal Rebalance.ESP
+tribunal temple redux.esp	C:\Games\Morrowind mods\Mods\Tribunal Temple Redux\Tribunal Temple Redux.ESP
+tribunal throwing weapon rebalance.esp	C:\Games\Morrowind mods\Mods\Tribunal Rebalance\optional\tribunal throwing weapon rebalance.ESP
+tribunal_facelift.esp	C:\Games\Morrowind mods\Mods\Tribunal Facelift\Tribunal_Facelift.ESP
+ttd_undermassersgaze.esp	C:\Games\Morrowind mods\Mods\Under Masser's Gaze\TTD_UnderMassersGaze.esp
+turban.esp	C:\Games\Morrowind mods\Mods\Static's Ashlander Turbans and Robes\turban.esp
+tw_barber shop.esp	C:\Games\Morrowind mods\Mods\Dagon Fel - Barber Shop\tw_barber shop.esp
+tw_cloud_storage.esm	C:\Games\Morrowind mods\Mods\Cloud Storage Warehouse - storage resource for packrats\tw_cloud_storage.esm
+tw_cloud_storage.esp	C:\Games\Morrowind mods\Mods\Cloud Storage Warehouse - storage resource for packrats\tw_cloud_storage.esp
+tw_thebanshee.esp	C:\Games\Morrowind mods\Mods\The Banshee - Player home - New dock and Boat travel from Gnisis\tw_TheBanshee.esp
+ul_-_oaab_tel_mora_patch.esp	C:\Games\Morrowind mods\Mods\MOMW Patches\UL_-_OAAB_Tel_Mora_Patch.esp
+ul_3.5_mwse_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\UL_3.5_MWSE_Add-on.esp
+ul_3.5_roht_1.52_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_3.5_RoHT_1.52_Add-on.esp
+ul_3.5_roht_1.52_add-on~1.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5 and ROHT 1.52 Compatability Patch\optional\UL_3.5_RoHT_1.52_Add-on~1.esp
+ul_3.5_tr_16.12_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_3.5_TR_16.12_Add-on.esp
+ul_3.5_tr_24.12_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on\UL_3.5_TR_24.12_Add-on.esp
+ul_asharmor_divinedomina.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_AshArmor_DivineDomina.esp
+ul_asharmor_plangkye.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_AshArmor_Plangkye.esp
+ul_bookjackets_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\UL_BookJackets_Add-on.esp
+ul_chess_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\UL_Chess_Add-on.esp
+ul_com_add-on.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\UL_CoM_Add-on.esp
+ul_mwse_companions_v2.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_MWSE_Companions_v2.esp
+ul_tlm_ambiance.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_TLM_Ambiance.esp
+ul_upgrader_mwse.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_Upgrader_MWSE.esp
+ul_weaponrotate_addon.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\optional\UL_WeaponRotate_Addon.esp
+ultimatefishing.esp	C:\Games\Morrowind mods\Mods\Ultimate Fishing\UltimateFishing.esp
+uncharted artifacts.esp	C:\Games\Morrowind mods\Mods\OAAB Shipwrecks\Uncharted Artifacts.esp
+unique banners and signs.esp	C:\Games\Morrowind mods\Mods\Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)\optional\Unique Banners and Signs.esp
+unique_tavern_signs_for_tamriel_rebuilt_v2.esp	C:\Games\Morrowind mods\Mods\Unique Tavern Signs for Tamriel Rebuilt\Unique_Tavern_Signs_for_Tamriel_Rebuilt_v2.ESP
+uniquenpc_greet5.esp	C:\Games\Morrowind mods\Mods\Unique NPC Greetings\UniqueNPC_Greet5.esp
+unnamed_isle.esp	C:\Games\Morrowind mods\Mods\Unnamed Isle\Unnamed_Isle.esp
+unused dagoth placement.esp	C:\Games\Morrowind mods\Mods\Beware the Sixth House (Sixth House Overhaul)\Modular\Unused Dagoth Placement.ESP
+urh_khuul.esp	C:\Games\Morrowind mods\Mods\URH - Khuul\URH_Khuul.esp
+utseeva's_dagonfel_magesguild_v132_isolatedfrom12.esp	C:\Games\Morrowind mods\Mods\Utseeva's Dagon Fel - Mages Guild\Utseeva's_DagonFel_MagesGuild_v132_IsolatedFrom12.ESP
+uvirith's legacy 3.53 sorrow heart of tel fyr patch.esp	C:\Games\Morrowind mods\Mods\Sorrow Heart of Tel Fyr & Uviriths Legacy 3.53 Patch\Uvirith's Legacy 3.53 Sorrow heart of tel fyr patch.ESP
+uvirith's legacy_3.53 - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\Uvirith's Legacy_3.53 - Script Fix.esp
+uvirith's legacy_3.53.esp	C:\Games\Morrowind mods\Mods\Uvirith's Legacy - 3.5\Uvirith's Legacy_3.53.esp
+va_clothes.esp	C:\Games\Morrowind mods\Mods\Vidi's Velvet Vesture\VA_clothes.ESP
+va_forgottenwastes.esp	C:\Games\Morrowind mods\Mods\Forgotten Wastes\va_forgottenwastes.ESP
+vaba-amus_companion_character.esp	C:\Games\Morrowind mods\Mods\Vaba-Amus Companion Character\Vaba-Amus_Companion_Character.ESP
+valitys_bitter_coast_addon.esp	C:\Games\Morrowind mods\Mods\Compatibility Patches for OOAB Seyda Neen\Valitys_Bitter_Coast_Addon.esp
+valley of the wind atmospheric enhancements.esp	C:\Games\Morrowind mods\Mods\Valley of the Wind Atmospheric Enhancements\Valley of the Wind Atmospheric Enhancements.ESP
+valley of the wind overhaul.esp	C:\Games\Morrowind mods\Mods\Valley of the Wind Overhaul\Valley of the Wind Overhaul.esp
+vanilla friendly wearables expansion.esm	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Vanilla friendly wearables expansion.esm
+varo manor 3.6.esp	C:\Games\Morrowind mods\Mods\Varo Manor\Varo Manor 3.6.esp
+vash_trenchcoat_clean.esp	C:\Games\Morrowind mods\Mods\Vash Trenchcoat by Junkmail\Vash_Trenchcoat_Clean.esp
+vcl patch for dunmer lantern replacer.esp	C:\Games\Morrowind mods\Mods\Dunmer Lanterns Replacer Vivec Canal Lanterns PATCH\VCL Patch for Dunmer Lantern Replacer.ESP
+vfwe - the fires of orc patch.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE - The Fires of Orc Patch.ESP
+vfwe_bloodmoon_npcs (bloodmoon rebalance).esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE_Bloodmoon_NPCs (Bloodmoon Rebalance).ESP
+vfwe_daedric shrines addon.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE_Daedric Shrines Addon.ESP
+vfwe_merged_objects_fix.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\optional\VFWE_merged_objects_fix.ESP
+vfwe_wizard_robes_addon.esp	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE_Wizard_Robes_Addon.ESP
+vivec canal lanterns multicolored.esp	C:\Games\Morrowind mods\Mods\Vivec Canal Lanterns\Vivec Canal Lanterns MULTICOLORED.ESP
+vivec docks.esp	C:\Games\Morrowind mods\Mods\Vivec Docks\Vivec Docks.esp
+vivec lighthouse questline.esp	C:\Games\Morrowind mods\Mods\Vivec Lighthouse Keeper - Questline\Vivec Lighthouse Questline.esp
+vivec_lighthouse.esp	C:\Games\Morrowind mods\Mods\Vivec Lighthouse\Vivec_Lighthouse.ESP
+vos well.esp	C:\Games\Morrowind mods\Mods\More wells - an addon for Ashfall\Vos Well.ESP
+vss_weird_science.esp	C:\Games\Morrowind mods\Mods\Weird Science\vss_Weird_Science.esp
+vurt balmirak - bc, ai, wg, gl.esp	C:\Games\Morrowind mods\Mods\Balmirak\optional\Vurt Balmirak - BC, AI, WG, GL.esp
+vurt's bc tree replacer ii.esp	C:\Games\Morrowind mods\Mods\Vurt's Bitter Coast Trees II\Vurt's BC Tree Replacer II.ESP
+vurt's corals.esp	C:\Games\Morrowind mods\Mods\Vurt's Corals Redone\Vurt's Corals.esp
+vurt's groundcover - bc, ai, wg, gl.esp	C:\Games\Morrowind mods\Mods\Vurt's Groundcover\Vurt's Groundcover - BC, AI, WG, GL.esp
+vurt's groundcover - reeds.esp	C:\Games\Morrowind mods\Mods\Compatibility Patches for OOAB Seyda Neen\Vurt's Groundcover - Reeds.esp
+vurt's groundcover - solstheim.esp	C:\Games\Morrowind mods\Mods\Vurt's Groundcover\Vurt's Groundcover - Solstheim.esp
+vurt's groundcover - the ashlands.esp	C:\Games\Morrowind mods\Mods\Vurt's Groundcover\Vurt's Groundcover - The Ashlands.esp
+vurt's leafy west gash.esp	C:\Games\Morrowind mods\Mods\Vurt's Leafy West Gash II\optional\Vurt's Leafy West Gash.esp
+vurt's northern ashlands overhaul.esp	C:\Games\Morrowind mods\Mods\Vurt's Northern Ashlands Overhaul\Vurt's Northern Ashlands Overhaul.esp
+vvardenfell ablutions addon - eight plates.esp	C:\Games\Morrowind mods\Mods\Vvardenfell Ablutions Eight Plates Patch\Vvardenfell Ablutions Addon - Eight Plates.ESP
+wanderers of solstheim-totsp - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Wanderers of Solstheim-TOTSP - Script Fix.esp
+wanderers of solstheim-totsp.esp	C:\Games\Morrowind mods\Mods\Various Patches for TOTSP\Wanderers of Solstheim-TOTSP.ESP
+wares-base - adamantium armor - rare.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Wares-base - Adamantium Armor - Rare.esp
+wares-base.esm	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares-base.esm
+wares_containers.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_containers.ESP
+wares_legacy.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_Legacy.esp
+wares_lists_oaab.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_lists_OAAB.ESP
+wares_lists_td.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_lists_TD.ESP
+wares_npcs.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_npcs.ESP
+wares_pc_containers.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_PC_containers.esp
+wares_pc_npcs.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_PC_npcs.esp
+wares_pc_traders.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_PC_traders.esp
+wares_shotn_containers.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_SHOTN_containers.esp
+wares_shotn_npcs.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\optional\Wares_SHOTN_npcs.esp
+wares_shotn_traders.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_SHOTN_traders.esp
+wares_traders.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_traders.ESP
+wares_vanilla_random_lists.esp	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_vanilla_random_lists.ESP
+waterfalls tweaks.esp	C:\Games\Morrowind mods\Mods\Waterfalls Tweaks\Waterfalls Tweaks.esp
+well addon for ashfall.esp	C:\Games\Morrowind mods\Mods\Tel Aruhn Chronicles\Well addon for Ashfall.ESP
+what the heart - white suran.esp	C:\Games\Morrowind mods\Mods\What The Heart Kneads\What The Heart - White Suran.esp
+what the heart kneads.esp	C:\Games\Morrowind mods\Mods\What The Heart Kneads\What The Heart Kneads.esp
+where merchants flea.esp	C:\Games\Morrowind mods\Mods\Where Merchants Flea\Where Merchants Flea.ESP
+where's your uniform - endgame medium armor patch.esp	C:\Games\Morrowind mods\Mods\Where's Your Uniform\Where's Your Uniform - Endgame Medium Armor Patch.ESP
+where's your uniform.esp	C:\Games\Morrowind mods\Mods\Where's Your Uniform\Where's Your Uniform.ESP
+whitesuran2_md_edition.esp	C:\Games\Morrowind mods\Mods\White Suran 2 - MD Edition\WhiteSuran2_MD_Edition.esp
+whitesuran2_patch_vurt.esp	C:\Games\Morrowind mods\Mods\White Suran 2 - MD Edition\WhiteSuran2_patch_vurt.esp
+whitesuran_complete.esp	C:\Games\Morrowind mods\Mods\Suran - The Pearl of the Ascadian Isles\WhiteSuran_Complete.ESP
+wishmaster clavicus vile questline.esp	C:\Games\Morrowind mods\Mods\Nibby's Fixes - Wishmaster Compatibility Patch\Wishmaster Clavicus Vile Questline.esp
+wishmaster tr addon.esp	C:\Games\Morrowind mods\Mods\Wishmaster - A Clavicus Vile Daedric Questline\Wishmaster TR Addon.esp
+wolverine hall overhaul.esp	C:\Games\Morrowind mods\Mods\Wolverine Hall Overhaul Overhauled Overhauled Again\Wolverine Hall Overhaul.ESP
+wom 4.0v compatibility for tr version 24.12.esp	C:\Games\Morrowind mods\Mods\Waters of Morrowind\WoM 4.0v Compatibility for TR Version 24.12.ESP
+wooden_animals.esp	C:\Games\Morrowind mods\Mods\Carved wooden animals Ashfall integration\wooden_animals.ESP
+written in the stars.esp	C:\Games\Morrowind mods\Mods\Written in the Stars - A Birthsign Mod\Written in the Stars.esp
+wryg.esp	C:\Games\Morrowind mods\Mods\What Rings You Got - Leveled List Version\WRYG.ESP
+wwgtma.esp	C:\Games\Morrowind mods\Mods\We will go to mount Assarnibibi\WWGTMA.ESP
+wyrmhaven - hlarvis dren - openmw.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Wyrmhaven - Hlarvis Dren - OpenMW.esp
+wyrmhaven - script fix.esp	C:\Games\Morrowind mods\Mods\Miscellaneous Patches\optional\Wyrmhaven - Script Fix.esp
+xe sky variations.esp	C:\Games\Morrowind mods\Mods\MGE XE UF\XE Sky Variations.esp
+yet another guard diversity - better telvanni cephalopod armor.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\optional\Yet Another Guard Diversity - Better Telvanni Cephalopod Armor.ESP
+yet another guard diversity - full cephalopod.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\optional\Yet Another Guard Diversity - Full Cephalopod.ESP
+yet another guard diversity - hlaalu.esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\Yet Another Guard Diversity - Hlaalu.ESP
+yet another guard diversity - imperial.esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\Yet Another Guard Diversity - Imperial.ESP
+yet another guard diversity - ordinator.esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\Yet Another Guard Diversity - Ordinator.ESP
+yet another guard diversity - redoran.esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\Yet Another Guard Diversity - Redoran.ESP
+yet another guard diversity - regular.esp	C:\Games\Morrowind mods\Mods\Sadrith Mora - Seat of Power of House Telvanni\optional\Yet Another Guard Diversity - Regular.ESP
+yet another guard diversity - telvanni (full cephalopod).esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\Yet Another Guard Diversity - Telvanni (Full Cephalopod).ESP
+yet another guard diversity - telvanni (purist).esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\optional\Yet Another Guard Diversity - Telvanni (Purist).ESP
+yet another guard diversity - telvanni (regular).esp	C:\Games\Morrowind mods\Mods\Yet Another Guard Diversity\optional\Yet Another Guard Diversity - Telvanni (Regular).ESP
+yul marshee and the visage of mzund.esp	C:\Games\Morrowind mods\Mods\Yul Marshee and the Visage of Mzund\Yul Marshee and the Visage of Mzund.ESP
+yurt crafting.esp	C:\Games\Morrowind mods\Mods\Yurt Crafting\Yurt Crafting.ESP
+zafirbel beacons.esm	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Zafirbel Beacons.esm
+zafirbel beacons.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\optional\Zafirbel Beacons.esp
+zb aldmeri towers of vvardenfell.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Aldmeri Towers of Vvardenfell.esp
+zb melodies and moonlight.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Melodies and Moonlight.esp
+zb murk and mussels.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Murk and Mussels.esp
+zb musk and mer.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Musk And Mer.esp
+zb oaab shipwrecks.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB OAAB Shipwrecks.ESP
+zb roht patch.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB RoHT Patch.esp
+zb sadrithwards.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB SadrithWards.ESP
+zb shipyards of vvardenfell.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Shipyards of Vvardenfell.esp
+zb slavers and wizards.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Slavers and Wizards.esp
+zb striderhouse.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Striderhouse.esp
+zb taskmaster of house telvanni.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Taskmaster of House Telvanni.esp
+zb telvanni teleport network tr.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Telvanni Teleport Network TR.ESP
+zb telvanni teleport network.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Telvanni Teleport Network.esp
+zb telvanni transport - alt vivec dock.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Telvanni Transport - alt vivec dock.esp
+zb telvanni transport.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Telvanni Transport.esp
+zb telvanni warriors.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Telvanni Warriors.esp
+zb tr patch.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB TR patch.esp
+zb waters of morrowind.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\Patches\ZB Waters of Morrowind.esp
+zb wolverine hall.esp	C:\Games\Morrowind mods\Mods\Zafirbel Beacons\esm\ZB Wolverine Hall.esp

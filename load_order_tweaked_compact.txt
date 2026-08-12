@@ -678,12 +678,14 @@ Rise of House Telvanni 2.0
   - **Started Mid-Game?**: `journal ROHT_GothrenSuccessor 30` then `set RoHT_Zubadaiah_status to 1`.
 - Hidden Quest Locations (Mort 2.0): Frossel (Solstheim) — small box end of cave. Ghostgate — `coc "ramoran ancestral tomb"`. Vivec Hall of Justice — secret library hatch under rug, Office of Watch. Ebonheart Cave — above Lord's Mail ledge; `coc "ebonheart, oubliette"`.
 - Test checklist: Verify Delasa Rethosa (formerly Zubadaiah) dialogue in Sadrith Mora; check for "Archmagister" title consistency.
-Property in Town.esm (Nexus: 57159)
-- Version: 1.03
-- Description: Purchase 19 player homes via "property in town" topic; lore-friendly, vanilla parity; location-specific dialogue, light questing. Furnished but barebones. No auto-sort/rent.
+Property in Town (Nexus: 57159)
+- Version: 1.6.1 ESP (user install; older docs reference 1.03 ESM)
+- Description: Purchase 21 player homes via "available property" topic; lore-friendly, vanilla parity; location-specific dialogue, light questing. Furnished but barebones. No auto-sort/rent.
 - Requirements: Tamriel_Data.
 - Compatibility: Edits nearly every settlement; patching likely for town overhauls, especially terrain.
-- ORDER advice: Core ESM
+- Verification (2026-06-19, tes3cmd on Property in Town.esp): No physical door-stack with Varo Manor, Seyda Neen House 418, or Pillow Mage Manor — different coords in shared cells. Does share exterior cells with BCOM/Odai/White Suran stack; see full note at line ~1671.
+- Status: Enabled in MO2 (Property in Town.esp ~#792, late). Safe vs other player-home door coords; watch Caldera/Suran terrain if clipping appears.
+- ORDER advice: Early if enabled (before settlement overhauls that win terrain)
 RF - Furniture shop.esm
 - Requirements: N/A
 - Conflicts: NONE
@@ -1669,11 +1671,24 @@ Joanna, better clothier in balmora (Nexus 50718)
 - Description: Joanna (High Elf) in back of Ra'virr's shop; sells all Exquisite clothing. Kingworthy Ring/Amulet/Robes (high enchantability); Ring of birth on chest (CE Golden Saint + Dremora, -3 health/-5 fatigue per sec; steal).
 - Requirements: None stated.
 Property in Town (Nexus 57159)
-- Version: 1.03
-- File: Property in Town.esm
-- Description: Purchase 19 player homes via "property in town" topic; lore-friendly, vanilla parity; location-specific dialogue, light questing. Furnished but barebones (player adds lighting/clutter). No auto-sort or rent systems. TR canon nods.
+- Version: 1.6.1 (user file: Property in Town.esp)
+- File: Property in Town.esp
+- Description: Purchase 21 player homes via "available property" topic; lore-friendly, vanilla parity; location-specific dialogue, light questing. Furnished but barebones (player adds lighting/clutter). No auto-sort or rent systems. TR canon nods.
 - Requirements: Tamriel_Data.
 - Compatibility: Edits nearly every settlement; patching likely for town overhauls, especially terrain edits. Mod page lists edited cells.
+- Verification (2026-06-19, tes3cmd cell/coord compare vs live load order):
+  - Player homes — NO door-stack found: Varo Manor + PiT Caldera House (~4200u apart, caldera -2,2); Seyda Neen House 418 + PiT Shack (~4800u apart); Pillow Mage + PiT Balmora Manor (~1800u apart, different blocks). Pelagiad PiT House vs Varo: N/A (Varo Manor 3.6.esp is Caldera-only, no Pelagiad cells).
+  - NOT conflict-free globally — PiT touches 57 cells across 19 settlements. Shared exterior cells with your stack include:
+    - Caldera: BCOM Caldera.esp, Rocky West Gash, Tamrielic Treasures shop, Varo Manor, Caldera Palisade/Well/Expansion (terrain clutter risk, not same door).
+    - Balmora: Odai Lifeblood, WhiteSuran_Complete, Moriel Apartment, Gravemarket (same cells -2,-2 and -4,-2).
+    - Suran: White Suran 2, Hanging Gardens, ALoP bridge area — PiT Vacation Home door ~1000u from White Suran temple door in suran (6,-7); closest pairing found.
+    - Pelagiad: Pelagiad Interior Overhaul + ALoP (0,-7)/(0,-8); PiT house ~900u from PIO Adanja's door.
+    - Sadrith Mora: Tombs of Zafirbel Bay, Merchants, Marketshroom (18,4); PiT house ~4500u from ToZB refs — same cell, different district.
+    - Ald-ruhn: BCOM Ald-ruhn.esp (-2,6); PiT Large Hut uses vanilla-adjacent huts in same block.
+    - Vivec: Mostly interior canton waistworks (low exterior risk); Bustling Vivec patch shares several cells.
+    - Lower risk (shared cell, minor/no terrain overhaul): Vos, Maar Gan, Dagon Fel, Urshilaku, Hla Oad, Ald Velothi (Properly Cluttered), Ascadian Isles Farmhouse (Nilera — Lakeside Manor has no shared cells).
+  - Conclusion: PiT does not appear to double-place purchasable homes on top of your other player-home mods. Real risk is terrain/mesh friction with BCOM-scale overhauls and the Suran/Pelagiad same-cell proximity — not "two mods fighting for one doorway." In-game coc spot-check Caldera + Suran if enabled.
+- Status: Enabled in MO2 (Property in Town.esp ~#792, late). Do not stack with Zafirbel all-in-one bundle (bundle replaces many settlement edits).
 OAAB Shipwrecks - SGOTN Edit
 - Version: 1.0 (Publicola's Edit)
 - File: OAAB Shipwrecks - SGOTN Edit.esp

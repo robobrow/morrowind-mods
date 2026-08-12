@@ -1,3 +1,0 @@
-Moves the Balmora bathhouse
-
-Load this after BoV.esm and OLoB

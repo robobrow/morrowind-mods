@@ -21,6 +21,14 @@
 - **Order**: reverse MO2 file order first, then diff against `modlist_working.txt`.
 - **Do not** expect identical line numbers between the two files.
 
+### Kado patch `.esp` files (header format)
+
+Same discipline as modlist reversal: **do not invent binary layout.**
+
+- Regenerate from [tools/mmh_narsis_chest_patch.py](tools/mmh_narsis_chest_patch.py), [tools/galdalior_mc_patch.py](tools/galdalior_mc_patch.py), or [tools/caldera_helvi_chest_patch.py](tools/caldera_helvi_chest_patch.py).
+- Verify: `tes3cmd dump --head patch.esp` (Version 1.3, clean masters).
+- Details: [docs/KADO_MORROWIND_AGENT_INSTRUCTIONS.md](docs/KADO_MORROWIND_AGENT_INSTRUCTIONS.md) § **Kado Patch ESP Format**.
+
 ### Profile path (read-only for tooling)
 `C:\Users\kado\AppData\Local\ModOrganizer\Morrowind\profiles\Kado\modlist.txt`
 

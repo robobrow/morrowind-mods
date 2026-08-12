@@ -1,7 +1,0 @@
-Order`tPlugin`tTarget`tPath
-3	Patch for Purists.esm	trebonius artorius	C:\Games\Morrowind mods\Mods\Patch for Purists\Patch for Purists.esm
-22	Vanilla friendly wearables expansion.esm	trebonius artorius	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Vanilla friendly wearables expansion.esm
-22	Vanilla friendly wearables expansion.esm	rp_vivec_jeweller	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\Vanilla friendly wearables expansion.esm
-48	Wares_npcs.ESP	trebonius artorius	C:\Games\Morrowind mods\Mods\Wares Ultimate\Wares_npcs.ESP
-421	VFWE_merged_objects_fix.ESP	trebonius artorius	C:\Games\Morrowind mods\Mods\Vanilla friendly wearables expansion\VFWE_merged_objects_fix.ESP
-488	IO - Imperials.ESP	trebonius artorius	C:\Games\Morrowind mods\Mods\Interesting Outfits - Imperials\IO - Imperials.ESP

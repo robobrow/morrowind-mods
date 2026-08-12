@@ -1,3 +1,0 @@
-Moves the the Dagon Fel Sauna (exit)
-
-Load this after BoV.esm and SGotN

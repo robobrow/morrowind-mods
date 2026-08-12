@@ -1,14 +1,11 @@
-# Copilot note: When sorting this document, follow .cursorules first.
-# Order convention: TOP of this file = TOP of MO2 left panel (weak). BOTTOM = BOTTOM of MO2 (wins conflicts).
-# MO2 modlist.txt saves REVERSED — reverse all +/- mod lines when exporting to a MO2 restore backup.
-
-# === SECTION 1: CORE DATA, FOUNDATIONS & FIXES ===
-# Core resources and baseline fixes that other sections depend on; keep these early.
-+Tamriel_Data
+﻿+Tamriel_Data
 +OAAB_Data
 +OAAB_Data HD
++OAAB Full Upscale
++Sound_Data
 +SOV_Data
 +An Addendum to Tamrielic Lore Data
++AATL 2K-4K HD Textures
 +Morrowind Optimization Patch
 +Unofficial Morrowind Official Plugins Patched
 +Patch for Purists
@@ -18,8 +15,9 @@
 +Expeditious Exit
 +MGE XE UF
 +MGE XE - Distant Land Generation Texture Error Fix
-+Master Index Journalfix
 +Magicka Expanded
++Master Index Journalfix
++Magicka Regeneration Suite
 +Leech Effects for ME V3
 +Skills Module
 +Quest Skill Reward Fix
@@ -27,12 +25,10 @@
 +Reputation Fixes
 +Dubdilla Location Fix
 +Adamantium Ore Fix
++Propylon Passion Patch
 +Expansion Delay
 +Bloodmoon Rebalance
 +Tribunal Rebalance
-
-# === SECTION 2: WORLDSPACES & REGIONAL FOUNDATIONS ===
-# New lands/worldspace foundations (TR, PC, SHOTN, Solstheim); dependent content should sit below.
 +Tamriel Rebuilt
 +Interesting Outfits - Tamriel Rebuilt Guards
 +Tamriel Rebuilt - Wells - Cities
@@ -45,8 +41,9 @@
 +Orange Narsis - Shipal-Shin wall retexture
 +The Waterfall House - Orange
 +Project Cyrodiil
-+Project Cyrodiil Grass
+-Project Cyrodiil Grass
 +Interesting Outfits - Project Cyrodiil Guards
++Project Cyrodil - Anvil Faction Skiff
 +Interesting Outfits - Imperials
 +Skyrim Home Of The Nords
 +Windhelm - City of the Kings
@@ -57,6 +54,7 @@
 +SHOTN - Fully Voiced - Quest Voice Greetings Only
 +Solstheim - Tomb of the Snow Prince
 +The Stone Halls of Solstheim - Reforged
++Ayleid Remnants Redone
 +Return of the King - Karstaag Overhaul
 +Interesting Outfits - Solstheim
 +Solstheim Graphical Replacer
@@ -69,20 +67,18 @@
 +Raven Rock Trader
 +Solstheim Mage Tower Lite for TOTSP
 +TOTSP - Patch for Purists Patch for PfP 5.0.6
-+thirskexpandedv
-+Thirsk Expanded-TOTSP compatible
+-thirskexpandedv
+-Thirsk Expanded-TOTSP compatible
 +Frostmoth Repaired - TotSP
 +Frostmoth NPC Fixes (Stationary Guards and Zeno sells hammers)
 +Upscaled TotSP Textures
 +Various Patches for TOTSP
 +Tomb of the Snow Prince - PA and GitD Patch
-
-# === SECTION 3: FRAMEWORKS, CRAFTING, ECONOMY & AUDIO FOUNDATIONS ===
-# Core frameworks and global service mods; keep add-ons/bridges directly after their parent systems.
 +The Crafting Framework
 +Ashfall - A Camping Survival and Needs Mod
 +Realistic Repair
 +Ashfall Bushcrafting for Realistic Repair
++Hammer and Prongs - A Blacksmithing Mod
 +Carved wooden animals Ashfall integration
 +Gardening and Farming
 +More wells - an addon for Ashfall
@@ -93,11 +89,13 @@
 +Yurt Crafting
 +Poison Crafting
 +Alchemical Knowledge
-+Alchemical Knowledge 1.3 LuceLW Patch
++Lucewind - Alchemical Knowledge 1.3 Patch
++Alchemy Optimizer
 +Ingredients Rebalanced
 +(AshFall) Axe Additions
 +Adjustable Enchantment Capacity
 +Bigger Enchant Pools and Constant Effect
++Attack Types Matter - MWSE
 +Enchant Drain - MWSE
 +Enchantment Services Redone - ESR
 +MM - Cast-On-Swing Enchantments
@@ -113,12 +111,14 @@
 +Simple Sleep Cot for Wares
 +More Creature Merchants
 +TravelingMerchants_v23
-+Traveling Merchants 2.3 - Luce Edit
++Lucewind - Traveling Merchants 2.3
+-Beyond Vvardenfell - Tamrielic Wildlands
 +More Merchant Gold (Tamriel Rebuilt)
 +Adventurer Supplies
 +Buying Game
 +Give a Gift
 +Great Service
++Permanent Calm - Pacifist Option
 +Price Balance (TR)
 +AURA - A Sound Overhaul Mod
 +Enhanced Music Overhaul
@@ -126,23 +126,19 @@
 +Soule Sounds for Morrowind
 +Soule Sounds for Morrowind - Playlists
 +Soule Sounds - TR Playlists
-+Expanded Sounds - Vanila Sound Levels
-+Expanded Sounds
 +Character Sound Overhaul
 +Sea of Sound
 +Quest Voice Greetings
 +Minor patches and fixes - Tamriel Quest Voices
 +Ashlander Voices
 +Resdayn Sonorant Apparati - Instruments of Tamriel
-
-# === SECTION 4: QUESTS, COMPANIONS, TAVERNS & FOOD/BEVERAGE CONTENT ===
-# Narrative content plus tavern/food/beverage gameplay; keep patches and TR variants immediately after their bases.
 +Kill Command
 +OIIA Cat (Ethel) Follower
 +Companionable Cats - featuring Cait's models
-+Corgi Companion
 +Stripes the Cat
-+Cory - Dog Companion
++Corgi Companion
+-Cory - Dog Companion
++Kado Cory Script Fix (1A Companion)
 +The Guar Whisperer
 +The Imperial Dwemer Society
 +The Imperial Dwemer Society Refreshed
@@ -160,6 +156,8 @@
 +Velkyr's Unpaid Internship
 +Maggots and Graverobbers
 +Pilgrims in Peril
++Goldbrand Reforged - The Quest for Eltonbrand
+-The Hennigbrand
 +Uncharted Artifacts
 +Of Pillows and Peril
 +Selfishness of the Sea
@@ -168,10 +166,11 @@
 +Light a Candle - Project Cyrodiil
 +Magical Missions Recharged
 +Under Masser's Gaze
--Vivec's Memento   # [UNINSTALLED - Vivec_Maze_Door conflict with Library of Vivec Overhaul]
 +The Search for the White Wave
 +The Garden of Dreams
 +Actual Dwemer Puzzle Box
++Flora and Fauna Soggy Muffin Patch
++Kado Flora Fauna Anim Fix (Syanide)
 +Flora and Fauna - MWSE
 +Immersive Morrowind
 +Missing Dialogue Additions
@@ -183,8 +182,10 @@
 +Entertainers Expanded
 +Sea Dog Tavern
 +Bardic Inspiration
++Kado Bardic Entertainers Interop
 +Drunk in Morrowind (MWSE)
 +Vintage Morrowind - Alcoholic beverage mod
++The Lonely Lady - A Short Tamriel Rebuilt Romance Mod
 +Vintage Morrowind for Tamriel Rebuilt
 +It's Just Rum
 +Lit and Smoking Skooma Pipe
@@ -192,62 +193,60 @@
 +Skoomaesthesia
 +Easy Bakery Distillery and Winery
 +Secret Recipes from NPCs
++Taddeus' Foods of Tamriel fixed
++Booze for Purists fixed
 +Expanded Loot - Food and Dishes
 +From the Archives - Stuporstar's The Tea Mod
 +Tamriel Teas for Ashfall
 +Tea Merchants - an addon for Ashfall
 +Interop for Ashfall and Stuporstar's Tea Mod
 +Blue Kanet Tea
-
-# === SECTION 5: FLORA, FAUNA & ECOLOGY ===
-# World ecology layering; broad replacers first, then specialized overrides and behavior add-ons.
 +Blue Kanet Organic Integration
 +Bountiful Blue Kanet
-+Comberry Bush and Ingredient Replacer
-+Epic Plants
-+Epic Plants - Atlas BC Mushrooms Textures
++Landmarks
 +OAAB_Saplings
-+Remiros' Groundcover
-+Remiros Groundcover Textures Improvement
-+Vurt's Groundcover
+-Remiros' Groundcover
+-Remiros Groundcover Textures Improvement
+-Vurt's Groundcover
 +Flora Glow
-+Graphic Herbalism - MWSE and OpenMW Edition
-+Graphic Herbalism v1.04 Null Patch
 +Harvest Lights - MWSE Edition
 +Cave Rat Remastered (Mihail Creatures)
+-Goblins Remastered (4thUnknown creatures)
 +Creatures and Critters
 +OAAB Winged Twilight Ari-Ari - Ruffin Vangarr version 2.3
++Tamriel Water Life
 +Glowing Atronachs 1.01
 +Silt Striders in the Wild
 +Crabs Diversity
 +Fireflies
 +Glowbugs Automated
-+Nocturnal Moths
 +Mistify
++Nocturnal Moths
 +Peaceful fish and Cephalopod
 +Petting the Scribs n' Shalks
 +Skylamps
 +Somewhat Passive Healthy Wildlife (TD)
-
-# === SECTION 6: UI, HUD & PLAYER UX ===
-# UI/HUD and interaction utilities; pluginless visuals can stay grouped here without worldspace impact.
 +Calendar
 +Better Dialogue Font
 +Vanilla Style HD Icons for Attributes and Skills
 +MWSE Scroll Icons
-+VFWE_key_vivec_jeweller_Definition_Fix
-+VFWE_MD_Magekey_Definition_Fix
++Kado VFWE Key Definitions (before Merge)
 +Vanilla friendly wearables expansion
++Kado VFWE MD Magekey Definition Jeweller Definition Merged Objects Fix
+-VFWE_MD_Magekey_Definition_Fix
+-VFWE_key_vivec_jeweller_Definition_Fix
 +Left Gloves User Interface
 +Ownership indicator - Red Hand from Oblivion
 +Antiscamp's Cursor
 +Faithful HD Cursors (1080p)
 +Simple Progress Bars
 +Slim Stats
-+Safebox's Compass
+-Safebox's Compass
+-Kado Safebox Compass Fix
 +MWSE Clock Block
 +Seph's Library
 +Seph's HUD Customizer
++Hygiene HUD Bars
 +Tooltips Complete
 +Selection Details
 +UI Expansion
@@ -263,9 +262,6 @@
 +Perfect Placement
 +Seph's Inventory Decorator
 +Seph's Inventory Decorator 1.2.0 CE Enchant Patch
-
-# === SECTION 7: GAMEPLAY SYSTEMS, IMMERSION & UTILITIES ===
-# Mixed mechanics and immersion utilities; keep patch packs below the systems they adjust.
 +MWSE Config
 +Skip to Main Menu
 +Abot Gameplay tweaks w Close Inspection
@@ -277,14 +273,15 @@
 +Fix those bastard rope fences
 +Map and Compass
 +Map and Compass - Morrowind Road Map
++Detect Map Icons
 +Real Signposts
 +Roadmarkers by ddfields
 +Andromedas Fast Travel
++Kado Andromeda Fast Travel Fix
 +Moving Minecarts
 +Been There Done That
-+SHUT THE FUCK UP CALVUS
-+Shut the Fuck Up Cliff Racers
 +Combat Enhanced - MWSE Edition
++Real Time Blocking
 +Dubaua Enhanced Critical
 +Nimble Armor
 +Stealth Improved
@@ -296,28 +293,31 @@
 +Where's Your Uniform
 +Just Drop It
 +Update AI Faster (MWSE)
++Dynamic FPS Optimization
 +On the Cusp - A Birthsign Mod
 +Written in the Stars - A Birthsign Mod
 +MWSE-Lua NPC Birthsigns
-+Hircine's Ring Prevents Nightly Werewolf Transformations
-+Skeleton Key Unlocks Slave Bracers
-+Actually Unlimited Skeleton Key
-+Locket of Jiub
-+Light of Earendil's Star
 +Expansions Integrated
-+Remastered Rebalance Redux - Races Birthsigns Spell Effects Potions Economy Thief Experience and more
 +Less Lame Leveled Spawns
-+Leveled Filled Soul Gems
-+Magnificent Soul Gems
-+Perry's Odd Barrel (Essential Items)
-+Secret Master apparatus restored
-+Tools of the Secret Master
-+The Key Mod
-+Dwemer RPG
++Remastered Rebalance Redux
 +OAAB Classes
 +OAAB Creature Loot
 +OAAB Pomegranates
 +OAAB Scroll Qualities
++Leveled Filled Soul Gems
++Magnificent Soul Gems
++Secret Master apparatus restored
++Tools of the Secret Master
++Skeleton Key Unlocks Slave Bracers
++Actually Unlimited Skeleton Key
++The Key Mod
++Hircine's Ring Prevents Nightly Werewolf Transformations
++Locket of Jiub
++Light of Earendil's Star
++Perry's Odd Barrel (Essential Items)
++StriderBurialSimplified
++The Vampire's Parasol - Prevents Sun Damage
++Dwemer RPG
 +Luxurious Luminescence
 +Light Decay
 +Borrowed Time
@@ -327,61 +327,60 @@
 +Holidays Across Tamriel - Morrowind Mainland
 +Improved Temple Experience
 +Talking Matters Remastered (Speechcraft Overhaul)
++Kado Talking Matters CharGen Guard
 +SmoothTalker - Speechcraft and Persuasion overhaul
 +Daily Training
 +Easy Escort
-+StriderBurialSimplified
 +Simple Service Refusals BEGONE
-+Wading in Water MW
-+The Vampire's Parasol - Prevents Sun Damage
++Casino Gambling - MWSE
++Kado CS FairKey Stub (Twin Lamps Camonna Tong)
++Chess Mod
++Game of Three Cups
++Nine-holes
++Collectable Dwemer Cards
++Shut the Fuck Up Cliff Racers
++The Counting Plume - Cliffracer Counter
++SHUT THE FUCK UP CALVUS
++Gull Racer
 +mwse Containers
 +MWSE Containers Extended
 +Trays Itemized MWSE
 +MOMW Patches
-+TES Construction Set fixed _ Morrowind Steam GOTY - GOG - Bethesda.net _ English - French (TESCS)
-
-# === SECTION 7A: MINI-GAMES & SOCIAL PLAY MODS ===
-# Standalone game systems and betting interactions; keep together for easy conflict review with tavern/location edits.
-+Casino Gambling - MWSE
-+Chess Mod
-+Game of Three Cups
-+Nine-holes
-
-# === SECTION 8: ANIMATION & CORE MESH ===
-# Animation system layering & core mesh replacers.
++Wading in Water MW
+-TES Construction Set fixed _ Morrowind Steam GOTY - GOG - Bethesda.net _ English - French (TESCS)
 +Animation Compilation
 +Simply Walking (Remastered)
 +ReAnimations v1 first person - Vanilla Morrowind
-+ReAnimation v2 Patch
 +Modernized 1st Person Experience (MWSE)
 +Sneak Beneath - a Stand Alone add-on for Modernized 1st Person Experience (MWSE)
 +Sit Rest and Heal (Real Time Resting)
++Pass the Time
 +Silt Strider Claw Animation Fix
-
-# === SECTION 9: SETTLEMENTS, CITIES & REGION-SPECIFIC LOCATION STACKS ===
-# Location stacks by area; for each area, place base overhaul first and area patches immediately after.
 +BoV
-+BoV_addon
++Kado BoV Windy Banner Texture Fix
++Baths of Project Cyrodiil BoV
++Baths of Skyrim Home of the Nords BoV
 +PTR Tapestries and EEC assets on Vvardenfell
-+RR Mod Series - Holamayan Monastery Replacer
+-RR Mod Series - Holamayan Monastery Replacer
 +Vivec Docks
-+Bustling Vivec
-+BCOM Patches - Bustling Vivec
 +Concept Art Palace - Simplified Patch (RandomPal)
 +Vivec Canal Lanterns
 +Secrets of the Crystal City
 +Library of Vivec Overhaul
 +Web of Mephala Morag Tong Headquarters
-+Morag Tong Redux
++Witness Structure - The Seawall of Vivec
 +Vivec Lighthouse
 +Vivec Lighthouse Keeper - Questline
 +Vivec Cottage
++Kado Clean Vivec Cottage Longboat Hide (FTG)
 +Vivec's Ash Mask
 +Lively Black Shalk Cornerclub
 +Skywind Concept Art Arena
 +Lore Accurate Arena
 +Roaring Arena - Betting and Bloodletting
 +Roaring Arena - Fewer Spectators (Crash Fix)
++Roaring Arena - Crash Fix
++Kado Roaring Arena Crash Mitigations (GVEA)
 +Lore Accurate Arena with Skywind Arena Open
 +Missing Assets Hotfix
 +Player Bonus Hotfix (Only needed for MWSE)
@@ -394,9 +393,11 @@
 +TR Newspapers on Vvardenfell
 +The Waters of His Glory
 +Passage of Prayers - High Fane Corridor Overhaul
-+Baar Dau - Ministry of Truth
 +Meteorite Ministry
++Baar Dau - Ministry of Truth
 +Meteorite Ministry - Baar Dau Ministry patch
++Bustling Vivec
++Kado Bustling Vivec Palace Zealot Trim
 +Ebonheart Underworks
 +The Ebonheart Lighthouse
 +Barristers Guild - Old Ebonheart Questline
@@ -407,22 +408,25 @@
 +Rise of House Telvanni v1_52
 +Rise of House Telvanni - 2.0
 +ROHT - Flask mesh update 2015
-+Sadrith Mora - Seat of Power of House Telvanni
-+Sadrith Mora - OAAB Market
-+Sadrith Mora Market Mushroom
-+OAAB Shipwrecks
-+Shipyards of Vvardenfell (Sadrith Mora - Seyda Neen - Gnaar Mok)
-+SNDLS Shipyards of Vvardenfell v1.6.8 patch
-+Telvanni Lighthouse in Sadrith Mora
-+Telvanni Sea Beacons
+-Sadrith Mora - Seat of Power of House Telvanni
+-Sadrith Mora - OAAB Market
+-Sadrith Mora Market Mushroom
 +Telvanni Council Hall Enhanced
-+Of Melodies and Moonlight - A Sadrith Mora Artist
-+Of Murk and Mussels - A Sadrith Mora Trader
-+Of Musk and Mer - A Sadrith Mora Tale
 +The Merchants of Sadrith Mora
-+Tel Aruhn Chronicles
-+Tel Aruhn Chronicles - Purist Edition (ESP Replacer)
-+Tel Aruhn Chronicles - Grass Patch
++Telvanni Lighthouse in Sadrith Mora
+-Of Musk and Mer - A Sadrith Mora Tale
+-Of Murk and Mussels - A Sadrith Mora Trader
+-Of Melodies and Moonlight - A Sadrith Mora Artist
++Shipyards of Vvardenfell (Sadrith Mora - Seyda Neen - Gnaar Mok)
++Wolverine Hall Overhaul Overhauled Overhauled Again
+-The Wolverine Hall
++OAAB Shipwrecks
++Telvanni Beacon Mushroom Caps
+-SoP GITD Detatched Patch
+-Telvanni Sea Beacons
+-Tel Aruhn Chronicles
+-Tel Aruhn Chronicles - Purist Edition (ESP Replacer)
+-Tel Aruhn Chronicles - Grass Patch
 +Tel Branora Expansion
 +Expansion de Tel Branora
 +Tel Branora - Domain of the Mad Mistress
@@ -433,24 +437,24 @@
 +4. Tales of Tel Branora and Kumarahaz Patch
 +RR Mod Series - Telvanni Lighthouse Tel Branora
 +OAAB Tel Mora
-+lgnpc_tel_mora_
 +Tel Mawia
++lgnpc_tel_mora_
 +Tel Morgana
-+Mora Uvirith Dark
-+Mora Uvirith Dark - Creature Spawn Remover
 +Telvanni Magister Robes
 +Telvanni Magister Robes Patch for OAAB Tel Mora
 +Magical lights for Telvanni
-+Telvanni Beacon Mushroom Caps
++The Law of House Telvanni
 +Bell Towers of Vvardenfell - Dunmer Bell Sound Patch
 +Fortified Bal Isra
 +Fortified Bal Isra - patch
 +lgnpc_indarys_
-+House Redoran Redux
+-House Redoran Redux
 +Marandus Stronghold Bridge
 +Ald Gash - a Redoran Lighthouse
 +Immersive Ashlands and Red Mountain
++The Devils Tower
 +Vurt's Northern Ashlands Overhaul
+-Markgran Forest (Maar Gan Forest)
 +Another Markgran Forest
 +Valley of the Wind Overhaul
 +Valley of the Wind Atmospheric Enhancements
@@ -472,11 +476,13 @@
 +We will go to mount Assarnibibi
 +The Ashlanders
 +KS_Julan_Ashlander_Companion_3.0_beta
-+Julan Ashlander Companion BCOM Patches
++Julan Ashlander Companion v3.0 Patches
+-Julan BCOM TOTSP patch
 +Julan Ashlander Companion TR Patch
++Interesting Outfits - Kinsmer
 +Interesting Outfits - Ashlanders
 +Interesting Outfits - Cultists - Dark Brotherhood mods - Compatibility Version
-+Brother Juniper's Ashlander Traders Remastered - Rocky West Gash by Lucevar
++Lucewind - Brother Juniper's Ashlander Traders Remastered - Rocky West Gash
 +Tales from the Ashlands - The Great Hive Baan Binif
 +Mamaea Awakened
 +Lightweight Concept Art Gnisis
@@ -487,14 +493,17 @@
 +Properly cluttered Ald Velothi
 +Of Eggs and Dwarves - Gnisis Eggmine and Bethamez Overhaul
 +Ethereal Magic in Gnisis
-+Vurt's Groundcover fix for Gnisis by Frankstahl
-+The Mountain of Fear
+-Vurt's Groundcover fix for Gnisis by Frankstahl
++The Mountain of Fear Simplified
 +Ashir-Dan Overhaul
 +Alternate Khuul
 +Cool Khuul Docks
 +Khuul - Reluva Lleran's Shack
 +lgnpc_khuul_
 +OAAB Seyda Neen - Damp Little Squat
++SNDLS Shipyards of Vvardenfell v1.6.8 patch
++SNDLS Idle Calm Patch
++Kado Arrille Trapdoor Flicker Fix
 +Clayby's Cream Cheese and Cherry Cake
 +Compatibility Patches for OOAB Seyda Neen
 +Seyda Neen Player Home 418
@@ -502,39 +511,49 @@
 +Swamp Stump Sanctuaries
 +Weird Science
 +Fives toes guild
++FTG_Pants_VanillaBodyFix
++Kado FTG Velvet Hand Pants Agt Crash Fix
++Kado FTG Seyda Neen Extra Longboat Removal
 +Hla Oad
 +AFFresh
-+FTG_Pants_VanillaBodyFix
 +AFFresh - NM Hla Oad Patch
 +lgnpc_seyda_neen_
 +Utseeva's Dagon Fel - Mages Guild
-+Dagon Fel Mages Adventures - Re-Cleaned
 +Dagon Fel - Mages Adventures
++Dagon Fel Mages Adventures - Re-Cleaned
 +The Scholar of Dagon Fel
 +Dagon Fel - Barber Shop
 +Ashfront - Sheogorad
++OAAB Dwemer Pavements
 +Sheogorad GOTN (RandomPal Version)
 +SGotN OAAB Roots Rock Alias Fix
 +Azuras Coast Redone
-+Marbled Zafirbel Bay
-+Marbled Zafirbel Bay - Update
-+Baram Ancestral Tomb
-+Marbled Zafirbel Bay _ Darkstone Variant
-+Baram Ancestral Tomb - Marbled Zafirbel Bay Compatibility Patch
+-Marbled Zafirbel Bay
+-Marbled Zafirbel Bay - Update
+-Marbled Zafirbel Bay _ Darkstone Variant
++Tombs of Zafirbel Bay
++Zafirbel Beacons
+-Marbled Zafirbel Bay Compatibility Patch
 +Bell Towers of Vvardenfell - Gnar Mok Bell Patch
 +Concept Art Molag Amur Region - The Great Scathes
 +Ascadia Land of Pilgrimage 1.1.1 (No Main Gate)
-+Arano Plantation Windmill
+-Ascadia Land Of Pilgrimage 1.1.1 Luce Edit
+-Ascadia Land Of Pilgrimage 1.1.1 Luce Compatibility Edit
 +Concept Arts plantations
++Arano Plantation Windmill
 +Minor Plantations Redone
 +OAAB Pelagiad Interior Overhaul
 +Provincial Bath Shoppe
 +Provincial Bath Shoppe - Of Perfumes and Parvenues
++Arkayn Rites
 +The Soggy Muffin
-+Flora and Fauna Soggy Muffin Patch
++Muffinwind Rebaked
++Kado Muffinwind Vedam Script Fix (Soggy Muffin)
++Kado Distant Land Static Texture Fixes
 +St Meris' Rest
 +White Suran 2 - MD Edition
 +Suran Placement Fixes - White Suran Edition
++Kado Suran Fix Oran Wall Clean (White Suran)
 +Greymarch Dawn - Whispers of Jyggalag (w White Suran + Glass Glowset Patch)
 +A Flowery Bench in Suran
 +Stylish Suran Bridge
@@ -543,6 +562,9 @@
 +Suran - Oran Manor Gardens - White Suran Patch
 +Snug Suran - Oran Manor Upgrade
 +Suran - The Pearl of the Ascadian Isles
+-Kado Suran Pearl Keep Hide Waterfalls
+-Kado Suran Waterfalls Keep Hide Pearl Corners
+-Kado Suran Pearl Keep One Dock Waterfall
 +Hanging Gardens of Suran
 +Botanical Haven - Suran Apothecary Redux
 +The Scent of Suspicion
@@ -550,29 +572,66 @@
 +Vaba-Amus Companion Character
 +Where Merchants Flea
 +Atmospheric Delights 2.0
-+Atmospheric Delights Patch - White Suran
+-Atmospheric Delights Patch - White Suran
++Kado Desele Wall Fix (Atmospheric Delights White Suran PfP)
 +Suran Bridge (White Suran) from Ascadia Land of Pilgrimage
 +Temple Master
 +lgnpc_suran_
 +Astrology Shrines
++Shrine Restore Health Option - Fixed
 +Vvardenfell Ablutions - A Bathing Mod
-+Odai - Lifeblood of Balmora
-+Bell Towers of Vvardenfell - Balmora Bell Patch
-+OLOB Patch Project - Luce Edition
-+OLOB Patch Project - Patch Collection
++Vvardenfell Ablutions rhjelte edit
++Vvardenfell Ablutions Storm Atronach Edit
++Kado Ablutions Init + Permanent Calm Guard
+-Balmora - The City of Contrasts
+-Brevur of Balmora - Finally Some Good Statue Mod
+-Izi cities - Balmora
+-Shabby Balmora Labor Town
+-Balmora - hater8
+-Balmora Rooftop Apartments for Nwahs and Mushrooms Team
+-Dallara Balmora
+-Odai - Lifeblood of Balmora (OLOB)
++Kado Lucewind Assets (Izi Shabby hater8 Dallara Contrasts Brevur)
++Balmora - Even Seedier Eight Plates
++Vvardenfell Ablutions Eight Plates Patch
++Balmora - OAAB Livelier Lucky Lockup
++Balmora - Stoneflower Trading Post
++Balmora - Atmospheric South Wall Cornerclub
++Balmora - Dura gra-Bol's House Reclaimed - And the Grab-All Gang
++Balmora - Gravemarket
++Balmirak
+-Kado Balmirak Land Fix (OLOB)
+-Balmirak 3 Remiros
++Lucewind - Balmora
++Kado Lucewind GG Well Platform Delete
++Kado Lucewind Balmirak (-4_-3) Delete
++Kado Lucewind Balmirak (-4_-2) West Delete
++Kado Balmirak (-3_-2) Edge Delete
++Lucewind - Balmora Docks
++Lucewind - Balmora Merchants Addon No OLOB
++Lucewind - Balmora Egg Merchant Addon No OLOB
 +Forgotten Wastes
 +Balmora Guilds Expanded
-+OLOB Patches
-+Balmora Gravemarket
-+Balmora Bathhouse - Revisited
-+Believably better Caius Cosades home. More storage containers. Vanilla friendly
-+Balmora Boat Service
-+Gildergreen of Balmora
-+Exquisite clothing merchant in Balmora and Higher enchantability gear
+-Balmora - Waterworks
+-Gildergreen of Balmora
+-Kado Gildergreen Pathgrid Fix (Lucewind)
+-Kado Gildergreen Pathgrid Fix (OLOB)
++Kado Gildergreen Tree Only
 +Moriel Balmora Apartment
-+Vvardenfell Ablutions Eight Plates Patch
-+The Counting Plume - Cliffracer Counter
-+Dune Balmora
++Balmora - Bathhouse - Revisited
++Kado Bathhouse Clean (No Dirty Cells)
++Kado Bathhouse Lucewind Exterior Fix
+-Welcome to McDagoth's
++Balmora -Exquisite clothing merchant - higher enchantability gear
++Believably better Caius Cosades home. More storage containers. Vanilla friendly
++Bell Towers of Vvardenfell - Balmora Bell Patch
+-Odai - Lifeblood of Balmora Patches (OLOB) - Zzarcon
+-Lucewind - Odai - Lifeblood of Balmora (OLOB)
+-Lucewind - Odai - Lifeblood of Balmora (OLOB Patch Project - Luce Patch Collection)
+-Odai - Lifeblood of Balmora (OLOB) - Official Patches
+-Odai - Balmora Boat Service
+-OAAB Odai Plateau
+-Odai Plateau Hotfix - OLOB Patch
 +Immersive Mournhold
 +Tribunal Facelift
 +Almalexia's Chamber Overhaul
@@ -585,10 +644,11 @@
 +OAAB Better Caldera Interiors
 +Heleran Tomb Replacer - a tomb under Nedhelas House in Caldera
 +Caldera
-+Caldera - LuceLW Compatibility Edition
++Lucewind - Caldera - Compatibility Edition
 +Caldera Palisade
 +Caldera Mages Guild Expanded
 +Caldera Governors Manor Redone
++Kado Caldera Helvi Chest Fix (Governors Manor)
 +Caldera Legion Barracks - check for compatibility
 +BCOM Rocky West Gash
 +Luminous lanes of the West Gash
@@ -614,26 +674,25 @@
 +Molag Mar Waistworks Shop
 +Sload and Slavers Upscaled Textures
 +Sload and Slavers Ruined Molag Mar Patch
++Kado Suran Stacked NPC Hide (VFW Expansion + Sload)
 +Sloadic Transports
 +Sloadic Dialogue
 +Sloadic Transports Upscaled
 +lgnpc_secret_masters_
 +LGNPC - Patch
-+Tel Fyr - A Village in Mourning - PHC
-+Shroomdoliers and a Fishrooman
-+Tel Fyr Compatibility Patch
-+Corprusarium - Sorrow Heart of Tel Fyr
+-Tel Fyr - A Village in Mourning - PHC
+-Shroomdoliers and a Fishrooman
+-Tel Fyr Compatibility Patch
+-Corprusarium - Sorrow Heart of Tel Fyr
 +The Mananaut's Message
 +Sorrow Heart of Tel Fyr & Doors of Oblivion 1.4 patch
-+Sorrow Heart of Tel Fyr & Uviriths Legacy 3.53 Patch
 +Beware the Sixth House (Sixth House Overhaul)
 +OAAB - Foyada Mamaea
-+Kogoruhn Expanded
 +Joinable Sixth House - So to Speak
++Kogoruhn - Extinct City of Ash and Sulfur
 +Sixth House Smugglers
 +Sixth House Pirates
 +Solthas Sixth House Amulet
-+The Tribe Unmourned
 +Memento Mori
 +Akulakhan City
 +Relic Hunter
@@ -648,10 +707,9 @@
 +Tamriel Rebuilt Introduction Quest - Help a Khajiit reach the City of Good People
 +Patch - Vennin's Addamasartus Overhaul and 1John418 Help a Khajiit reach the City of Good People
 +PTR Weapons and Armor on Vvardenfell
-
-# === SECTION 10: PLAYER HOMES & STRONGHOLDS ===
-# Player homes/strongholds; compatibility add-ons should load after the home they target.
-+Magical Mainland Homes v3.0
+-Property in Town
++Magical Mainland Homes
++Kado Narsis Chest Wares Fix (Magical Mainland Homes)
 +The Talanian Estate
 +Lakeside Manor - Ascadian Isles player home
 +Nerevar's Pocket Sanctuary
@@ -663,11 +721,8 @@
 +Tamriel Rebuilt Bal Foyen House for Sale
 +Tamriel Rebuilt Ald Iuval Small Home
 +Bal Foyen Seaside Home
-+Welcome to McDagoth's
 +The Banshee - Player home - New dock and Boat travel from Gnisis
 +Pillow Mage Manor
-+Balmirak
-+Balmirak 3 Remiros
 +ST_Upholstery_Standalone
 +Iceholme Retreat
 +Helnim Housepod
@@ -685,13 +740,15 @@
 +Building up Uvirith's Legacy
 +The Archmagister's Abode
 +Uvirith's Legacy Secret Lab QoL
-
-# === SECTION 12: VISUALS, BODY/GEAR, MESH/TEXTURE OVERRIDES & SHADERS ===
-# Visual overwrite stack for this profile (mixed legacy order preserved); move entries only when conflict-tested.
+-Uvirith's Legacy - Tamriel Rebuilt 24.12 Add-on
++Sorrow Heart of Tel Fyr & Uviriths Legacy 3.53 Patch
++Mora Uvirith Dark
++Mora Uvirith Dark - Creature Spawn Remover
 +Skeleton Key Replacer
-+Azura Star HD
-+Better Bodies ZW
+-Better Bodies ZW
++Better Bodies 3.2 (Better Beasts)
 +Better Bodies 3.0 Pluginless
+-Kado BB Pluginless Body Retarget (3.2 ESP)
 +Beast Overhaul (TR compatible)
 +BB Textures and Meshes
 +HD Heads - A Female Face and Hair Replacer
@@ -700,6 +757,7 @@
 +Complete Armor Joints
 +CompleteArmorJointsAdditions
 +Better Bodies for Tamriel Data
++Better Elven Bodies TR
 +Vash Trenchcoat by Junkmail
 +SnowPrinceArmorReduxBMA
 +SM Dress Gown Set
@@ -713,34 +771,36 @@
 +Masked Helmets Blight Resist
 +Blank Uniques
 +Khajiiti Nightshade Garb
-+Everything Must Glow - OMI Daedrics
 +Indoril Glass Armor
-+Everything Must Glow - Indoril Glass Armor
-+Daedric Weapon Enhancer
+-Daedric Weapon Enhancer
 +Divine Eater Redux
 +Divine Dreugh Redux
 +Diverse Khajiit - New and Improved
++Kawaiijiit - A Khajiit Encutification Mod
 +Royal Barenziah
-
-# Character equipment/body/head replacer stack
 +Better Robes
 +Better Robes - Updated Tamriel Rebuilt Patch
++Kado Better Robes Chest-Only (BodyPart CTD Fix)
 +Mage Robes
-+RR - Robe Overhaul
+-RR - Robe Overhaul
 +Better Clothes Complete
 +Better Clothes Bodypart Race Fix
-+Vurt's Better Clothes Retexture
++Kado BC Pants Groin-Only (BodyPart CTD Fix)
++Kado Gravius Pants Full Biped Restore
++Kado Post-Merge Clothing Graft Strip (BodyPart CTD Fix)
++Static's Ashlander Turbans and Robes
 +Better Clothes Complete Upscaled
++Vurt's Better Clothes Retexture
 +Better Steel Armor HD
 +Better Morag Tong Armor
 +Better Clothes - Robin's fixes
 +BetterClothesMissingHandsFix
++Azura Star HD
 +Bitter Coast Scum Replacer
 +Animated Ectoplasm and Daedra's Heart
 +Necromancer's Amulet Replacer
-
-# Books and manuscripts (Arukinn -> Book Jackets -> Melchior)
 +Last Voyage of the Deep Sea Mariner book
++The Complete Lusty Argonian Maid
 +Morrowind Book Edits
 +Daggerfall Book Collection
 +Better Readable Beauty Font
@@ -750,29 +810,33 @@
 +Melchior's Magnificent Manuscripts
 +Stav's Stuff - Booksets
 +The Three Seasons of Morrowind - A Children's Book
-
-# Core atlas/mesh foundations and downstream replacers
 +Intelligent Textures
++Graphic Herbalism - MWSE and OpenMW Edition
++Graphic Herbalism v1.04 Null Patch
 +Project Atlas
 +Project Atlas - Graphic Herbalism Patch
++Epic Plants
++Epic Plants - Atlas BC Mushrooms Textures
++Project Atlas - Smooth BC Mushrooms Patch
++Epic Plants - Julan Patch
 +Eternal Shine
++Glowing Flames
 +Decorative Candles
 +I Lava Good Mesh Replacer
 +RR - Better Redoran Architecture
 +RR - Better Crystals 1.0
-+Better Meshes plus Optimization
-+Properly Smoothed Meshes
 +RR Mod Series - Better Meshes
++Properly Smoothed Meshes
++Better Meshes plus Optimization
 +Correct UV Rocks
 +Correct Meshes
++Various Corrected Meshes
++Daemacht's Various Improved Meshes
++Improved Tribunal shrine meshes
++Clothing Ground Mesh Fix
 +Morrowind Crafting 3.1a Full (TR Edition)
++Kado Galdalior TR ID Fix (Morrowind Crafting)
 +Morrowind Crafting Houses 1.1
-+Weapon Sheathing
-+Weapon Sheathing Fix
-
-# === SECTION 13: LEGACY BLOCK (MIXED, ORDER PRESERVED) ===
-# Historical tail retained in-place by request; use sublabels for navigation, not forced reordering.
-# Note: legacy sublabels are intentionally non-sequential in-file.
 +True Lights and Darkness - Necro Edit
 +True Lights and Darkness
 +L.O.L. (Less Orange Lights)
@@ -781,9 +845,11 @@
 +The Midnight Oil - Lighting Overhaul
 +Let There Be Darkness - Lua Lighting Overhaul
 +Let There Be Darkness Config
-+Dunmer Lanterns Replacer
 +Project Atlas - ILFAS Patch
 +Improved Lights for All Shaders
++Dunmer Lanterns Replacer
++Stained Glass Signs - Desaturated
++Dunmer Lanterns Replacer Vivec Canal Lanterns PATCH
 +Project Atlas - GiTD Patch
 +Directional Sunrays for Glow in the Dahrk
 +Glow in the Dahrk - Normal and Specular Maps
@@ -793,24 +859,22 @@
 +Enhanced Aetherius Skye
 +Aetherius Desaturated and Lowered
 +Window to Aetherius
-
-# === SECTION 13A: SHADERS & WATER FX ===
 +Wonders of Water
 +Landscape Waterfalls MW
 +LWMW Seamless Patch
 +Better Waterfalls
 +Waterfalls Tweaks
++Expanded Sounds
++Expanded Sounds - Vanila Sound Levels
 +Xerlut Shaders
 +Ultra Bloom
 +Underwater Effects Vurt (Bluer Horizon)
 +MGE XE Shader Pack
-+STEP Shaders Compilation 1.2
+-STEP Shaders Compilation 1.2
 +Krokantor's Enhanced Water Shader (Green Blue) Updated
 +Here comes the sun... glare
 +Heat Haze - A MGE XE Shader Mod
 +Heat Haze v1.1 Null Patch
-
-# === SECTION 13C: VISUAL OVERRIDES ===
 +SaintJ's Dunmer Stronghold Replacer - Parallax - PBR
 +SaintJ's Tapestry Replacer - Parallax
 +One True Faith - Saints and Frescoes Retexture
@@ -822,6 +886,21 @@
 +CrownOfUrshilakuUndecoratedUniform
 +Imperial Dragon Scale fix
 +Glass Glowset (Definitive - check for the grey error)
++Glowing_Daedric_Armor
++Glowing Daedric Weapons w Tanto Fix
++Stuffed Repair - Glass Glowset Patch (check if compatible w Hammer and Prongs)
++More Glowing Mods
++Everything Must Glow - Indoril Glass Armor
++Everything Must Glow - OMI Daedrics
++Improved Shield Meshes
++ABO_dbs
++Weapon Sheathing
++Weapon Sheathing Fix
++Improved Weapon Mesh Compilation
++Psy IMI -Uniques
++Tamriel Rebuilt Muckleech High Quality Mesh and Fixes
++Improved Weapon Meshes and Weapon Sheathing - Bow Position Edit Patches
++PikachunoTMs Artifact Mesh Improvements ADDEN
 +Imperfect Head HD
 +Ring of Surroundings - 100 Chameleon
 +Daedric 6th House Chalk
@@ -833,11 +912,10 @@
 +Interesting Urns
 +Max' Glow (Enchanted glow retexture)
 +Elemental Effects Retexture
-
-# Architecture/overhaul chain (base -> atlas update -> MVR + addons)
-+Elegant Hlaalu
-+Elegant Hlaalu Updates for Project Atlas
 +Vurt's Morrowind Visual Resurgence
+-Elegant Hlaalu
+-Elegant Hlaalu Updates for Project Atlas
++Dune Balmora
 +MVR - Vurts OAAB Retexture
 +MVR - Vurt VFX Patch
 +Ashlander Bugs Carapaces Retexture - Aestetika of Vvardenfell
@@ -851,53 +929,55 @@
 +Overlooked Meshes Replacer
 +Pherims Detailed Correct UV Rocks
 +MOAR Mesh Replacers
++Pikas Miscellaneous Mods - fixed unused meshes
 +Dwemer Mesh Improvement
 +RR - Better Crates and Barrels V1.1
 +RR - Better Skulls and Bones
-+Glowing Flames
 +Miscellaneous Patches
-
-# === SECTION 13B: DAEDRIC QUEST ARC ===
-# Daedric / Oblivion quest arc (keep together; base -> patch -> addons)
 +Whispers of Hermaeus Mora or Forgotten Depths of Ald Redaynia
 +The Doors of Oblivion
 +The Doors of Oblivion 1.4 Patch
 +The Doors of Oblivion 1.4 Extras and Fixes
++The Doors of Oblivion - Mesh Fixes
 +The Doors of Oblivion Full Upscale
 +The Doors of Oblivion Patches - Ashfall & Summoning
 +DoO + Rev Ashfall Conflict Resolver
++The Doors of Oblivion More Patches
++Doors of Oblivion - Caprice Upscale and Extras
++DoO Upscale - Extras
 +The Devil's Doorstep
 +The Dream is the Door
 +Daedric Shrine Overhaul FULL
+-Nibby's Fixes - Wishmaster Compatibility Patch
 +Wishmaster - A Clavicus Vile Daedric Questline
-+Nibby's Fixes - Wishmaster Compatibility Patch
 +The Sanguine Rose
 +Tribunal Temple Redux
 +Lucid Disturbing Dreams
+-Moon Sugar Madness
++Kado Moon Sugar Balmora Arrival Fix
++Talos Cult Conspiracy
 +Morrowind Extended Cut
++Morag Tong Redux
 +Mod patches and fixes Compendium
-
-# === SECTION 13E: LOOT & ECONOMY ===
 +Shinies
 +Lucky Loot
 +Hidden Sea Loot
 +Hidden Grotto Loot
++DRIP - Dynamic Randomised Item Properties
++Kado DRIP Price Multiplier
 +Lustrous Pearls
 +LPFR_Marbles_Resource
 +Marbles of Morrowind
-+Collectable Dwemer Cards
 +Furniture Catalogue
 +CREEPING - A Very Simple Underhaul that gives him more gold
 +Morrowind Trading Cards
 +Morrowind Trading Cards - MC Patch
 +What Rings You Got - Leveled List Version
-
-# === SECTION 13G: AMBIENCE & VISUAL ECOSYSTEMS ===
 +Emma's Playable Children - Patched
 +Patch for RP's edition of CoM
++Children of Morrowind 2.0 (Original - assets only)
 +Children of Morrowind for BCoM and TOTSP Patch (RandomPal)
 +Children of Morrowind Improved Audio Patch
-+Children of Morrowind 2.0 (Original - assets only)
 +Beast Race Upscale For Emmas Children Of Morrowind
 +Snowy Holly Bushes_Patch
 +Vanilla-friendly West Gash Tree Replacer
@@ -908,13 +988,20 @@
 +Vurt's Bitter Coast Trees II
 +Vurt's Animated BC Trees
 +Vurt's Animated Ascadian Isles Trees
-+Vurt's Groundcover Land Textures
+-Vurt's Groundcover Land Textures
 +Remiros' Ascadian Isles Trees 2
 +Graht Morrowind Swamp Trees
-+Project Atlas - Smooth BC Mushrooms Patch
-+Epic Plants - Julan Patch
-+Landmarks
-
-# === SECTION 13H: STAGING / IN-FLUX ===
+-Vvardenfell Animated Main Menu
+-Tales and Tallows - Pelagiad's Night (Halloween Mod)
+-md_boo_1.1
+-Headless Horseman (Halloween Mod)
+-The Tamriel Rebuilt Christmas Special
+-Gluhwein 2022 - Seyda Neen
+-Saturalia Postcards - A Seasonal Errand
+-SNDLS Gluhwein 2022 Patch
+-The Bauglette Palette for MGE XE
+-MGE XE Watercolor Shader
+-Enhanced Water Shader for MGE XE
+-Improved Water Shader for MGE 3.8 (v.06a w Waves)
+-Improved Water Shader for MGE 3_8
 +Subtle Animated Menu Background Assemble
-+Roaring Arena Crash Fix

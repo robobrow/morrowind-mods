@@ -93,6 +93,11 @@
 /mo2_left_pane_priority_full.txt
 
 
+# --- Secrets / local env (never commit) ---
+.env
+.env.*
+!.env.example
+
 # --- Keep project tooling ---
 !/tools/
 !/tools/**
