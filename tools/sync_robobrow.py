@@ -143,8 +143,16 @@ def main() -> int:
         print("ff7 clone clean — nothing to commit")
 
     if args.push:
-        run(["git", "push", "origin", "HEAD"], cwd=args.clone)
-        print("pushed")
+        r = subprocess.run(
+            ["git", "push", "origin", "HEAD"],
+            cwd=str(args.clone),
+            check=False,
+            text=True,
+        )
+        if r.returncode != 0:
+            print("push failed", file=sys.stderr)
+            return r.returncode
+        print("pushed (or already up to date)")
 
     # Morrowind repo tip
     print("--- Morrowind workspace ---")
