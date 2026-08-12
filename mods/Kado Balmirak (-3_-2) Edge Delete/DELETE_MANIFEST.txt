@@ -1,0 +1,15 @@
+﻿Kado Balmirak (-3_-2) Edge Delete â€” 12 locals
+
+ idx         X         Y  name
+   1  -23397.4  -14585.6  ex_hlaalu_dsteps_01
+   2  -18304.0  -11424.0  ex_hlaalu_canal_11
+   3  -24293.9  -14885.9  flora_bc_grass_01
+   4  -24466.6  -14443.4  flora_bc_fern_04
+   5  -24515.2  -14655.4  flora_bc_fern_04
+   6  -24023.9  -14753.6  ex_hlaalu_win_01
+   7  -23551.4  -14636.2  urn_02_ingred
+   8  -23596.6  -14673.4  com_basket_01_empty
+   9  -23608.8  -14631.4  urn_03_food
+  10  -21642.3  -13379.5  ex_hlaalu_b_21
+  11  -23978.3  -14417.4  ex_hlaalu_b_27
+  12  -22941.9  -12547.0  ex_hlaalu_steps_05

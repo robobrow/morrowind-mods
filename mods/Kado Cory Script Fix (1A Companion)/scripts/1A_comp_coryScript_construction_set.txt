@@ -1,0 +1,81 @@
+begin 1A_comp_coryScript
+
+short topicsAdded
+short p_speed
+short p_health
+short p_fatigue
+short p_strength
+short stayoutside
+short p_speed
+
+float myx
+float myy
+float relx
+float rely
+float playx
+float playy
+float playz
+float timer
+
+if ( topicsAdded == 0 )
+  AddTopic "-Follow..."
+  AddTopic "-Tricks..."
+  AddTopic "-Stay outside..."
+  set topicsAdded to 1
+endif
+
+if ( MenuMode == 1 )
+  if ( GetPCSleep == 0 )
+    return
+  endif
+endif
+
+if ( GetPCSleep == 1 )
+  set p_health to ( ( Player->GetHealth ) * 10 )
+  set p_fatigue to ( ( Player->GetFatigue ) * 1.50 )
+  set p_strength to ( Player->GetStrength )
+  set p_speed to ( Player->GetSpeed )
+  SetHealth p_health
+  SetFatigue p_fatigue
+  SetStrength p_strength
+  SetSpeed p_speed
+endif
+
+if ( GetHealth < p_health )
+  SetHealth p_health
+endif
+
+if ( GetCurrentAiPackage == 3 )
+  if ( GetDistance Player > 4000 )
+    set timer to timer + GetSecondsPassed
+  if ( timer > 180 )
+    set timer to 0
+    set myx to ( GetPos x )
+    set myy to ( GetPos y )
+    set playx to ( Player->GetPos x )
+    set playy to ( Player->GetPos y )
+    set relx to ( playx - myx )
+    set rely to ( playy - myy )
+    set playz to ( Player->GetPos z )
+  if (relx > 80 )
+    set playx to ( playx - 80 )
+  elseif ( relx < -80 )
+    set playx to ( playx + 80 )
+  endif
+  if (rely > 80 )
+    set playy to ( playy - 80 )
+  elseif ( rely < -80 )
+    set playy to ( playy + 80 )
+  endif
+    SetPos x playx
+    SetPos y playy
+    SetPos z playz
+  endif
+  endif
+  endif
+  if ( Player->GetEffect sEffectLevitate == 1 )
+    AiWander 0 0 0 0
+  endif
+endif
+
+end

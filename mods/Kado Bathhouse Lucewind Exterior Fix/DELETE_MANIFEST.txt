@@ -1,0 +1,36 @@
+Kado Bathhouse Lucewind Exterior Fix
+Cell (-3,-2): restore 6 Lucewind masters; DELE 21 Bathhouse locals
+
+RESTORED (from Lucewind, MW mast):
+  32689  terrain_rock_wg_17
+  32713  ex_hlaalu_wall_up_02
+  32721  ex_hlaalu_buttress_04
+  32793  ex_hlaalu_win_01
+  41159  ex_hlaalu_dsteps_03
+  41482  furn_de_lightpost_01
+
+SKIPPED:
+  32712  Lucewind also DELE - leave deleted
+
+DELETED Bathhouse locals:
+  2  ex_hlaalu_win_01
+  3  ex_hlaalu_dsteps_03
+  4  furn_de_lightpost_01
+  5  ex_hlaalu_b_15
+  6  ex_hlaalu_win_01
+  7  furn_de_lightpost_01
+  8  light_de_streetlight_01_223
+  9  ex_hlaalu_dsteps_03
+  10  furn_de_overhang_05
+  11  ex_hlaalu_steps_04
+  12  ex_hlaalu_canal_02
+  13  ex_hlaalu_canal_02
+  14  ex_hlaalu_buttress_04
+  15  terrain_rock_wg_02
+  16  terrain_rock_wg_14
+  17  terrain_rock_wg_17
+  18  terrain_rock_wg_14
+  19  flora_root_wg_01
+  20  flora_tree_wg_04
+  21  terrain_rock_wg_14
+  22  terrain_rock_wg_14
